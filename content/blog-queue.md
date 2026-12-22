@@ -20,7 +20,7 @@ starting with the homepage targets (labels, decals, truck lettering).
 - [x] Selling gift cards over the holidays: plastic gift cards vs paper gift certificates for Columbus spas, salons and restaurants | /plastic-cards | /assets/plastic-gift-cards-counter.jpg
 - [x] Year-end thank-you gifts for clients and staff that don't end up in a drawer | /promotional-products | pick the closest image in public/assets
 - [x] Raffle tickets and printing for a winter fundraiser: numbering, stubs and sponsor logos | /raffle-and-event-tickets | /assets/raffle-tickets-numbered-stubs.jpg
-- [ ] Carbonless forms and work order books for contractors: setting them up before the new year | /carbonless-forms | /photos/roofing-carbonless-form.jpg
+- [x] Carbonless forms and work order books for contractors: setting them up before the new year | /carbonless-forms | /photos/roofing-carbonless-form.jpg
 - [ ] Restaurant menus and table tents: paper, lamination and when to reprint | /menus-and-table-tents | /assets/menus-hero.jpg
 - [ ] Letterhead and envelopes still matter for contractors and professional offices: here's when | /letterhead-and-envelopes | /assets/letterhead-hero.jpg
 - [ ] Catalogs and booklets: page counts, binding and planning a print run | /catalogs-and-booklets | /assets/catalogs-hero.jpg
