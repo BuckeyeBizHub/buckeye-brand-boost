@@ -267,8 +267,20 @@ export const APPAREL_PAGES: ProductPage[] = [
     ],
     sections: [
       {
+        heading: "What custom embroidery costs in Columbus",
+        body: "Embroidered polos start at $29 each with a left chest logo, 12 minimum. That price includes the polo. Hats, jackets, quarter-zips and work shirts get quoted by the piece, because the cost of the garment varies so much.\n\nFour things move the price: the garment you pick, how many you order, how big and detailed the logo is, and how many spots get stitched. A bigger logo takes more stitches and more time on the machine. A second logo on the sleeve or a name on each shirt adds to it.\n\nThe easiest way to keep the cost down is to put one logo on the left chest and order the whole team at once. First order? Design and setup are free. Send me the items, sizes and your logo, and you'll have a free quote within 24 hours.",
+      },
+      {
+        heading: "What to embroider, and where the logo goes",
+        body: "Most teams start with [polos](/custom-polos) for the people customers see. The logo goes on the left chest, with a name under it or on the other side if you want one.\n\n[Hats and beanies](/custom-hats) are next. A ballcap takes the logo on the front, and a cuffed beanie takes it on the cuff. Keep a hat logo simple. The front of a cap is small and curved, so fine print gets lost.\n\nFor cold weather, a stitched chest logo looks right on [soft shells, work jackets and vests](/custom-jackets) and on [quarter-zips and crewnecks](/custom-hoodies-and-pullovers). If you want your company name big across the back too, that part usually gets printed.",
+      },
+      {
         heading: "Why embroidery for work clothes",
         body: "Embroidery stitches your logo into the fabric with thread. It has texture and depth that ink doesn't, which is why polos, hats and jackets almost always get stitched.\n\nIt also lasts. A stitched logo doesn't crack, peel or fade the way a cheap print can. Your techs can wash their shirts every week and the logo still looks right.\n\nEmbroidery fits best on a left chest, a hat front or a sleeve. A huge design across the back of a T-shirt is a job for screen printing or DTF.",
+      },
+      {
+        heading: "Embroidery, screen printing or DTF?",
+        body: "Pick embroidery for polos, hats, jackets and anything with a collar. It suits a small logo on a thicker fabric. On a thin T-shirt, a dense stitched logo can feel heavy and make the fabric pucker.\n\nPick [screen printing](/screen-printing) for T-shirts and hoodies with a big, bold design, when you need a couple dozen or more. Screen printed tees start at $14 each.\n\nPick [DTF printing](/dtf-printing) for photos, fades and full color art, or for a handful of shirts. You can mix methods in one order: stitched polos for the office and printed tees for the crew, with the same logo on both.",
       },
       {
         heading: "Getting your logo ready to stitch",
@@ -280,7 +292,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         heading: "Embroidery near me in Columbus",
-        body: "There's no walk-in shop. I come to you, or the whole job runs by phone and email. Send your logo and tell me the items, sizes and colors, and I'll send a quote and a proof.\n\nStitching runs through a trusted Central Ohio embroidery partner, and you deal with one person from start to finish. Small runs are fine. Ask and I'll tell you the minimum for your item. I serve Columbus, Dublin, Westerville, Hilliard, Grove City and the rest of Central Ohio.",
+        body: "There's no walk-in shop. I come to you, or the whole job runs by phone and email. Send your logo and tell me the items, sizes and colors, and I'll send a quote and a proof.\n\nStitching runs through a trusted Central Ohio embroidery partner, and you deal with one person from start to finish. I serve Columbus, Dublin, Westerville, Hilliard, Grove City and the rest of Central Ohio.",
       },
     ],
     faqs: [
@@ -290,11 +302,19 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         q: "What's the minimum order for embroidery?",
-        a: "Small runs are fine. Ask and I'll tell you the minimum for your item. Reorders are easier because your logo is already set up.",
+        a: "Embroidered polos have a 12 piece minimum. For hats, jackets and other items, ask and I'll tell you the minimum before you commit. You can mix sizes in one order.",
       },
       {
         q: "Can you embroider my logo on hats?",
         a: "Yes. Caps, trucker hats and beanies, stitched directly or with a sewn-on patch. A very detailed logo sometimes needs a simpler version to fit a hat, and you see a proof first.",
+      },
+      {
+        q: "Is there a setup fee for my logo?",
+        a: "Design and setup are free on your first order. Your logo stays set up after that, so reorders match.",
+      },
+      {
+        q: "Is embroidery better than screen printing?",
+        a: "It depends on the garment. Embroidery looks best on polos, hats and jackets. Screen printing is the better pick for T-shirts and big designs, and it costs less per shirt on bigger runs.",
       },
       {
         q: "Can each shirt have a different name?",
@@ -538,7 +558,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         heading: "Stitched logos that last",
-        body: "Polos almost always get embroidered. A stitched logo looks more professional than ink on a collared shirt, and it holds up to weekly washing.\n\nYour logo gets set up for stitching once, and you approve a proof first. After that, reorders for new hires are quick and match the rest of the team.",
+        body: "Polos almost always get [embroidered](/embroidery). A stitched logo looks more professional than ink on a collared shirt, and it holds up to weekly washing.\n\nYour logo gets set up for stitching once, and you approve a proof first. After that, reorders for new hires are quick and match the rest of the team.",
       },
     ],
     faqs: [
@@ -620,7 +640,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         heading: "Embroidered or printed?",
-        body: "Most jackets get an embroidered logo on the chest. It looks sharp and holds up season after season.\n\nFor a big design or your company name across the back, a print works better. Some jackets have fabrics that are hard to print, so I'll tell you which decoration fits each style and show you a proof first.",
+        body: "Most jackets get an [embroidered logo](/embroidery) on the chest. It looks sharp and holds up season after season.\n\nFor a big design or your company name across the back, a print works better. Some jackets have fabrics that are hard to print, so I'll tell you which decoration fits each style and show you a proof first.",
       },
     ],
     faqs: [
@@ -702,7 +722,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         heading: "Stitched logo or patch?",
-        body: "A logo stitched straight onto the front of a cap is the classic look. It works best when the logo is simple, because a hat front is small and curved.\n\nA patch sewn onto the front gives a rugged look and handles more detail. Woven patches hold fine detail, embroidered patches have texture, and leather patches look sharp on trucker hats. You see a proof of your logo on the hat before anything gets made.",
+        body: "A [logo stitched](/embroidery) straight onto the front of a cap is the classic look. It works best when the logo is simple, because a hat front is small and curved.\n\nA patch sewn onto the front gives a rugged look and handles more detail. Woven patches hold fine detail, embroidered patches have texture, and leather patches look sharp on trucker hats. You see a proof of your logo on the hat before anything gets made.",
       },
     ],
     faqs: [
@@ -784,7 +804,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         heading: "Printed or embroidered?",
-        body: "For a big design or a school logo across the front or back, screen printing or DTF is the pick. For a small chest logo on a quarter-zip or a crewneck, embroidery looks better.\n\nMany orders use both: a stitched chest logo on the front and a printed design on the back. Send me what you have in mind and you'll see a proof first.",
+        body: "For a big design or a school logo across the front or back, screen printing or DTF is the pick. For a small chest logo on a quarter-zip or a crewneck, [embroidery](/embroidery) looks better.\n\nMany orders use both: a stitched chest logo on the front and a printed design on the back. Send me what you have in mind and you'll see a proof first.",
       },
     ],
     faqs: [
