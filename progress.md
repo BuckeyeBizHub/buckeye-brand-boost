@@ -12,6 +12,13 @@ labels and packaging (done, PR #22), then menus and home page (draft PR).
 
 ## Outputs
 
+- 2026-12-27: embroidery page strengthened (growth review target 1:
+  "embroidery columbus ohio", about 390 US searches a month). New sections on
+  cost, placement and embroidery vs screen printing vs DTF; two new FAQs; the
+  12 piece polo minimum now matches prices.ts. Page copy can now link other
+  pages with [words](/slug), covered by content-links.test.ts. Draft PR.
+  Open: real embroidery photos, and David's OK that free first order setup
+  covers the stitch file.
 - 2026-11-16: claims decision from David. KEEP "Free quote within 24 hours".
   DROP "If you're not happy, we make it right": removed from home promises,
   CTA band, contact, pricing and FAQ (replaced with the proof-before-print

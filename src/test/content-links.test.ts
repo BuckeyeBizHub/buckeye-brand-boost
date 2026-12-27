@@ -13,3 +13,19 @@ test("every product link, industry link and page photo resolves", () => {
   expect(slugs.length).toBe(new Set(slugs).size);
   expect(bad).toEqual([]);
 });
+
+test("links inside page copy point at real product or industry pages", () => {
+  const bad: string[] = [];
+  let found = 0;
+  for (const p of [...PRODUCTS, ...INDUSTRIES]) {
+    for (const s of p.sections) {
+      for (const m of s.body.matchAll(/\[[^\]]+\]\(([^)]*)\)/g)) {
+        found++;
+        const slug = m[1].replace(/^\//, "");
+        if (!m[1].startsWith("/") || (!getProduct(slug) && !getIndustry(slug))) bad.push(`${p.slug} -> ${m[1]}`);
+      }
+    }
+  }
+  expect(found).toBeGreaterThan(0);
+  expect(bad).toEqual([]);
+});

@@ -108,6 +108,19 @@ export function ButtonLink({
 }
 
 /** Splits copy on blank lines into paragraphs. */
+/** Turns [words](/page) in page copy into internal links. Relative links only. */
+function withLinks(text: string): ReactNode[] {
+  return text.split(/(\[[^\]]+\]\(\/[^)\s]*\))/g).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
+    if (!m) return part;
+    return (
+      <Link key={i} href={m[2]} className="font-semibold text-ink underline decoration-border underline-offset-4 hover:text-brand">
+        {m[1]}
+      </Link>
+    );
+  });
+}
+
 export function Paragraphs({ text, className }: { text: string; className?: string }) {
   return (
     <>
@@ -117,7 +130,7 @@ export function Paragraphs({ text, className }: { text: string; className?: stri
         .filter(Boolean)
         .map((p, i) => (
           <p key={i} className={cn("mb-4 last:mb-0", className)}>
-            {p}
+            {withLinks(p)}
           </p>
         ))}
     </>
