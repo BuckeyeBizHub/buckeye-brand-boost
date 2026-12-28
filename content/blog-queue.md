@@ -21,10 +21,12 @@ starting with the homepage targets (labels, decals, truck lettering).
 - [x] Year-end thank-you gifts for clients and staff that don't end up in a drawer | /promotional-products | pick the closest image in public/assets
 - [x] Raffle tickets and printing for a winter fundraiser: numbering, stubs and sponsor logos | /raffle-and-event-tickets | /assets/raffle-tickets-numbered-stubs.jpg
 - [x] Carbonless forms and work order books for contractors: setting them up before the new year | /carbonless-forms | /photos/roofing-carbonless-form.jpg
-- [ ] How to measure a truck door for lettering before you order | /diy-decal-kits | /assets/decal-dot-numbers.jpg
-- [ ] How to take old vinyl lettering off a truck door or shop window | /diy-decal-kits | /assets/decal-window-clings.jpg
-- [ ] Putting vinyl decals on in cold weather: what an Ohio winter changes | /diy-decal-kits | /assets/gallery-delivery-truck.jpg
-- [ ] Changing the store hours on your door without redoing the whole window | /diy-decal-kits | /assets/decal-window-clings.jpg
+- [ ] How to measure a truck door for lettering before you order | /diy-decal-kits | /photos/diy/s2.jpg
+- [ ] How to take old vinyl lettering off a truck door or shop window | /diy-decal-kits | /photos/diy/t2.jpg
+- [ ] Putting vinyl decals on in cold weather: what an Ohio winter changes | /diy-decal-kits | /photos/diy/s5.jpg
+- [ ] Changing the store hours on your door without redoing the whole window | /diy-decal-kits | /photos/diy/sd.jpg
+- [ ] Which surfaces a vinyl decal sticks to, and which ones to skip | /diy-decal-kits | /photos/diy/s1.jpg
+- [ ] How to line up lettering so both truck doors match | /diy-decal-kits | /photos/diy/truck.jpg
 - [ ] Restaurant menus and table tents: paper, lamination and when to reprint | /menus-and-table-tents | /assets/menus-hero.jpg
 - [ ] Letterhead and envelopes still matter for contractors and professional offices: here's when | /letterhead-and-envelopes | /assets/letterhead-hero.jpg
 - [ ] Catalogs and booklets: page counts, binding and planning a print run | /catalogs-and-booklets | /assets/catalogs-hero.jpg
