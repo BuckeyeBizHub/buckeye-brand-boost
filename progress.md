@@ -24,7 +24,7 @@ labels and packaging (done, PR #22), then menus and home page (draft PR).
   1. Photos: 67 pictures replaced with new Higgsfield ones (about 53 credits).
      No other company's name, no scrambled lettering, no "Your Company". All
      staged: alt text says what they show, never that they're our jobs. The
-     photo of David stays. 27 other alt texts fixed or added.
+     photo of David stays. Other alt texts that were wrong or missing are fixed.
   2. Wrap jobs don't get the 24-hour price promise. WRAP_REPLY in
      src/content/diy-kits.ts has the wording (contact page, thank-you note,
      FAQ). Everything else keeps 24 hours.

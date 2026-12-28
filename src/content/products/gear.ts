@@ -424,7 +424,7 @@ export const GEAR_PAGES: ProductPage[] = [
     lede: "Custom bar coasters for breweries, bars, restaurants and events around Columbus. Thick pulpboard that soaks up the sweat off a cold glass, printed full color with your logo, a beer list or an offer.",
     hero: {
       src: "/assets/bar-coasters-in-use.jpg",
-      alt: "Square red and white Buckeye Biz Hub coasters under beer glasses on a bar top",
+      alt: "Square red and white Buckeye Biz Hub coasters standing on a bar top and under beer glasses",
     },
     options: [
       {
