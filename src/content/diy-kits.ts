@@ -7,6 +7,7 @@
 // East Main Bakery are made up. Never describe them as customers or real jobs.
 
 import { PRICES, type PriceKey } from "./prices";
+import { describePage, quoteHref, type QuoteProduct } from "./quote";
 
 /** "from $99" for a price key. */
 export const from = (key: PriceKey) => `from $${PRICES[key].from.toLocaleString("en-US")}`;
@@ -21,14 +22,24 @@ export type KitPage = "home" | "kits" | "wraps";
 export type KitPick = "truck-door" | "shop-door" | "fleet" | "new-hours" | "install" | "photo" | "door-kit" | "kit";
 
 /**
- * Every kit button goes to /contact. The quote form (Fillout) reads one value
- * from the web address, "source", and saves it with the request. The kit and
- * the page ride in that one value, for example diy-truck-door-kits. Nothing the
- * visitor typed goes in here.
+ * Every kit button goes to /contact with the product picked. The kit and the
+ * page ride in "source", for example diy-truck-door-kits. Nothing the visitor
+ * typed goes in here.
  */
-export const kitHref = (pick: KitPick, page: KitPage) => `/contact?source=diy-${pick}-${page}`;
+export const kitHref = (pick: KitPick, page: KitPage, product: QuoteProduct = PICK_PRODUCT[pick]) =>
+  quoteHref(product, `diy-${pick}-${page}`);
+const PICK_PRODUCT: Record<KitPick, QuoteProduct> = {
+  "truck-door": "truck",
+  "shop-door": "door",
+  "new-hours": "door",
+  fleet: "truck",
+  install: "truck",
+  photo: "truck",
+  "door-kit": "truck",
+  kit: "truck",
+};
 
-// ---------------------------------------------------------------- truck slider (home)
+// ---------------------------------------------------------------- truck slider (kit page)
 
 export const SLIDER_FRAMES = ["s1", "s2", "s3", "s4", "s5", "s6"].map(PHOTO);
 export const SLIDER_START = PHOTO("a1");
@@ -43,36 +54,7 @@ export const SLIDER_STEPS = [
 ];
 export const SLIDER_PLACEHOLDER = "North Fork Plumbing";
 
-// ---------------------------------------------------------------- three ways (home)
-
-export const THREE_WAYS = [
-  {
-    href: "/diy-decal-kits",
-    img: PHOTO("s6c"),
-    alt: "Pulling the clear tape off a truck door decal",
-    name: "Do it yourself",
-    text: "Flat doors, trailers and shop glass. Everything comes in the box.",
-    price: `Kits ${from("kit-truck-doors")}`,
-  },
-  {
-    href: "/diy-decal-kits",
-    img: PHOTO("sd"),
-    alt: "White store hours going on a bakery door",
-    name: "Have it installed",
-    text: "One truck or one shop door, around Columbus. I bring the tools.",
-    price: `From ${usd("window-lettering")}`,
-  },
-  {
-    href: "/vehicle-wraps",
-    img: PHOTO("auc"),
-    alt: "Five installers hold up bidding paddles in front of a blank white van",
-    name: "Let me shop it",
-    text: "Full wraps, partial wraps and fleets. I take your job to at least five installers and negotiate the price.",
-    price: "Tell me the job",
-  },
-];
-
-// ---------------------------------------------------------------- what comes in the box (home)
+// ---------------------------------------------------------------- what comes in the box (kit page)
 
 export type ToolJob = "truck" | "glass" | "fleet" | "hours";
 
@@ -126,7 +108,7 @@ export const TOOL_JOBS: { id: ToolJob; label: string; img: string; alt: string; 
   },
 ];
 
-// ---------------------------------------------------------------- quote comparison (home)
+// ---------------------------------------------------------------- quote comparison (wraps page)
 
 export const QUOTE_COLUMNS = ["Film", "Laminate", "Old graphics off", "Design", "Warranty"];
 /** Short labels for phones, same order as QUOTE_COLUMNS. */
@@ -145,17 +127,6 @@ export const QUOTE_VERDICT = {
   you: "The lowest price here might be missing half the work. You won't know until it's on your truck.",
   me: "Now all five are pricing the same job. You can compare the price, and I can negotiate it.",
 };
-
-// ---------------------------------------------------------------- printing list (home)
-
-export const PRINT_LIST: { href: string; name: string; note: string }[] = [
-  { href: "/custom-labels", name: "Custom labels", note: `1,000 ${from("roll-labels")}` },
-  { href: "/decals-and-stickers", name: "Decals and stickers", note: `100 ${from("vinyl-decals")}` },
-  { href: "/car-magnets", name: "Car magnets", note: `pair ${from("car-magnets")}` },
-  { href: "/yard-signs-and-signage", name: "Yard signs", note: `10 ${from("yard-signs")}` },
-  { href: "/business-cards-printing", name: "Business cards", note: `500 ${from("business-cards")}` },
-  { href: "/services", name: "Everything else", note: "see the list" },
-];
 
 // ---------------------------------------------------------------- the three kits (kit page)
 
@@ -214,7 +185,8 @@ export const KITS: KitCard[] = [
   },
 ];
 
-export const KIT_PRICE_NOTE = "Starting prices. Design, setup and a proof are included. Shipping and sales tax are extra.";
+export const KIT_PRICE_NOTE = 
+  "Starting prices. Design, setup and a proof are included, and so is one free recut per kit. Shipping and sales tax are extra.";
 
 // ---------------------------------------------------------------- picker (kit page, #pick)
 
@@ -260,12 +232,11 @@ export interface PickAnswer {
   buttons: PickButton[];
 }
 
-const contact = (pick: KitPick) => kitHref(pick, "kits");
-
 /** The straight answer for each of the 16 combinations. */
 export function pickAnswer(what: PickWhat, surf: PickSurface, loc: PickPlace): PickAnswer {
   const here = loc === "cbus";
   const curve = surf === "curve";
+  const contact = (pick: KitPick) => kitHref(pick, "kits", what === "glass" ? "door" : "truck");
   if (what === "wrap") {
     return here
       ? {
@@ -453,7 +424,7 @@ export function jobHref(j: Job) {
   const veh = jobLines(j)[0][1];
   const cov = COVERAGE_WORDS[j.c][j.n > 1 ? 1 : 0];
   const text = `wrap-job: ${veh}, ${cov}, old graphics: ${j.o === "yes" ? "remove" : "none"}, needed: ${WHEN_WORDS[j.w].toLowerCase()}`;
-  return `/contact?source=${encodeURIComponent(text)}`;
+  return quoteHref("wrap", text);
 }
 
 const KIT_WORDS: Record<KitPick, string> = {
@@ -477,6 +448,8 @@ export function describeSource(source: string | null): string | null {
   if (!source) return null;
   const job = source.match(JOB_SOURCE);
   if (job) return `Wrap job: ${job[1]}`;
+  const page = describePage(source);
+  if (page) return page;
   const kit = source.match(/^diy-([a-z-]+)-(?:home|kits|wraps)$/);
   return kit && kit[1] in KIT_WORDS ? KIT_WORDS[kit[1] as KitPick] : null;
 }
@@ -515,3 +488,16 @@ export const isWrapJob = (source: string | null) => describeSource(source)?.star
 export const HOW_I_GET_PAID: string | null =
   "The installer you pick pays me. You don't get a separate bill from me.";
 export const ANSWER_PLACEHOLDER = "[YOUR ANSWER GOES HERE]";
+
+/** Straight answers about wraps. Shown on /vehicle-wraps and /faq, so they always match. */
+export const WRAP_ANSWERS: { q: string; a: string }[] = [
+  {
+    q: "Do you wrap vehicles yourself?",
+    a: "No. I write up the job, get the bids and negotiate. A wrap installer does the work.",
+  },
+  ...(HOW_I_GET_PAID ? [{ q: "How do you get paid?", a: HOW_I_GET_PAID }] : []),
+  {
+    q: "Is the cheapest bid the best one?",
+    a: "Not always. A low price can leave out laminate or removal, or use a film made for flat signs. That's why everyone bids on the same sheet.",
+  },
+];

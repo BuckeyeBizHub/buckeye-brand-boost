@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    /* Archivo redesign (2026-12-28). White pages, near-black ink, one red.
+    /* Redesign (2026-12-28), Commissioner for text. White pages, near-black ink, one red.
        paper  #FFFFFF  page background
        cream  #E7EAEC  grey alternate sections (the name is old; it is grey now)
        ink    #14171A  text, dark panels, footer
@@ -72,8 +72,8 @@
     --ohio-navy: var(--ink);
     --ohio-cream: var(--cream);
 
-    --font-display: var(--font-archivo), Archivo, Arial, sans-serif;
-    --font-body: var(--font-archivo), Archivo, Arial, sans-serif;
+    --font-display: var(--font-commissioner), Commissioner, Arial, sans-serif;
+    --font-body: var(--font-commissioner), Commissioner, Arial, sans-serif;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -114,14 +114,13 @@
   h1, h2, h3, .font-display {
     font-family: var(--font-display);
     font-weight: 800;
-    font-stretch: 116%;
-    letter-spacing: -0.03em;
+    font-variation-settings: "FLAR" 100, "VOLM" 55;
+    letter-spacing: -0.022em;
     line-height: 1;
     text-wrap: balance;
   }
   h3 {
-    font-stretch: 108%;
-    letter-spacing: -0.015em;
+    letter-spacing: -0.01em;
     line-height: 1.12;
   }
   h4, h5, h6 {
@@ -179,8 +178,7 @@
     transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   }
   .card-lift:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 12px 30px -18px hsl(var(--ink) / 0.35);
+    transform: none;
   }
   .text-glow-red,
   .text-glow-white {
@@ -197,7 +195,7 @@
   }
   .blog-body img {
     height: auto;
-    border-radius: 0.5rem;
+    border-radius: 0;
   }
   .safe-area-bottom {
     padding-bottom: env(safe-area-inset-bottom, 0px);

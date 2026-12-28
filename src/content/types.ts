@@ -47,6 +47,12 @@ export interface ProductPage {
   lede: string;
   /** Shows "Want to put it on yourself? See the kits." near the top, linked to /diy-decal-kits. */
   diyKitLine?: boolean;
+  /** The first button goes to the kits and their prices. Installed work comes second. */
+  kitFirst?: boolean;
+  /** Replaces the quote button next to the kit button. */
+  secondButton?: { label: string; href: string };
+  /** Heading over the options. Defaults to "What we make". */
+  optionsTitle?: string;
   hero: Img;
   /** Starting prices shown on the page, in order. */
   prices?: PriceKey[];

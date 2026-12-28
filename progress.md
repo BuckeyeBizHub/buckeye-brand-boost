@@ -12,6 +12,19 @@ labels and packaging (done, PR #22), then menus and home page (draft PR).
 
 ## Outputs
 
+- 2026-12-28 (evening): "Your name on it" rebuild from David's third design
+  file, branch claude/name-on-it, draft PR. NOT published: waits for PUBLISH.
+  Home, /diy-decal-kits and /vehicle-wraps rebuilt. Commissioner on every page.
+  Home picker words, prices and name spots: src/content/home.ts. New quote form
+  (src/components/quote, src/app/api/quote), explained in docs/quote-form.md:
+  previews show it, the live site keeps Fillout until David has tested it.
+  Quote buttons carry the product (src/content/quote.ts). /fleet-wraps is a
+  page again (kit first, then five bids). /vehicle-lettering and
+  /window-graphics lead with kits. /pricing has carbonless forms as "Get a
+  price". /faq has a DIY kits group and the same wrap answers as the wraps page.
+  Waiting on David: the promise wording ("I redo it free", one free recut per
+  kit), his title (co-founder shows on /about, /faq and /business-consulting),
+  and hooking up the new form.
 - 2026-12-28 (later): Archivo redesign from David's second design file, branch
   claude/redesign-archivo, draft PR. New look on every page (white, grey, red,
   Archivo, new header with four links, footer with the rest). New home, kit

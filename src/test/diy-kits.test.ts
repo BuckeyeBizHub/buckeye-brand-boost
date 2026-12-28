@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { PRICES } from "@/content/prices";
 import { PRODUCTS } from "@/content/catalog";
 import { ENDINGS } from "@/content/endings";
+import { CHOICES } from "@/content/home";
 import * as diy from "@/content/diy-kits";
 import type { JobCoverage, JobVehicle, JobWhen, PickPlace, PickSurface, PickWhat } from "@/content/diy-kits";
 
@@ -19,7 +20,7 @@ describe("kit picker", () => {
       const a = diy.pickAnswer(...c);
       expect(a.title && a.text, c.join("/")).toBeTruthy();
       expect(a.buttons.length, c.join("/")).toBeGreaterThan(0);
-      for (const b of a.buttons) expect(b.href).toMatch(/^(\/contact\?source=diy-[a-z-]+-kits|\/vehicle-wraps(#job)?)$/);
+      for (const b of a.buttons) expect(b.href).toMatch(/^(\/contact\?product=(truck|door)&source=diy-[a-z-]+-kits|\/vehicle-wraps(#job)?)$/);
     }
   });
 
@@ -58,7 +59,7 @@ describe("photos, prices and endings", () => {
     const all = [
       diy.SLIDER_START,
       ...diy.SLIDER_FRAMES,
-      ...diy.THREE_WAYS.map((x) => x.img),
+      ...CHOICES.flatMap((c) => [c.img, ...(c.photo ? [c.photo.src] : [])]),
       ...diy.TOOL_JOBS.map((x) => x.img),
       ...diy.KITS.map((x) => x.img),
       ...diy.STEPS.map((x) => x.img),

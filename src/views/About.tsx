@@ -96,7 +96,7 @@ export default function About() {
               </ButtonLink>
             </div>
           </div>
-          <figure className="mx-auto w-full max-w-[380px] overflow-hidden rounded-2xl border border-border bg-cream md:max-w-none">
+          <figure className="mx-auto w-full max-w-[380px] overflow-hidden bg-cream md:max-w-none">
             <img
               src={davidHero}
               alt="David Stein, co-founder of Buckeye Biz Hub in Central Ohio"
@@ -115,9 +115,9 @@ export default function About() {
       {/* Numbers */}
       <section className="border-t border-border bg-white">
         <Container className="py-12 md:py-16">
-          <dl className="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
+          <dl className="grid grid-cols-1 gap-x-9 sm:grid-cols-2 lg:grid-cols-4">
             {stats.map((s) => (
-              <div key={s.label} className="flex flex-col gap-2 bg-white p-6">
+              <div key={s.label} className="flex flex-col gap-2 border-t-[3px] border-ink py-5">
                 <dt className="order-2 text-sm text-muted-foreground">{s.label}</dt>
                 <dd className="order-1 font-display text-[2rem] leading-none text-ink">{s.value}</dd>
               </div>
@@ -188,7 +188,7 @@ export default function About() {
             <Link
               key={card.title}
               href={card.href}
-              className="card-lift group flex flex-col rounded-xl border border-border bg-white p-6 md:p-7"
+              className="group flex flex-col border-t-[3px] border-ink bg-white py-6"
             >
               <h3 className="font-display text-[1.6rem] leading-tight text-ink">{card.title}</h3>
               <p className="mt-3 flex-1 text-[0.975rem] text-body">{card.body}</p>

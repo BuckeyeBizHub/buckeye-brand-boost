@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 
 const logo = "/assets/buckeye-logo-256.png";
 
-// The main menu (Archivo redesign). Industries, Pricing, FAQ, Blog and Contact live in the footer.
+// The main menu. Industries, Pricing, FAQ, Blog and Contact live in the footer.
 export const MAIN_MENU = [
   { label: "DIY kits", href: "/diy-decal-kits" },
   { label: "Wraps and fleets", href: "/vehicle-wraps" },
@@ -25,7 +25,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-[1320px] flex-wrap items-center gap-x-2 px-5 pt-3.5 lg:min-h-[76px] lg:flex-nowrap lg:gap-x-[30px] lg:px-10 lg:pt-0">
         <Link href="/" className="mr-auto flex shrink-0 items-center gap-1.5 no-underline lg:gap-2.5" aria-label="Buckeye Biz Hub home">
           <img src={logo} alt="" width={40} height={40} className="h-8 w-8 lg:h-10 lg:w-10" />
-          <span className="whitespace-nowrap text-[clamp(14.5px,4.3vw,20px)] font-extrabold leading-none tracking-[-0.03em] text-ink [font-stretch:118%] lg:text-[22px]">
+          <span className="whitespace-nowrap text-[clamp(15px,4.6vw,22px)] font-extrabold leading-none tracking-[-0.015em] text-ink [font-variation-settings:'FLAR'_100,'VOLM'_55] lg:text-[25px]">
             Buckeye <span className="text-brand">Biz Hub</span>
           </span>
         </Link>

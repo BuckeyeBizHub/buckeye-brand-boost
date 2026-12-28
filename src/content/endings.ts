@@ -12,6 +12,7 @@ export const ENDINGS: Record<string, Ending> = {
   "custom-labels": { title: "Send me the jar, bag or box.", body: "Tell me the label size, how many you need and whether it sees a fridge. I'll match the material and send a price." },
   "decals-and-stickers": { title: "Where is the decal going?", body: "Glass, paint, a laptop or a toolbox each want a different vinyl. Tell me the surface, the size and how many." },
   "vehicle-lettering": { title: "Send me a photo of the truck door.", body: "I lay your name and number out on your own door. You see it before anything is cut, then pick a kit or have me install it." },
+  "fleet-wraps": { title: "What do you drive, and how many?", body: "Send the makes, the count and a photo of each kind of truck. I'll tell you which ones your crew can letter and which ones to bid out." },
   "car-magnets": { title: "Check the door with a fridge magnet first.", body: "If it sticks, send me your logo and the door size. If it falls off, the panel is probably aluminum and lettering is the better buy." },
   "window-graphics": { title: "Send me a photo of the glass.", body: "Include the width and height, and your hours if you want them on the door. I'll show you the layout on your own window." },
   "wall-and-floor-graphics": { title: "Got a wall or a floor in mind?", body: "Send a photo, the measurements and what the surface is made of. Smooth paint, brick and sealed concrete all need different film." },

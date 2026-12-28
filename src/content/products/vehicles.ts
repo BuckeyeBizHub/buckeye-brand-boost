@@ -3,8 +3,9 @@ import type { ProductPage } from "../types";
 // /vehicle-wraps. David doesn't quote or sell his own wraps: he writes up the
 // job, takes it to at least five installers and negotiates. The page itself is
 // src/views/VehicleWraps.tsx; this file holds its title, description and the
-// longer text at the bottom. The old /fleet-wraps page moved in here on
-// 2026-12-28 and now redirects. Never put a wrap price in this file.
+// longer text at the bottom. /fleet-wraps is a normal product page: the DIY fleet
+// kit first, then at least five installers bidding. Never put a wrap price in
+// this file.
 export const VEHICLE_PAGES: ProductPage[] = [
   {
     slug: "vehicle-wraps",
@@ -74,5 +75,90 @@ export const VEHICLE_PAGES: ProductPage[] = [
     ],
     related: [],
     industries: ["roofing", "construction", "lawn-care-landscaping", "fleet-and-logistics", "food-and-beverage"],
+  },
+  {
+    slug: "fleet-wraps",
+    group: "vehicles",
+    navLabel: "Fleet decals and wraps",
+    blurb: "A kit your crew puts on, or at least five installers bidding on the whole fleet.",
+    metaTitle: "Fleet Wraps and Fleet Decal Kits in Columbus, Ohio",
+    metaDescription:
+      "Letter 5 trucks with a DIY fleet kit from $645: doors, USDOT and unit numbers. Want wraps? I get at least five Columbus installers to bid on your fleet.",
+    eyebrow: "Fleet decals and wraps",
+    h1: "Fleet Wraps and Fleet Decal Kits in Columbus, Ohio",
+    tagline: "Letter the flat trucks yourself. I'll shop out the wraps.",
+    lede: "A fleet kit for 5 trucks starts at $645: both doors, USDOT and unit numbers, one color, one numbered bag for each truck. If you want full or partial wraps, I write up one job sheet and take it to at least five installers around Columbus.",
+    kitFirst: true,
+    secondButton: { label: "Get my fleet bid out", href: "/vehicle-wraps#job" },
+    hero: {
+      src: "/photos/diy/fleet.jpg",
+      alt: "Five matching white vans numbered 07 to 11 against a red wall",
+    },
+    prices: ["kit-fleet-5", "kit-truck-doors", "kit-usdot"],
+    optionsTitle: "Kit, wrap or some of each",
+    options: [
+      {
+        name: "The DIY fleet kit",
+        detail: "Both doors, USDOT and unit numbers in one color. Every truck gets its own bag, marked with its number, and there are two squeegees so two people can work.",
+      },
+      {
+        name: "Full wraps, bid out",
+        detail: "Every painted panel covered. I take the job to at least five installers and negotiate the price.",
+      },
+      {
+        name: "Partial wraps, bid out",
+        detail: "Sides, doors and back, with your paint color doing the rest. Same job sheet, same installers bidding.",
+      },
+      {
+        name: "Some of each",
+        detail: "Wraps on the vans you'll keep for years and door kits on the older trucks. Same logo, same colors, same phone number in the same spot.",
+      },
+    ],
+    uses: [
+      "HVAC, plumbing and electrical fleets",
+      "Roofing and construction crews",
+      "Lawn care trucks and trailers",
+      "Delivery and logistics vans",
+      "Moving companies",
+      "Pest control and cleaning services",
+    ],
+    sections: [
+      {
+        heading: "Start with one truck",
+        body: "Put the first set on one truck and look at it from across the lot. If something needs to move, tell me before you do the rest.\n\nFlat doors on factory paint are a good fit for a kit. Rivets, ribs, deep curves and peeling clear coat aren't. Send a photo of each kind of truck you run and I'll tell you which ones your crew can do. [See how a kit goes on](/diy-decal-kits).",
+      },
+      {
+        heading: "How at least five installers bid on your fleet",
+        body: "You send photos of every side. I write up one job sheet: film, laminate, coverage, old graphics to remove, design and dates. Each installer prices the same sheet, in writing.\n\nThen I go back to the best ones on price, dates and warranty. You see the bids side by side, with my pick and why, and you choose. If none of them are right, you don't have to use one. [Write up your job](/vehicle-wraps).\n\nThe installer you pick pays me. You don't get a separate bill from me.",
+      },
+      {
+        heading: "Keep the rest of the fleet working",
+        body: "Tell me which trucks can be down on which days. That goes on the job sheet, so installers bid on doing one or two trucks at a time.\n\nWith a kit, your crew picks the day. Do a truck when it's parked.",
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does it cost to letter a fleet?",
+        a: "A kit for 5 trucks starts at $645, with both doors, USDOT and unit numbers in one color. You put it on. For more trucks, send me the count and I'll price it.",
+      },
+      {
+        q: "How much does it cost to wrap a fleet?",
+        a: "I don't set wrap prices. Send me the makes, models and how many of each, and I'll get at least five installers to bid on the same job sheet.",
+      },
+      {
+        q: "Will the next truck match?",
+        a: "Yes. I keep the art, colors and sizes on file, so truck nine matches truck one.",
+      },
+      {
+        q: "Can you match the look across vans, pickups and box trucks?",
+        a: "Yes. The layout gets fitted to each kind of truck you run, and you approve a proof for each one.",
+      },
+      {
+        q: "Can we wrap some trucks and letter the others?",
+        a: "Yes, and a lot of fleets should. Wrap the ones you'll keep, put door kits on the ones you won't, and use the same colors and phone number on all of them.",
+      },
+    ],
+    related: ["vehicle-wraps", "vehicle-lettering", "car-magnets", "custom-apparel"],
+    industries: ["fleet-and-logistics", "roofing", "construction", "lawn-care-landscaping"],
   },
 ];

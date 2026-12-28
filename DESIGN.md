@@ -1,6 +1,6 @@
 # Design: buckeyebizhub.com
 
-The Archivo redesign (David's file, 2026-12-28). White pages, near-black ink,
+The "Your name on it" redesign (David's file, 2026-12-28). White pages, near-black ink,
 one red. Values live in `src/index.css`; the home, kit and wraps pages use
 `src/styles/redesign.css`, scoped to `.x`.
 
@@ -23,17 +23,19 @@ one red. Values live in `src/index.css`; the home, kit and wraps pages use
 - Cream or beige backgrounds, serif headlines.
 - Small all-caps labels above headings (`.eyebrow` is hidden on purpose).
 - Dark overlays on photos, cartoon drawings.
+- Grids of rounded cards. Lists and photo grids sit on 3px ink rules.
 
 ## Type
 
-Archivo, loaded once in `src/app/layout.tsx` with its width axis. Headlines
-are 800 weight, 116% wide, tight tracking. Body is 400, 100% wide.
+Commissioner for every page, loaded in `src/app/layout.tsx` with its FLAR and
+VOLM axes. Headlines are 800 weight with `"FLAR" 100, "VOLM" 55`. Body is 400.
+Archivo is only for the lettering on the product pictures (typed names).
 
 ## Shape and spacing
 
-- Square corners (4px). Heavy 3px ink rules between big items.
+- Square panels and photos. Buttons and form boxes have a 4px corner. Heavy 3px ink rules between big items.
 - Page width 1320px, gutters 20px on phones and 40px on desktop.
-- Nothing may scroll sideways at 360, 390 or 430px.
+- Nothing may scroll sideways at 360, 390, 768, 1024 or 1360px.
 
 ## Imagery
 

@@ -37,7 +37,7 @@ export default function NotFound() {
         <h2 className="mb-8 text-[clamp(1.85rem,3.6vw,2.5rem)]">Popular pages</h2>
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {popularPages.map((p) => (
-            <Link key={p.href} href={p.href} className="card-lift group flex flex-col rounded-xl border border-border bg-white p-5">
+            <Link key={p.href} href={p.href} className="group flex flex-col border-t-[3px] border-ink bg-white py-5">
               <h3 className="font-display text-[1.45rem] leading-tight text-ink">{p.label}</h3>
               <p className="mt-2 flex-1 text-[0.95rem] text-muted-foreground">{p.description}</p>
               <ArrowRight className="mt-4 h-4 w-4 text-ink transition-transform group-hover:translate-x-1" aria-hidden />
@@ -45,7 +45,7 @@ export default function NotFound() {
           ))}
         </div>
 
-        <div className="mt-12 rounded-xl border border-border bg-cream p-6 md:p-8">
+        <div className="mt-12 bg-cream p-6 md:p-8">
           <h2 className="text-[1.75rem]">Think this page should be here?</h2>
           <p className="mt-2 text-body">Let me know and I&apos;ll fix it.</p>
           <div className="mt-4 flex flex-col gap-3 text-[0.975rem] sm:flex-row sm:gap-6">

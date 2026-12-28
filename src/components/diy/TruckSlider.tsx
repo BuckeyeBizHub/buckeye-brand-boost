@@ -5,7 +5,7 @@ import { SLIDER_FRAMES, SLIDER_PLACEHOLDER, SLIDER_START, SLIDER_STEPS } from "@
 const LAST = SLIDER_STEPS.length - 1;
 
 /**
- * Home page: staged photos of a decal going on a truck door. It steps through
+ * Kit page: staged photos of a decal going on a truck door. It steps through
  * once, then the visitor drags the slider (finger, mouse or arrow keys). With
  * reduced motion on it shows the finished truck. The name box only changes the
  * picture: it is not in a form, and nothing typed is saved, sent or put in the

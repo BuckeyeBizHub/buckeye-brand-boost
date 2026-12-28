@@ -2,23 +2,12 @@ import { Fragment } from "react";
 import Link from "next/link";
 import "@/styles/redesign.css";
 import type { ProductPage } from "@/content/types";
-import { ANSWER_PLACEHOLDER, BID_CHECKS, HOW_I_GET_PAID, NEXT_STEPS, PHOTO, from } from "@/content/diy-kits";
+import { ANSWER_PLACEHOLDER, WRAP_ANSWERS, BID_CHECKS, HOW_I_GET_PAID, NEXT_STEPS, PHOTO, from } from "@/content/diy-kits";
 import { breadcrumbLd, faqLd, serviceLd } from "@/lib/schema";
 import { responsive, SIZES } from "@/lib/responsive-image";
 import { JsonLd, Paragraphs } from "@/components/site/ui";
+import QuoteCompare from "@/components/diy/QuoteCompare";
 import JobSheet from "@/components/diy/JobSheet";
-
-const ANSWERS: { q: string; a: string }[] = [
-  {
-    q: "Do you wrap vehicles yourself?",
-    a: "No. I write up the job, get the bids and negotiate. A wrap installer does the work.",
-  },
-  ...(HOW_I_GET_PAID ? [{ q: "How do you get paid?", a: HOW_I_GET_PAID }] : []),
-  {
-    q: "Is the cheapest bid the best one?",
-    a: "Not always. A low price can leave out laminate or removal, or use a film made for flat signs. That's why everyone bids on the same sheet.",
-  },
-];
 
 /**
  * /vehicle-wraps: David doesn't quote his own wraps. He writes up the job,
@@ -40,7 +29,7 @@ export default function VehicleWraps({ page }: { page: ProductPage }) {
             serviceType: "Vehicle wrap bidding and project management",
             image: page.hero.src,
           }),
-          faqLd([...ANSWERS, { q: "Can I just do lettering?", a: lettering }, ...page.faqs]),
+          faqLd([...WRAP_ANSWERS, { q: "Can I just do lettering?", a: lettering }, ...page.faqs]),
           breadcrumbLd([
             { name: "Home", path: "/" },
             { name: page.navLabel, path: `/${page.slug}` },
@@ -82,6 +71,20 @@ export default function VehicleWraps({ page }: { page: ProductPage }) {
         </div>
       </section>
 
+      <section className="sec cmp">
+        <div className="w">
+          <div className="hl">
+            <h2>Same truck. Five different quotes.</h2>
+            <p className="l">
+              That&apos;s the trouble with calling around for a wrap. Each shop prices a different job. I write yours up
+              once, so they all bid on the same thing.
+            </p>
+          </div>
+          <QuoteCompare />
+          <p className="nt">An example to show the difference. These aren&apos;t real quotes.</p>
+        </div>
+      </section>
+
       <section className="sec">
         <div className="w">
           <h2>What happens next</h2>
@@ -106,7 +109,7 @@ export default function VehicleWraps({ page }: { page: ProductPage }) {
         />
       </div>
 
-      <section className="sec cmp">
+      <section className="sec">
         <div className="w two">
           <div>
             <h2>Got a fleet?</h2>
@@ -138,12 +141,12 @@ export default function VehicleWraps({ page }: { page: ProductPage }) {
       <section className="sec">
         <div className="w fq">
           <h2>Straight answers</h2>
-          <h3>{ANSWERS[0].q}</h3>
-          <p>{ANSWERS[0].a}</p>
+          <h3>{WRAP_ANSWERS[0].q}</h3>
+          <p>{WRAP_ANSWERS[0].a}</p>
           <h3>How do you get paid?</h3>
           <p>{HOW_I_GET_PAID ?? <span className="tb">{ANSWER_PLACEHOLDER}</span>}</p>
-          <h3>{ANSWERS[ANSWERS.length - 1].q}</h3>
-          <p>{ANSWERS[ANSWERS.length - 1].a}</p>
+          <h3>{WRAP_ANSWERS[WRAP_ANSWERS.length - 1].q}</h3>
+          <p>{WRAP_ANSWERS[WRAP_ANSWERS.length - 1].a}</p>
           <h3>Can I just do lettering?</h3>
           <p>
             Yes. For a lot of trucks, a name and number on the doors is all you need.{" "}

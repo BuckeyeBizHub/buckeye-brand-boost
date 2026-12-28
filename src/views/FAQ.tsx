@@ -1,4 +1,4 @@
-import { WRAP_REPLY } from "@/content/diy-kits";
+import { WRAP_ANSWERS, WRAP_REPLY } from "@/content/diy-kits";
 import { Phone } from "lucide-react";
 import type { Faq } from "@/content/types";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
@@ -99,22 +99,42 @@ const categories: FAQCategory[] = [
     ],
   },
   {
+    id: "diy",
+    eyebrow: "Put it on yourself",
+    heading: "DIY decal kits",
+    items: [
+      {
+        q: "Can I put a decal on myself?",
+        a: "Yes, if the surface is flat, smooth and clean. Glass is the easiest place to start. Flat truck doors, tailgates and trailer sides work too.",
+      },
+      {
+        q: "What's the clear tape for?",
+        a: "It holds the letters. Your whole name comes already spaced on one sheet of clear tape, so you place one piece instead of every letter. Once it's pressed down, you pull the tape off and the letters stay.",
+      },
+      {
+        q: "What tools come in the box?",
+        a: "A truck door kit has a felt-edge squeegee, masking tape, alcohol wipes, a practice decal, a placement sheet and step cards. A shop door kit adds a plastic scraper for old lettering. You bring soap, water, a clean towel and a tape measure.",
+      },
+      {
+        q: "What are the steps?",
+        a: "Six of them. Clean it. Tape it up and step back. Run one strip of tape across the top as a hinge. Peel the paper off the back. Squeegee from the center out. Pull the clear tape back. Each step is on a card in the box, with a picture.",
+      },
+      {
+        q: "What if I mess one up?",
+        a: "I cut you one replacement free with each kit. There's a practice decal in the box too, so try that one first.",
+      },
+      {
+        q: "When should I have it installed instead?",
+        a: "Rivets, deep curves, peeling paint, or anything you can't reach from the ground. Send a photo and I'll tell you. I install decals around Columbus.",
+      },
+    ],
+  },
+  {
     id: "fleet",
     eyebrow: "On the road",
     heading: "Fleet and vehicle branding",
     items: [
-      {
-        q: "Can I put a decal on myself?",
-        a: "Yes, if the surface is flat, smooth and clean. The letters come already spaced on one sheet of clear tape, so you place one piece, not every letter.",
-      },
-      {
-        q: "What tools come with it?",
-        a: "It depends on the job. A truck door kit has a squeegee, tape, wipes, a practice decal and step cards. A shop door kit adds a scraper for old lettering.",
-      },
-      {
-        q: "When should I have it installed?",
-        a: "Rivets, deep curves, peeling paint, or anything you can't reach from the ground. Send a photo and I'll tell you.",
-      },
+      ...WRAP_ANSWERS,
       {
         q: "How does vehicle wrapping work and how long does it last?",
         a: "A wrap is printed vinyl applied over your vehicle's paint by a wrap installer. I don't install or sell wraps. I take your job to at least five installers, negotiate, and you pick. How long it lasts depends on the material, how much sun it sees and how it's washed. A laminated wrap holds up for years and protects the factory paint underneath.",
@@ -129,7 +149,7 @@ const categories: FAQCategory[] = [
       },
       {
         q: "What's the difference between vehicle wraps and spot graphics?",
-        a: "A full wrap covers the whole vehicle in printed vinyl. Spot graphics cover the spots people see most, like doors, the rear and accent panels, with your logo and contact info. Truck or van door lettering starts at $249, installed. A partial wrap sits in between. I take wraps out to bid instead of pricing them myself.",
+        a: "A full wrap covers the whole vehicle in printed vinyl. Spot graphics cover the spots people see most, like doors, the rear and accent panels, with your logo and contact info. A truck door kit starts at $99, or $249 installed. A partial wrap sits in between. I take wraps out to bid instead of pricing them myself.",
       },
       {
         q: "Which is right for my business: wraps or spot graphics?",
@@ -137,7 +157,7 @@ const categories: FAQCategory[] = [
       },
       {
         q: "Will vehicle graphics damage my paint?",
-        a: "No. That matters most on leased vehicles. Commercial vinyl, installed and removed the right way, protects your paint from sun and light scratches. It comes off clean at the end of the lease.",
+        a: "On factory paint in good shape, vinyl that's put on and taken off the right way generally won't. Repainted panels and peeling clear coat are the exception, so tell me about the paint up front. On a lease, check your terms first.",
       },
       {
         q: "Do you do single-vehicle decals or only fleets?",

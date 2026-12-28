@@ -5,6 +5,7 @@ import type { IndustryPage, ProductPage } from "@/content/types";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
 import { CtaBand, Crumbs, FaqList, LinkCards, PriceCards, PriceFootnote } from "@/components/site/blocks";
 import { ButtonLink, Container, Eyebrow, JsonLd, Paragraphs, PHONE_DISPLAY, PHONE_HREF, Section, SectionHead } from "@/components/site/ui";
+import { quoteHrefForIndustry } from "@/content/quote";
 import { responsive, SIZES } from "@/lib/responsive-image";
 
 export default function IndustryPageView({ page }: { page: IndustryPage }) {
@@ -31,14 +32,14 @@ export default function IndustryPageView({ page }: { page: IndustryPage }) {
             <p className="mt-5 text-[1.45rem] font-bold leading-tight">{page.tagline}</p>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-body">{page.lede}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href="/contact">Get a free quote</ButtonLink>
+              <ButtonLink href={quoteHrefForIndustry(page.slug)}>Get a free quote</ButtonLink>
               <ButtonLink href={PHONE_HREF} variant="outline">
                 <Phone className="h-4 w-4" aria-hidden />
                 {PHONE_DISPLAY}
               </ButtonLink>
             </div>
           </div>
-          <div className="overflow-hidden rounded-2xl border border-border bg-cream">
+          <div className="overflow-hidden bg-cream">
             <img src={page.hero.src} {...responsive(page.hero.src, SIZES.hero)} alt={page.hero.alt} fetchPriority="high" decoding="async" className="aspect-[4/3] w-full object-cover" />
           </div>
         </Container>
@@ -105,7 +106,7 @@ export default function IndustryPageView({ page }: { page: IndustryPage }) {
         </div>
       </Section>
 
-      <CtaBand />
+      <CtaBand href={quoteHrefForIndustry(page.slug)} />
     </>
   );
 }

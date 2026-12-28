@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { PRODUCTS } from "@/content/catalog";
 import { PRICES, formatPrice, type PriceKey } from "@/content/prices";
+import { quoteHrefFor } from "@/content/quote";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
 import { CtaBand, Crumbs, FaqList } from "@/components/site/blocks";
 import { ButtonLink, Container, Eyebrow, JsonLd, Section, SectionHead } from "@/components/site/ui";
 
-const TABLES: { title: string; keys: PriceKey[]; href?: string }[] = [
+/** `ask` rows have no starting price yet. They link to the quote form. */
+const TABLES: { title: string; keys: PriceKey[]; href?: string; ask?: { item: string; spec: string; slug: string }[] }[] = [
   {
     title: "DIY decal kits",
     keys: ["kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-shop-door", "kit-shop-door-color", "kit-new-hours", "kit-fleet-5"],
@@ -16,7 +18,9 @@ const TABLES: { title: string; keys: PriceKey[]; href?: string }[] = [
     keys: ["roll-labels", "vinyl-decals", "door-lettering", "car-magnets", "window-lettering", "shop-door-color-installed"],
   },
   { title: "Signs and banners", keys: ["yard-signs", "vinyl-banner", "aluminum-sign", "retractable-banner"] },
-  { title: "Business printing", keys: ["business-cards", "postcards", "flyers", "door-hangers"] },
+  { title: "Business printing", keys: ["business-cards", "postcards", "flyers", "door-hangers"],
+    ask: [{ item: "Carbonless forms", spec: "Work orders and invoices, 2, 3 or 4 parts, sets, pads or books", slug: "carbonless-forms" }],
+  },
   { title: "Apparel", keys: ["embroidered-polos", "screen-printed-tees"] },
 ];
 
@@ -67,7 +71,7 @@ export default function Pricing() {
       {TABLES.map((t, i) => (
         <Section key={t.title} tone={i % 2 === 0 ? "white" : "paper"} bordered>
           <SectionHead title={t.title} />
-          <div className="overflow-hidden rounded-xl border border-border bg-white">
+          <div className="border-y-[3px] border-ink bg-white">
             <table className="w-full text-left">
               <thead className="hidden border-b border-border bg-cream text-sm text-muted-foreground sm:table-header-group">
                 <tr>
@@ -80,7 +84,7 @@ export default function Pricing() {
                 {t.keys.map((k) => {
                   const p = PRICES[k];
                   const page = pageFor(k);
-                  const href = page ? `/${page.slug}` : t.href;
+                  const href = t.href ?? (page ? `/${page.slug}` : undefined);
                   return (
                     <tr key={k} className="flex flex-col gap-1 px-5 py-4 sm:table-row sm:px-0 sm:py-0">
                       <td className="font-semibold text-ink sm:px-5 sm:py-4">
@@ -99,6 +103,21 @@ export default function Pricing() {
                     </tr>
                   );
                 })}
+                {t.ask?.map((a) => (
+                  <tr key={a.slug} className="flex flex-col gap-1 px-5 py-4 sm:table-row sm:px-0 sm:py-0">
+                    <td className="font-semibold text-ink sm:px-5 sm:py-4">
+                      <Link href={`/${a.slug}`} className="hover:text-brand">
+                        {a.item}
+                      </Link>
+                    </td>
+                    <td className="text-sm text-muted-foreground sm:px-5 sm:py-4">{a.spec}</td>
+                    <td className="sm:px-5 sm:py-4 sm:text-right">
+                      <Link href={quoteHrefFor(a.slug)} className="font-bold text-brand underline underline-offset-4">
+                        Get a price
+                      </Link>
+                    </td>
+                  </tr>
+                ))}
               </tbody>
             </table>
           </div>

@@ -40,7 +40,7 @@ export default function ContactQuoteForm() {
           id="quote-success"
           role="status"
           aria-live="polite"
-          className="mb-6 flex items-start gap-3 rounded-xl border border-border bg-cream p-5"
+          className="mb-6 flex items-start gap-3 bg-cream p-5"
         >
           <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden />
           <p className="font-semibold text-ink">

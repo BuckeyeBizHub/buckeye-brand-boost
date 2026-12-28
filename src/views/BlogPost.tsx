@@ -100,7 +100,7 @@ export default function BlogPost({ post, related = [] }: BlogPostProps) {
                 fetchPriority="high"
                 width={960}
                 height={540}
-                className="mb-10 w-full rounded-xl border border-border"
+                className="mb-10 w-full"
               />
             )}
             <div
@@ -114,7 +114,7 @@ export default function BlogPost({ post, related = [] }: BlogPostProps) {
             />
 
             {/* Service cross-links */}
-            <div className="mt-14 rounded-xl border border-border bg-cream p-6 md:p-8">
+            <div className="mt-14 bg-cream p-6 md:p-8">
               <h2 className="text-[1.75rem]">Need this done?</h2>
               <p className="mt-2 text-body">Here&apos;s what I make for Columbus and Central Ohio businesses.</p>
               <ul className="mt-5 flex flex-wrap gap-2">

@@ -7,33 +7,25 @@ import { OrderFlow } from "./OrderFlow";
 import { ButtonLink, Container, PHONE_DISPLAY, PHONE_HREF } from "./ui";
 import { responsive, SIZES } from "@/lib/responsive-image";
 
-/** Starting-price cards. */
+/** Starting prices, one ruled row each. */
 export function PriceCards({ keys, className, compact }: { keys: PriceKey[]; className?: string; compact?: boolean }) {
   return (
-    <div
-      className={cn(
-        "grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border",
-        keys.length === 1 ? "max-w-md" : "sm:grid-cols-2",
-        keys.length >= 3 && "lg:grid-cols-3",
-        className,
-      )}
-    >
+    <ul className={cn("border-b-[3px] border-ink", className)}>
       {keys.map((k) => {
         const p = PRICES[k];
         return (
-          <div key={k} className="flex flex-col justify-between gap-4 bg-white p-6">
+          <li key={k} className="flex items-baseline justify-between gap-6 border-t-[3px] border-ink py-5">
             <div>
-              <p className="font-semibold text-ink">{p.item}</p>
-              {!compact && <p className="mt-1 text-sm text-muted-foreground">{p.spec}</p>}
+              <p className="text-[1.3rem] font-extrabold leading-tight text-ink">{p.item}</p>
+              {!compact && <p className="mt-1 text-muted-foreground">{p.spec}</p>}
             </div>
-            <p className="flex items-baseline gap-2">
-              <span className="text-sm text-muted-foreground">from</span>
-              <span className="font-display text-[2rem] leading-none text-ink">{formatPrice(p)}</span>
+            <p className="whitespace-nowrap font-bold text-brand">
+              from <span className="font-display text-[2rem] leading-none">{formatPrice(p)}</span>
             </p>
-          </div>
+          </li>
         );
       })}
-    </div>
+    </ul>
   );
 }
 
@@ -73,12 +65,12 @@ export interface CardItem {
 
 export function LinkCards({ items, className }: { items: CardItem[]; className?: string }) {
   return (
-    <div className={cn("grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3", className)}>
+    <div className={cn("grid grid-cols-1 gap-x-9 gap-y-12 sm:grid-cols-2 lg:grid-cols-3", className)}>
       {items.map((it) => (
         <Link
           key={it.href}
           href={it.href}
-          className="card-lift group flex flex-col overflow-hidden rounded-xl border border-border bg-white"
+          className="group flex flex-col border-t-[3px] border-ink"
         >
           {it.image && (
             <div className="aspect-[16/10] overflow-hidden bg-cream">
@@ -88,12 +80,12 @@ export function LinkCards({ items, className }: { items: CardItem[]; className?:
                 alt={it.image.alt}
                 loading="lazy"
                 decoding="async"
-                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                className="h-full w-full object-cover"
               />
             </div>
           )}
-          <div className="flex flex-1 flex-col p-5">
-            <h3 className="font-display text-[1.45rem] leading-tight text-ink">{it.title}</h3>
+          <div className="flex flex-1 flex-col pt-4">
+            <h3 className="font-display text-[1.45rem] leading-tight text-ink group-hover:text-brand">{it.title}</h3>
             <p className="mt-2 flex-1 text-[0.95rem] text-muted-foreground">{it.blurb}</p>
             <div className="mt-4 flex items-center justify-between text-sm font-semibold text-ink">
               {it.price ? (
@@ -150,9 +142,11 @@ export function HowItWorks({ title = "How ordering works" }: { title?: string })
 export function CtaBand({
   title = "Tell me what you need.",
   body = "Free quote within 24 hours. Small first orders are welcome. You approve a proof before anything prints.",
+  href = "/contact",
 }: {
   title?: string;
   body?: string;
+  href?: string;
 }) {
   return (
     <section className="border-t border-border bg-cream">
@@ -162,7 +156,7 @@ export function CtaBand({
           <p className="mt-5 max-w-xl text-lg text-body">{body}</p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row md:justify-end">
-          <ButtonLink href="/contact">Get a free quote</ButtonLink>
+          <ButtonLink href={href}>Get a free quote</ButtonLink>
           <ButtonLink href={PHONE_HREF} variant="outline">
             <Phone className="h-4 w-4" aria-hidden />
             {PHONE_DISPLAY}

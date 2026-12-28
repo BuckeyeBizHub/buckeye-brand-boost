@@ -49,8 +49,6 @@ const PERMANENT_REDIRECTS: [string, string][] = [
   // Oct 2026 apparel section: the single apparel page split into a hub,
   // decoration pages and garment pages.
   ["/embroidered-apparel", "/embroidery"],
-  // Dec 2026: David shops wraps out now, so both wrap pages became one.
-  ["/fleet-wraps", "/vehicle-wraps"],
 ];
 
 // The old WordPress blog. Once buckeyebizhub.blog points at this Vercel

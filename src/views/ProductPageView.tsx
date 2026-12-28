@@ -3,6 +3,7 @@ import { Check, Phone } from "lucide-react";
 import { getProduct, GROUP_LABEL, GROUP_HUB } from "@/content/catalog";
 import type { GarmentStyle, ProductPage } from "@/content/types";
 import { ENDINGS } from "@/content/endings";
+import { quoteHrefFor } from "@/content/quote";
 import { breadcrumbLd, faqLd, serviceLd } from "@/lib/schema";
 import {
   CtaBand,
@@ -23,13 +24,13 @@ function StyleGrid({ styles }: { styles: GarmentStyle[] }) {
   return (
     <ul className="grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-4">
       {styles.map((s) => (
-        <li key={`${s.brand}-${s.style}`} className="flex flex-col overflow-hidden rounded-xl border border-border bg-white">
+        <li key={`${s.brand}-${s.style}`} className="flex flex-col border-t-[3px] border-ink">
           {s.image && (
             <div className="aspect-square overflow-hidden bg-cream">
               <img src={s.image.src} alt={s.image.alt} loading="lazy" decoding="async" className="h-full w-full object-contain" />
             </div>
           )}
-          <div className="flex flex-1 flex-col p-4">
+          <div className="flex flex-1 flex-col pt-3">
             <p className="text-sm font-semibold text-muted-foreground">
               {s.brand} {s.style}
             </p>
@@ -87,7 +88,7 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
             <h1 className="text-[clamp(2.25rem,4.6vw,3.9rem)]">{page.h1}</h1>
             <p className="mt-5 text-[1.45rem] font-bold leading-tight">{page.tagline}</p>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-body">{page.lede}</p>
-            {page.diyKitLine && (
+            {page.diyKitLine && !page.kitFirst && (
               <p className="mt-4 max-w-xl text-lg">
                 <Link
                   href="/diy-decal-kits"
@@ -98,7 +99,10 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
               </p>
             )}
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href="/contact">Get a free quote</ButtonLink>
+              {page.kitFirst && <ButtonLink href="/diy-decal-kits">See kits and prices</ButtonLink>}
+              <ButtonLink href={page.secondButton?.href ?? quoteHrefFor(page.slug)} variant={page.kitFirst ? "outline" : "primary"}>
+                {page.secondButton?.label ?? "Get a free quote"}
+              </ButtonLink>
               <ButtonLink href={PHONE_HREF} variant="outline">
                 <Phone className="h-4 w-4" aria-hidden />
                 {PHONE_DISPLAY}
@@ -106,11 +110,13 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
             </div>
             {page.group !== "more" && (
               <p className="mt-6 text-sm text-muted-foreground">
-                Quote back within 24 hours. Small first orders welcome. First order? Design and setup are free.
+                {page.group === "vehicles"
+                  ? "Kit prices come back within 24 hours. Wrap bids take longer, because I get at least five of them."
+                  : "Quote back within 24 hours. Small first orders welcome. First order? Design and setup are free."}
               </p>
             )}
           </div>
-          <div className="overflow-hidden rounded-2xl border border-border bg-cream">
+          <div className="overflow-hidden bg-cream">
             <img
               src={page.hero.src}
               {...responsive(page.hero.src, SIZES.hero)}
@@ -146,15 +152,15 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
 
       {/* Options */}
       <Section bordered>
-        <SectionHead eyebrow={page.eyebrow} title="What we make" />
+        <SectionHead eyebrow={page.eyebrow} title={page.optionsTitle ?? "What we make"} />
         {page.options.every((o) => o.image) ? (
           <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {page.options.map((o) => (
-              <li key={o.name} className="overflow-hidden rounded-xl border border-border bg-white">
+              <li key={o.name} className="border-t-[3px] border-ink">
                 <div className="aspect-[4/3] overflow-hidden bg-cream">
                   <img src={o.image!.src} {...responsive(o.image!.src, SIZES.card)} alt={o.image!.alt} loading="lazy" decoding="async" className="h-full w-full object-cover" />
                 </div>
-                <div className="p-5">
+                <div className="pt-4">
                   <h3 className="font-display text-[1.4rem] leading-tight">{o.name}</h3>
                   <p className="mt-2 text-body">{o.detail}</p>
                 </div>
@@ -206,7 +212,7 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
               </div>
             </div>
             {s.image && (
-              <div className="overflow-hidden rounded-2xl border border-border bg-cream">
+              <div className="overflow-hidden bg-cream">
                 <img src={s.image.src} {...responsive(s.image.src, SIZES.hero)} alt={s.image.alt} loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover" />
               </div>
             )}
@@ -232,7 +238,7 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-[1fr_1.6fr] md:gap-16">
           <div>
             <Eyebrow>Questions</Eyebrow>
-            <h2 className="text-[clamp(2rem,4vw,3rem)]">{page.navLabel}: common questions</h2>
+            <h2 className="text-[clamp(2rem,4vw,3rem)]">{`${page.navLabel}: common questions`}</h2>
           </div>
           <FaqList faqs={page.faqs} />
         </div>
@@ -246,7 +252,7 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
       )}
 
       {/* Each product closes with its own ask (src/content/endings.ts). */}
-      <CtaBand title={ENDINGS[page.slug]?.title} body={ENDINGS[page.slug]?.body} />
+      <CtaBand title={ENDINGS[page.slug]?.title} body={ENDINGS[page.slug]?.body} href={quoteHrefFor(page.slug)} />
     </>
   );
 }

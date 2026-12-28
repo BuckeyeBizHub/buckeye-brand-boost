@@ -96,10 +96,10 @@ export default {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
-        // Tighter corners site-wide: the old pill-and-bubble radii read as a template.
-        xl: "0.375rem",
-        "2xl": "0.5rem",
-        "3xl": "1.25rem",
+        // Square panels and photos. Only buttons and form boxes have a small corner.
+        xl: "0",
+        "2xl": "0",
+        "3xl": "0",
       },
       keyframes: {
         "accordion-down": {

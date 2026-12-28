@@ -25,12 +25,18 @@ export default function Footer() {
     <footer className="bg-ink pb-24 text-white lg:pb-0">
       <div className="mx-auto max-w-[1320px] px-5 py-14 lg:px-10">
         <div className="flex flex-wrap items-end justify-between gap-6 border-b-[3px] border-white pb-10">
+          <div>
           <Link href="/" className="flex items-center gap-3 no-underline">
             <img src={logo} alt="" width={44} height={44} className="h-11 w-11" />
-            <span className="text-[1.6rem] font-extrabold leading-none tracking-[-0.03em] [font-stretch:118%]">
+            <span className="text-[1.6rem] font-extrabold leading-none tracking-[-0.015em] [font-variation-settings:'FLAR'_100,'VOLM'_55]">
               Buckeye <span className="text-[hsl(var(--red-bright))]">Biz Hub</span>
             </span>
           </Link>
+          <p className="mt-4 max-w-md text-white/85">
+            Labels, decals, DIY truck lettering, signs, banners, business forms, printing and shirts for Central Ohio
+            businesses.
+          </p>
+          </div>
           <div className="space-y-1 sm:text-right">
             <a href="tel:+16145613358" className="block text-[1.6rem] font-extrabold leading-tight no-underline hover:underline">
               (614) 561-3358
@@ -38,7 +44,7 @@ export default function Footer() {
             <a href="mailto:david@buckeyebizhub.com" className="block no-underline hover:underline">
               david@buckeyebizhub.com
             </a>
-            <p className="text-white/70">Buckeye Biz Hub, Columbus, Ohio</p>
+            <p className="text-white/80">Based in Columbus, Ohio. Shipped to your door.</p>
           </div>
         </div>
 
@@ -54,6 +60,11 @@ export default function Footer() {
               <li>
                 <Link href="/vehicle-wraps" className={linkCls}>
                   Wraps and fleets
+                </Link>
+              </li>
+              <li>
+                <Link href="/fleet-wraps" className={linkCls}>
+                  Fleet decals and wraps
                 </Link>
               </li>
             </ul>

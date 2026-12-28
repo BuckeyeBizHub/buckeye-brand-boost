@@ -3,6 +3,9 @@ import { breadcrumbLd } from "@/lib/schema";
 import { Crumbs, HowItWorks } from "@/components/site/blocks";
 import { ButtonLink, Container, EMAIL, Eyebrow, JsonLd, PHONE_DISPLAY, PHONE_HREF, Section } from "@/components/site/ui";
 import { WRAP_REPLY } from "@/content/diy-kits";
+import QuoteForm from "@/components/quote/QuoteForm";
+import { NEW_QUOTE_FORM } from "@/lib/quote-form";
+import "@/styles/redesign.css";
 import ContactQuoteForm from "./ContactQuoteForm";
 import { GoogleRating } from "@/components/site/GoogleRating";
 
@@ -49,7 +52,7 @@ export default function Contact() {
             </div>
 
             <figure className="relative">
-              <div className="overflow-hidden rounded-2xl border border-border bg-cream">
+              <div className="overflow-hidden bg-cream">
                 <img
                   src="/assets/david-stein-hero.jpg"
                   alt="David Stein behind the bar at a brewery, with a stack of branded glasses"
@@ -57,7 +60,7 @@ export default function Contact() {
                   className="aspect-[4/3] w-full object-cover object-[50%_20%]"
                 />
               </div>
-              <figcaption className="relative mx-4 -mt-8 rounded-xl border border-border bg-white p-4 shadow-[0_18px_40px_-24px_hsl(var(--ink)/0.45)] sm:mx-6 sm:p-5">
+              <figcaption className="border-t-[3px] border-ink bg-white pt-4">
                 <p className="flex items-center gap-2 font-semibold text-ink">
                   <Clock className="h-5 w-5 shrink-0 text-brand" aria-hidden />
                   David answers every quote request himself.
@@ -75,7 +78,7 @@ export default function Contact() {
           <aside className="space-y-4">
             <a
               href={PHONE_HREF}
-              className="card-lift flex items-center gap-4 rounded-xl border border-ink bg-ink p-5 text-white"
+              className="flex items-center gap-4 border border-ink bg-ink p-5 text-white"
             >
               <Phone className="h-5 w-5 shrink-0 text-white" aria-hidden />
               <span className="min-w-0">
@@ -86,7 +89,7 @@ export default function Contact() {
 
             <a
               href={`mailto:${EMAIL}`}
-              className="card-lift flex items-center gap-4 rounded-xl border border-border bg-white p-5"
+              className="flex items-center gap-4 bg-white p-5"
             >
               <Mail className="h-5 w-5 shrink-0 text-brand" aria-hidden />
               <span className="min-w-0">
@@ -108,14 +111,21 @@ export default function Contact() {
             </ul>
           </aside>
 
-          <div className="min-w-0 overflow-hidden rounded-xl border border-border bg-white p-5 sm:p-8 md:p-10">
+          <div className="min-w-0 overflow-hidden bg-white p-5 sm:p-8 md:p-10">
             <h2 className="text-[clamp(1.85rem,3.6vw,2.5rem)]">Tell me about your project</h2>
             <p className="mb-8 mt-3 text-body">
               Fill out the form and you&apos;ll have a custom quote within 24 hours. A photo of what you have now helps.
               Wraps and fleets work a little differently. {WRAP_REPLY}
             </p>
 
-            <ContactQuoteForm />
+            {/* The live site keeps Fillout until David has tested the new form (src/lib/quote-form.ts). */}
+            {NEW_QUOTE_FORM ? (
+              <div className="x bare">
+                <QuoteForm />
+              </div>
+            ) : (
+              <ContactQuoteForm />
+            )}
 
             <p className="mt-6 border-t border-border pt-6 text-center text-[0.95rem] text-muted-foreground">
               Prefer to call?{" "}
@@ -138,8 +148,8 @@ export default function Contact() {
           </div>
           <div className="space-y-4 text-[1.0625rem] leading-relaxed text-body">
             <p>
-              No walk-in showroom. David comes to you, or works with you by phone and email. Print ships to you, and
-              vehicle and window work gets installed.
+              No walk-in showroom. David comes to you, or works with you by phone and email. Your order ships to
+              you, ready to hang, hand out or put on. Installing is available around Columbus.
             </p>
             <p className="flex gap-3">
               <MapPin className="mt-1 h-4 w-4 shrink-0 text-brand" aria-hidden />

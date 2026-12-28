@@ -256,21 +256,22 @@ export const LABEL_PAGES: ProductPage[] = [
   {
     slug: "vehicle-lettering",
     diyKitLine: true,
+    kitFirst: true,
     group: "labels",
     navLabel: "Vehicle lettering",
-    blurb: "Truck and van door lettering, DOT numbers and rear window graphics.",
-    metaTitle: "Vehicle Lettering and DOT Decals in Columbus",
+    blurb: "Door kits you put on yourself, DOT numbers, or have me install it.",
+    metaTitle: "Vehicle Lettering and DOT Decals: Kits or Installed, Columbus",
     metaDescription:
-      "Vehicle lettering in Columbus for trucks and vans: door lettering, DOT number decals and rear window graphics. Both doors installed from $249. Free quote.",
+      "Truck door lettering kits from $99, with the tools and step cards. DOT numbers from $27. Or have both doors installed around Columbus from $249.",
     eyebrow: "Vehicle lettering",
     h1: "Vehicle Lettering and DOT Decals in Columbus",
-    tagline: "Put your name and number on the truck.",
-    lede: "Vehicle lettering in Columbus for work trucks, vans and trailers. Your company name, phone and DOT number in cut vinyl, installed. It's the lowest-cost way to turn a plain truck into a work truck people remember.",
+    tagline: "Put your name and number on the truck yourself.",
+    lede: "A truck door kit starts at $99. Both decals come already spaced on clear tape, with the tools and a card for every step. Mess one up and I cut you another one free. Don't want to do it? I install both doors around Columbus from $249.",
     hero: {
-      src: "/assets/vehicle-wrap-before-after.jpg",
-      alt: "Side of a white van shown blank on the left and with a red Ohio-shaped Buckeye Biz Hub logo on the right",
+      src: "/photos/diy/s6.jpg",
+      alt: "A hand pulling the clear tape back off red lettering on a white truck door",
     },
-    prices: ["door-lettering", "car-magnets", "vinyl-decals"],
+    prices: ["kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-fleet-5", "door-lettering"],
     options: [
       {
         name: "Truck door lettering",
@@ -317,7 +318,7 @@ export const LABEL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "How much does truck lettering cost in Columbus?",
-        body: "Door lettering on both doors, with your company name and phone in cut vinyl, starts at $249 installed. It's a smart first step for a new truck or a one-truck business.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. A full-color printed logo costs more than cut letters. Adding a website, a service list, the tailgate or the back glass adds to it too.\n\nIf you're deciding between lettering and a wrap, start with what the truck has to do. Lettering puts your name and number on the road for the least money. A wrap turns the whole truck into an ad. I don't sell wraps, but I'll [take yours to at least five installers](/vehicle-wraps) and negotiate it, so you can compare.",
+        body: "A kit you put on yourself starts at $99 for both doors at 20 x 10 inches, or $125 at 24 x 14. Add USDOT numbers on both sides from $27. A kit for 5 trucks starts at $645. [See what comes in the box](/diy-decal-kits).\n\nHave me install it and both doors start at $249, around Columbus.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. A full-color printed logo costs more than cut letters. Adding a website, a service list, the tailgate or the back glass adds to it too.\n\nIf you're deciding between lettering and a wrap, start with what the truck has to do. Lettering puts your name and number on the road for the least money. A wrap turns the whole truck into an ad. I don't sell wraps, but I'll [take yours to at least five installers](/vehicle-wraps) and negotiate it, so you can compare.",
       },
       {
         heading: "DOT number decals: what goes on the truck",
@@ -339,7 +340,7 @@ export const LABEL_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much does it cost to letter a truck?",
-        a: "Both doors, with your name and phone in cut vinyl, start at $249 installed. More copy, more colors, printed logos and extra panels add to the price. Send a photo of the truck and what you want on it, and I'll quote it within 24 hours.",
+        a: "A kit for both doors starts at $99, and you put it on. Installed around Columbus, both doors start at $249. More copy, more colors, printed logos and extra panels add to the price. Send a photo of the truck and what you want on it, and I'll quote it within 24 hours.",
       },
       {
         q: "Is vehicle lettering cheaper than a wrap?",
@@ -467,21 +468,22 @@ export const LABEL_PAGES: ProductPage[] = [
   {
     slug: "window-graphics",
     diyKitLine: true,
+    kitFirst: true,
     group: "labels",
     navLabel: "Window graphics",
-    blurb: "Storefront lettering, hours decals, frosted vinyl, window clings and perf film.",
+    blurb: "Shop door kits you put on yourself, hours decals, frosted vinyl and perf film.",
     metaTitle: "Window Graphics and Lettering in Columbus",
     metaDescription:
-      "Storefront window lettering, hours decals, frosted glass vinyl and one-way window film in Columbus. Hours and logo on one door from $149, installed.",
+      "Shop door decal kits from $99, new hours from $55. Or have one door installed around Columbus from $149. Frosted vinyl and one-way window film too.",
     eyebrow: "Window graphics",
     h1: "Window Graphics and Lettering in Columbus",
-    tagline: "Lettering, frost and graphics for your storefront glass.",
-    lede: "Window graphics in Columbus for storefronts, offices and work vans. Hours, logo, frosted privacy vinyl, clings and see-through perforated film. Your glass is the first thing people see, so put it to work.",
+    tagline: "Glass is the easiest place to put it on yourself.",
+    lede: "A shop door kit starts at $99, with your logo, phone and hours on clear tape and the scraper and squeegee in the box. New hours only start at $55. Don't want to do it? I install one door around Columbus from $149. Frosted vinyl, clings and see-through film too.",
     hero: {
-      src: "/photos/roofing-qr-sticker-scan.jpg",
-      alt: "White QR code decal with scan-me lettering on a glass storefront door",
+      src: "/photos/diy/sd.jpg",
+      alt: "White store hours going on a bakery door by hand",
     },
-    prices: ["window-lettering", "vinyl-decals"],
+    prices: ["kit-shop-door", "kit-shop-door-color", "kit-new-hours", "window-lettering", "shop-door-color-installed"],
     options: [
       {
         name: "Storefront window lettering",
@@ -524,7 +526,7 @@ export const LABEL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "What should go on a storefront window?",
-        body: "Start with what someone needs from the sidewalk or the parking lot: your name, what you do, your hours and how to reach you. That's it. A window crowded with copy gets ignored. If you're in a strip center, your glass may be the only sign you fully control, so make it count.\n\nPut the name and logo at eye level or above, where it reads from the street. Hours go on the door near the handle, where people look when they're deciding whether to pull. A phone number or website belongs where someone can read it after closing time.\n\nStorefront hours and logo lettering on one door or window starts at $149, installed. I'll mock it up on a photo of your glass so you see it before anything is cut.",
+        body: "Start with what someone needs from the sidewalk or the parking lot: your name, what you do, your hours and how to reach you. That's it. A window crowded with copy gets ignored. If you're in a strip center, your glass may be the only sign you fully control, so make it count.\n\nPut the name and logo at eye level or above, where it reads from the street. Hours go on the door near the handle, where people look when they're deciding whether to pull. A phone number or website belongs where someone can read it after closing time.\n\nA [shop door kit](/diy-decal-kits) you put on yourself starts at $99. Installed around Columbus, one door or window starts at $149. I'll mock it up on a photo of your glass so you see it before anything is cut.",
       },
       {
         heading: "Frosted vinyl, window clings or perforated film?",
@@ -542,7 +544,7 @@ export const LABEL_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much does storefront window lettering cost?",
-        a: "Hours and logo lettering on one door or window starts at $149, installed. More windows, bigger graphics, frosted vinyl and printed full-color pieces add to the price. Send a photo of your storefront and I'll quote it within 24 hours.",
+        a: "A shop door kit you put on yourself starts at $99. Installed around Columbus, one door or window starts at $149. More windows, bigger graphics, frosted vinyl and printed full-color pieces add to the price. Send a photo of your storefront and I'll quote it within 24 hours.",
       },
       {
         q: "Can you see out of perforated window film?",
@@ -562,7 +564,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "What happens when my hours change?",
-        a: "Ask me to set your hours up as separate lines. Then a change means replacing one line instead of the whole door.",
+        a: "Order a new hours decal, from $55. The letters come already lined up on one sheet, and you use the tools from your first kit.",
       },
     ],
     related: ["wall-and-floor-graphics", "yard-signs-and-signage", "decals-and-stickers", "banners-and-flags"],
