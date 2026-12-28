@@ -21,6 +21,10 @@ starting with the homepage targets (labels, decals, truck lettering).
 - [x] Year-end thank-you gifts for clients and staff that don't end up in a drawer | /promotional-products | pick the closest image in public/assets
 - [x] Raffle tickets and printing for a winter fundraiser: numbering, stubs and sponsor logos | /raffle-and-event-tickets | /assets/raffle-tickets-numbered-stubs.jpg
 - [x] Carbonless forms and work order books for contractors: setting them up before the new year | /carbonless-forms | /photos/roofing-carbonless-form.jpg
+- [ ] How to measure a truck door for lettering before you order | /diy-decal-kits | /assets/decal-dot-numbers.jpg
+- [ ] How to take old vinyl lettering off a truck door or shop window | /diy-decal-kits | /assets/decal-window-clings.jpg
+- [ ] Putting vinyl decals on in cold weather: what an Ohio winter changes | /diy-decal-kits | /assets/gallery-delivery-truck.jpg
+- [ ] Changing the store hours on your door without redoing the whole window | /diy-decal-kits | /assets/decal-window-clings.jpg
 - [ ] Restaurant menus and table tents: paper, lamination and when to reprint | /menus-and-table-tents | /assets/menus-hero.jpg
 - [ ] Letterhead and envelopes still matter for contractors and professional offices: here's when | /letterhead-and-envelopes | /assets/letterhead-hero.jpg
 - [ ] Catalogs and booklets: page counts, binding and planning a print run | /catalogs-and-booklets | /assets/catalogs-hero.jpg
@@ -34,5 +38,5 @@ starting with the homepage targets (labels, decals, truck lettering).
 - [ ] Real estate agent marketing kit: yard signs, riders, QR window decals and postcards | /real-estate | /assets/yard-sign-realestate-real.jpg
 - [ ] Dealer marketing in Central Ohio: window decals, banners and branded plates | /auto-dealers | /assets/industry-auto.jpg
 - [ ] Keeping a growing fleet's branding consistent, truck by truck | /fleet-and-logistics | /assets/gallery-fleet-consistency.jpg
-- [ ] Food truck and restaurant branding in Columbus: wraps, menus and staff shirts | /food-and-beverage | /assets/industry-restaurant.jpg
+- [ ] Food truck and restaurant branding in Columbus: lettering, menus and staff shirts | /food-and-beverage | /assets/industry-restaurant.jpg
 - [ ] Printing for medical and specialty practices: forms, referral pads and office signs | /medical-specialty | /assets/industry-medical.jpg

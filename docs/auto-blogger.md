@@ -20,9 +20,16 @@ edited or pulled.
    `src/content/` that the queue and `content/blog/` don't already cover
    (or a clearly different question about one), with a fitting image path.
    Never repeat a topic or target keyword that an existing post covers.
+   Since 2026-12-28 (David's DIY decal theme), at least four of the six new
+   lines are how-to topics a business owner would search before putting a
+   decal on themselves, tied to `/diy-decal-kits` or a decal or lettering
+   page: measuring, removing old lettering, weather, surfaces, lining it up.
+   None may be about vehicle wraps.
 3. Take the first unchecked line in `content/blog-queue.md`.
 4. Read the page that line names (its file in `src/content/`) so the post
    matches what Buckeye Biz Hub actually sells and how the page describes it.
+   For `/diy-decal-kits`, read `src/content/diy-kits.ts` (tools, kits and
+   prices come from there and from `prices.ts`).
    Read two existing posts in `content/blog/` for tone.
 5. Write `content/blog/<slug>.json` (format below) and check the queue
    line's box.
@@ -74,6 +81,12 @@ edited or pulled.
   file name ends in `-real`.
 - Don't repeat a topic or target keyword that an existing post already
   covers. Check titles in `content/blog/` first.
+- Topics lean toward how-to: posts that help an owner do the job, such as
+  measuring a truck door, taking off old lettering or putting decals on in
+  cold weather. Link `/diy-decal-kits` where a kit fits the job.
+- No new posts about vehicle wraps. If the first unchecked queue line is
+  about wraps, skip it, leave it unchecked and take the next one. Older wrap
+  posts stay as they are.
 
 ## Post format
 
