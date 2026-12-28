@@ -4,6 +4,7 @@ import { INDUSTRIES, PRODUCTS } from "@/content/catalog";
 // src/content, so adding a page there adds it here.
 export const STATIC_ROUTES = [
   "/",
+  "/diy-decal-kits",
   "/services",
   "/pricing",
   "/industries",

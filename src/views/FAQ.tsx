@@ -103,6 +103,18 @@ const categories: FAQCategory[] = [
     heading: "Fleet and vehicle branding",
     items: [
       {
+        q: "Can I put a decal on myself?",
+        a: "Yes, if the surface is flat, smooth and clean. The letters come already spaced on one sheet of clear tape, so you place one piece, not every letter.",
+      },
+      {
+        q: "What tools come with it?",
+        a: "It depends on the job. A truck door kit has a squeegee, tape, wipes, a practice decal and step cards. A shop door kit adds a scraper for old lettering.",
+      },
+      {
+        q: "When should I have it installed?",
+        a: "Rivets, deep curves, peeling paint, or anything you can't reach from the ground. Send a photo and I'll tell you.",
+      },
+      {
         q: "How does vehicle wrapping work and how long does it last?",
         a: "A wrap is printed vinyl applied over your vehicle's paint by trusted installers. How long it lasts depends on the material, how much sun it sees and how it's washed. A laminated wrap holds up for years and protects the factory paint underneath.",
       },

@@ -4,9 +4,9 @@ import { getAllPostSummaries } from "@/lib/blog";
 import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Custom Labels, Decals and Truck Lettering in Columbus, Ohio",
+  title: "DIY Business Decals, Truck Lettering and Labels | Buckeye Biz Hub",
   description:
-    "Custom labels, decals, truck lettering, signs and printing for Central Ohio businesses. Real starting prices, small first orders welcome, free quote in 24 hours.",
+    "Truck and shop door decals you put on yourself, with the tools and steps for your job. Or have them installed in Columbus. Labels, signs and printing too.",
   path: "/",
 });
 

@@ -45,6 +45,8 @@ export interface ProductPage {
   tagline: string;
   /** Two or three short sentences under the H1. */
   lede: string;
+  /** Shows "Want to put it on yourself? See the kits." near the top, linked to /diy-decal-kits. */
+  diyKitLine?: boolean;
   hero: Img;
   /** Starting prices shown on the page, in order. */
   prices?: PriceKey[];

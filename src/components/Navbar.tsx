@@ -8,6 +8,9 @@ const logo = "/assets/buckeye-logo-256.png";
 
 export type NavGroup = { title: string; links: { label: string; href: string }[] };
 
+// First item in the menu, before Products.
+const firstLink = { label: "DIY kits", href: "/diy-decal-kits" };
+
 const mainLinks = [
   { label: "Industries", href: "/industries" },
   { label: "Pricing", href: "/pricing" },
@@ -69,6 +72,14 @@ export default function Navbar({ columns }: { columns: NavGroup[][] }) {
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
+          <Link
+            href={firstLink.href}
+            className={`rounded-md px-3 py-2 text-[0.95rem] font-medium transition-colors hover:text-ink ${
+              pathname.startsWith(firstLink.href) ? "text-ink" : "text-body"
+            }`}
+          >
+            {firstLink.label}
+          </Link>
           <div onMouseEnter={open} onMouseLeave={close}>
             <button
               type="button"
@@ -159,6 +170,9 @@ export default function Navbar({ columns }: { columns: NavGroup[][] }) {
 
       {mobileOpen && (
         <div className="max-h-[calc(100dvh-64px)] overflow-y-auto border-t border-border bg-paper px-4 pb-28 pt-4 lg:hidden">
+          <Link href={firstLink.href} className="block border-b border-border pb-4 font-display text-[1.5rem] text-ink">
+            {firstLink.label}
+          </Link>
           {groups.map((g) => (
             <div key={g.title} className="border-b border-border py-4">
               <p className="eyebrow mb-2 text-[0.68rem]">{g.title}</p>
