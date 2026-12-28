@@ -3,6 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { FilloutStandardEmbed } from "@fillout/react";
 import { FILLOUT_QUOTE_FORM_ID, TALLY_QUOTE_FORM_ID } from "@/content/forms";
+import { describeSource, isWrapJob, WRAP_REPLY } from "@/content/diy-kits";
 import { trackQuoteLead } from "@/lib/tracking";
 
 type TallyWindow = Window & { Tally?: { loadEmbeds: () => void } };
@@ -13,6 +14,15 @@ type TallyWindow = Window & { Tally?: { loadEmbeds: () => void } };
  */
 export default function ContactQuoteForm() {
   const [submitted, setSubmitted] = useState(false);
+  // What they picked before they got here (kit button or job sheet). The form
+  // gets the same value from the web address and saves it with the request.
+  const [picked, setPicked] = useState<string | null>(null);
+  const [wrap, setWrap] = useState(false);
+  useEffect(() => {
+    const source = new URLSearchParams(window.location.search).get("source");
+    setPicked(describeSource(source));
+    setWrap(isWrapJob(source));
+  }, []);
 
   const onSubmitted = useCallback(() => {
     setSubmitted(true);
@@ -34,8 +44,15 @@ export default function ContactQuoteForm() {
         >
           <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden />
           <p className="font-semibold text-ink">
-            Thanks. I got your quote request. You&apos;ll hear back within 24 hours.
+            {wrap ? `Thanks. I got it. ${WRAP_REPLY}` : "Thanks. I got your quote request. You'll hear back within 24 hours."}
           </p>
+        </div>
+      )}
+
+      {picked && !submitted && (
+        <div id="quote-picked" className="mb-6 bg-cream p-5">
+          <p className="font-bold text-ink">{picked}</p>
+          <p className="mt-1 text-[0.95rem] text-body">This goes with your request. Add a photo in the form if you have one.</p>
         </div>
       )}
 

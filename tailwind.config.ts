@@ -73,6 +73,8 @@ export default {
         line: { DEFAULT: "hsl(var(--line))", dark: "hsl(var(--line-dark))" },
         body: "hsl(var(--body))",
         quiet: { DEFAULT: "hsl(var(--quiet))", dark: "hsl(var(--quiet-dark))" },
+        blue: "hsl(var(--blue))",
+        green: "hsl(var(--green))",
         brand: { DEFAULT: "hsl(var(--red))", deep: "hsl(var(--red-deep))", bright: "hsl(var(--red-bright))" },
         asphalt: "hsl(var(--asphalt))",
         graphite: "hsl(var(--graphite))",
@@ -95,8 +97,8 @@ export default {
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
         // Tighter corners site-wide: the old pill-and-bubble radii read as a template.
-        xl: "0.75rem",
-        "2xl": "1rem",
+        xl: "0.375rem",
+        "2xl": "0.5rem",
         "3xl": "1.25rem",
       },
       keyframes: {

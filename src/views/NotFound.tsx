@@ -7,7 +7,7 @@ const popularPages = [
   { label: "Everything we make", href: "/services", description: "Labels, signs, printing, vehicle graphics, apparel and promo." },
   { label: "Pricing", href: "/pricing", description: "Starting prices for the most common jobs." },
   { label: "Business cards", href: "/business-cards-printing", description: "Business cards with foil, raised print and custom finishes." },
-  { label: "Vehicle wraps", href: "/vehicle-wraps", description: "Full and partial wraps for commercial fleets." },
+  { label: "Wraps and fleets", href: "/vehicle-wraps", description: "At least five installers bid on your job." },
   { label: "Get a quote", href: "/contact", description: "Free quote within 24 hours. No obligation." },
   { label: "Blog", href: "/blog", description: "Guides and branding tips for Ohio businesses." },
 ];

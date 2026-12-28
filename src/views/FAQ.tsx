@@ -1,3 +1,4 @@
+import { WRAP_REPLY } from "@/content/diy-kits";
 import { Phone } from "lucide-react";
 import type { Faq } from "@/content/types";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
@@ -85,7 +86,7 @@ const categories: FAQCategory[] = [
       },
       {
         q: "How long does a custom vehicle wrap take?",
-        a: "Design comes first, then printing, then installation. You'll get a schedule with the quote. Fleet installs can be phased so you always have trucks on the road.",
+        a: "It depends on the installer and the truck. Days off the road is one of the things every bidder has to answer in writing, so you can compare it before you pick. Fleets can go a few trucks at a time.",
       },
       {
         q: "How long do banners and signs take?",
@@ -116,15 +117,19 @@ const categories: FAQCategory[] = [
       },
       {
         q: "How does vehicle wrapping work and how long does it last?",
-        a: "A wrap is printed vinyl applied over your vehicle's paint by trusted installers. How long it lasts depends on the material, how much sun it sees and how it's washed. A laminated wrap holds up for years and protects the factory paint underneath.",
+        a: "A wrap is printed vinyl applied over your vehicle's paint by a wrap installer. I don't install or sell wraps. I take your job to at least five installers, negotiate, and you pick. How long it lasts depends on the material, how much sun it sees and how it's washed. A laminated wrap holds up for years and protects the factory paint underneath.",
+      },
+      {
+        q: "Do I get a wrap price within 24 hours?",
+        a: `No. 24 hours is for decals, signs, printing and the rest of what I sell. Wraps take a few more steps. ${WRAP_REPLY}`,
       },
       {
         q: "Do you offer fleet branding for multiple vehicles?",
-        a: "Yes. Commercial fleet work is the focus. You get one look across cars, vans, trucks and trailers, pricing that drops as the fleet grows, and one person managing it. On-site installation is available for Columbus-area fleets.",
+        a: "Yes. Your crew can put on a fleet decal kit, starting at $645 for 5 trucks. If you'd rather have it installed or wrapped, I get at least five installers to bid on the whole fleet. I keep the art on file, so new trucks match.",
       },
       {
         q: "What's the difference between vehicle wraps and spot graphics?",
-        a: "A full wrap covers the whole vehicle in printed vinyl. Wraps start at $14 per square foot for design, print and install, and less if your files are print ready. Spot graphics cover the spots people see most, like doors, the rear and accent panels, with your logo and contact info. Truck or van door lettering starts at $249, installed. A partial wrap sits in between.",
+        a: "A full wrap covers the whole vehicle in printed vinyl. Spot graphics cover the spots people see most, like doors, the rear and accent panels, with your logo and contact info. Truck or van door lettering starts at $249, installed. A partial wrap sits in between. I take wraps out to bid instead of pricing them myself.",
       },
       {
         q: "Which is right for my business: wraps or spot graphics?",
@@ -136,7 +141,7 @@ const categories: FAQCategory[] = [
       },
       {
         q: "Do you do single-vehicle decals or only fleets?",
-        a: "Both. Single-vehicle decals for solo contractors, real estate agents and other professionals. Full fleet projects for multi-vehicle service businesses, with pricing per vehicle that drops as the fleet grows.",
+        a: "Both. Single-vehicle decals for solo contractors, real estate agents and other professionals. Fleet kits for 5 trucks start at $645, and bigger fleets can be bid out to installers.",
       },
       {
         q: "Can you install on location?",

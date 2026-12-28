@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Hanken_Grotesk, Newsreader } from "next/font/google";
+import { Archivo } from "next/font/google";
 import Providers from "./providers";
-import Navbar, { type NavGroup } from "@/components/Navbar";
+import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { GROUP_LABEL, MENU_COLUMNS, productsInGroup } from "@/content/catalog";
 import ScrollToTop from "@/components/ScrollToTop";
 import GA4PageTracker from "@/components/GA4PageTracker";
 import BackToTop from "@/components/BackToTop";
@@ -14,17 +13,8 @@ import { META_DOMAIN_VERIFICATION } from "@/lib/tracking";
 import { SITE_URL } from "@/lib/structured-data";
 import "@/index.css";
 
-// Sister look to referralens.com: Newsreader for headlines, Hanken Grotesk for reading.
-const newsreader = Newsreader({ subsets: ["latin"], variable: "--font-newsreader", display: "swap", weight: ["400", "500"] });
-const hanken = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken", display: "swap" });
-
-// Product menu, built on the server so the browser only gets labels and links.
-const navColumns: NavGroup[][] = MENU_COLUMNS.map((col) =>
-  col.map((g) => ({
-    title: GROUP_LABEL[g],
-    links: productsInGroup(g).map((p) => ({ label: p.navLabel, href: `/${p.slug}` })),
-  })),
-);
+// Archivo, loaded once for the whole site (width axis for the wide headlines).
+const archivo = Archivo({ subsets: ["latin"], variable: "--font-archivo", display: "swap", axes: ["wdth"] });
 
 const GA4_ID = "G-WY6SCF05ZZ";
 
@@ -50,7 +40,7 @@ const localBusiness = {
   "@id": `${SITE_URL}/#localbusiness`,
   name: "Buckeye Biz Hub",
   description:
-    "Custom labels, decals, vehicle lettering, signs, business printing, custom apparel and fleet wraps for Columbus and Central Ohio businesses.",
+    "Custom labels, decals, vehicle lettering, signs, business printing, custom apparel and DIY decal kits for Columbus and Central Ohio businesses.",
   url: `${SITE_URL}/`,
   telephone: "+1-614-561-3358",
   email: "david@buckeyebizhub.com",
@@ -75,7 +65,7 @@ const localBusiness = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${newsreader.variable} ${hanken.variable}`}>
+    <html lang="en" className={archivo.variable}>
       <body>
         <script
           type="application/ld+json"
@@ -85,7 +75,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <ScrollToTop />
           <GA4PageTracker />
           <MetaPixel />
-          <Navbar columns={navColumns} />
+          <Navbar />
           <main id="main-content">{children}</main>
           <Footer />
           <BackToTop />

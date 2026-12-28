@@ -220,8 +220,8 @@ export const SIGN_PAGES: ProductPage[] = [
     tagline: "A sign that stands at the door and comes in at night.",
     lede: "Double-sided A-frame signs for storefronts, salons, cafes, open houses and events in Columbus. Buy the frame once and swap the printed panels when the message changes.",
     hero: {
-      src: "/assets/yard-sign-realestate-real.jpg",
-      alt: "Three black A-frame sidewalk signs with printed for sale and open house panels",
+      src: "/assets/a-frame-signs-sidewalk.jpg",
+      alt: "Three black A-frame sidewalk signs with red, blue and green Open House, For Sale and Open Today panels",
     },
     options: [
       {

@@ -34,13 +34,17 @@ Vercel (team "Buckeye Biz Hub"), deployed by merging to `main`. Read
   customer names, results or statistics. Prices come only from
   `src/content/prices.ts` (approved by David). Photos are described as what
   they show, never as a past job unless the file name ends in `-real`.
+- **No wrap prices, ever.** We don't quote, sell or install our own wraps. We
+  write up the job, take it to at least five installers and negotiate; the
+  customer picks. `node scripts/check-site-copy.mjs` prints WAIT for answers
+  David still owes. Never publish while one is open.
 - Pages are data: product and industry pages live in `src/content/` and
   render through `src/app/[slug]`. Add a page there, not as a new route.
   New static pages also go in `src/lib/site-routes.ts` for the sitemap.
-- Internal links are relative (`/fleet-wraps`). Old URLs 301 in
+- Internal links are relative (`/vehicle-wraps`). Old URLs 301 in
   `next.config.ts`; link the final URL.
 
-## Look (sister site to referralens.com)
+## Look
 
 Follow `DESIGN.md`. Use the Impeccable skill (`.claude/skills/impeccable`)
 for any UI work, in refinement mode: keep the incumbent look, palette and

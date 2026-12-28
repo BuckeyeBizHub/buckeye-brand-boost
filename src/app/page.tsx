@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Index from "@/views/Index";
-import { getAllPostSummaries } from "@/lib/blog";
 import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
@@ -11,5 +10,5 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function Page() {
-  return <Index latestPosts={getAllPostSummaries().slice(0, 3)} />;
+  return <Index />;
 }

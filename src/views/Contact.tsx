@@ -2,6 +2,7 @@ import { Check, Clock, Mail, MapPin, Phone } from "lucide-react";
 import { breadcrumbLd } from "@/lib/schema";
 import { Crumbs, HowItWorks } from "@/components/site/blocks";
 import { ButtonLink, Container, EMAIL, Eyebrow, JsonLd, PHONE_DISPLAY, PHONE_HREF, Section } from "@/components/site/ui";
+import { WRAP_REPLY } from "@/content/diy-kits";
 import ContactQuoteForm from "./ContactQuoteForm";
 import { GoogleRating } from "@/components/site/GoogleRating";
 
@@ -111,6 +112,7 @@ export default function Contact() {
             <h2 className="text-[clamp(1.85rem,3.6vw,2.5rem)]">Tell me about your project</h2>
             <p className="mb-8 mt-3 text-body">
               Fill out the form and you&apos;ll have a custom quote within 24 hours. A photo of what you have now helps.
+              Wraps and fleets work a little differently. {WRAP_REPLY}
             </p>
 
             <ContactQuoteForm />

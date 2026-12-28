@@ -12,6 +12,9 @@ srcs = set()
 for f in glob("src/**/*.ts*", recursive=True):
     srcs |= set(re.findall(r'"(/(?:assets|photos)/[^"]+\.(?:jpg|jpeg))"', open(f).read()))
 
+# diy-kits.ts builds these paths with PHOTO("name"), so list the folder.
+srcs |= {f[len("public"):] for f in glob("public/photos/diy/*.jpg")}
+
 widths = {}
 for s in sorted(srcs):
     if "-800w." in s:
