@@ -20,9 +20,20 @@ labels and packaging (done, PR #22), then menus and home page (draft PR).
   Every product page has its own ending (src/content/endings.ts). Ordering
   steps only on /services and /contact. Kit name and job sheet answers ride to
   the quote form in "source". SpeedPro photo removed.
-  BLOCKED: David must answer "How do you get paid?" (HOW_I_GET_PAID in
-  src/content/diy-kits.ts). Do not merge before that. Also open: his answers
-  on the photo list, and two old posts that say "Buckeye Bike Hub".
+  Published on David's word (Dec 28) after three answers:
+  1. Photos: 67 pictures replaced with new Higgsfield ones (about 53 credits).
+     No other company's name, no scrambled lettering, no "Your Company". All
+     staged: alt text says what they show, never that they're our jobs. The
+     photo of David stays. 27 other alt texts fixed or added.
+  2. Wrap jobs don't get the 24-hour price promise. WRAP_REPLY in
+     src/content/diy-kits.ts has the wording (contact page, thank-you note,
+     FAQ). Everything else keeps 24 hours.
+  3. Old posts: "Buckeye Bike Hub" fixed, the fleet post rewritten to the
+     shop-it-out offer with no wrap prices, made-up customer results taken
+     out of the tents post, long dashes gone from every post.
+  "How do you get paid?": the installer the customer picks pays David.
+  Open: the banner post has a price table that isn't in prices.ts, and the
+  social media wraps post links to one wrap shop by name.
 - 2026-12-28: DIY decal theme (David's two designs). Home top is now the
   truck door drawing (plays once, then drag; reduced motion shows the
   finished door; the name box is drawing only), tools by job, kit price

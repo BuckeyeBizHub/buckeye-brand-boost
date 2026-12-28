@@ -483,8 +483,8 @@ export function describeSource(source: string | null): string | null {
 
 export const NEXT_STEPS: [string, string][] = [
   ["You send photos", "Every side of the vehicle, plus your logo if you have one. I'll ask about paint, leases and how long you plan to keep it."],
-  ["I finish the job sheet", "Film, laminate, coverage, removal, design and dates. Every installer gets the same one."],
-  ["At least five installers bid", "Each one answers the same questions, in writing."],
+  ["I review it and get in touch", "I make sure I fully understand the job first: fleet, full wrap or partial wrap. Then I finish the job sheet, and every installer gets the same one."],
+  ["At least five installers bid", "I go to work around metro Columbus. Each installer answers the same questions, in writing."],
   ["I negotiate", "I go back to the best ones on price, dates and warranty."],
   ["You pick", "You see the bids side by side, with my pick and why. If none of them are right, you don't have to use one."],
 ];
@@ -498,9 +498,20 @@ export const BID_CHECKS = [
 ];
 
 /**
- * David still has to write this answer. Until he does, the wraps page shows
- * the placeholder in yellow and scripts/check-site-copy.mjs lists it as
- * waiting on David. Do not publish while it is there.
+ * Wrap jobs don't get the 24-hour price promise. This is what happens instead
+ * (David, Dec 28, 2026). Used on /contact and in the thank-you note.
  */
-export const HOW_I_GET_PAID: string | null = null;
+export const WRAP_REPLY =
+  "I'll review your wrap job and get in touch to make sure I fully understand it: fleet, full wrap or partial wrap. Then I go to work finding you the best deal I can around metro Columbus.";
+
+/** True when the note above the quote form is about a wrap job. */
+export const isWrapJob = (source: string | null) => describeSource(source)?.startsWith("Wrap job") ?? false;
+
+/**
+ * David's answer, picked Dec 28, 2026. If this is ever set back to null, the
+ * wraps page shows the placeholder in yellow and scripts/check-site-copy.mjs
+ * lists it as waiting on David.
+ */
+export const HOW_I_GET_PAID: string | null =
+  "The installer you pick pays me. You don't get a separate bill from me.";
 export const ANSWER_PLACEHOLDER = "[YOUR ANSWER GOES HERE]";

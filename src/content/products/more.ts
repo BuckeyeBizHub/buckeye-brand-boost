@@ -16,7 +16,7 @@ export const MORE_PAGES: ProductPage[] = [
     lede: "Website design for Columbus small businesses that need more calls, not more animations. Fast, built for phones, and clear about what you do, where you work and how to reach you.",
     hero: {
       src: "/assets/rebrand-website.jpg",
-      alt: "Laptop on a white desk showing a business website with an orange button and photo tiles",
+      alt: "Laptop on a white desk showing a bakery website with an orange order button and photo tiles",
     },
     options: [
       {
@@ -198,7 +198,7 @@ export const MORE_PAGES: ProductPage[] = [
     lede: "Small business consulting for Columbus and Central Ohio owners who are stuck, stretched thin or growing faster than their systems. I've built, run and sold businesses, and I help owners fix how the work gets done.",
     hero: {
       src: "/assets/website-design-hero.jpg",
-      alt: "Bright office desk with a large monitor, a laptop and potted plants by tall windows",
+      alt: "Office desk with a large monitor showing a plumbing website, a closed laptop and potted plants by tall windows",
     },
     options: [
       {

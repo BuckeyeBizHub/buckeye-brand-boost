@@ -114,6 +114,10 @@ export default function VehicleWraps({ page }: { page: ProductPage }) {
               You can split it up. Your crew puts door kits on the flat trucks, and I shop out the wraps. I keep the art on
               file, so truck nine matches truck one.
             </p>
+            <p className="l">
+              Big fleets are welcome. I work through an extensive network of installers to get you more options and
+              better pricing on high-volume jobs.
+            </p>
             <div className="bs">
               <Link className="bt k" href="/diy-decal-kits">
                 Fleet kits, 5 trucks {from("kit-fleet-5")}

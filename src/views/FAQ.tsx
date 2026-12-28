@@ -1,3 +1,4 @@
+import { WRAP_REPLY } from "@/content/diy-kits";
 import { Phone } from "lucide-react";
 import type { Faq } from "@/content/types";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
@@ -117,6 +118,10 @@ const categories: FAQCategory[] = [
       {
         q: "How does vehicle wrapping work and how long does it last?",
         a: "A wrap is printed vinyl applied over your vehicle's paint by a wrap installer. I don't install or sell wraps. I take your job to at least five installers, negotiate, and you pick. How long it lasts depends on the material, how much sun it sees and how it's washed. A laminated wrap holds up for years and protects the factory paint underneath.",
+      },
+      {
+        q: "Do I get a wrap price within 24 hours?",
+        a: `No. 24 hours is for decals, signs, printing and the rest of what I sell. Wraps take a few more steps. ${WRAP_REPLY}`,
       },
       {
         q: "Do you offer fleet branding for multiple vehicles?",

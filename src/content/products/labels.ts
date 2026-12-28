@@ -14,7 +14,7 @@ export const LABEL_PAGES: ProductPage[] = [
     h1: "Custom Labels and Roll Labels in Columbus, Ohio",
     tagline: "Custom labels for the stuff you sell.",
     lede: "Roll labels for jars, bags, bottles and boxes. Start with a short run, see it on the shelf, then reorder bigger when it sells.",
-    hero: { src: "/assets/banner-decals-stickers.jpg", alt: "Sheet of custom printed logo stickers and labels in different shapes" },
+    hero: { src: "/assets/banner-decals-stickers.jpg", alt: "Sheet of bakery logo labels in ovals and rectangles on a cutting mat, one being peeled off" },
     prices: ["roll-labels", "vinyl-decals"],
     options: [
       {
@@ -40,7 +40,7 @@ export const LABEL_PAGES: ProductPage[] = [
       {
         name: "Paper labels",
         detail: "The lowest cost per label for dry goods, shipping boxes and short-term use.",
-        image: { src: "/assets/label-opt-paper.jpg", alt: "Brown shipping box with a white paper address label on top of a stack of boxes" },
+        image: { src: "/assets/label-opt-paper.jpg", alt: "Brown shipping box with a white paper label that reads Handle With Care, on top of a stack of boxes" },
       },
       {
         name: "Sheet labels and stickers",
@@ -131,7 +131,7 @@ export const LABEL_PAGES: ProductPage[] = [
     lede: "Custom decals and stickers for Columbus businesses: trucks, hard hats, equipment, windows and handouts. Tell me where it's going to live and I'll match the vinyl to it. Short first runs are fine.",
     hero: {
       src: "/assets/decal-bumper-stickers.jpg",
-      alt: "Assorted printed bumper stickers and die-cut vinyl stickers laid out on a white surface",
+      alt: "Printed bumper stickers and small die-cut vinyl stickers laid out on a white table",
     },
     prices: ["vinyl-decals", "roll-labels"],
     options: [
@@ -163,7 +163,7 @@ export const LABEL_PAGES: ProductPage[] = [
       {
         name: "Equipment decals",
         detail: "Company name, asset numbers and warning decals for machines, trailers, mowers and tools.",
-        image: { src: "/assets/decal-opt-equipment.jpg", alt: "Red riding mower with a white company name decal and a Unit 12 asset number decal" },
+        image: { src: "/assets/decal-opt-equipment.jpg", alt: "Red riding mower on a trailer ramp with a white Unit 12 and phone number decal" },
       },
       {
         name: "QR code stickers",
@@ -173,7 +173,7 @@ export const LABEL_PAGES: ProductPage[] = [
       {
         name: "Stickers on a roll",
         detail: "For packaging or handing out in volume. Roll format peels fast, and the price per sticker drops with quantity.",
-        image: { src: "/assets/decal-opt-roll.jpg", alt: "Roll of round cafe logo stickers next to white paper takeout bags, one sealed with a sticker" },
+        image: { src: "/assets/decal-opt-roll.jpg", alt: "Roll of round brown coffee stickers next to white paper takeout bags, one sealed with a sticker" },
       },
     ],
     uses: [
@@ -196,7 +196,7 @@ export const LABEL_PAGES: ProductPage[] = [
         body: "Most decals print on white vinyl. Clear vinyl lets the window or the painted surface show through around the design. Reflective vinyl lights up when headlights or a flashlight hit it, so it's the pick for hard hats, trailers and safety labels.\n\nA laminate goes over the print. Gloss looks bright. Matte cuts the glare and hides fingerprints. Either one protects the print from sun, scratches and the pressure washer, so ask for it on anything that lives outside.\n\nStickers that stay indoors or get handed out can skip the laminate and cost less.",
         image: {
           src: "/assets/decals-vinyl-finishes.jpg",
-          alt: "Same red logo decal on glossy vinyl, matte vinyl, silver reflective vinyl and clear vinyl on glass, with small swatches below",
+          alt: "Same red wrench decal on glossy vinyl, matte vinyl, silver reflective vinyl and clear vinyl on glass, with small swatches below",
         },
       },
       {
@@ -531,7 +531,7 @@ export const LABEL_PAGES: ProductPage[] = [
         body: "Frosted vinyl gives glass an etched look for much less than real etching. Use it for a logo on a glass door, or a privacy band across an office or exam room window so people can't see straight in. Light still comes through.\n\nWindow clings hold on with static, not glue. They come off clean and can go back up next season, which makes them the right call for sales, holidays and promos you'll swap out.\n\nPerforated window film is printed on the outside and full of tiny holes. From outside you see the graphic. From inside you can still see out. It's the go-to for full-window graphics on storefronts and van back glass. It works best when it's brighter outside than inside, and it's harder to see through when the glass is wet.",
         image: {
           src: "/assets/vehicle-wrap-window.jpg",
-          alt: "Perforated window film with white lettering across the rear doors of a silver van",
+          alt: "Dark perforated window film with white lettering across the rear doors of a silver van",
         },
       },
       {
@@ -633,7 +633,7 @@ export const LABEL_PAGES: ProductPage[] = [
         body: "Floor graphics need a laminate with an anti-slip texture. A plain sticker on a floor is a slip hazard, and it wears through fast. Floor-rated material is made to be walked on, mopped and walked on again.\n\nThey work well on sealed concrete, tile, vinyl plank and finished wood. Carpet and rough outdoor surfaces need different material, so tell me what the floor is.\n\nUse them to point the way to the front desk, mark lines at the counter, show stand-here spots, put a logo at the entrance or call out a sale in a store aisle. Removable floor decals fit events and short promotions. I'll match the material to how long it needs to last and how hard the floor gets cleaned.",
         image: {
           src: "/assets/decal-floor-wall.jpg",
-          alt: "Floor decal with a large arrow and the word Clearance on a wood floor",
+          alt: "Round red floor decal with a white arrow and the word Clearance on a wood store floor",
         },
       },
       {

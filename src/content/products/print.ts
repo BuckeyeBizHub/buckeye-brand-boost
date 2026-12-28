@@ -310,7 +310,7 @@ export const PRINT_PAGES: ProductPage[] = [
         body: "There are two ways to mail a postcard. The first is to mail it to a list: your past customers, your patients, or a list you buy for a certain area. Each card has a name and address on it, so it goes exactly where you want.\n\nThe second is Every Door Direct Mail, or EDDM. You pick USPS carrier routes, and every address on those routes gets a card. No list to buy and no addresses to print. It's built for reaching whole neighborhoods, and I cover it in detail on the EDDM page.\n\nFor direct mail marketing in Columbus, a lot of businesses do both: EDDM to reach new neighborhoods, and list mail to stay in front of people who already know them. USPS sets the postage rates, and I'll keep your card within its rules.",
         image: {
           src: "/assets/gallery/direct-mail-deli-postcard.jpg",
-          alt: "Row of colorful mailboxes with a free sandwich postcard sticking out of each one",
+          alt: "Row of curbside mailboxes with a free coffee postcard sticking out of the open one",
         },
       },
       {
@@ -365,7 +365,7 @@ export const PRINT_PAGES: ProductPage[] = [
     lede: "EDDM printing in Columbus for businesses that work neighborhood by neighborhood. You pick the USPS carrier routes, and every address on them gets your postcard. No mailing list, no addresses to print.",
     hero: {
       src: "/assets/gallery/direct-mail-deli-postcard.jpg",
-      alt: "Row of colorful mailboxes with a free sandwich postcard sticking out of each one",
+      alt: "Row of curbside mailboxes with a free coffee postcard sticking out of the open one",
     },
     prices: ["postcards"],
     options: [
@@ -618,7 +618,7 @@ export const PRINT_PAGES: ProductPage[] = [
       {
         heading: "Rack card or brochure?",
         body: "A rack card is one flat card printed on both sides. There's no folding, so it's quick to print and quick to read.\n\nA tri-fold brochure gives you six panels for photos, a full service list and answers to common questions. Folded, it fits the same racks.\n\nStart with a rack card when the message is short. Move to a brochure when people need the whole story before they call. My flyers and brochures page covers the folds.",
-        image: { src: "/assets/printing-brochures.jpg", alt: "Open tri-fold brochures with photos and text spread on a dark table" },
+        image: { src: "/assets/printing-brochures.jpg", alt: "Open tri-fold bakery brochures with pastry and coffee photos spread on a dark table" },
       },
       {
         heading: "What to put on each side",
@@ -764,7 +764,7 @@ export const PRINT_PAGES: ProductPage[] = [
     lede: "Letterhead and envelope printing in Columbus for offices that still send paper. Add carbonless forms and logo notepads, and every piece carries the same logo and colors.",
     hero: {
       src: "/assets/gallery/custom-design-envelope.jpg",
-      alt: "White business envelope with a pink flower graphic and logo in the corner and a printed inside flap",
+      alt: "White business envelopes with a red bakery logo in the corner, one open to show a solid red inside",
     },
     prices: ["business-cards"],
     options: [
@@ -1638,7 +1638,7 @@ export const PRINT_PAGES: ProductPage[] = [
     lede: "Business card magnets, fridge magnets, schedule magnets and wall calendars for Columbus businesses. They go on the fridge or the wall at home, right where people look when something breaks.",
     hero: {
       src: "/assets/magnets-calendars-hero.jpg",
-      alt: "Flat lay of a wall calendar, desk calendar, business card magnets and a house-shaped magnet in matching designs",
+      alt: "Flat lay of a wall calendar, a notepad, business card magnets and a house-shaped magnet in matching red",
     },
     options: [
       {
@@ -1664,7 +1664,7 @@ export const PRINT_PAGES: ProductPage[] = [
       {
         name: "Wall calendars",
         detail: "A full year with your logo and contact info, for clients to hang at home or in the office.",
-        image: { src: "/assets/magnet-opt-wall-calendar.jpg", alt: "Printed wall calendar with a snowy covered bridge photo hanging in a home office" },
+        image: { src: "/assets/magnet-opt-wall-calendar.jpg", alt: "Printed wall calendar with a snowy covered bridge photo hanging on an office wall" },
       },
       {
         name: "Desk and magnet calendars",
@@ -1694,7 +1694,7 @@ export const PRINT_PAGES: ProductPage[] = [
       {
         heading: "Calendars as a year-end gift",
         body: "A wall calendar is a gift clients use every day for a year. Realtors, insurance agents, lenders and service companies send them to past customers in December.\n\nOrder in the fall so they're in hand before the holidays. Use your own photos, local scenes or your team, and keep your contact info on every page.\n\nA one-page calendar magnet is the low-cost version. It goes on the fridge in January and stays there.\n\nFor magnets on a truck or car door, see car magnets.",
-        image: { src: "/assets/gallery/custom-desk-calendar.jpg", alt: "Spiral desk calendar with a quote and a law firm's contact details along the bottom" },
+        image: { src: "/assets/gallery/custom-desk-calendar.jpg", alt: "Spiral desk calendar with a barn photo, a March grid and a business name and phone number along the bottom" },
       },
     ],
     faqs: [

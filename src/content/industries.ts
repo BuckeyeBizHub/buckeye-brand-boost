@@ -211,7 +211,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     lede: "Dental office printing and signs for practices in Columbus and Central Ohio: appointment cards, letterhead, door lettering, staff polos and thank-yous for referring doctors. One person handles all of it, so your front desk doesn't have to.",
     hero: {
       src: "/assets/dental-printed-materials.jpg",
-      alt: "Black and marble dental business card with a tooth logo next to an appointment reminder card",
+      alt: "White dental business card with a blue tooth logo next to an appointment reminder card and a pen",
     },
     needs: [
       {
@@ -495,7 +495,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     lede: "Real estate signs and marketing print for Columbus agents, teams and brokerages: open house signs, business cards, car magnets and just listed postcards. Order what this listing needs, and every reorder matches.",
     hero: {
       src: "/assets/industry-realestate.jpg",
-      alt: "Open house yard sign with an agent photo, a name and an arrow, staked in front of a white two-story house",
+      alt: "Navy open house sign with an arrow and a phone number, staked in front of a white two-story house",
     },
     needs: [
       {
@@ -686,7 +686,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     lede: "Fleet graphics in Columbus for delivery vans, service trucks, box trucks and trailers: decal kits, USDOT lettering and driver apparel. For wraps, I get at least five installers to bid and negotiate the price. I keep the specs on file, so the newest truck matches the oldest one.",
     hero: {
       src: "/assets/gallery-fleet-consistency.jpg",
-      alt: "Two cargo vans with matching orange, red and yellow wraps parked in a snowy lot",
+      alt: "Two white cargo vans parked side by side with the same North Fork Plumbing lettering in the same spot",
     },
     needs: [
       {
