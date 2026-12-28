@@ -269,6 +269,17 @@ export const LABEL_PAGES: ProductPage[] = [
       alt: "Side of a white van shown blank on the left and with a red Ohio-shaped Buckeye Biz Hub logo on the right",
     },
     prices: ["door-lettering", "car-magnets", "vinyl-decals"],
+    callout: {
+      eyebrow: "Crew apparel",
+      heading: "Shirts, polos and hats to match the truck",
+      body: "The logo on your truck door can go on your crew too: [screen printed tees](/screen-printing) for the field, and [embroidered polos](/embroidery) and hats for the people who meet customers.\n\nAdd shirts to the truck order or order them later. I work from the same logo file and colors, and you still deal with one person.",
+      href: "/custom-apparel",
+      label: "See custom apparel",
+      image: {
+        src: "/assets/custom-apparel-polos-hoodies.jpg",
+        alt: "Red and black polos, a navy T-shirt and a black hoodie, each with the Buckeye Biz Hub Ohio logo",
+      },
+    },
     options: [
       {
         name: "Truck door lettering",

@@ -78,6 +78,11 @@ function oldBlogRedirects() {
 
 const nextConfig: NextConfig = {
   images: { unoptimized: true },
+  // Garment photos come from the apparel distributor's image server. Proxy
+  // them under our own path so the vendor's name stays out of public pages.
+  async rewrites() {
+    return [{ source: "/garment-images/:path*", destination: "https://www.ssactivewear.com/Images/:path*" }];
+  },
   async redirects() {
     return [
       ...oldBlogRedirects(),
