@@ -4,7 +4,7 @@ import { PRICES, formatPrice, type PriceKey } from "@/content/prices";
 import type { Faq, Img } from "@/content/types";
 import { cn } from "@/lib/utils";
 import { OrderFlow } from "./OrderFlow";
-import { ButtonLink, Container, Eyebrow, PHONE_DISPLAY, PHONE_HREF } from "./ui";
+import { ButtonLink, Container, PHONE_DISPLAY, PHONE_HREF } from "./ui";
 import { responsive, SIZES } from "@/lib/responsive-image";
 
 /** Starting-price cards. */
@@ -12,7 +12,8 @@ export function PriceCards({ keys, className, compact }: { keys: PriceKey[]; cla
   return (
     <div
       className={cn(
-        "grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2",
+        "grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border",
+        keys.length === 1 ? "max-w-md" : "sm:grid-cols-2",
         keys.length >= 3 && "lg:grid-cols-3",
         className,
       )}
@@ -138,7 +139,6 @@ export function HowItWorks({ title = "How ordering works" }: { title?: string })
   return (
     <section className="on-ink">
       <Container className="py-16 md:py-24">
-        <Eyebrow>One call, start to finish</Eyebrow>
         <h2 className="mb-12 max-w-2xl text-[clamp(2rem,4.2vw,3.25rem)]">{title}</h2>
         <OrderFlow />
       </Container>
@@ -170,23 +170,5 @@ export function CtaBand({
         </div>
       </Container>
     </section>
-  );
-}
-
-/** The "start small" promise, with an optional real story. */
-export function StartSmall({ heading, body }: { heading?: string; body?: string }) {
-  return (
-    <div className="grid grid-cols-1 gap-8 rounded-2xl border border-border bg-white p-8 md:grid-cols-[1fr_1.2fr] md:p-12">
-      <div>
-        <Eyebrow>Start small</Eyebrow>
-        <h2 className="text-[clamp(1.85rem,3.6vw,2.75rem)]">{heading ?? "Your first order can be a small one."}</h2>
-      </div>
-      <div className="text-body">
-        <p>
-          {body ??
-            "Everything here is custom, so try a short run first. See how it looks on the product, the truck or the wall. When it works, reorder bigger and the price per piece drops."}
-        </p>
-      </div>
-    </div>
   );
 }

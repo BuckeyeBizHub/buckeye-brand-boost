@@ -1,39 +1,44 @@
 # Design: buckeyebizhub.com
 
-Sister look to referralens.com: warm paper, ink type, one accent used only
-for actions. Source of truth for values is `src/index.css` and
-`tailwind.config.ts`; this file says how to use them.
+The Archivo redesign (David's file, 2026-12-28). White pages, near-black ink,
+one red. Values live in `src/index.css`; the home, kit and wraps pages use
+`src/styles/redesign.css`, scoped to `.x`.
 
 ## Palette
 
 | Token | Hex | Use |
 |---|---|---|
-| paper | #FAF7F1 | Page background |
-| cream | #F1EBE0 | Alternate sections, cards on paper |
-| ink | #10151D | Headlines, dark panels, footer |
-| body | #45433E | Reading text |
-| quiet | #6B6A66 | Secondary text, captions |
-| line | #DDD4C4 | Hairlines and borders |
-| red | #B3141B | Buckeye logo red, deepened. Buttons, links, focus rings. Actions only. |
+| paper | #FFFFFF | Page background |
+| cream | #E7EAEC | Grey alternate sections (old token name, it is grey now) |
+| ink | #14171A | Headlines, dark panels, footer, 3px rules |
+| body | #2C3237 | Reading text |
+| quiet | #565D63 | Secondary text, captions |
+| line | #C9CED2 | Hairlines |
+| red | #C8102E | Buttons, prices, numbers |
+| blue | #2B7BB9 | The selected choice, focus rings, slider track |
+| green | #0D5A4B | Cutting-mat sections only |
 
-ReferraLens uses ember (#D9673F) where this site uses red. Everything else
-matches. Never introduce a new hue for decoration; a flow or diagram uses
-ink, quiet and line, with red on the one step that matters.
+## Never
+
+- Cream or beige backgrounds, serif headlines.
+- Small all-caps labels above headings (`.eyebrow` is hidden on purpose).
+- Dark overlays on photos, cartoon drawings.
 
 ## Type
 
-- Display: Newsreader (400/500), the same headline face as ReferraLens.
-- Body: Hanken Grotesk.
-- Loaded through `next/font`, self-hosted at build time.
+Archivo, loaded once in `src/app/layout.tsx` with its width axis. Headlines
+are 800 weight, 116% wide, tight tracking. Body is 400, 100% wide.
 
 ## Shape and spacing
 
-- Radius `0.625rem` (`--radius`), smaller on inputs.
-- Hairline borders in `line`, no heavy shadows.
-- Generous section padding; one idea per section.
-- Mobile first. Nothing may scroll sideways on a phone.
+- Square corners (4px). Heavy 3px ink rules between big items.
+- Page width 1320px, gutters 20px on phones and 40px on desktop.
+- Nothing may scroll sideways at 360, 390 or 430px.
 
 ## Imagery
 
-Real photos over illustration. Never present a mockup or stock image as our
-own work unless the file name ends in `-real`. No AI-generated people.
+- `public/photos/diy/` are staged pictures. North Fork Plumbing and East Main
+  Bakery are made up. Never call them customers or finished jobs, and keep the
+  footer line that says so.
+- Never present a mockup or stock image as our own work unless the file name
+  ends in `-real`.

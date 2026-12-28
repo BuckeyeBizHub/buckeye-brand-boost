@@ -46,9 +46,9 @@ const serviceCards = [
   },
   {
     title: "Fleet branding",
-    body: "Most service businesses don't need full wraps. They need every vehicle branded at a price that makes sense. Truck or van door lettering starts at $249, installed.",
-    linkText: "See fleet branding",
-    href: "/fleet-wraps",
+    body: "Most service businesses don't need full wraps. They need every vehicle branded at a price that makes sense. Truck or van door lettering starts at $249, installed. If you do want wraps, David gets at least five installers to bid.",
+    linkText: "See wraps and fleets",
+    href: "/vehicle-wraps",
   },
   {
     title: "Marketing and business advisor",
@@ -136,7 +136,7 @@ export default function About() {
         <ol className="divide-y divide-border border-y border-border">
           {timeline.map((t) => (
             <li key={t.title} className="grid grid-cols-1 gap-2 py-7 md:grid-cols-[180px_1fr] md:gap-10">
-              <p className="eyebrow pt-1.5">{t.years}</p>
+              <p className="pt-1.5 text-sm font-bold text-quiet">{t.years}</p>
               <div>
                 <h3 className="font-display text-[1.6rem] leading-tight">{t.title}</h3>
                 <p className="mt-2 max-w-3xl text-body">{t.body}</p>

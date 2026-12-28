@@ -1,8 +1,10 @@
 // Starting prices shown on the site. Approved by David on Oct 8, 2026
-// (target 25 to 40% margin, low end of the market). Wraps: David's going rate,
-// $14/sq ft for design, print and install, less with print-ready files. Change a number here and
+// (target 25 to 40% margin, low end of the market). Change a number here and
 // every page that shows it updates: product pages, the pricing page and the
 // structured data Google reads.
+//
+// No wrap price: since 2026-12-28 David doesn't quote his own wraps. He takes
+// the job to at least five installers. Don't add one back.
 //
 // Never put vendor names or costs in this file. It ships to the browser.
 
@@ -20,7 +22,6 @@ export type PriceKey =
   | "aluminum-sign"
   | "door-lettering"
   | "window-lettering"
-  | "vehicle-wrap"
   | "embroidered-polos"
   | "screen-printed-tees"
   | "kit-truck-doors"
@@ -39,8 +40,8 @@ export interface StartingPrice {
   spec: string;
   /** Starting price in whole dollars. */
   from: number;
-  /** "each" for per-piece prices, "sq ft" for wraps; omitted for a whole order. */
-  per?: "each" | "sq ft";
+  /** "each" for per-piece prices; omitted for a whole order. */
+  per?: "each";
   /** Quantity the price applies to, for structured data. */
   quantity: number;
   /** True when the price includes installation. */
@@ -128,14 +129,6 @@ export const PRICES: Record<PriceKey, StartingPrice> = {
     quantity: 1,
     installed: true,
   },
-  "vehicle-wrap": {
-    item: "Vehicle wraps",
-    spec: "Design, print and install. Less if your files are print ready.",
-    from: 14,
-    per: "sq ft",
-    quantity: 1,
-    installed: true,
-  },
   "embroidered-polos": {
     item: "Embroidered polos",
     spec: "Left chest logo, 12 minimum",
@@ -204,5 +197,5 @@ export const PRICES: Record<PriceKey, StartingPrice> = {
 
 export function formatPrice(p: StartingPrice): string {
   const n = p.from >= 1000 ? p.from.toLocaleString("en-US") : String(p.from);
-  return `$${n}${p.per === "each" ? " each" : p.per === "sq ft" ? "/sq ft" : ""}`;
+  return `$${n}${p.per === "each" ? " each" : ""}`;
 }

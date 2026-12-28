@@ -15,7 +15,7 @@ const SERVICE_LINKS = [
   { href: "/services", label: "Everything we make" },
   { href: "/custom-labels", label: "Custom labels" },
   { href: "/business-cards-printing", label: "Business cards" },
-  { href: "/vehicle-wraps", label: "Vehicle wraps" },
+  { href: "/vehicle-wraps", label: "Wraps and fleets" },
   { href: "/custom-apparel", label: "Custom apparel" },
   { href: "/promotional-products", label: "Promotional products" },
   { href: "/banners-and-flags", label: "Banners and flags" },

@@ -3,61 +3,70 @@ import { GROUP_LABEL, INDUSTRIES, MENU_COLUMNS, productsInGroup } from "@/conten
 
 const logo = "/assets/buckeye-logo-256.png";
 
+// Kept in the footer since the main menu shrank to four items.
 const company = [
-  { label: "About David", href: "/about" },
-  { label: "All products", href: "/services" },
+  { label: "Industries", href: "/industries" },
   { label: "Pricing", href: "/pricing" },
   { label: "FAQ", href: "/faq" },
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
+  { label: "About David", href: "/about" },
+  { label: "All printing", href: "/services" },
 ];
+
+const linkCls = "text-[0.95rem] text-white/85 no-underline hover:text-white hover:underline";
+const headCls = "mb-3 text-[1.05rem] font-extrabold text-white";
 
 // Server component: the full link list lives in the HTML for search engines,
 // not in the browser bundle.
 export default function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="on-ink pb-24 lg:pb-0">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
-        <div className="grid grid-cols-1 gap-10 border-b border-border pb-12 md:grid-cols-[1.4fr_1fr] md:items-end">
-          <div>
-            <Link href="/" className="inline-flex items-center gap-3">
-              <img src={logo} alt="" width={44} height={44} className="h-11 w-11" />
-              <span className="font-display text-[1.6rem] leading-none">Buckeye Biz Hub</span>
-            </Link>
-            <p className="mt-5 max-w-md text-muted-foreground">
-              Labels, decals, lettering, signs, printing, apparel and fleet wraps for Central Ohio businesses. One person
-              to call, start to finish.
-            </p>
-          </div>
-          <div className="space-y-1.5 md:text-right">
-            <a href="tel:+16145613358" className="block font-display text-[1.75rem] leading-tight hover:text-brand-bright">
+    <footer className="bg-ink pb-24 text-white lg:pb-0">
+      <div className="mx-auto max-w-[1320px] px-5 py-14 lg:px-10">
+        <div className="flex flex-wrap items-end justify-between gap-6 border-b-[3px] border-white pb-10">
+          <Link href="/" className="flex items-center gap-3 no-underline">
+            <img src={logo} alt="" width={44} height={44} className="h-11 w-11" />
+            <span className="text-[1.6rem] font-extrabold leading-none tracking-[-0.03em] [font-stretch:118%]">
+              Buckeye <span className="text-[hsl(var(--red-bright))]">Biz Hub</span>
+            </span>
+          </Link>
+          <div className="space-y-1 sm:text-right">
+            <a href="tel:+16145613358" className="block text-[1.6rem] font-extrabold leading-tight no-underline hover:underline">
               (614) 561-3358
             </a>
-            <a href="mailto:david@buckeyebizhub.com" className="block hover:text-brand-bright">
+            <a href="mailto:david@buckeyebizhub.com" className="block no-underline hover:underline">
               david@buckeyebizhub.com
             </a>
-            <p className="text-muted-foreground">Columbus, Ohio. I come to you.</p>
+            <p className="text-white/70">Buckeye Biz Hub, Columbus, Ohio</p>
           </div>
         </div>
 
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 pt-12 sm:grid-cols-3 lg:grid-cols-6">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 pt-10 sm:grid-cols-3 lg:grid-cols-7">
+          <div>
+            <p className={headCls}>Decals and wraps</p>
+            <ul className="space-y-2">
+              <li>
+                <Link href="/diy-decal-kits" className={linkCls}>
+                  DIY decal kits
+                </Link>
+              </li>
+              <li>
+                <Link href="/vehicle-wraps" className={linkCls}>
+                  Wraps and fleets
+                </Link>
+              </li>
+            </ul>
+          </div>
           {MENU_COLUMNS.map((col) => (
             <div key={col[0]}>
               {col.map((g, i) => (
                 <div key={g} className={i > 0 ? "mt-8" : undefined}>
-                  <p className="eyebrow mb-4 text-[0.68rem]">{GROUP_LABEL[g]}</p>
+                  <p className={headCls}>{GROUP_LABEL[g]}</p>
                   <ul className="space-y-2">
-                    {g === "labels" && (
-                      <li>
-                        <Link href="/diy-decal-kits" className="text-[0.92rem] text-paper/85 hover:text-paper">
-                          DIY decal kits
-                        </Link>
-                      </li>
-                    )}
                     {productsInGroup(g).map((p) => (
                       <li key={p.slug}>
-                        <Link href={`/${p.slug}`} className="text-[0.92rem] text-paper/85 hover:text-paper">
+                        <Link href={`/${p.slug}`} className={linkCls}>
                           {p.navLabel}
                         </Link>
                       </li>
@@ -68,22 +77,22 @@ export default function Footer() {
             </div>
           ))}
           <div>
-            <p className="eyebrow mb-4 text-[0.68rem]">Industries</p>
+            <p className={headCls}>Company</p>
             <ul className="space-y-2">
-              {INDUSTRIES.map((p) => (
-                <li key={p.slug}>
-                  <Link href={`/${p.slug}`} className="text-[0.92rem] text-paper/85 hover:text-paper">
-                    {p.navLabel}
+              {company.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className={linkCls}>
+                    {l.label}
                   </Link>
                 </li>
               ))}
             </ul>
-            <p className="eyebrow mb-4 mt-8 text-[0.68rem]">Company</p>
+            <p className={`${headCls} mt-8`}>Industries</p>
             <ul className="space-y-2">
-              {company.map((l) => (
-                <li key={l.href}>
-                  <Link href={l.href} className="text-[0.92rem] text-paper/85 hover:text-paper">
-                    {l.label}
+              {INDUSTRIES.map((p) => (
+                <li key={p.slug}>
+                  <Link href={`/${p.slug}`} className={linkCls}>
+                    {p.navLabel}
                   </Link>
                 </li>
               ))}
@@ -91,22 +100,24 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-4 border-t border-border pt-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>&copy; {year} Buckeye Biz Hub, LLC</p>
+        <div className="mt-12 flex flex-col gap-4 border-t border-white/25 pt-6 text-sm text-white/70 lg:flex-row lg:items-center lg:justify-between">
+          <p>
+            &copy; {year} Buckeye Biz Hub, LLC. North Fork Plumbing and East Main Bakery are made-up examples.
+          </p>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             <span>Also from David:</span>
             {productsInGroup("more").map((p) => (
-              <Link key={p.slug} href={`/${p.slug}`} className="hover:text-paper">
+              <Link key={p.slug} href={`/${p.slug}`} className="no-underline hover:text-white">
                 {p.navLabel}
               </Link>
             ))}
-            <a href="https://www.facebook.com/BuckeyeBizHub/" target="_blank" rel="noopener noreferrer" className="hover:text-paper">
+            <a href="https://www.facebook.com/BuckeyeBizHub/" target="_blank" rel="noopener noreferrer" className="no-underline hover:text-white">
               Facebook
             </a>
-            <Link href="/privacy-policy" className="hover:text-paper">
+            <Link href="/privacy-policy" className="no-underline hover:text-white">
               Privacy
             </Link>
-            <Link href="/sms-terms" className="hover:text-paper">
+            <Link href="/sms-terms" className="no-underline hover:text-white">
               SMS terms
             </Link>
           </div>

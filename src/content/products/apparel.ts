@@ -83,7 +83,7 @@ export const APPAREL_PAGES: ProductPage[] = [
         body: "Most businesses mix methods. Embroidered polos and hats for the people customers see. Screen printed tees for the field. A company hoodie and jacket for winter. Every piece carries the same logo and colors.\n\nYou send one list of who needs what. I put the quote together, source the garments, line up the decoration with trusted partners and get it to you. You deal with one person from start to finish.\n\nWhen you hire someone, reorder a few pieces. Your logo is already set up, so they look like the rest of the crew on day one.",
         image: {
           src: "/assets/apparel-safety-hivis.jpg",
-          alt: "Orange and yellow hi-vis safety vests with reflective stripes and a printed logo, hanging over a workbench",
+          alt: "Orange and yellow hi-vis safety vests with reflective stripes and a printed name on the back, hanging over a workbench",
         },
       },
       {
@@ -130,7 +130,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     lede: "Screen printed T-shirts, hoodies and tanks for Columbus businesses, schools, teams and events. The best value per shirt on bigger runs, and a print that lasts.",
     hero: {
       src: "/assets/apparel-tshirts-performance.jpg",
-      alt: "Row of T-shirts on hangers in blue, green, yellow, orange, red and white",
+      alt: "Row of T-shirts on a rack in blue, green, yellow, orange, red and white, the front one with a white Tigers print",
     },
     prices: ["screen-printed-tees"],
     options: [
@@ -224,7 +224,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     lede: "Custom embroidery for Columbus businesses: polos, hats, jackets and work shirts with your logo stitched on. It looks professional, it doesn't crack or peel, and it lasts.",
     hero: {
       src: "/assets/apparel-polos-golf.jpg",
-      alt: "Folded red, green and navy polo shirts with small chest logos on a table, with a navy polo standing behind them",
+      alt: "Folded red, green and navy polo shirts with small stitched chest logos, with a navy polo hanging behind them",
     },
     prices: ["embroidered-polos"],
     options: [
@@ -287,7 +287,7 @@ export const APPAREL_PAGES: ProductPage[] = [
         body: "Before anything gets stitched, your logo is set up for embroidery. The machine follows a stitch file, not a picture, so the logo gets rebuilt for thread.\n\nTiny text and thin lines don't always stitch clean, especially on a hat. I'll flag anything that needs a simpler version and show you a proof. You approve it before the first garment gets sewn.\n\nOnce your logo is set up, reorders are easy. New hire? Order a few more polos and they match the rest of the crew.",
         image: {
           src: "/assets/custom-hats-headwear.jpg",
-          alt: "Black, navy and gray ballcaps and black and red knit beanies, each with a stitched or patch logo",
+          alt: "Black, navy and gray ballcaps and black and red knit beanies, each with the same stitched wheat logo",
         },
       },
       {
@@ -342,7 +342,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     lede: "DTF (direct to film) prints your design on a film, then heat-presses it onto the garment. Full color, no setup per color, and it works on cotton, polyester and blends.",
     hero: {
       src: "/assets/printing-hoodies.jpg",
-      alt: "Black hoodies hanging on wooden hangers against a dark background",
+      alt: "Black hoodies on wooden hangers, the front one with a small white chest logo",
     },
     options: [
       {
@@ -426,7 +426,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     lede: "Custom T-shirts for Columbus crews, businesses, schools and events. Soft everyday tees, heavyweight work tees and pocket tees, screen printed or DTF printed with your logo.",
     hero: {
       src: "/assets/apparel-tshirts-performance.jpg",
-      alt: "Row of T-shirts on hangers in blue, green, yellow, orange, red and white",
+      alt: "Row of T-shirts on a rack in blue, green, yellow, orange, red and white, the front one with a white Tigers print",
     },
     prices: ["screen-printed-tees"],
     styles: T_SHIRT_STYLES,
@@ -513,7 +513,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     lede: "Embroidered polo shirts for Columbus businesses. Your logo stitched on the chest, in a fabric that fits the job: snag-resistant for techs, moisture-wicking for summer, cotton pique for the office.",
     hero: {
       src: "/assets/apparel-polos-golf.jpg",
-      alt: "Folded red, green and navy polo shirts with small chest logos on a table, with a navy polo standing behind them",
+      alt: "Folded red, green and navy polo shirts with small stitched chest logos, with a navy polo hanging behind them",
     },
     prices: ["embroidered-polos"],
     styles: POLO_STYLES,
@@ -596,7 +596,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     lede: "Custom jackets for Columbus crews and teams. Soft shells, work jackets, fleece, puffers and vests with your logo stitched on the chest or printed across the back.",
     hero: {
       src: "/assets/apparel-jackets-outerwear.jpg",
-      alt: "Navy and red jackets with chest logos hanging on a rack in a warehouse",
+      alt: "Navy and red work jackets on a rack in an embroidery shop, the front one with an orange stitched chest logo",
     },
     styles: JACKET_STYLES,
     options: [
@@ -678,7 +678,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     lede: "Custom ballcaps, trucker hats and winter beanies with your logo stitched on or sewn on as a patch. For Columbus crews, teams, schools and giveaways.",
     hero: {
       src: "/assets/custom-hats-headwear.jpg",
-      alt: "Black, navy and gray ballcaps and black and red knit beanies, each with a stitched or patch logo",
+      alt: "Black, navy and gray ballcaps and black and red knit beanies, each with the same stitched wheat logo",
     },
     styles: HAT_STYLES,
     options: [
@@ -760,7 +760,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     lede: "Custom hoodies, crewneck sweatshirts and quarter-zip pullovers for Columbus crews, teams, schools and offices. Printed big on the back or stitched small on the chest.",
     hero: {
       src: "/assets/printing-hoodies.jpg",
-      alt: "Black hoodies hanging on wooden hangers against a dark background",
+      alt: "Black hoodies on wooden hangers, the front one with a small white chest logo",
     },
     styles: PULLOVER_STYLES,
     options: [
@@ -842,7 +842,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     lede: "An online store for your school, team or company. Each person picks their own items and sizes and pays when they order. Apparel, plus spirit items like car decals and magnets.",
     hero: {
       src: "/assets/printing-teamwear.jpg",
-      alt: "Black, yellow and white polo shirts and a white cap, each with the same small logo",
+      alt: "Black, yellow and white polo shirts and a white cap on a gym bench, each with the same blue star",
     },
     options: [
       {
@@ -888,7 +888,7 @@ export const APPAREL_PAGES: ProductPage[] = [
         body: "Spirit stores can carry more than apparel. Car decals, window stickers, magnets, yard signs and banners sell well next to the hoodies.\n\nI already make those items for Central Ohio businesses, so they match the apparel with the same logo and colors.",
         image: {
           src: "/assets/gallery/sports-yard-sign-football-2026.jpg",
-          alt: "Sample football player yard sign with a photo, name, jersey number and team name, standing in a front yard",
+          alt: "Green and white Go Tigers yard sign with a football and the number 12, standing in a front yard",
         },
       },
       {

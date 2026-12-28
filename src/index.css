@@ -4,26 +4,30 @@
 
 @layer base {
   :root {
-    /* Sister palette to referralens.com.
-       paper  #FAF7F1  page background
-       cream  #F1EBE0  alternate sections
-       ink    #10151D  text, dark panels, footer
-       line   #DDD4C4  hairlines
-       body   #45433E  reading text
-       quiet  #6B6A66  secondary text
-       red    #B3141B  the logo red, deepened so it reads on paper. Actions only. */
-    --paper: 40 47% 96%;
-    --cream: 39 38% 91%;
-    --ink: 217 29% 9%;
-    --ink-2: 217 22% 14%;
-    --line: 39 27% 82%;
-    --line-dark: 217 14% 24%;
-    --body: 43 6% 26%;
-    --quiet: 48 2% 41%;
-    --quiet-dark: 40 10% 70%;
-    --red: 358 80% 39%;
-    --red-deep: 358 82% 31%;
-    --red-bright: 3 79% 56%;
+    /* Archivo redesign (2026-12-28). White pages, near-black ink, one red.
+       paper  #FFFFFF  page background
+       cream  #E7EAEC  grey alternate sections (the name is old; it is grey now)
+       ink    #14171A  text, dark panels, footer
+       line   #C9CED2  hairlines
+       body   #2C3237  reading text
+       quiet  #565D63  secondary text
+       red    #C8102E  actions and accents
+       blue   #2B7BB9  selected choices, focus
+       green  #0D5A4B  the cutting-mat sections */
+    --paper: 0 0% 100%;
+    --cream: 204 9% 92%;
+    --ink: 210 13% 9%;
+    --ink-2: 207 11% 15%;
+    --line: 207 8% 81%;
+    --line-dark: 207 9% 26%;
+    --body: 207 11% 19%;
+    --quiet: 205 7% 36%;
+    --quiet-dark: 205 7% 75%;
+    --red: 351 85% 42%;
+    --red-deep: 357 73% 38%;
+    --red-bright: 352 78% 57%;
+    --blue: 206 62% 45%;
+    --green: 169 75% 20%;
 
     --background: var(--paper);
     --foreground: var(--ink);
@@ -44,7 +48,7 @@
     --border: var(--line);
     --input: var(--line);
     --ring: var(--red);
-    --radius: 0.625rem;
+    --radius: 0.25rem;
 
     /* Older names still used by a few shared components (blog cards, ui
        kit). Mapped onto the new palette so nothing renders unstyled. */
@@ -68,8 +72,8 @@
     --ohio-navy: var(--ink);
     --ohio-cream: var(--cream);
 
-    --font-display: var(--font-newsreader), "Newsreader", Georgia, serif;
-    --font-body: var(--font-hanken), "Hanken Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-display: var(--font-archivo), Archivo, Arial, sans-serif;
+    --font-body: var(--font-archivo), Archivo, Arial, sans-serif;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -88,7 +92,10 @@
   }
   html {
     color-scheme: light;
-    scroll-padding-top: 88px;
+    scroll-padding-top: 120px;
+  }
+  @media (min-width: 1024px) {
+    html { scroll-padding-top: 96px; }
   }
   /* Never let anything make the page scroll sideways on a phone. */
   html,
@@ -99,16 +106,23 @@
     @apply bg-background text-foreground;
     font-family: var(--font-body);
     font-size: 1.0625rem;
-    line-height: 1.65;
+    line-height: 1.55;
+    font-variant-numeric: lining-nums;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
   h1, h2, h3, .font-display {
     font-family: var(--font-display);
-    font-weight: 400;
-    letter-spacing: -0.012em;
-    line-height: 1.06;
+    font-weight: 800;
+    font-stretch: 116%;
+    letter-spacing: -0.03em;
+    line-height: 1;
     text-wrap: balance;
+  }
+  h3 {
+    font-stretch: 108%;
+    letter-spacing: -0.015em;
+    line-height: 1.12;
   }
   h4, h5, h6 {
     font-family: var(--font-body);
@@ -123,7 +137,7 @@
     color: #fff;
   }
   :focus-visible {
-    outline: 2px solid hsl(var(--red));
+    outline: 3px solid hsl(var(--blue));
     outline-offset: 3px;
   }
   /* Dark panels: ink background, paper text, brighter red for small text. */
@@ -156,14 +170,10 @@
   .hairline {
     border-color: hsl(var(--border));
   }
-  /* Small uppercase label above headings. Written in sentence case, CSS does the caps. */
+  /* The redesign has no small all-caps labels above headings. Old markup
+     that still carries the class stays in the code but is not shown. */
   .eyebrow {
-    font-family: var(--font-body);
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: hsl(var(--muted-foreground));
+    display: none;
   }
   .card-lift {
     transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;

@@ -2,16 +2,15 @@ import Link from "next/link";
 import { Check, Phone } from "lucide-react";
 import { getProduct, GROUP_LABEL, GROUP_HUB } from "@/content/catalog";
 import type { GarmentStyle, ProductPage } from "@/content/types";
+import { ENDINGS } from "@/content/endings";
 import { breadcrumbLd, faqLd, serviceLd } from "@/lib/schema";
 import {
   CtaBand,
   Crumbs,
   FaqList,
-  HowItWorks,
   LinkCards,
   PriceCards,
   PriceFootnote,
-  StartSmall,
 } from "@/components/site/blocks";
 import { ButtonLink, Container, Eyebrow, JsonLd, Paragraphs, PHONE_DISPLAY, PHONE_HREF, Section, SectionHead } from "@/components/site/ui";
 import { responsive, SIZES } from "@/lib/responsive-image";
@@ -31,7 +30,7 @@ function StyleGrid({ styles }: { styles: GarmentStyle[] }) {
             </div>
           )}
           <div className="flex flex-1 flex-col p-4">
-            <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+            <p className="text-sm font-semibold text-muted-foreground">
               {s.brand} {s.style}
             </p>
             <h3 className="mt-1 font-display text-[1.25rem] leading-tight text-ink">{s.name}</h3>
@@ -85,9 +84,8 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
         <Container className="grid grid-cols-1 gap-10 pb-14 pt-8 md:grid-cols-[1.1fr_1fr] md:items-center md:gap-14 md:pb-20 md:pt-12">
           <div>
             <Crumbs items={crumbs.map((c, i) => ({ name: c.name, href: i < crumbs.length - 1 ? c.path : undefined }))} />
-            {/* Keyword H1 in the small label slot; the tagline keeps the big headline look. */}
-            <h1 className="eyebrow mb-4 leading-normal">{page.h1}</h1>
-            <p className="font-display text-[clamp(2.5rem,5.6vw,4.5rem)]">{page.tagline}</p>
+            <h1 className="text-[clamp(2.25rem,4.6vw,3.9rem)]">{page.h1}</h1>
+            <p className="mt-5 text-[1.45rem] font-bold leading-tight">{page.tagline}</p>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-body">{page.lede}</p>
             {page.diyKitLine && (
               <p className="mt-4 max-w-xl text-lg">
@@ -108,8 +106,7 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
             </div>
             {page.group !== "more" && (
               <p className="mt-6 text-sm text-muted-foreground">
-                Quote back within 24 hours. Small first orders welcome.
-                {page.group !== "vehicles" && " First order? Design and setup are free."}
+                Quote back within 24 hours. Small first orders welcome. First order? Design and setup are free.
               </p>
             )}
           </div>
@@ -188,10 +185,15 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
         </Section>
       )}
 
-      {/* Start small */}
-      <Section tone="cream">
-        <StartSmall heading={page.story?.heading} body={page.story?.body} />
-      </Section>
+      {/* A true story, only where there is one */}
+      {page.story && (
+        <Section tone="cream">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-12">
+            <h2 className="text-[clamp(1.85rem,3.6vw,2.75rem)]">{page.story.heading}</h2>
+            <p className="text-lg text-body">{page.story.body}</p>
+          </div>
+        </Section>
+      )}
 
       {/* Long-form sections */}
       {page.sections.map((s, i) => (
@@ -225,8 +227,6 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
         </ul>
       </Section>
 
-      <HowItWorks />
-
       {/* FAQ */}
       <Section>
         <div className="grid grid-cols-1 gap-10 md:grid-cols-[1fr_1.6fr] md:gap-16">
@@ -245,7 +245,8 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
         </Section>
       )}
 
-      <CtaBand />
+      {/* Each product closes with its own ask (src/content/endings.ts). */}
+      <CtaBand title={ENDINGS[page.slug]?.title} body={ENDINGS[page.slug]?.body} />
     </>
   );
 }

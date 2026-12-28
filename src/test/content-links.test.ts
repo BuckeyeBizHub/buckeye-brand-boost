@@ -1,5 +1,6 @@
 import { test, expect } from "vitest";
 import { PRODUCTS, INDUSTRIES, getProduct, getIndustry } from "@/content/catalog";
+import { SITE_ROUTES } from "@/lib/site-routes";
 import fs from "node:fs";
 test("every product link, industry link and page photo resolves", () => {
   const bad: string[] = [];
@@ -22,7 +23,7 @@ test("links inside page copy point at real product or industry pages", () => {
       for (const m of s.body.matchAll(/\[[^\]]+\]\(([^)]*)\)/g)) {
         found++;
         const slug = m[1].replace(/^\//, "");
-        if (!m[1].startsWith("/") || (!getProduct(slug) && !getIndustry(slug))) bad.push(`${p.slug} -> ${m[1]}`);
+        if (!m[1].startsWith("/") || (!getProduct(slug) && !getIndustry(slug) && !SITE_ROUTES.includes(m[1]))) bad.push(`${p.slug} -> ${m[1]}`);
       }
     }
   }

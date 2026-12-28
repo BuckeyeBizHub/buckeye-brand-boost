@@ -35,7 +35,7 @@ starting with the homepage targets (labels, decals, truck lettering).
 - [ ] Jobsite signs, hard hat decals and hi-vis shirts for construction crews | /construction | /assets/construction-hero.jpg
 - [ ] Printed materials and signage for a dental office, from referral cards to the front window | /dental | /assets/dental-office-signage.jpg
 - [ ] Branding a lawn care business: trucks, trailers, yard signs and postcards | /lawn-care-landscaping | /assets/lawncare-hero.jpg
-- [ ] Real estate agent marketing kit: yard signs, riders, QR window decals and postcards | /real-estate | /assets/yard-sign-realestate-real.jpg
+- [ ] Real estate agent marketing kit: yard signs, riders, QR window decals and postcards | /real-estate | /assets/a-frame-signs-sidewalk.jpg
 - [ ] Dealer marketing in Central Ohio: window decals, banners and branded plates | /auto-dealers | /assets/industry-auto.jpg
 - [ ] Keeping a growing fleet's branding consistent, truck by truck | /fleet-and-logistics | /assets/gallery-fleet-consistency.jpg
 - [ ] Food truck and restaurant branding in Columbus: lettering, menus and staff shirts | /food-and-beverage | /assets/industry-restaurant.jpg

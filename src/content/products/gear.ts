@@ -67,7 +67,7 @@ export const GEAR_PAGES: ProductPage[] = [
         body: "Home shows, job fairs, chamber events, school fundraisers and 5Ks all run on giveaways. Plan for the crowd: plenty of low-cost pieces for the table, plus a few better items for the people who stop and actually talk to you.\n\nPut your phone number or website on the item, not only the logo. Someone who picks up your pen in March should be able to call you in June without looking you up.\n\nOrder well ahead of the event. Most promo items are made to order, and some take longer than others. I'll give you a date with the quote so you're not opening boxes the morning of the show.",
         image: {
           src: "/assets/promo-giveaways-pens-keychains.jpg",
-          alt: "Foam stress balls, metal pens and keychains printed with different logos",
+          alt: "Foam stress balls, metal pens and keychains printed with the same business name",
         },
       },
       {
@@ -117,8 +117,8 @@ export const GEAR_PAGES: ProductPage[] = [
     tagline: "Boxes, bags and tags that match your brand.",
     lede: "Custom packaging for Columbus businesses that sell a product. Product boxes, mailer boxes, stand-up pouches, hang tags and branded tape, made to work with your labels.",
     hero: {
-      src: "/assets/service-promo.png",
-      alt: "Red printed box with a logo, packed with matching T-shirts, a cap, mugs, a notebook and pens",
+      src: "/assets/branded-mailer-box.jpg",
+      alt: "Red printed mailer box with a name inside the lid, packed with a white T-shirt, a mug, a notebook and pens",
     },
     options: [
       {
@@ -216,18 +216,18 @@ export const GEAR_PAGES: ProductPage[] = [
     lede: "Printed hang tags for clothing, candles, gifts and bottles. Your logo on the front, your story or care details on the back, and a string or fastener that fits the product.",
     hero: {
       src: "/assets/hang-tags-hero.jpg",
-      alt: "Folded sweaters and T-shirts on a shop table, each with a cream printed hang tag tied on with red string",
+      alt: "Folded sweaters and T-shirts on a shop table, each with a cream hang tag tied on with red string",
     },
     options: [
       {
         name: "Apparel hang tags",
         detail: "Tags for shirts, sweatshirts and hats, attached with a plastic fastener, a safety pin or string.",
-        image: { src: "/assets/hangtag-opt-apparel.jpg", alt: "Folded charcoal T-shirt with a cream logo hang tag attached at the collar" },
+        image: { src: "/assets/hangtag-opt-apparel.jpg", alt: "Folded charcoal T-shirt with a cream hang tag attached at the collar" },
       },
       {
         name: "Gift and product tags",
         detail: "Small tags tied on with twine or ribbon for candles, soap, baked goods and gift baskets.",
-        image: { src: "/assets/hangtag-opt-gift.jpg", alt: "Amber glass candle jar with a round Your Shop gift tag tied on with twine" },
+        image: { src: "/assets/hangtag-opt-gift.jpg", alt: "Amber glass candle jar with a round Thank You gift tag tied on with twine" },
       },
       {
         name: "Price tags",
@@ -335,8 +335,8 @@ export const GEAR_PAGES: ProductPage[] = [
         detail: "Exterior signs, window lettering, yard signs and banners, all updated together.",
       },
       {
-        name: "Vehicle lettering and wraps",
-        detail: "Door lettering, partial wraps or full wraps so the trucks match the new brand.",
+        name: "Vehicle lettering",
+        detail: "Door lettering so the trucks match the new brand. If you want wraps, I take the job to at least five installers and negotiate it.",
       },
       {
         name: "Uniforms and apparel",
@@ -366,14 +366,14 @@ export const GEAR_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Why rebrand everything at the same time?",
-        body: "Rebranding in pieces confuses people. The new logo is on the business cards, the trucks still carry the old one, and the website hasn't changed in three years. Customers start to wonder if they're dealing with the same company.\n\nDoing it together fixes that. One set of files, one set of colors, one set of fonts, used on every piece. Your truck, your shirt, your sign and your website all look like the same business at the same time.\n\nIt's also easier on you. Instead of chasing a sign shop, a printer, an embroiderer and a web person, you deal with me. I coordinate trusted print vendors, partner wrap shops and installers so it all runs on one plan.",
+        body: "Rebranding in pieces confuses people. The new logo is on the business cards, the trucks still carry the old one, and the website hasn't changed in three years. Customers start to wonder if they're dealing with the same company.\n\nDoing it together fixes that. One set of files, one set of colors, one set of fonts, used on every piece. Your truck, your shirt, your sign and your website all look like the same business at the same time.\n\nIt's also easier on you. Instead of chasing a sign shop, a printer, an embroiderer and a web person, you deal with me. I coordinate trusted print vendors and installers so it all runs on one plan. For wraps, I [get at least five installers to bid](/vehicle-wraps) and you pick.",
       },
       {
         heading: "What goes in a rebrand kit?",
-        body: "Start with a list of everything that carries your name. Most businesses forget half of it: invoices, email signatures, the yard signs in the garage, the magnet on the owner's truck, the Google Business Profile.\n\nA typical kit covers business cards and stationery, exterior and window signs, vehicle lettering or wraps, staff apparel and your website. Promo items, folders and trade show displays get added if you use them.\n\nYou don't have to buy everything. I'll walk the list with you, mark what has to change before launch and what can wait, and price it as one job. You see and approve a proof of each piece before anything prints.",
+        body: "Start with a list of everything that carries your name. Most businesses forget half of it: invoices, email signatures, the yard signs in the garage, the magnet on the owner's truck, the Google Business Profile.\n\nA typical kit covers business cards and stationery, exterior and window signs, vehicle lettering, staff apparel and your website. Promo items, folders and trade show displays get added if you use them.\n\nYou don't have to buy everything. I'll walk the list with you, mark what has to change before launch and what can wait, and price it as one job. You see and approve a proof of each piece before anything prints.",
         image: {
           src: "/assets/rebrand-kit-hero.jpg",
-          alt: "Overhead view of a conference table covered with matching business cards, brochures, a polo shirt, mugs, a cap and a laptop",
+          alt: "Overhead view of a table with matching red and white business cards, a brochure, a polo shirt, mugs, a cap, a box and a laptop",
         },
       },
       {
@@ -384,7 +384,7 @@ export const GEAR_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "What is included in a rebrand kit?",
-        a: "Whatever carries your name. Most kits include business cards, signs, vehicle lettering or wraps, staff apparel and website updates. You pick the pieces, and I price them as one job.",
+        a: "Whatever carries your name. Most kits include business cards, signs, vehicle lettering, staff apparel and website updates. You pick the pieces, and I price them as one job. Wraps are bid out separately to at least five installers.",
       },
       {
         q: "How long does a full rebrand take?",
@@ -424,7 +424,7 @@ export const GEAR_PAGES: ProductPage[] = [
     lede: "Custom bar coasters for breweries, bars, restaurants and events around Columbus. Thick pulpboard that soaks up the sweat off a cold glass, printed full color with your logo, a beer list or an offer.",
     hero: {
       src: "/assets/bar-coasters-in-use.jpg",
-      alt: "Square red and white Buckeye Biz Hub coasters under beer glasses on a bar top",
+      alt: "Square red and white Buckeye Biz Hub coasters standing on a bar top and under beer glasses",
     },
     options: [
       {

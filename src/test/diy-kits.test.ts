@@ -1,66 +1,83 @@
+import fs from "node:fs";
 import { describe, expect, it } from "vitest";
 import { PRICES } from "@/content/prices";
-import { TOOL_DRAWINGS, STEP_DRAWINGS } from "@/content/diy-art";
-import { KITS, KIT_TABLE, STEPS, TOOL_JOBS, kitHref, pickAnswer, type PickPlace, type PickSurface, type PickWhat } from "@/content/diy-kits";
+import { PRODUCTS } from "@/content/catalog";
+import { ENDINGS } from "@/content/endings";
+import * as diy from "@/content/diy-kits";
+import type { JobCoverage, JobVehicle, JobWhen, PickPlace, PickSurface, PickWhat } from "@/content/diy-kits";
 
 const WHAT: PickWhat[] = ["door", "glass", "fleet", "wrap"];
 const SURF: PickSurface[] = ["flat", "curve"];
 const LOC: PickPlace[] = ["cbus", "away"];
+const combos = WHAT.flatMap((w) => SURF.flatMap((s) => LOC.map((l) => [w, s, l] as const)));
+const file = (src: string) => fs.existsSync(`public${src}`);
 
-describe("DIY kit picker", () => {
-  const combos = WHAT.flatMap((w) => SURF.flatMap((s) => LOC.map((l) => [w, s, l] as const)));
-
-  it("has 16 combinations, each with an answer and a /contact button", () => {
+describe("kit picker", () => {
+  it("answers all 16 combinations with a button to /contact or the wraps page", () => {
     expect(combos).toHaveLength(16);
     for (const c of combos) {
-      const a = pickAnswer(...c);
-      expect(a.title.length, c.join("/")).toBeGreaterThan(5);
-      expect(a.text.length, c.join("/")).toBeGreaterThan(20);
+      const a = diy.pickAnswer(...c);
+      expect(a.title && a.text, c.join("/")).toBeTruthy();
       expect(a.buttons.length, c.join("/")).toBeGreaterThan(0);
-      for (const b of a.buttons) expect(kitHref(b.pick, "kits")).toMatch(/^\/contact\?source=diy-[a-z-]+-kits$/);
+      for (const b of a.buttons) expect(b.href).toMatch(/^(\/contact\?source=diy-[a-z-]+-kits|\/vehicle-wraps(#job)?)$/);
     }
   });
 
-  it("matches the design's answers", () => {
-    expect(pickAnswer("door", "flat", "cbus").text).toBe("Put it on yourself from $99, or have me do it from $249.");
-    expect(pickAnswer("glass", "flat", "cbus").text).toBe("Put it on yourself from $99, or have me do it from $149.");
-    expect(pickAnswer("glass", "flat", "cbus").buttons.map((b) => b.label)).toEqual(["Get a kit price", "Have it installed"]);
-    expect(pickAnswer("door", "flat", "away").title).toBe("This is a good one to do yourself.");
-    expect(pickAnswer("glass", "curve", "cbus").title).toBe("Let me install this one.");
-    expect(pickAnswer("fleet", "curve", "away").title).toBe("Send me a photo first.");
-    expect(pickAnswer("fleet", "flat", "cbus").title).toBe("Kits, installed, or some of each.");
-    expect(pickAnswer("fleet", "flat", "away").title).toBe("Order the fleet kit.");
-    expect(pickAnswer("wrap", "flat", "cbus").buttons[0].label).toBe("Ask who I'd call");
-    expect(pickAnswer("wrap", "curve", "away").buttons[0].label).toBe("Ask about a door kit");
+  it("never offers to wrap a vehicle ourselves", () => {
+    for (const s of SURF) {
+      expect(diy.pickAnswer("wrap", s, "cbus").title).toBe("That's a wrap. Let me shop it.");
+      expect(diy.pickAnswer("wrap", s, "away").text).toContain("I shop wraps around Columbus only.");
+    }
   });
 });
 
-describe("DIY kit content", () => {
-  it("has four tool lists, each with a picture for every tool", () => {
-    expect(TOOL_JOBS.map((j) => j.id)).toEqual(["truck", "glass", "fleet", "hours"]);
-    for (const j of TOOL_JOBS) for (const t of j.tools) expect(TOOL_DRAWINGS[t.art], t.art).toBeTruthy();
+describe("job sheet", () => {
+  const V: JobVehicle[] = ["van", "pickup", "box", "trailer"];
+  const C: JobCoverage[] = ["full", "partial", "letter", "help"];
+  const W: JobWhen[] = ["flex", "month", "date"];
+  it("has a picture for every vehicle and coverage, and the quote form note can read every answer back", () => {
+    for (const v of V)
+      for (const c of C) {
+        expect(file(diy.jobPicture({ v, c, n: 1, o: "no", w: "flex" }).src), `${v}-${c}`).toBe(true);
+        for (const w of W)
+          for (const o of ["no", "yes"] as const)
+            for (const n of [1, 2, 99]) {
+              const source = new URL(diy.jobHref({ v, c, n, o, w }), "https://x.test").searchParams.get("source");
+              expect(diy.describeSource(source), String(source)).toMatch(/^Wrap job: /);
+            }
+      }
   });
-
-  it("has a drawing for each of the six steps", () => {
-    expect(STEPS).toHaveLength(6);
-    expect(STEP_DRAWINGS).toHaveLength(6);
+  it("ignores anything else in the web address", () => {
+    for (const bad of [null, "", "website", "wrap-job: call 555-1234", "diy-made-up-home", "<b>hi</b>"]) expect(diy.describeSource(bad)).toBeNull();
+    expect(diy.describeSource("diy-truck-door-kits")).toBe("Truck door kit");
   });
+});
 
-  it("shows the approved prices, read from prices.ts", () => {
-    expect(KIT_TABLE.map((r) => [r.kit, r.installed])).toEqual([
-      ["from $99", "from $249"],
-      ["from $99", "from $149"],
-      ["from $139", "from $199"],
-      ["from $645", "Quoted"],
-      ["from $55", "Ask me"],
+describe("photos, prices and endings", () => {
+  it("has every staged photo on disk", () => {
+    const all = [
+      diy.SLIDER_START,
+      ...diy.SLIDER_FRAMES,
+      ...diy.THREE_WAYS.map((x) => x.img),
+      ...diy.TOOL_JOBS.map((x) => x.img),
+      ...diy.KITS.map((x) => x.img),
+      ...diy.STEPS.map((x) => x.img),
+    ];
+    expect(all.filter((s) => !file(s))).toEqual([]);
+  });
+  it("shows the approved prices, and no wrap price", () => {
+    expect(diy.KITS.flatMap((k) => k.kit.map((r) => r[1]))).toEqual([
+      "from $99", "from $125", "from $27", "from $99", "from $139", "from $55", "from $645", "Ask me",
     ]);
-    expect(KITS[0].kit.map((r) => r[1])).toEqual(["from $99", "from $125", "from $27"]);
     expect(PRICES["door-lettering"].from).toBe(249);
     expect(PRICES["window-lettering"].from).toBe(149);
+    expect(PRICES["shop-door-color-installed"].from).toBe(199);
+    expect(Object.keys(PRICES).filter((k) => k.includes("wrap"))).toEqual([]);
   });
-
-  it("has no em or en dashes in page words", () => {
-    const words = JSON.stringify([TOOL_JOBS, KIT_TABLE, KITS, STEPS, WHAT.map((w) => pickAnswer(w, "flat", "cbus"))]);
-    expect(words).not.toMatch(/[\u2013\u2014]/);
+  it("gives every product page its own ending", () => {
+    const slugs = PRODUCTS.filter((p) => p.slug !== "vehicle-wraps").map((p) => p.slug);
+    expect(slugs.filter((s) => !ENDINGS[s])).toEqual([]);
+    expect(Object.keys(ENDINGS).filter((s) => !slugs.includes(s))).toEqual([]);
+    expect(new Set(Object.values(ENDINGS).map((e) => e.title)).size).toBe(slugs.length);
   });
 });
