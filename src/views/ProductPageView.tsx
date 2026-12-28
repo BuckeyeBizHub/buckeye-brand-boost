@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Check, Phone } from "lucide-react";
 import { getProduct, GROUP_LABEL, GROUP_HUB } from "@/content/catalog";
 import type { GarmentStyle, ProductPage } from "@/content/types";
@@ -88,6 +89,16 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
             <h1 className="eyebrow mb-4 leading-normal">{page.h1}</h1>
             <p className="font-display text-[clamp(2.5rem,5.6vw,4.5rem)]">{page.tagline}</p>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-body">{page.lede}</p>
+            {page.diyKitLine && (
+              <p className="mt-4 max-w-xl text-lg">
+                <Link
+                  href="/diy-decal-kits"
+                  className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4 hover:text-brand"
+                >
+                  Want to put it on yourself? See the kits.
+                </Link>
+              </p>
+            )}
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="/contact">Get a free quote</ButtonLink>
               <ButtonLink href={PHONE_HREF} variant="outline">

@@ -118,6 +118,7 @@ export const LABEL_PAGES: ProductPage[] = [
   },
   {
     slug: "decals-and-stickers",
+    diyKitLine: true,
     group: "labels",
     navLabel: "Decals and stickers",
     blurb: "Die-cut stickers, vinyl decals, hard hat stickers and safety labels.",
@@ -254,6 +255,7 @@ export const LABEL_PAGES: ProductPage[] = [
   },
   {
     slug: "vehicle-lettering",
+    diyKitLine: true,
     group: "labels",
     navLabel: "Vehicle lettering",
     blurb: "Truck and van door lettering, DOT numbers and rear window graphics.",
@@ -464,6 +466,7 @@ export const LABEL_PAGES: ProductPage[] = [
   },
   {
     slug: "window-graphics",
+    diyKitLine: true,
     group: "labels",
     navLabel: "Window graphics",
     blurb: "Storefront lettering, hours decals, frosted vinyl, window clings and perf film.",

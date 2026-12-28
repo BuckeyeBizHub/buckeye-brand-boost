@@ -12,6 +12,23 @@ labels and packaging (done, PR #22), then menus and home page (draft PR).
 
 ## Outputs
 
+- 2026-12-28: DIY decal theme (David's two designs). Home top is now the
+  truck door drawing (plays once, then drag; reduced motion shows the
+  finished door; the name box is drawing only), tools by job, kit price
+  table, jobs that aren't a kit, and the rest of the printing. The old
+  photo hero, promise strip, lead products, price cards and "500 labels"
+  block are gone; the product list, how ordering works, David, blog and
+  quote band stay. New page /diy-decal-kits (picker, three kits, six steps).
+  Prices in prices.ts (kit-* keys plus shop-door-color-installed $199);
+  tool lists, kits and the 16 picker answers in src/content/diy-kits.ts;
+  drawings in src/content/diy-art.ts; styles in src/styles/diy-decals.css.
+  Menu "DIY kits" first, footer link, see-the-kits line on three product
+  pages, kit table on /pricing, three FAQs. Kit buttons go to
+  /contact?source=diy-<kit>-<page>: the Fillout form reads only "source".
+  Draft PR. Blog instructions (how-to topics, no new wrap posts) in a
+  separate draft PR for David to read first. Open: the kit copy says "I
+  don't do wraps" while the wrap pages still sell wraps (David's separate
+  job); local build needs the font workaround, Vercel builds normally.
 - 2026-12-27: embroidery page strengthened (growth review target 1:
   "embroidery columbus ohio", about 390 US searches a month). New sections on
   cost, placement and embroidery vs screen printing vs DTF; two new FAQs; the

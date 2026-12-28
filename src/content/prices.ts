@@ -22,7 +22,15 @@ export type PriceKey =
   | "window-lettering"
   | "vehicle-wrap"
   | "embroidered-polos"
-  | "screen-printed-tees";
+  | "screen-printed-tees"
+  | "kit-truck-doors"
+  | "kit-truck-doors-large"
+  | "kit-usdot"
+  | "kit-shop-door"
+  | "kit-shop-door-color"
+  | "kit-new-hours"
+  | "kit-fleet-5"
+  | "shop-door-color-installed";
 
 export interface StartingPrice {
   /** What you get, with the quantity. Shown as the headline. */
@@ -141,6 +149,56 @@ export const PRICES: Record<PriceKey, StartingPrice> = {
     from: 14,
     per: "each",
     quantity: 24,
+  },
+  // DIY decal kits: you put them on. Approved by David on Dec 28, 2026.
+  "kit-truck-doors": {
+    item: "Truck door decal kit",
+    spec: "20 x 10 in, each door, one color, tools and step cards",
+    from: 99,
+    quantity: 1,
+  },
+  "kit-truck-doors-large": {
+    item: "Truck door decal kit, larger",
+    spec: "24 x 14 in, each door, one color, tools and step cards",
+    from: 125,
+    quantity: 1,
+  },
+  "kit-usdot": {
+    item: "USDOT number add-on",
+    spec: "Both sides, added to a truck door kit",
+    from: 27,
+    quantity: 1,
+  },
+  "kit-shop-door": {
+    item: "Shop door decal kit",
+    spec: "Logo, phone and hours, one color, tools and step cards",
+    from: 99,
+    quantity: 1,
+  },
+  "kit-shop-door-color": {
+    item: "Shop door decal kit, full color",
+    spec: "Full-color logo, white hours, tools and step cards",
+    from: 139,
+    quantity: 1,
+  },
+  "kit-new-hours": {
+    item: "New hours decal",
+    spec: "Hours only, when your schedule changes, no tools",
+    from: 55,
+    quantity: 1,
+  },
+  "kit-fleet-5": {
+    item: "Fleet decal kit, 5 trucks",
+    spec: "Both doors, USDOT and unit numbers, one color",
+    from: 645,
+    quantity: 5,
+  },
+  "shop-door-color-installed": {
+    item: "Full-color shop door lettering",
+    spec: "Full-color logo, white hours, installed",
+    from: 199,
+    quantity: 1,
+    installed: true,
   },
 };
 

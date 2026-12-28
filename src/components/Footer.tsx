@@ -48,6 +48,13 @@ export default function Footer() {
                 <div key={g} className={i > 0 ? "mt-8" : undefined}>
                   <p className="eyebrow mb-4 text-[0.68rem]">{GROUP_LABEL[g]}</p>
                   <ul className="space-y-2">
+                    {g === "labels" && (
+                      <li>
+                        <Link href="/diy-decal-kits" className="text-[0.92rem] text-paper/85 hover:text-paper">
+                          DIY decal kits
+                        </Link>
+                      </li>
+                    )}
                     {productsInGroup(g).map((p) => (
                       <li key={p.slug}>
                         <Link href={`/${p.slug}`} className="text-[0.92rem] text-paper/85 hover:text-paper">

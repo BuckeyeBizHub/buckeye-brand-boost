@@ -5,8 +5,16 @@ import { breadcrumbLd, faqLd } from "@/lib/schema";
 import { CtaBand, Crumbs, FaqList, StartSmall } from "@/components/site/blocks";
 import { Container, Eyebrow, JsonLd, Section, SectionHead } from "@/components/site/ui";
 
-const TABLES: { title: string; keys: PriceKey[] }[] = [
-  { title: "Labels, decals and lettering", keys: ["roll-labels", "vinyl-decals", "door-lettering", "car-magnets", "window-lettering"] },
+const TABLES: { title: string; keys: PriceKey[]; href?: string }[] = [
+  {
+    title: "DIY decal kits",
+    keys: ["kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-shop-door", "kit-shop-door-color", "kit-new-hours", "kit-fleet-5"],
+    href: "/diy-decal-kits",
+  },
+  {
+    title: "Labels, decals and lettering",
+    keys: ["roll-labels", "vinyl-decals", "door-lettering", "car-magnets", "window-lettering", "shop-door-color-installed"],
+  },
   { title: "Signs and banners", keys: ["yard-signs", "vinyl-banner", "aluminum-sign", "retractable-banner"] },
   { title: "Business printing", keys: ["business-cards", "postcards", "flyers", "door-hangers"] },
   { title: "Vehicle wraps", keys: ["vehicle-wrap"] },
@@ -33,7 +41,7 @@ const FAQS = [
   },
   {
     q: "Do prices include installation?",
-    a: "Lettering and wrap prices include installation. Printed items ship to you.",
+    a: "Lettering and wrap prices include installation. DIY decal kits ship to you with the tools and step cards, and you put them on. Printed items ship to you.",
   },
   {
     q: "Do I see it before it prints?",
@@ -73,11 +81,12 @@ export default function Pricing() {
                 {t.keys.map((k) => {
                   const p = PRICES[k];
                   const page = pageFor(k);
+                  const href = page ? `/${page.slug}` : t.href;
                   return (
                     <tr key={k} className="flex flex-col gap-1 px-5 py-4 sm:table-row sm:px-0 sm:py-0">
                       <td className="font-semibold text-ink sm:px-5 sm:py-4">
-                        {page ? (
-                          <Link href={`/${page.slug}`} className="hover:text-brand">
+                        {href ? (
+                          <Link href={href} className="hover:text-brand">
                             {p.item}
                           </Link>
                         ) : (
