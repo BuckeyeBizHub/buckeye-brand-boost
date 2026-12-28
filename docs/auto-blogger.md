@@ -84,9 +84,17 @@ edited or pulled.
 - Topics lean toward how-to: posts that help an owner do the job, such as
   measuring a truck door, taking off old lettering or putting decals on in
   cold weather. Link `/diy-decal-kits` where a kit fits the job.
+- Never sell our own wraps. We don't quote, print or install wraps. David
+  writes up the job, takes it to at least five installers and negotiates, and
+  the customer picks. If a post has to mention wraps, say that in one
+  sentence and link `/vehicle-wraps`. Never give a wrap price, and never say
+  "our wraps" or "we wrap".
 - No new posts about vehicle wraps. If the first unchecked queue line is
   about wraps, skip it, leave it unchecked and take the next one. Older wrap
   posts stay as they are.
+- Photos in `public/photos/diy/` are staged. North Fork Plumbing and East
+  Main Bakery are made up. Never call them customers, clients or finished
+  jobs, in the post or in `featuredAlt`.
 
 ## Post format
 
