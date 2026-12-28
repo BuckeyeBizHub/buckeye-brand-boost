@@ -52,6 +52,14 @@ export interface ProductPage {
   children?: { heading: string; intro?: string; slugs: string[] }[];
   /** Garment pages only: popular styles, shown without prices. */
   styles?: GarmentStyle[];
+  /** Optional order-size paths shown as cards after the prices, e.g. small
+   *  batch and bulk. Only ranges and facts David has stated. */
+  orderSizes?: { heading: string; intro?: string; paths: { range: string; heading: string; body: string }[] };
+  /** Optional "what to send for a fast quote" list, 4 to 8 short items, shown
+   *  with a quote button. */
+  quoteChecklist?: { intro: string; items: string[] };
+  /** Optional cross-sell band after the options, pointing at another page. */
+  callout?: { eyebrow: string; heading: string; body: string; href: string; label: string; image?: Img };
   /** What we make: 4 to 8 options, each one or two sentences. Photo tiles
    *  replace the text list only when every option has an image. */
   options: { name: string; detail: string; image?: Img }[];

@@ -1,4 +1,4 @@
-import { Check, Phone } from "lucide-react";
+import { ArrowRight, Check, Phone } from "lucide-react";
 import { getProduct, GROUP_LABEL, GROUP_HUB } from "@/content/catalog";
 import type { GarmentStyle, ProductPage } from "@/content/types";
 import { breadcrumbLd, faqLd, serviceLd } from "@/lib/schema";
@@ -128,6 +128,24 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
         </Section>
       )}
 
+      {/* Order size paths, e.g. small batch and bulk */}
+      {page.orderSizes && (
+        <Section bordered>
+          <SectionHead eyebrow={page.eyebrow} title={page.orderSizes.heading} intro={page.orderSizes.intro} />
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            {page.orderSizes.paths.map((o) => (
+              <div key={o.range} className="rounded-xl border border-border bg-white p-7 md:p-9">
+                <p className="font-display text-[clamp(2rem,4vw,2.75rem)] leading-none text-brand">{o.range}</p>
+                <h3 className="mt-4 font-display text-[1.5rem] leading-tight text-ink">{o.heading}</h3>
+                <div className="mt-3 text-body">
+                  <Paragraphs text={o.body} />
+                </div>
+              </div>
+            ))}
+          </div>
+        </Section>
+      )}
+
       {/* Hub pages: child pages as cards */}
       {children.map((g, i) => (
         <Section key={g.heading} tone={i % 2 === 0 ? "paper" : "white"} bordered>
@@ -164,6 +182,32 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
           </div>
         )}
       </Section>
+
+      {/* Cross-sell band pointing at another page */}
+      {page.callout && (
+        <Section tone="white" bordered>
+          <div className={page.callout.image ? "grid grid-cols-1 gap-10 md:grid-cols-2 md:items-center md:gap-14" : "max-w-3xl"}>
+            <div>
+              <Eyebrow>{page.callout.eyebrow}</Eyebrow>
+              <h2 className="mb-5 text-[clamp(1.85rem,3.6vw,2.75rem)]">{page.callout.heading}</h2>
+              <div className="text-[1.0625rem] leading-relaxed text-body">
+                <Paragraphs text={page.callout.body} />
+              </div>
+              <div className="mt-7">
+                <ButtonLink href={page.callout.href} variant="outline">
+                  {page.callout.label}
+                  <ArrowRight className="h-4 w-4" aria-hidden />
+                </ButtonLink>
+              </div>
+            </div>
+            {page.callout.image && (
+              <div className="overflow-hidden rounded-2xl border border-border bg-cream">
+                <img src={page.callout.image.src} {...responsive(page.callout.image.src, SIZES.hero)} alt={page.callout.image.alt} loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover" />
+              </div>
+            )}
+          </div>
+        </Section>
+      )}
 
       {/* Garment pages: popular styles, no prices */}
       {page.styles && page.styles.length > 0 && (
@@ -213,6 +257,34 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
           ))}
         </ul>
       </Section>
+
+      {/* What to send for a fast quote */}
+      {page.quoteChecklist && (
+        <Section tone="paper" bordered>
+          <div className="grid grid-cols-1 gap-10 md:grid-cols-[1fr_1.3fr] md:gap-16">
+            <div>
+              <Eyebrow>Get a quote</Eyebrow>
+              <h2 className="text-[clamp(1.85rem,3.6vw,2.75rem)]">What to send for a fast quote</h2>
+              <p className="mt-5 text-[1.0625rem] leading-relaxed text-body">{page.quoteChecklist.intro}</p>
+              <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+                <ButtonLink href="/contact">Get a free quote</ButtonLink>
+                <ButtonLink href={PHONE_HREF} variant="outline">
+                  <Phone className="h-4 w-4" aria-hidden />
+                  {PHONE_DISPLAY}
+                </ButtonLink>
+              </div>
+            </div>
+            <ul className="space-y-4 self-center">
+              {page.quoteChecklist.items.map((it) => (
+                <li key={it} className="flex gap-3 border-b border-border pb-4 text-body last:border-b-0">
+                  <Check className="mt-1 h-4 w-4 shrink-0 text-brand" aria-hidden />
+                  <span>{it}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Section>
+      )}
 
       <HowItWorks />
 

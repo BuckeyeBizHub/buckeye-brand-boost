@@ -125,6 +125,17 @@ export const VEHICLE_PAGES: ProductPage[] = [
       alt: "Aerial view of a parking lot full of matching white vans with red and blue graphics",
     },
     prices: ["vehicle-wrap", "door-lettering"],
+    callout: {
+      eyebrow: "Crew apparel",
+      heading: "Put the fleet look on your crew",
+      body: "The logo and colors from the wrap carry over to [screen printed tees](/screen-printing), [embroidered polos](/embroidery) and hats. A homeowner sees the van in the driveway and the same logo on the shirt at the door.\n\nOrder apparel with the fleet rollout or later. Your logo file is already set up, so it's one more line on the quote.",
+      href: "/custom-apparel",
+      label: "See custom apparel",
+      image: {
+        src: "/assets/custom-hats-headwear.jpg",
+        alt: "Black, navy and gray ballcaps and black and red knit beanies, each with a stitched or patch logo",
+      },
+    },
     options: [
       {
         name: "Full fleet wraps",

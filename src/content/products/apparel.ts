@@ -16,12 +16,40 @@ export const APPAREL_PAGES: ProductPage[] = [
     eyebrow: "Custom apparel",
     h1: "Custom Apparel and Logo Wear in Columbus, Ohio",
     tagline: "Your logo on what your crew actually wears.",
-    lede: "T-shirts, polos, jackets, hats and hoodies with your logo, screen printed, embroidered or DTF printed. For Columbus businesses, schools, teams and events. You pick the garment, I match the decoration to it.",
+    lede: "T-shirts, polos, jackets, hats, hoodies and workwear with your logo, screen printed, embroidered or DTF printed. A few pieces or a few hundred. For Columbus businesses, schools, teams and events. You pick the garment, I match the decoration to it.",
     hero: {
       src: "/assets/custom-apparel-polos-hoodies.jpg",
       alt: "Red and black polos, a navy T-shirt and a black hoodie, each with the Buckeye Biz Hub Ohio logo",
     },
     prices: ["screen-printed-tees", "embroidered-polos"],
+    orderSizes: {
+      heading: "Small batch or bulk",
+      intro: "The count decides which method makes sense and what each piece costs. Tell me how many you need and I'll match the method to it.",
+      paths: [
+        {
+          range: "1 to 23 pieces",
+          heading: "Small batch",
+          body: "New hires, the owner's polos, a test run before the big order, or a different name on every shirt. [DTF printing](/dtf-printing) fits short runs best: full color, with no setup for each ink color.\n\n[Embroidered polos](/embroidery) start at 12 pieces. Hats and jackets get quoted by the piece, so ask for the minimum on your item.",
+        },
+        {
+          range: "24 pieces and up",
+          heading: "Bulk",
+          body: "Crew shirts for the whole company, event tees, team orders and giveaways. At 24 and up, [screen printing](/screen-printing) is usually the best value, and the price per shirt drops as the count goes up.\n\nMix sizes and garments on one order. Embroidered polos for the office and printed tees for the field go on the same quote.",
+        },
+      ],
+    },
+    quoteChecklist: {
+      intro: "Ink colors, print spots and the count set the price on printed shirts. Stitch count and placement set it on embroidery. Send what you know and you'll have a free quote within 24 hours. Missing something? Send the rest and I'll help fill in the gaps.",
+      items: [
+        "What you need: tees, polos, hats, hoodies or jackets, and how many of each",
+        "Sizes, or a rough split if you don't have them yet",
+        "Garment color, plus a brand or style if you have one in mind",
+        "Your logo file. A vector file (AI, EPS or PDF) is best, but a clear PNG works to start.",
+        "Where the logo goes: left chest, full front, full back, sleeve or hat front",
+        "How many colors are in the design",
+        "The date you need them in hand",
+      ],
+    },
     children: [
       {
         heading: "How it's decorated",
@@ -60,6 +88,10 @@ export const APPAREL_PAGES: ProductPage[] = [
         detail: "An online store for your school, team or company, so everyone orders their own sizes.",
       },
       {
+        name: "Workwear and uniforms",
+        detail: "Work shirts, heavyweight tees and canvas jackets your crew wears on the job, with a stitched or printed logo.",
+      },
+      {
         name: "Hi-vis and safety wear",
         detail: "Safety vests and hi-vis shirts with your logo for road crews and job sites.",
       },
@@ -94,7 +126,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "What's the minimum order for custom apparel?",
-        a: "It depends on the method and the garment. Small runs are fine, and DTF works well for very small orders. Ask and I'll tell you the minimum for your item before you commit.",
+        a: "It depends on the method and the garment. For 1 to 23 pieces, DTF printing is usually the best fit, and embroidered polos start at 12. At 24 and up, screen printing is usually the best value. Ask and I'll tell you the minimum for your item before you commit.",
       },
       {
         q: "Can I mix garments and methods in one order?",

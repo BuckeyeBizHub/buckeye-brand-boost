@@ -8,10 +8,23 @@ each section, dates as YYYY-MM-DD.
 Site rebuild from the vendor catalog map (2026-10-22, plan:
 https://claude.ai/artifact/L3QPvpjGSQLh94xBUrkuaj). Five sections, one PR
 each: apparel (done, PR #17), signs (done, PR #18), printing (done, PR #19),
-labels and packaging (done, PR #22), then menus and home page (draft PR).
+labels and packaging (done, PR #22), then menus and home page (done, PR #24).
+Now: deeper apparel quoting (2026-12-28, draft PR).
 
 ## Outputs
 
+- 2026-12-28: apparel quoting (David: "develop our pages to easily quote
+  clothing, embroidery and screen printing"). `/custom-apparel` gets a
+  "Small batch or bulk" block (1 to 23 pieces, 24 and up), a "What to send
+  for a fast quote" checklist and a workwear option. New optional page
+  fields `orderSizes`, `quoteChecklist` and `callout` in `types.ts`,
+  rendered by `ProductPageView`. `/vehicle-lettering` and `/fleet-wraps`
+  get a crew apparel callout. Garment photos now load through
+  `/garment-images` (rewrite in `next.config.ts`), so the distributor's
+  name is out of the page source; check the photos on the preview, since
+  the cloud can't reach that image server. No price changes. Open: the
+  2026 wraps blog post still names the install partner and links his
+  contact form. Draft PR.
 - 2026-12-27: embroidery page strengthened (growth review target 1:
   "embroidery columbus ohio", about 390 US searches a month). New sections on
   cost, placement and embroidery vs screen printing vs DTF; two new FAQs; the
