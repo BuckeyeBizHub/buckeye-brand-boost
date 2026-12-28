@@ -3,7 +3,7 @@ import { ArrowRight, Phone } from "lucide-react";
 import { getProduct } from "@/content/catalog";
 import type { IndustryPage, ProductPage } from "@/content/types";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
-import { CtaBand, Crumbs, FaqList, HowItWorks, LinkCards, PriceCards, PriceFootnote } from "@/components/site/blocks";
+import { CtaBand, Crumbs, FaqList, LinkCards, PriceCards, PriceFootnote } from "@/components/site/blocks";
 import { ButtonLink, Container, Eyebrow, JsonLd, Paragraphs, PHONE_DISPLAY, PHONE_HREF, Section, SectionHead } from "@/components/site/ui";
 import { responsive, SIZES } from "@/lib/responsive-image";
 
@@ -27,9 +27,8 @@ export default function IndustryPageView({ page }: { page: IndustryPage }) {
         <Container className="grid grid-cols-1 gap-10 pb-14 pt-8 md:grid-cols-[1.1fr_1fr] md:items-center md:gap-14 md:pb-20 md:pt-12">
           <div>
             <Crumbs items={crumbs.map((c, i) => ({ name: c.name, href: i < crumbs.length - 1 ? c.path : undefined }))} />
-            {/* Keyword H1 in the small label slot; the tagline keeps the big headline look. */}
-            <h1 className="eyebrow mb-4 leading-normal">{page.h1}</h1>
-            <p className="font-display text-[clamp(2.5rem,5.6vw,4.5rem)]">{page.tagline}</p>
+            <h1 className="text-[clamp(2.25rem,4.6vw,3.9rem)]">{page.h1}</h1>
+            <p className="mt-5 text-[1.45rem] font-bold leading-tight">{page.tagline}</p>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-body">{page.lede}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="/contact">Get a free quote</ButtonLink>
@@ -95,8 +94,6 @@ export default function IndustryPageView({ page }: { page: IndustryPage }) {
           <LinkCards items={featured} />
         </Section>
       )}
-
-      <HowItWorks />
 
       <Section>
         <div className="grid grid-cols-1 gap-10 md:grid-cols-[1fr_1.6fr] md:gap-16">

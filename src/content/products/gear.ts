@@ -335,8 +335,8 @@ export const GEAR_PAGES: ProductPage[] = [
         detail: "Exterior signs, window lettering, yard signs and banners, all updated together.",
       },
       {
-        name: "Vehicle lettering and wraps",
-        detail: "Door lettering, partial wraps or full wraps so the trucks match the new brand.",
+        name: "Vehicle lettering",
+        detail: "Door lettering so the trucks match the new brand. If you want wraps, I take the job to at least five installers and negotiate it.",
       },
       {
         name: "Uniforms and apparel",
@@ -366,11 +366,11 @@ export const GEAR_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Why rebrand everything at the same time?",
-        body: "Rebranding in pieces confuses people. The new logo is on the business cards, the trucks still carry the old one, and the website hasn't changed in three years. Customers start to wonder if they're dealing with the same company.\n\nDoing it together fixes that. One set of files, one set of colors, one set of fonts, used on every piece. Your truck, your shirt, your sign and your website all look like the same business at the same time.\n\nIt's also easier on you. Instead of chasing a sign shop, a printer, an embroiderer and a web person, you deal with me. I coordinate trusted print vendors, partner wrap shops and installers so it all runs on one plan.",
+        body: "Rebranding in pieces confuses people. The new logo is on the business cards, the trucks still carry the old one, and the website hasn't changed in three years. Customers start to wonder if they're dealing with the same company.\n\nDoing it together fixes that. One set of files, one set of colors, one set of fonts, used on every piece. Your truck, your shirt, your sign and your website all look like the same business at the same time.\n\nIt's also easier on you. Instead of chasing a sign shop, a printer, an embroiderer and a web person, you deal with me. I coordinate trusted print vendors and installers so it all runs on one plan. For wraps, I [get at least five installers to bid](/vehicle-wraps) and you pick.",
       },
       {
         heading: "What goes in a rebrand kit?",
-        body: "Start with a list of everything that carries your name. Most businesses forget half of it: invoices, email signatures, the yard signs in the garage, the magnet on the owner's truck, the Google Business Profile.\n\nA typical kit covers business cards and stationery, exterior and window signs, vehicle lettering or wraps, staff apparel and your website. Promo items, folders and trade show displays get added if you use them.\n\nYou don't have to buy everything. I'll walk the list with you, mark what has to change before launch and what can wait, and price it as one job. You see and approve a proof of each piece before anything prints.",
+        body: "Start with a list of everything that carries your name. Most businesses forget half of it: invoices, email signatures, the yard signs in the garage, the magnet on the owner's truck, the Google Business Profile.\n\nA typical kit covers business cards and stationery, exterior and window signs, vehicle lettering, staff apparel and your website. Promo items, folders and trade show displays get added if you use them.\n\nYou don't have to buy everything. I'll walk the list with you, mark what has to change before launch and what can wait, and price it as one job. You see and approve a proof of each piece before anything prints.",
         image: {
           src: "/assets/rebrand-kit-hero.jpg",
           alt: "Overhead view of a conference table covered with matching business cards, brochures, a polo shirt, mugs, a cap and a laptop",
@@ -384,7 +384,7 @@ export const GEAR_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "What is included in a rebrand kit?",
-        a: "Whatever carries your name. Most kits include business cards, signs, vehicle lettering or wraps, staff apparel and website updates. You pick the pieces, and I price them as one job.",
+        a: "Whatever carries your name. Most kits include business cards, signs, vehicle lettering, staff apparel and website updates. You pick the pieces, and I price them as one job. Wraps are bid out separately to at least five installers.",
       },
       {
         q: "How long does a full rebrand take?",

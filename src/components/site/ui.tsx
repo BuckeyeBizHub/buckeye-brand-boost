@@ -26,17 +26,18 @@ export function Section({
 }) {
   return (
     <section id={id} className={cn(toneClass[tone], bordered && "border-t border-border", className)}>
-      <div className="mx-auto w-full max-w-6xl px-4 py-16 sm:px-6 md:py-24 lg:px-8">{children}</div>
+      <div className="mx-auto w-full max-w-[1320px] px-5 py-16 md:py-24 lg:px-10">{children}</div>
     </section>
   );
 }
 
 export function Container({ className, children }: { className?: string; children: ReactNode }) {
-  return <div className={cn("mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8", className)}>{children}</div>;
+  return <div className={cn("mx-auto w-full max-w-[1320px] px-5 lg:px-10", className)}>{children}</div>;
 }
 
-export function Eyebrow({ children, className }: { children: ReactNode; className?: string }) {
-  return <p className={cn("eyebrow mb-4", className)}>{children}</p>;
+/** Small labels above headings are gone in the redesign. Kept so old call sites still compile. */
+export function Eyebrow(_props: { children: ReactNode; className?: string }) {
+  return null;
 }
 
 /** Section heading with optional intro, two columns on desktop like the sister site. */
@@ -70,9 +71,9 @@ type BtnVariant = "primary" | "ink" | "outline" | "light" | "ghost-light";
 const btnClass: Record<BtnVariant, string> = {
   primary: "bg-brand text-white hover:bg-brand-deep",
   ink: "bg-ink text-paper hover:bg-ink-2",
-  outline: "border border-ink/25 text-ink hover:border-ink hover:bg-white",
+  outline: "text-ink shadow-[inset_0_0_0_2px_currentColor] hover:bg-ink hover:text-white",
   light: "bg-white text-ink hover:bg-paper",
-  "ghost-light": "border border-white/35 text-white hover:border-white hover:bg-white/10",
+  "ghost-light": "text-white shadow-[inset_0_0_0_2px_currentColor] hover:bg-white hover:text-ink",
 };
 
 export function ButtonLink({
@@ -89,7 +90,7 @@ export function ButtonLink({
   external?: boolean;
 }) {
   const cls = cn(
-    "inline-flex min-h-[48px] items-center justify-center gap-2 rounded-md px-6 py-3 text-center text-[0.975rem] font-semibold transition-colors",
+    "inline-flex min-h-[52px] items-center justify-center gap-2 rounded px-[22px] py-3 text-center text-[1.05rem] font-bold transition-colors",
     btnClass[variant],
     className,
   );

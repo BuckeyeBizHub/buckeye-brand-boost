@@ -1,104 +1,111 @@
 import Link from "next/link";
-import { ArrowRight, Phone } from "lucide-react";
-import { GROUP_LABEL, INDUSTRIES, MENU_COLUMNS, productsInGroup } from "@/content/catalog";
-import type { BlogPostSummary } from "@/lib/blog-utils";
-import { CtaBand, HowItWorks } from "@/components/site/blocks";
-import { ButtonLink, Eyebrow, PHONE_DISPLAY, PHONE_HREF, Section, SectionHead } from "@/components/site/ui";
-import DiyHomeSections from "@/components/diy/DiyHomeSections";
-import LatestBlogSection from "@/components/LatestBlogSection";
-import { GoogleRating } from "@/components/site/GoogleRating";
+import "@/styles/redesign.css";
+import { PRINT_LIST, THREE_WAYS } from "@/content/diy-kits";
+import { responsive, SIZES } from "@/lib/responsive-image";
+import { PHONE_DISPLAY, PHONE_HREF } from "@/components/site/ui";
+import TruckSlider from "@/components/diy/TruckSlider";
+import BoxPicker from "@/components/diy/BoxPicker";
+import QuoteCompare from "@/components/diy/QuoteCompare";
 
-export default function Index({ latestPosts = [] }: { latestPosts?: BlogPostSummary[] }) {
+/** Home page. Words, prices and pictures come from src/content/diy-kits.ts. */
+export default function Index() {
   return (
-    <>
-      {/* New top: DIY decal kits (truck door, tools by job, prices, jobs that aren't a kit, the rest of the printing) */}
-      <DiyHomeSections />
-
-      {/* Everything we make */}
-      <Section bordered>
-        <SectionHead eyebrow="Everything we make" title="One person for all of it." />
-        <div className="grid grid-cols-1 gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-          {MENU_COLUMNS.map((col) => (
-            <div key={col[0]} className="border-t border-border pt-5">
-              {col.map((g, i) => (
-                <div key={g} className={i > 0 ? "mt-8" : undefined}>
-                  <h3 className="font-display text-[1.6rem] leading-tight">{GROUP_LABEL[g]}</h3>
-                  <ul className="mt-4 space-y-2">
-                    {productsInGroup(g).map((p) => (
-                      <li key={p.slug}>
-                        <Link href={`/${p.slug}`} className="group inline-flex items-center gap-1.5 text-body hover:text-brand">
-                          {p.navLabel}
-                          <ArrowRight className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100" aria-hidden />
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
+    <div className="x">
+      <section className="hd">
+        <div className="w">
+          <h1>Put your own name on the truck.</h1>
+          <div>
+            <p className="l">Decals cut to size, the tools for your job and a card for every step. You put them on.</p>
+            <div className="bs">
+              <Link className="bt" href="/diy-decal-kits">
+                See kits and prices
+              </Link>
             </div>
-          ))}
-          <div className="border-t border-border pt-5">
-            <h3 className="font-display text-[1.6rem] leading-tight">By industry</h3>
-            <ul className="mt-4 space-y-2">
-              {INDUSTRIES.map((p) => (
-                <li key={p.slug}>
-                  <Link href={`/${p.slug}`} className="text-body hover:text-brand">
-                    {p.navLabel}
-                  </Link>
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
-      </Section>
+      </section>
 
-      <HowItWorks title="Tell me the job. I handle the rest." />
+      <TruckSlider />
 
-      {/* You deal with me */}
-      <Section tone="cream">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-[0.9fr_1.1fr] md:items-center md:gap-16">
-          <div className="overflow-hidden rounded-2xl border border-border bg-white">
+      <section className="sec">
+        <div className="w">
+          <h2>Three ways to get it done</h2>
+          <div className="rt">
+            {THREE_WAYS.map((x) => (
+              <Link key={x.name} href={x.href}>
+                <img src={x.img} {...responsive(x.img, "(min-width: 901px) 300px, 100vw")} alt={x.alt} loading="lazy" decoding="async" />
+                <b>{x.name}</b>
+                <span>{x.text}</span>
+                <em>{x.price}</em>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <BoxPicker />
+
+      <section className="sec cmp">
+        <div className="w">
+          <div className="hl">
+            <h2>Same truck. Five different quotes.</h2>
+            <p className="l">
+              That&apos;s the trouble with calling around for a wrap. Each shop prices a different job. I write yours up
+              once, so they all bid on the same thing.
+            </p>
+          </div>
+          <QuoteCompare />
+          <p className="nt">An example to show the difference. These aren&apos;t real quotes.</p>
+          <div className="bs">
+            <Link className="bt" href="/vehicle-wraps">
+              Tell me about your wrap or fleet
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec">
+        <div className="w">
+          <div className="hl">
+            <h2>I still print the rest</h2>
+            <p className="l">A Columbus bagel shop started with 500 labels to try them out. The next order was 5,000.</p>
+          </div>
+          <ul className="pr">
+            {PRINT_LIST.map((x) => (
+              <li key={x.href}>
+                <Link href={x.href}>{x.name}</Link>
+                <span>{x.note}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="sec me">
+        <div className="w">
+          <div className="ph">
             <img
               src="/assets/david-stein-portrait.jpg"
+              {...responsive("/assets/david-stein-portrait.jpg", SIZES.card)}
               alt="David Stein, who runs Buckeye Biz Hub, in a navy blazer and blue shirt"
               loading="lazy"
               decoding="async"
-              className="aspect-[4/3] w-full object-cover object-top"
             />
           </div>
           <div>
-            <Eyebrow>Who you&apos;re working with</Eyebrow>
-            <h2 className="text-[clamp(2rem,4.2vw,3.25rem)]">You deal with me.</h2>
-            <div className="mt-6 space-y-4 text-lg leading-relaxed text-body">
-              <p>
-                I&apos;m David Stein. I co-founded Buckeye Biz Hub and I run it day to day. Before this I co-founded
-                BeerTubes and grew it from $79K in year one to $4.5M before we sold it. Then I built a brewery and
-                restaurant group in Mount Vernon and Newark to more than 100 employees.
-              </p>
-              <p>
-                I&apos;ve bought a lot of printing and branding with my own money. I know what it costs you when it shows
-                up late or looks cheap. I run every job the way I&apos;d want mine run.
-              </p>
-            </div>
-            <div className="mt-6">
-              <GoogleRating />
-            </div>
-            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href="/about" variant="outline">
-                Read my story
-              </ButtonLink>
-              <ButtonLink href={PHONE_HREF} variant="ink">
-                <Phone className="h-4 w-4" aria-hidden />
-                {PHONE_DISPLAY}
-              </ButtonLink>
+            <h2>You deal with me</h2>
+            <p className="l">
+              I&apos;m David Stein. I&apos;ve bought a lot of printing and branding with my own money. I know what it costs
+              you when it shows up late or looks cheap.
+            </p>
+            <div className="bs">
+              <a className="bt k" href={PHONE_HREF}>
+                Call {PHONE_DISPLAY}
+              </a>
             </div>
           </div>
         </div>
-      </Section>
-
-      <LatestBlogSection posts={latestPosts.slice(0, 3)} />
-
-      <CtaBand />
-    </>
+      </section>
+    </div>
   );
 }

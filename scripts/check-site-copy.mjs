@@ -12,7 +12,7 @@ import path from "node:path";
 import { BANNED, stripComments } from "./house-style.mjs";
 
 const ROOT = process.cwd();
-const DIRS = ["src/content", "src/views", "src/components/site", "src/app"];
+const DIRS = ["src/content", "src/views", "src/components/site", "src/components/diy", "src/app"];
 
 // Lines that trip a rule on purpose. Each entry is a piece of the line and
 // why it's allowed. Keep this short; fix the copy instead when you can.
@@ -30,6 +30,12 @@ const ALLOWED = [
 // it right" is dropped and now fails the check (house-style.mjs).
 const WAITING_ON_DAVID = [];
 
+// Answers David still has to write. Listed as WAIT every run. The site must
+// not be published while one is open, even though the check stays green.
+const OPEN_ANSWERS = [
+  [/export const HOW_I_GET_PAID[^=]*= null/, "wraps page: \"How do you get paid?\" needs David's answer. DO NOT PUBLISH until it's written."],
+];
+
 const files = [];
 const walk = (dir) => {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -46,6 +52,12 @@ for (const file of files) {
   const lines = stripComments(fs.readFileSync(file, "utf8")).split("\n");
   lines.forEach((line, i) => {
     const where = `${path.relative(ROOT, file)}:${i + 1}`;
+    for (const [pattern, note] of OPEN_ANSWERS) {
+      if (pattern.test(line)) {
+        warned++;
+        console.log(`WAIT ${where}: ${note}`);
+      }
+    }
     const problems = [];
     if (/[—–]|&mdash;|&ndash;/.test(line)) problems.push("em or en dash");
     const prose = line.replace(/&apos;|&#39;|&rsquo;/g, "'");

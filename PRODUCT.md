@@ -4,8 +4,12 @@ Buckeye Biz Hub, LLC is a home-based Columbus, Ohio business (no walk-ins)
 run day to day by David Stein. It sells to small businesses in Columbus and
 Central Ohio:
 
-- Labels, decals, vehicle lettering and fleet wraps (the categories the
-  site leads with). Wraps install through partner shops.
+- DIY decal kits, shipped with the tools and steps (what the site leads with).
+- Small installs around Columbus: truck doors and shop doors.
+- Full wraps, partial wraps and fleets, shopped out: David writes up the job,
+  takes it to at least five installers, negotiates, and the customer picks.
+  He never quotes his own wraps.
+- Labels and decals.
 - Business printing, signs and banners (the steady money).
 - Spa and clinic launch kits.
 - Website, local SEO and small-business consulting.

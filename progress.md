@@ -12,6 +12,17 @@ labels and packaging (done, PR #22), then menus and home page (draft PR).
 
 ## Outputs
 
+- 2026-12-28 (later): Archivo redesign from David's second design file, branch
+  claude/redesign-archivo, draft PR. New look on every page (white, grey, red,
+  Archivo, new header with four links, footer with the rest). New home, kit
+  page and /vehicle-wraps. Offer change: no wraps of our own, no wrap price;
+  jobs go to at least five installers. /fleet-wraps 301s to /vehicle-wraps.
+  Every product page has its own ending (src/content/endings.ts). Ordering
+  steps only on /services and /contact. Kit name and job sheet answers ride to
+  the quote form in "source". SpeedPro photo removed.
+  BLOCKED: David must answer "How do you get paid?" (HOW_I_GET_PAID in
+  src/content/diy-kits.ts). Do not merge before that. Also open: his answers
+  on the photo list, and two old posts that say "Buckeye Bike Hub".
 - 2026-12-28: DIY decal theme (David's two designs). Home top is now the
   truck door drawing (plays once, then drag; reduced motion shows the
   finished door; the name box is drawing only), tools by job, kit price

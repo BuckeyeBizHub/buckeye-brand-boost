@@ -35,8 +35,8 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         heading: "Names on the trucks",
-        body: "Door lettering on the pickups and a wrap on the van that sits in a driveway all day.",
-        products: ["vehicle-lettering", "vehicle-wraps", "fleet-wraps"],
+        body: "Door lettering on the pickups. If the van that sits in a driveway all day needs a wrap, I'll get installers to bid on it.",
+        products: ["vehicle-lettering", "vehicle-wraps"],
       },
       {
         heading: "Crews that look like one company",
@@ -129,7 +129,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       {
         heading: "Truck and trailer lettering",
         body: "Company name, phone and USDOT number on the trucks, plus equipment decals with unit numbers.",
-        products: ["vehicle-lettering", "fleet-wraps"],
+        products: ["vehicle-lettering", "vehicle-wraps"],
       },
       {
         heading: "Workwear the crew will wear",
@@ -418,7 +418,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       {
         heading: "Truck and trailer lettering",
         body: "Name and phone on the truck doors, bigger lettering on the trailer, decals on the mowers.",
-        products: ["vehicle-lettering", "fleet-wraps", "decals-and-stickers"],
+        products: ["vehicle-lettering", "decals-and-stickers"],
       },
       {
         heading: "Crew shirts",
@@ -449,7 +449,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       "door-hangers",
       "yard-signs-and-signage",
       "vehicle-lettering",
-      "fleet-wraps",
+      "vehicle-wraps",
       "custom-apparel",
       "eddm-postcards",
       "business-cards-printing",
@@ -614,7 +614,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       {
         heading: "Shuttle and service van lettering",
         body: "Your dealership name on the shuttle, the parts van and the loaners.",
-        products: ["vehicle-lettering", "fleet-wraps", "car-magnets"],
+        products: ["vehicle-lettering", "car-magnets"],
       },
       {
         heading: "Mailers and print",
@@ -676,23 +676,23 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
   {
     slug: "fleet-and-logistics",
     navLabel: "Fleet operators",
-    blurb: "Fleet wraps, decal kits, USDOT lettering and driver apparel for growing fleets.",
+    blurb: "Decal kits, USDOT lettering, wrap bids and driver apparel for growing fleets.",
     metaTitle: "Fleet Graphics and Truck Lettering in Columbus",
     metaDescription:
-      "Fleet wraps, decal kits, USDOT lettering and driver apparel for Columbus fleets. Door lettering from $249 installed, wraps from $14/sq ft. Free quote.",
+      "Decal kits, truck lettering, USDOT numbers and driver apparel for Columbus fleets. Kits for 5 trucks from $645. Wraps go out to at least five installers.",
     eyebrow: "Fleet and logistics",
     h1: "Fleet Graphics and Truck Lettering in Columbus",
     tagline: "Every truck in the fleet, the same look.",
-    lede: "Fleet graphics in Columbus for delivery vans, service trucks, box trucks and trailers: wraps, decal kits, USDOT lettering and driver apparel. I keep the specs on file, so the newest truck matches the oldest one.",
+    lede: "Fleet graphics in Columbus for delivery vans, service trucks, box trucks and trailers: decal kits, USDOT lettering and driver apparel. For wraps, I get at least five installers to bid and negotiate the price. I keep the specs on file, so the newest truck matches the oldest one.",
     hero: {
       src: "/assets/gallery-fleet-consistency.jpg",
       alt: "Two cargo vans with matching orange, red and yellow wraps parked in a snowy lot",
     },
     needs: [
       {
-        heading: "Fleet wraps",
-        body: "Full and partial wraps that look the same on every van, so the fleet reads as one company.",
-        products: ["fleet-wraps", "vehicle-wraps"],
+        heading: "Fleet wraps, bid out for you",
+        body: "I write up the job once and take it to at least five installers, so every bid covers the same work. You pick.",
+        products: ["vehicle-wraps"],
       },
       {
         heading: "Decal kits and unit numbers",
@@ -722,7 +722,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         heading: "Wrap the fleet without parking it",
-        body: "Every day a truck sits in the shop is a day it isn't earning. For a fleet rollout, plan the wraps a few vehicles at a time so most of the fleet stays on the road. I'll line up the schedule with my partner wrap shops and trusted installers around your routes.\n\nWraps start at $14 per square foot for design, print and install, less if your files are print ready. Partials put your brand where people look first, and full wraps turn the whole van into a sign.\n\nBox trucks and trailers have big flat sides, which makes them a cost-effective place for large graphics.",
+        body: "Every day a truck sits in the shop is a day it isn't earning. For a fleet rollout, plan the wraps a few vehicles at a time so most of the fleet stays on the road. Tell me which trucks can be down on which days. That goes on the job sheet, and at least five installers bid on it.\n\nPartials put your brand where people look first, and full wraps turn the whole van into a sign.\n\nBox trucks and trailers have big flat sides, which makes them a cost-effective place for large graphics.",
       },
       {
         heading: "USDOT numbers and the details that matter",
@@ -730,22 +730,21 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
     ],
     featured: [
-      "fleet-wraps",
       "vehicle-wraps",
       "vehicle-lettering",
       "decals-and-stickers",
       "custom-apparel",
       "wall-and-floor-graphics",
     ],
-    prices: ["door-lettering", "vehicle-wrap", "embroidered-polos"],
+    prices: ["kit-fleet-5", "door-lettering", "embroidered-polos"],
     faqs: [
       {
         q: "How much does it cost to wrap a fleet van?",
-        a: "Wraps start at $14 per square foot for design, print and install, less if your files are print ready. Fleet orders are quoted by vehicle type, so send me the makes, models and how many of each.",
+        a: "It depends on the size of the van, the coverage and what has to come off first. I don't set the price. Send me the makes, models and how many of each, and I'll get at least five installers to bid on the same job sheet.",
       },
       {
-        q: "Can you wrap our trucks a few at a time?",
-        a: "Yes. Most fleets roll out in batches so the trucks stay on the road. I'll plan the order around your schedule and routes.",
+        q: "Can our trucks be done a few at a time?",
+        a: "Yes. Most fleets roll out in batches so the trucks stay on the road. For kits, start with one truck. For wraps, the dates go on the job sheet and installers bid on them.",
       },
       {
         q: "How do you keep every truck matching?",
@@ -768,10 +767,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
   {
     slug: "food-and-beverage",
     navLabel: "Food and drink makers",
-    blurb: "Product labels, packaging, menus, window lettering and food truck wraps.",
+    blurb: "Product labels, packaging, menus, window lettering and food truck graphics.",
     metaTitle: "Food Labels and Restaurant Printing in Columbus",
     metaDescription:
-      "Custom food labels, packaging, menus, window lettering and food truck wraps for Columbus bakeries, roasters and breweries. 1,000 roll labels from $179.",
+      "Custom food labels, packaging, menus, window lettering and food truck graphics for Columbus bakeries, roasters and breweries. 1,000 roll labels from $179.",
     eyebrow: "Food and drink",
     h1: "Food Labels and Restaurant Printing in Columbus",
     tagline: "Labels first. Then the menu, the window and the truck.",
@@ -803,7 +802,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         heading: "Food truck wraps",
-        body: "A wrap that reads from across a parking lot and shows what you serve at a glance.",
+        body: "A wrap has to read from across a parking lot. I write up the job and get at least five installers to bid on it.",
         products: ["vehicle-wraps"],
       },
       {
@@ -823,7 +822,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         heading: "Menus, windows and the food truck",
-        body: "Once the product is labeled, the rest of the brand should match it. Menus and table tents carry the same logo and colors. Hours and logo lettering on one door or window starts at $149, installed, and a scan-to-order code on the glass keeps working after closing time.\n\nFor a food truck, the wrap is your sign, your menu board and your ad. Keep the name huge, the food obvious and the menu or QR code near the window where the line forms. I'll quote it from photos and the truck's measurements.\n\nI work with food businesses across Columbus and Central Ohio, and you deal with me from the first label to the truck.",
+        body: "Once the product is labeled, the rest of the brand should match it. Menus and table tents carry the same logo and colors. Hours and logo lettering on one door or window starts at $149, installed, and a scan-to-order code on the glass keeps working after closing time.\n\nFor a food truck, the wrap is your sign, your menu board and your ad. Keep the name huge, the food obvious and the menu or QR code near the window where the line forms. Send photos and measurements and I'll [take it to at least five installers](/vehicle-wraps).\n\nI work with food businesses across Columbus and Central Ohio, and you deal with me from the first label to the truck.",
       },
     ],
     featured: [
@@ -852,7 +851,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         q: "How much does a food truck wrap cost?",
-        a: "It depends on the size of the truck, how much of it gets covered and the design. Send photos of every side and the measurements, and I'll quote it within 24 hours.",
+        a: "It depends on the size of the truck, how much of it gets covered and the design. I don't set the price. Send photos of every side and the measurements, and I'll get at least five installers to bid on it.",
       },
       {
         q: "Can you design our labels and menus?",

@@ -37,14 +37,14 @@ export const GROUP_ORDER: ProductGroup[] = ["labels", "signs", "print", "apparel
 
 /** Menu and footer columns. Short groups share a column so the menu stays
  *  five columns wide. "more" stays out of the menus. */
-export const MENU_COLUMNS: ProductGroup[][] = [["labels"], ["signs"], ["print"], ["apparel"], ["vehicles", "gear"]];
+export const MENU_COLUMNS: ProductGroup[][] = [["labels"], ["signs"], ["print"], ["apparel"], ["gear"]];
 
 export const GROUP_LABEL: Record<ProductGroup, string> = {
   labels: "Labels, decals and lettering",
   signs: "Signs, banners and displays",
   print: "Business printing",
   apparel: "Custom apparel",
-  vehicles: "Vehicle wraps",
+  vehicles: "Wraps and fleets",
   gear: "Promo and packaging",
   more: "More from David",
 };

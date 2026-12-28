@@ -317,7 +317,7 @@ export const LABEL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "How much does truck lettering cost in Columbus?",
-        body: "Door lettering on both doors, with your company name and phone in cut vinyl, starts at $249 installed. It's a smart first step for a new truck or a one-truck business.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. A full-color printed logo costs more than cut letters. Adding a website, a service list, the tailgate or the back glass adds to it too.\n\nIf you're deciding between lettering and a wrap, start with what the truck has to do. Lettering puts your name and number on the road for the least money. A wrap turns the whole truck into an ad. I'll quote both if you want to compare them side by side.",
+        body: "Door lettering on both doors, with your company name and phone in cut vinyl, starts at $249 installed. It's a smart first step for a new truck or a one-truck business.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. A full-color printed logo costs more than cut letters. Adding a website, a service list, the tailgate or the back glass adds to it too.\n\nIf you're deciding between lettering and a wrap, start with what the truck has to do. Lettering puts your name and number on the road for the least money. A wrap turns the whole truck into an ad. I don't sell wraps, but I'll [take yours to at least five installers](/vehicle-wraps) and negotiate it, so you can compare.",
       },
       {
         heading: "DOT number decals: what goes on the truck",
@@ -343,7 +343,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "Is vehicle lettering cheaper than a wrap?",
-        a: "Yes, by a lot. Door lettering starts at $249 installed. Wraps start at $14 per square foot, installed. Lettering gets your name on the truck. A wrap turns the truck into a billboard.",
+        a: "Yes, by a lot. A door kit you put on yourself starts at $99, and door lettering starts at $249 installed. Lettering gets your name on the truck. A wrap turns the truck into a billboard. If you want one, I take the job to at least five installers and negotiate the price.",
       },
       {
         q: "How long does vehicle lettering last?",
@@ -366,7 +366,7 @@ export const LABEL_PAGES: ProductPage[] = [
         a: "Yes. I work with businesses across Central Ohio, including Dublin, Westerville, Gahanna, Hilliard, Grove City, Delaware, Newark and Mount Vernon. You deal with me directly by phone, text or email from the quote to delivery.",
       },
     ],
-    related: ["car-magnets", "vehicle-wraps", "fleet-wraps", "decals-and-stickers"],
+    related: ["car-magnets", "vehicle-wraps", "window-graphics", "decals-and-stickers"],
     industries: ["roofing", "construction", "lawn-care-landscaping", "fleet-and-logistics"],
   },
   {

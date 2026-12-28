@@ -2,8 +2,8 @@ import Link from "next/link";
 import { PRODUCTS } from "@/content/catalog";
 import { PRICES, formatPrice, type PriceKey } from "@/content/prices";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
-import { CtaBand, Crumbs, FaqList, StartSmall } from "@/components/site/blocks";
-import { Container, Eyebrow, JsonLd, Section, SectionHead } from "@/components/site/ui";
+import { CtaBand, Crumbs, FaqList } from "@/components/site/blocks";
+import { ButtonLink, Container, Eyebrow, JsonLd, Section, SectionHead } from "@/components/site/ui";
 
 const TABLES: { title: string; keys: PriceKey[]; href?: string }[] = [
   {
@@ -17,7 +17,6 @@ const TABLES: { title: string; keys: PriceKey[]; href?: string }[] = [
   },
   { title: "Signs and banners", keys: ["yard-signs", "vinyl-banner", "aluminum-sign", "retractable-banner"] },
   { title: "Business printing", keys: ["business-cards", "postcards", "flyers", "door-hangers"] },
-  { title: "Vehicle wraps", keys: ["vehicle-wrap"] },
   { title: "Apparel", keys: ["embroidered-polos", "screen-printed-tees"] },
 ];
 
@@ -41,7 +40,7 @@ const FAQS = [
   },
   {
     q: "Do prices include installation?",
-    a: "Lettering and wrap prices include installation. DIY decal kits ship to you with the tools and step cards, and you put them on. Printed items ship to you.",
+    a: "Door and window lettering prices marked installed include installation around Columbus. DIY decal kits ship to you with the tools and step cards, and you put them on. Printed items ship to you.",
   },
   {
     q: "Do I see it before it prints?",
@@ -107,7 +106,11 @@ export default function Pricing() {
       ))}
 
       <Section tone="cream">
-        <StartSmall />
+        <SectionHead
+          title="Wraps and fleets"
+          intro="I don't set wrap prices. I write up your job, take it to at least five installers and negotiate. You see the bids side by side and pick."
+        />
+        <ButtonLink href="/vehicle-wraps#job">Write up my job</ButtonLink>
       </Section>
 
       <Section>
