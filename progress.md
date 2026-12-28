@@ -25,8 +25,8 @@ labels and packaging (done, PR #22), then menus and home page (draft PR).
   Menu "DIY kits" first, footer link, see-the-kits line on three product
   pages, kit table on /pricing, three FAQs. Kit buttons go to
   /contact?source=diy-<kit>-<page>: the Fillout form reads only "source".
-  Draft PR. Blog instructions (how-to topics, no new wrap posts) in a
-  separate draft PR for David to read first. Open: the kit copy says "I
+  PR #47 merged on PUBLISH (2026-12-28), live. Blog instructions (how-to
+  topics, no new wrap posts) PR #48 merged on the same PUBLISH. Open: the kit copy says "I
   don't do wraps" while the wrap pages still sell wraps (David's separate
   job); local build needs the font workaround, Vercel builds normally.
 - 2026-12-27: embroidery page strengthened (growth review target 1:
