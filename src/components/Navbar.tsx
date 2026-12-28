@@ -22,22 +22,22 @@ export default function Navbar() {
       >
         Skip to content
       </a>
-      <div className="mx-auto flex max-w-[1320px] flex-wrap items-center gap-x-[18px] px-5 pt-3.5 lg:min-h-[76px] lg:flex-nowrap lg:gap-x-[30px] lg:px-10 lg:pt-0">
-        <Link href="/" className="mr-auto flex shrink-0 items-center gap-2.5 no-underline" aria-label="Buckeye Biz Hub home">
-          <img src={logo} alt="" width={40} height={40} className="h-9 w-9 lg:h-10 lg:w-10" />
-          <span className="text-[20px] font-extrabold leading-none tracking-[-0.03em] text-ink [font-stretch:118%] lg:text-[22px]">
+      <div className="mx-auto flex max-w-[1320px] flex-wrap items-center gap-x-2 px-5 pt-3.5 lg:min-h-[76px] lg:flex-nowrap lg:gap-x-[30px] lg:px-10 lg:pt-0">
+        <Link href="/" className="mr-auto flex shrink-0 items-center gap-1.5 no-underline lg:gap-2.5" aria-label="Buckeye Biz Hub home">
+          <img src={logo} alt="" width={40} height={40} className="h-8 w-8 lg:h-10 lg:w-10" />
+          <span className="whitespace-nowrap text-[clamp(14.5px,4.3vw,20px)] font-extrabold leading-none tracking-[-0.03em] text-ink [font-stretch:118%] lg:text-[22px]">
             Buckeye <span className="text-brand">Biz Hub</span>
           </span>
         </Link>
         <a
           href="tel:+16145613358"
-          className="rounded bg-ink px-[11px] py-2.5 text-[15px] font-bold leading-[1.2] text-white no-underline lg:order-3 lg:px-[22px] lg:py-[17px] lg:text-lg lg:leading-[1.2]"
+          className="rounded bg-ink whitespace-nowrap px-[9px] py-2.5 text-[clamp(12.5px,3.6vw,15px)] font-bold leading-[1.2] text-white no-underline lg:order-3 lg:px-[22px] lg:py-[17px] lg:text-lg lg:leading-[1.2]"
         >
           (614) 561-3358
         </a>
         <nav
           aria-label="Main"
-          className="order-3 flex w-full justify-between gap-[15px] overflow-x-auto text-[15.5px] scrollbar-hide lg:order-2 lg:w-auto lg:justify-start lg:gap-[26px] lg:text-[18px]"
+          className="order-3 flex w-full justify-between gap-2.5 overflow-x-auto text-[clamp(13.5px,3.9vw,15.5px)] scrollbar-hide lg:order-2 lg:w-auto lg:justify-start lg:gap-[26px] lg:text-[18px]"
         >
           {MAIN_MENU.map((l) => {
             const on = pathname === l.href || pathname.startsWith(`${l.href}/`);
