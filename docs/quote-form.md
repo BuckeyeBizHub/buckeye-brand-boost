@@ -22,9 +22,20 @@ Preview links show the new form. The live site shows Fillout until
 
 | Name | What it does |
 |---|---|
-| `QUOTE_WEBHOOK_URL` | Where requests go. A Zapier catch hook that emails David and files uploads in Drive. |
+| `QUOTE_WEBHOOK_URL` | Where requests go. The Zapier webhook address (see below). |
 | `BLOB_READ_WRITE_TOKEN` | Lets the form take a photo. Vercel adds it when a public Blob store is connected. |
 | `NEW_QUOTE_FORM` | `on` switches the live site to the new form. Set it only after David has tested. |
+
+## The Zapier side
+
+"BBH website quote form (new)" (made Dec 28, 2026) catches the request and emails
+david@buckeyebizhub.com, with the file attached, or a link when it won't attach.
+It runs beside "BBH quote request alert", which still handles Fillout. Copy its
+webhook address from the first step in Zapier into `QUOTE_WEBHOOK_URL`. Never put
+that address in this repo.
+
+Saving files to the Drive folder is not in it yet. Fillout does that today by
+itself, so Zapier needs its own Google Drive connection first.
 
 ## What gets sent
 
