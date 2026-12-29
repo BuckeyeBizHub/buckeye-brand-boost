@@ -34,8 +34,9 @@ It runs beside "BBH quote request alert", which still handles Fillout. Copy its
 webhook address from the first step in Zapier into `QUOTE_WEBHOOK_URL`. Never put
 that address in this repo.
 
-Saving files to the Drive folder is not in it yet. Fillout does that today by
-itself, so Zapier needs its own Google Drive connection first.
+A photo or file is also saved in Google Drive, in "BBH - Quote uploads", in a new
+folder named "Name - date". The email links to that folder. If Drive fails, the
+email still goes out and says the file did not save.
 
 ## What gets sent
 
