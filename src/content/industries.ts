@@ -100,6 +100,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     ],
     restTitle: "For the fence, the crew and the office",
     rest: [
+      ["Trailer decals", "Your name on the side that faces the road all day.", "/trailer-decals"],
       ["Mesh banners", "Run your name along the chain-link. The wind goes through.", "/banners-and-flags"],
       ["Safety signs", "Hard hat area, authorized personnel only, site rules.", "/safety-and-parking-signs"],
       ["Hard hat stickers", "A logo on every hat, and roles like Safety Officer.", "/decals-and-stickers"],
@@ -174,13 +175,13 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         heading: "The trailer is your biggest sign",
-        body: "Neighbors look at it the whole time your crew works. Keep it to your name, what you do and a phone number. Someone driving by has a few seconds.\n\nFlat trailer sides take a decal kit well. Ribbed or riveted ones need a photo first.",
+        body: "Neighbors look at it the whole time your crew works. Keep it to your name, what you do and a phone number. Someone driving by has a few seconds.\n\nFlat trailer sides take a decal well. Ribbed or riveted ones need a photo first. See [trailer decals](/trailer-decals) for what fits and how to measure.",
       },
     ],
     prices: ["kit-truck-doors", "yard-signs", "door-hangers", "screen-printed-tees"],
     faqs: [
       { q: "When should a lawn care company hand out door hangers?", a: "Before people decide. Late winter for spring signups, late summer for fall cleanup and early fall for snow removal. Hang them around the yards you already service." },
-      { q: "Can you letter a landscaping trailer?", a: "Yes. Send a photo and the panel size and we'll lay it out on your own trailer." },
+      { q: "Can you letter a landscaping trailer?", a: "Yes. Send a photo and the panel size and we'll lay it out on your own trailer. More on [trailer decals](/trailer-decals)." },
       { q: "Do you make decals for mowers and equipment?", a: "Yes. Outdoor vinyl with your logo or unit numbers. 100 decals at 3 x 3, cut to shape, start at $85." },
       { q: "Do you design door hangers for lawn crews?", a: "Yes. Layout and setup are free on your first order. Logo design is priced separately. Send your logo, your services and one offer, and you'll approve a proof before anything prints." },
     ],

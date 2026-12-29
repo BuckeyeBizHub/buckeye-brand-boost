@@ -82,7 +82,7 @@ export default function QuoteForm() {
           reach: text("reach"),
           reorder: data.get("re") === "on",
           company_site: text("company_site"),
-          source: vehicle ? vehicleSource(vehicle) : linked ? undefined : (source.current ?? undefined),
+          source: vehicle && vehicle !== linked ? vehicleSource(vehicle) : linked && !vehicle ? undefined : (source.current ?? undefined),
           page: window.location.pathname,
           file: sent,
         }),

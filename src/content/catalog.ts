@@ -5,6 +5,7 @@ import { LABEL_PAGES } from "./products/labels";
 import { SIGN_PAGES } from "./products/signs";
 import { PRINT_PAGES } from "./products/print";
 import { VEHICLE_PAGES } from "./products/vehicles";
+import { RIDE_PAGES } from "./products/rides";
 import { APPAREL_PAGES } from "./products/apparel";
 import { GEAR_PAGES } from "./products/gear";
 import { MORE_PAGES } from "./products/more";
@@ -12,6 +13,7 @@ import { INDUSTRY_PAGES } from "./industries";
 
 export const PRODUCTS: ProductPage[] = [
   ...LABEL_PAGES,
+  ...RIDE_PAGES,
   ...SIGN_PAGES,
   ...PRINT_PAGES,
   ...VEHICLE_PAGES,
@@ -48,9 +50,9 @@ export interface CatalogGroup {
 export const CATALOG: CatalogGroup[] = [
   {
     id: "trucks",
-    label: "Truck and fleet decals",
+    label: "Vehicle decals",
     note: "Put them on yourself, or have us put them on around Columbus.",
-    slugs: ["diy-decal-kits", "vehicle-lettering", "fleet-decals", "car-magnets"],
+    slugs: ["diy-decal-kits", "vehicle-lettering", "fleet-decals", "trailer-decals", "boat-lettering", "golf-cart-decals", "car-magnets"],
   },
   {
     id: "doors",

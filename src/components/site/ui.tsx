@@ -80,11 +80,18 @@ export function ButtonLink({
   );
 }
 
-/** Turns [words](/page) in page copy into internal links. Relative links only. */
+/** Turns [words](/page) in page copy into links. Our own pages are relative; https is for official rules only. */
 function withLinks(text: string): ReactNode[] {
-  return text.split(/(\[[^\]]+\]\(\/[^)\s]*\))/g).map((part, i) => {
-    const m = part.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
+  return text.split(/(\[[^\]]+\]\((?:\/|https:\/\/)[^)\s]*\))/g).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(((?:\/|https:\/\/)[^)\s]*)\)$/);
     if (!m) return part;
+    if (m[2].startsWith("https:")) {
+      return (
+        <a key={i} href={m[2]} target="_blank" rel="noopener" className="font-semibold text-current underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">
+          {m[1]}
+        </a>
+      );
+    }
     return (
       <Link key={i} href={m[2]} className="font-semibold text-current underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">
         {m[1]}

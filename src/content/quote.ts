@@ -31,16 +31,20 @@ export const VEHICLES = {
 } as const;
 export type Vehicle = keyof typeof VEHICLES;
 
+/** Pages about one kind of vehicle. Their quote links count as picking it. */
+const VEHICLE_PAGE: Record<string, Vehicle> = { "page-trailer-decals": "trailer", "page-boat-lettering": "boat", "page-golf-cart-decals": "cart-or-atv" };
+
 /** The vehicle rides along in "source", which both quote forms save with the request. */
 export const vehicleSource = (v: Vehicle) => `home-${v}`;
 export function vehicleFrom(source: string | null | undefined): Vehicle | null {
+  if (source && Object.hasOwn(VEHICLE_PAGE, source)) return VEHICLE_PAGE[source];
   const v = source?.match(/^home-([a-z-]+)$/)?.[1];
   return v && Object.hasOwn(VEHICLES, v) ? (v as Vehicle) : null;
 }
 
 /** Which choice each product page opens the form with. A test checks that every product page is here. */
 const SLUGS: Partial<Record<QuoteProduct, string>> = {
-  truck: "vehicle-lettering car-magnets fleet-decals",
+  truck: "vehicle-lettering car-magnets fleet-decals trailer-decals boat-lettering golf-cart-decals",
   door: "window-graphics",
   tent: "event-tents trade-show-displays",
   banner: "banners-and-flags",

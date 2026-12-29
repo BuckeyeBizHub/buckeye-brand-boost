@@ -15,6 +15,9 @@ test("every product link, industry link and page photo resolves", () => {
   expect(bad).toEqual([]);
 });
 
+// The only outside links in page copy: the boat number rules.
+const OFFICIAL = ["https://www.law.cornell.edu/cfr/text/33/173.27", "https://codes.ohio.gov/ohio-administrative-code/rule-1501:47-1-07"];
+
 test("links inside page copy point at real product or industry pages", () => {
   const bad: string[] = [];
   let found = 0;
@@ -23,6 +26,7 @@ test("links inside page copy point at real product or industry pages", () => {
     for (const body of [JSON.stringify(p)]) {
       for (const m of body.matchAll(/\[[^\]]+\]\(([^)]*)\)/g)) {
         found++;
+        if (OFFICIAL.includes(m[1])) continue;
         const slug = m[1].replace(/^\//, "");
         if (!m[1].startsWith("/") || (!getProduct(slug) && !getIndustry(slug) && !SITE_ROUTES.includes(m[1]))) bad.push(`${p.slug} -> ${m[1]}`);
       }

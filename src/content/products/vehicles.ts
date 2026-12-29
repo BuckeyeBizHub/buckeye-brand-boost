@@ -125,7 +125,7 @@ export const VEHICLE_PAGES: ProductPage[] = [
         a: "We cut that one decal again free, once per kit. Tell us the unit number and which side.",
       },
     ],
-    also: "One truck to letter? See [truck door lettering](/vehicle-lettering). Shirts to match are on the [custom apparel](/custom-apparel) page. Need a full wrap? [Send photos and we'll price it](/vehicle-wraps).",
+    also: "One truck to letter? See [truck door lettering](/vehicle-lettering). Trailers in the fleet? See [trailer decals](/trailer-decals). Shirts to match are on the [custom apparel](/custom-apparel) page. Need a full wrap? [Send photos and we'll price it](/vehicle-wraps).",
     related: ["vehicle-lettering", "car-magnets", "custom-apparel", "vehicle-wraps"],
     industries: ["fleet-and-logistics", "roofing", "construction", "lawn-care-landscaping"],
   },

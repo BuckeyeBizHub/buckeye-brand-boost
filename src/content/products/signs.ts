@@ -894,7 +894,7 @@ export const SIGN_PAGES: ProductPage[] = [
         a: "Yes. Send your logo and we'll lay out the canopy and valances. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
-    also: "Selling shirts at the booth? See [custom T-shirts](/custom-t-shirts). For the road in, see [yard signs](/yard-signs-and-signage) with arrows.",
+    also: "Selling shirts at the booth? See [custom T-shirts](/custom-t-shirts). Running a golf outing? See [cart sponsor decals](/golf-cart-decals). For the road in, see [yard signs](/yard-signs-and-signage) with arrows.",
     related: ["trade-show-displays", "banners-and-flags", "a-frame-signs", "custom-apparel"],
     industries: ["food-and-beverage", "lawn-care-landscaping", "construction", "roofing"],
   },

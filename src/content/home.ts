@@ -84,25 +84,25 @@ export const RIDES: Ride[] = [
     id: "trailer", name: "Trailer", img: DIY("trailer"), cy: 294, shift: 0.024,
     title: "Trailers have the most room.",
     text: "Your name, number and what you do, big enough to read from the road. Rivets need a closer look, so send a photo of the side.",
-    button: { label: "Get a price on a trailer", href: ASK },
+    button: { label: "See trailer decals", href: "/trailer-decals" },
   },
   {
     id: "cart", name: "Golf cart", img: DIY("cart"), cy: 345, shift: 0.07,
     title: "Golf carts get looked at all day.",
     text: "For courses, campgrounds, events and crews. Names, cart numbers, sponsors or your logo. Smooth panels work best.",
-    button: { label: "Get a price on a golf cart", href: ASK },
+    button: { label: "See golf cart decals", href: "/golf-cart-decals" },
   },
   {
     id: "atv", name: "ATV", img: DIY("atv"), cy: 350, shift: 0,
     title: "ATVs depend on the plastic.",
     text: "Smooth, glossy plastic holds a decal. Rough plastic often won't. Send a photo and we'll tell you before you spend anything.",
-    button: { label: "Get a price on an ATV", href: ASK },
+    button: { label: "See golf cart and ATV decals", href: "/golf-cart-decals" },
   },
   {
     id: "boat", name: "Boat", img: DIY("boat"), cy: 430, shift: 0,
     title: "Boat names and numbers.",
     text: "Registration numbers, a name on the back, or your business on the side. Clean, smooth gelcoat takes a decal well.",
-    button: { label: "Get a price on a boat", href: ASK },
+    button: { label: "See boat lettering", href: "/boat-lettering" },
   },
 ];
 
@@ -260,9 +260,9 @@ export const PROMISES: [string, string][] = [
 export const PRINT_LIST: { href: string; name: string; note: string; ask?: { product: QuoteProduct; vehicle?: Vehicle } }[] = [
   { href: KITS_PAGE, name: "Truck and van decals", note: `kits ${from("kit-truck-doors")}` },
   { href: "/fleet-decals", name: "Fleet decal sets", note: `5 trucks ${from("kit-fleet-5")}` },
-  { href: ASK, name: "Trailers", note: GET, ask: { product: "truck", vehicle: "trailer" } },
-  { href: ASK, name: "Boat names and numbers", note: GET, ask: { product: "truck", vehicle: "boat" } },
-  { href: ASK, name: "Golf carts and ATVs", note: GET, ask: { product: "truck", vehicle: "cart-or-atv" } },
+  { href: "/trailer-decals", name: "Trailers", note: GET },
+  { href: "/boat-lettering", name: "Boat names and numbers", note: GET },
+  { href: "/golf-cart-decals", name: "Golf carts and ATVs", note: GET },
   { href: "/event-tents", name: "Tents, flags and backdrops", note: GET },
   { href: "/banners-and-flags", name: "Banners", note: `3 x 6 ft ${from("vinyl-banner")}` },
   { href: "/yard-signs-and-signage", name: "Yard signs", note: `10 ${from("yard-signs")}` },
