@@ -29,6 +29,7 @@ export const ENDINGS: Record<string, Ending> = {
   "safety-and-parking-signs": { title: "Send us your list of signs.", body: "Wording, size and how many of each. Not sure what a lot or a dock needs? Send photos of it." },
   "banners-and-flags": { title: "Indoors, or out in the wind?", body: "Send the size, a photo of the spot and the date you need it up." },
   "trade-show-displays": { title: "When does the show open?", body: "Send us the date, the booth size and your logo. We'll work back from the day you leave." },
+  "custom-table-covers": { title: "6 ft or 8 ft?", body: "Send the table size, your logo and the day you need it. We'll lay it out on the cloth and send you a proof." },
   "canvas-and-wall-art": { title: "Send us the picture and the wall.", body: "The original photo file and the width of the wall are enough to start. We'll tell you how big the photo can go before it gets soft." },
   "event-tents": { title: "What's the first event?", body: "Tell us the date, the tent size and what should be printed on the top, the walls or both." },
 

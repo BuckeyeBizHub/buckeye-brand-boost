@@ -46,7 +46,7 @@ export function vehicleFrom(source: string | null | undefined): Vehicle | null {
 const SLUGS: Partial<Record<QuoteProduct, string>> = {
   truck: "vehicle-lettering car-magnets fleet-decals trailer-decals boat-lettering golf-cart-decals",
   door: "window-graphics window-perf window-clings",
-  tent: "event-tents trade-show-displays",
+  tent: "event-tents trade-show-displays custom-table-covers",
   banner: "banners-and-flags",
   label: "custom-labels decals-and-stickers hang-tags",
   "yard-sign": "yard-signs-and-signage aluminum-signs a-frame-signs safety-and-parking-signs",
