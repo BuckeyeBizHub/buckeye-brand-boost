@@ -2,9 +2,9 @@ import { pageMetadata } from "@/lib/page-metadata";
 import Industries from "@/views/Industries";
 
 export const metadata = pageMetadata({
-  title: "Industries We Serve in Central Ohio",
+  title: "Decals, Signs and Printing by Industry in Columbus, Ohio",
   description:
-    "Labels, signs, printing, decals and truck lettering for roofers, contractors, dental and medical practices, lawn care, real estate, auto dealers, fleets and food makers.",
+    "What Columbus roofers, contractors, lawn crews, fleets, dealers, agents, dental offices, clinics and restaurants order first, with photos and prices.",
   path: "/industries",
 });
 

@@ -37,8 +37,8 @@ describe("old apparel URLs", () => {
   });
 });
 
-it("/fleet-wraps 301s to /vehicle-wraps and is gone from the sitemap", () => {
-  expect(redirects.find((r) => r.source === "/fleet-wraps")).toMatchObject({ destination: "/vehicle-wraps", statusCode: 301 });
-  expect(SITE_ROUTES).not.toContain("/fleet-wraps");
+it("/fleet-wraps is a page again, not a redirect", () => {
+  expect(redirects.find((r) => r.source === "/fleet-wraps")).toBeUndefined();
+  expect(SITE_ROUTES).toContain("/fleet-wraps");
   expect(SITE_ROUTES).toContain("/vehicle-wraps");
 });

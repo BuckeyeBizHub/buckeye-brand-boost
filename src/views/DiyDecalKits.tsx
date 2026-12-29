@@ -2,7 +2,10 @@ import Link from "next/link";
 import "@/styles/redesign.css";
 import { ASK_ME_FIRST, GOOD_FOR_A_KIT, KITS, KIT_PRICE_NOTE, STEPS, kitHref } from "@/content/diy-kits";
 import { responsive, SIZES } from "@/lib/responsive-image";
+import BoxPicker from "@/components/diy/BoxPicker";
+import TruckSlider from "@/components/diy/TruckSlider";
 import KitPicker from "@/components/diy/KitPicker";
+import TryName from "@/components/diy/TryName";
 
 /** /diy-decal-kits: decals you put on yourself, or have installed in Columbus. */
 export default function DiyDecalKits() {
@@ -13,7 +16,8 @@ export default function DiyDecalKits() {
           <h1>Truck and shop door decals you put on yourself</h1>
           <div>
             <p className="l">
-              Send a photo of the door. I lay your name out on it, and you approve it before anything is cut.
+              Mess one up and I&apos;ll cut you another one free. Send a photo of the door, and I&apos;ll lay your name out on
+              it first.
             </p>
             <div className="bs">
               <Link className="bt" href={kitHref("photo", "kits")}>
@@ -27,12 +31,14 @@ export default function DiyDecalKits() {
         </div>
       </section>
 
-      <section className="sec first">
+      <TruckSlider />
+
+      <section className="sec">
         <div className="w">
           <div className="kt">
             {KITS.map((k) => (
               <div key={k.name}>
-                <img src={k.img} {...responsive(k.img, SIZES.card)} alt={k.alt} decoding="async" />
+                <img src={k.img} {...responsive(k.img, SIZES.card)} alt={k.alt} loading="lazy" decoding="async" />
                 <h3>{k.name}</h3>
                 <p>{k.blurb}</p>
                 <h4>Kit, you put it on</h4>
@@ -46,10 +52,10 @@ export default function DiyDecalKits() {
                 </dl>
                 <h4>Installed, Columbus area</h4>
                 <dl>
-                  {k.installed.map(([dt, dd, href]) => (
+                  {k.installed.map(([dt, dd]) => (
                     <div key={dt}>
                       <dt>{dt}</dt>
-                      <dd>{href ? <Link href={href}>{dd}</Link> : dd}</dd>
+                      <dd>{dd}</dd>
                     </div>
                   ))}
                 </dl>
@@ -59,6 +65,33 @@ export default function DiyDecalKits() {
           <p className="nt">{KIT_PRICE_NOTE}</p>
         </div>
       </section>
+
+      <section className="sec cmp">
+        <div className="w dr">
+          <TryName art="door" input={false} />
+          <div>
+            <h2>Doors and windows are easier than trucks</h2>
+            <p className="l">
+              Glass is flat and it holds still. Scrape off the old letters, tape up the new sheet and press it flat. The
+              scraper is in the box.
+            </p>
+            <p className="l">
+              I can put your name, phone, hours and a QR code on the glass. If only the hours changed, order just the
+              hours.
+            </p>
+            <div className="bs">
+              <Link className="bt" href={kitHref("shop-door", "kits")}>
+                Price my door
+              </Link>
+              <Link className="bt o" href="/window-graphics">
+                More for doors and windows
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <BoxPicker />
 
       <section className="sec cmp" id="pick">
         <div className="w">

@@ -2,8 +2,9 @@ import { pageMetadata } from "@/lib/page-metadata";
 import Page from "@/views/Contact";
 
 export const metadata = pageMetadata({
-  title: "Get a Free Quote on Decals, Lettering, Labels and Signs",
-  description: "Call (614) 561-3358 or send a note. Get a free quote within 24 hours on decal kits, truck lettering, labels, signs and printing in Columbus.",
+  title: "Get a Price on Decals, Banners, Cards and Signs, Columbus",
+  description:
+    "Send a photo or a few words and get a price within 24 hours on truck decals, banners, signs, event tents, cards, forms and shirts in Columbus, Ohio.",
   path: "/contact",
 });
 

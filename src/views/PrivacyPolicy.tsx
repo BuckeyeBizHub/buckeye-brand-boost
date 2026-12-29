@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Crumbs } from "@/components/site/blocks";
-import { Container, EMAIL, Eyebrow, PHONE_DISPLAY, PHONE_HREF, Section } from "@/components/site/ui";
+import { Container, EMAIL, PHONE_DISPLAY, PHONE_HREF, Section } from "@/components/site/ui";
 
 const intro =
   'Buckeye Biz Hub ("we," "us") respects your privacy. This policy explains what we collect and how we use it, including for our SMS text programs.';
@@ -110,26 +110,25 @@ const sections: { title: string; content: ReactNode[] }[] = [
 export default function PrivacyPolicy() {
   return (
     <>
-      <section className="bg-paper">
-        <Container className="pb-12 pt-8 md:pb-16 md:pt-12">
+      <section>
+        <Container className="pb-9 pt-7 md:pb-12 md:pt-10">
           <Crumbs items={[{ name: "Home", href: "/" }, { name: "Privacy policy" }]} />
-          <Eyebrow>Your privacy</Eyebrow>
           <h1 className="text-[clamp(2.5rem,5.6vw,4.5rem)]">Privacy policy</h1>
           <p className="mt-6 text-sm text-muted-foreground">Last updated: November 16, 2026</p>
         </Container>
       </section>
 
-      <Section tone="white" bordered>
-        <div className="max-w-3xl">
-          <p className="text-lg leading-relaxed text-body">{intro}</p>
-          <div className="mt-12 divide-y divide-border border-y border-border">
+      <Section tone="white" flush>
+        <div>
+          <p className="max-w-[68ch] text-[1.2rem] leading-relaxed text-body">{intro}</p>
+          <div className="mt-12 border-b-[3px] border-ink">
             {sections.map((s, i) => (
-              <div key={s.title} className="py-8">
+              <div key={s.title} className="grid gap-x-14 gap-y-4 border-t-[3px] border-ink py-8 md:grid-cols-[1fr_1.8fr]">
                 <h2 className="flex items-baseline gap-3 text-[clamp(1.6rem,3vw,2.1rem)]">
                   <span className="text-[0.85em] text-muted-foreground">{i + 1}.</span>
                   {s.title}
                 </h2>
-                <div className="mt-4 space-y-4">
+                <div className="max-w-[68ch] space-y-4">
                   {s.content.map((p, j) => (
                     <p key={j} className="leading-relaxed text-body">
                       {p}

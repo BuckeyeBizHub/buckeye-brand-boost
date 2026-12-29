@@ -3,9 +3,9 @@ import { getAllPostSummaries, getCategories } from "@/lib/blog";
 import Blog from "@/views/Blog";
 
 export const metadata = pageMetadata({
-  title: "Printing and Branding Guides for Ohio Businesses",
+  title: "Decal, Banner and Printing How-To Guides, Columbus Ohio",
   description:
-    "Guides on labels, signs, vehicle wraps, business printing and promo products for Columbus and Central Ohio businesses, from Buckeye Biz Hub.",
+    "Plain how-to guides on truck decals, banners, yard signs, event displays, cards and forms for Columbus and Central Ohio businesses. By David Stein.",
   path: "/blog",
 });
 

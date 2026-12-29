@@ -1,6 +1,6 @@
 # Design: buckeyebizhub.com
 
-The Archivo redesign (David's file, 2026-12-28). White pages, near-black ink,
+The "Your name on it" redesign (David's file, 2026-12-28). White pages, near-black ink,
 one red. Values live in `src/index.css`; the home, kit and wraps pages use
 `src/styles/redesign.css`, scoped to `.x`.
 
@@ -23,17 +23,19 @@ one red. Values live in `src/index.css`; the home, kit and wraps pages use
 - Cream or beige backgrounds, serif headlines.
 - Small all-caps labels above headings (`.eyebrow` is hidden on purpose).
 - Dark overlays on photos, cartoon drawings.
+- Grids of rounded cards. Lists and photo grids sit on 3px ink rules.
 
 ## Type
 
-Archivo, loaded once in `src/app/layout.tsx` with its width axis. Headlines
-are 800 weight, 116% wide, tight tracking. Body is 400, 100% wide.
+Commissioner for every page, loaded in `src/app/layout.tsx` with its FLAR and
+VOLM axes. Headlines are 800 weight with `"FLAR" 100, "VOLM" 55`. Body is 400.
+Archivo is only for the lettering on the product pictures (typed names).
 
 ## Shape and spacing
 
-- Square corners (4px). Heavy 3px ink rules between big items.
+- Square panels and photos. Buttons and form boxes have a 4px corner. Heavy 3px ink rules between big items.
 - Page width 1320px, gutters 20px on phones and 40px on desktop.
-- Nothing may scroll sideways at 360, 390 or 430px.
+- Nothing may scroll sideways at 360, 390, 768, 1024 or 1360px.
 
 ## Imagery
 
@@ -42,3 +44,20 @@ are 800 weight, 116% wide, tight tracking. Body is 400, 100% wide.
   footer line that says so.
 - Never present a mockup or stock image as our own work unless the file name
   ends in `-real`.
+
+## Page patterns
+
+- **Home, kits, wraps, fleet**: David's design files. Styles in
+  `src/styles/redesign.css`, scoped to `.x`.
+- **Product page** (`ProductPageView`): name and starting price, one big
+  picture (or the "try your business name" picture), "Pick what you need" as
+  ruled rows, how to put it up, on or out, choosing the right one, what to send,
+  questions, and the page's own ending. The order changes by page type
+  (`layout` in the page's data): `decal`, `sign`, `event`, `paper`, `mailer`,
+  `wear`, `label`, `hub`, `plain`. Two types must not look like one page with the
+  words swapped.
+- **Industry page** (`IndustryPageView`): opens with the first three things that
+  trade orders, as large photos with links. Then the jobs, the prices and the
+  questions.
+- Catalog order everywhere (services, pricing, footer): `CATALOG` in
+  `src/content/catalog.ts`.

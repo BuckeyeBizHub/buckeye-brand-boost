@@ -17,53 +17,25 @@ export function Section({
   className,
   children,
   bordered,
+  flush,
 }: {
   tone?: Tone;
   id?: string;
   className?: string;
   children: ReactNode;
   bordered?: boolean;
+  /** No space on top, for a section that continues the header. */
+  flush?: boolean;
 }) {
   return (
-    <section id={id} className={cn(toneClass[tone], bordered && "border-t border-border", className)}>
-      <div className="mx-auto w-full max-w-[1320px] px-5 py-16 md:py-24 lg:px-10">{children}</div>
+    <section id={id} className={cn(toneClass[tone], bordered && "border-t-[3px] border-ink", className)}>
+      <div className={cn("mx-auto w-full max-w-[1320px] px-5 lg:px-10", flush ? "pb-16 md:pb-24" : "py-14 md:py-20")}>{children}</div>
     </section>
   );
 }
 
 export function Container({ className, children }: { className?: string; children: ReactNode }) {
   return <div className={cn("mx-auto w-full max-w-[1320px] px-5 lg:px-10", className)}>{children}</div>;
-}
-
-/** Small labels above headings are gone in the redesign. Kept so old call sites still compile. */
-export function Eyebrow(_props: { children: ReactNode; className?: string }) {
-  return null;
-}
-
-/** Section heading with optional intro, two columns on desktop like the sister site. */
-export function SectionHead({
-  eyebrow,
-  title,
-  intro,
-  className,
-  as = "h2",
-}: {
-  eyebrow?: string;
-  title: string;
-  intro?: ReactNode;
-  className?: string;
-  as?: "h1" | "h2";
-}) {
-  const H = as;
-  return (
-    <div className={cn("mb-10 grid gap-6 md:mb-14 md:grid-cols-[1.25fr_1fr] md:items-end md:gap-12", className)}>
-      <div>
-        {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
-        <H className="text-[clamp(2rem,4.2vw,3.25rem)]">{title}</H>
-      </div>
-      {intro && <div className="text-[1.0625rem] leading-relaxed text-muted-foreground md:pb-1.5">{intro}</div>}
-    </div>
-  );
 }
 
 type BtnVariant = "primary" | "ink" | "outline" | "light" | "ghost-light";
@@ -108,18 +80,22 @@ export function ButtonLink({
   );
 }
 
-/** Splits copy on blank lines into paragraphs. */
 /** Turns [words](/page) in page copy into internal links. Relative links only. */
 function withLinks(text: string): ReactNode[] {
   return text.split(/(\[[^\]]+\]\(\/[^)\s]*\))/g).map((part, i) => {
     const m = part.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
     if (!m) return part;
     return (
-      <Link key={i} href={m[2]} className="font-semibold text-ink underline decoration-border underline-offset-4 hover:text-brand">
+      <Link key={i} href={m[2]} className="font-semibold text-current underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">
         {m[1]}
       </Link>
     );
   });
+}
+
+/** One line of copy with its [words](/page) turned into links. */
+export function WithLinks({ text }: { text: string }) {
+  return <>{withLinks(text)}</>;
 }
 
 export function Paragraphs({ text, className }: { text: string; className?: string }) {

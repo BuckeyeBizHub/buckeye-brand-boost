@@ -1,111 +1,102 @@
 import Link from "next/link";
 import "@/styles/redesign.css";
-import { PRINT_LIST, THREE_WAYS } from "@/content/diy-kits";
-import { responsive, SIZES } from "@/lib/responsive-image";
+import { HERO_LINES, PRINT_LIST, PROMISES, SEND_STEPS } from "@/content/home";
+import { quoteHref } from "@/content/quote";
+import { NEW_QUOTE_FORM } from "@/lib/quote-form";
 import { PHONE_DISPLAY, PHONE_HREF } from "@/components/site/ui";
-import TruckSlider from "@/components/diy/TruckSlider";
-import BoxPicker from "@/components/diy/BoxPicker";
-import QuoteCompare from "@/components/diy/QuoteCompare";
+import NamePicker from "@/components/diy/NamePicker";
+import QuoteForm from "@/components/quote/QuoteForm";
+import { ProductPickProvider } from "@/components/quote/ProductPick";
+import QuoteLink from "@/components/quote/QuoteLink";
 
-/** Home page. Words, prices and pictures come from src/content/diy-kits.ts. */
+/** Home page. Words, prices and pictures come from src/content/home.ts. */
 export default function Index() {
   return (
     <div className="x">
-      <section className="hd">
+      <section className="hh">
         <div className="w">
-          <h1>Put your own name on the truck.</h1>
-          <div>
-            <p className="l">Decals cut to size, the tools for your job and a card for every step. You put them on.</p>
-            <div className="bs">
-              <Link className="bt" href="/diy-decal-kits">
-                See kits and prices
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <TruckSlider />
-
-      <section className="sec">
-        <div className="w">
-          <h2>Three ways to get it done</h2>
-          <div className="rt">
-            {THREE_WAYS.map((x) => (
-              <Link key={x.name} href={x.href}>
-                <img src={x.img} {...responsive(x.img, "(min-width: 901px) 300px, 100vw")} alt={x.alt} loading="lazy" decoding="async" />
-                <b>{x.name}</b>
-                <span>{x.text}</span>
-                <em>{x.price}</em>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <BoxPicker />
-
-      <section className="sec cmp">
-        <div className="w">
-          <div className="hl">
-            <h2>Same truck. Five different quotes.</h2>
+          <div className="ht">
+            <h1>
+              {HERO_LINES.map((line, i) => (
+                <span key={line}>
+                  {line}
+                  {i < HERO_LINES.length - 1 ? " " : ""}
+                </span>
+              ))}
+            </h1>
             <p className="l">
-              That&apos;s the trouble with calling around for a wrap. Each shop prices a different job. I write yours up
-              once, so they all bid on the same thing.
+              Truck decals, door lettering, banners, tents, signs, cards, shirts and labels. You approve a proof before I make
+              a thing. A lot of it you can put on yourself.
             </p>
           </div>
-          <QuoteCompare />
-          <p className="nt">An example to show the difference. These aren&apos;t real quotes.</p>
-          <div className="bs">
-            <Link className="bt" href="/vehicle-wraps">
-              Tell me about your wrap or fleet
-            </Link>
-          </div>
+          <figure className="dv">
+            <img src="/photos/david-sticker.webp" width={720} height={860} alt="David Stein of Buckeye Biz Hub" fetchPriority="high" />
+            <figcaption>
+              <b>David Stein</b>
+              <span>My name&apos;s on it too.</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      <section className="sec">
-        <div className="w">
-          <div className="hl">
-            <h2>I still print the rest</h2>
-            <p className="l">A Columbus bagel shop started with 500 labels to try them out. The next order was 5,000.</p>
-          </div>
-          <ul className="pr">
-            {PRINT_LIST.map((x) => (
-              <li key={x.href}>
-                <Link href={x.href}>{x.name}</Link>
-                <span>{x.note}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      <ProductPickProvider>
+        <NamePicker />
 
-      <section className="sec me">
-        <div className="w">
-          <div className="ph">
-            <img
-              src="/assets/david-stein-portrait.jpg"
-              {...responsive("/assets/david-stein-portrait.jpg", SIZES.card)}
-              alt="David Stein, who runs Buckeye Biz Hub, in a navy blazer and blue shirt"
-              loading="lazy"
-              decoding="async"
-            />
+        <section className="sec prm">
+          <div className="w hl">
+            <h2>The promise, in plain words</h2>
+            <ul>
+              {PROMISES.map(([what, text]) => (
+                <li key={what}>
+                  <b>{what}</b> {text}
+                </li>
+              ))}
+            </ul>
           </div>
-          <div>
-            <h2>You deal with me</h2>
-            <p className="l">
-              I&apos;m David Stein. I&apos;ve bought a lot of printing and branding with my own money. I know what it costs
-              you when it shows up late or looks cheap.
-            </p>
-            <div className="bs">
-              <a className="bt k" href={PHONE_HREF}>
-                Call {PHONE_DISPLAY}
-              </a>
+        </section>
+
+        <section className="sec">
+          <div className="w">
+            <div className="hl">
+              <h2>Everything I put names on</h2>
+              <p className="l">Start with one truck or one box of cards. Add the rest when it works.</p>
             </div>
+            <ul className="pr">
+              {PRINT_LIST.map((x) => (
+                <li key={x.name}>
+                  {x.href.startsWith("#") ? <a href={x.href}>{x.name}</a> : <Link href={x.href}>{x.name}</Link>}
+                  <span>{x.note}</span>
+                </li>
+              ))}
+            </ul>
           </div>
-        </div>
-      </section>
+        </section>
+
+        <section className="sec me" id="quote">
+          <div className="w qg">
+            <div>
+              <h2>Send me what you have.</h2>
+              <ol>
+                {SEND_STEPS.map(([b, text]) => (
+                  <li key={b}>
+                    <b>{b}</b> {text}
+                  </li>
+                ))}
+              </ol>
+              <p className="l">
+                I&apos;m David Stein. I&apos;ve bought a lot of printing and branding with my own money. I know what it
+                costs you when it shows up late or looks cheap.
+              </p>
+              <div className="bs">
+                <a className="bt k" href={PHONE_HREF}>
+                  Call {PHONE_DISPLAY}
+                </a>
+              </div>
+            </div>
+            {NEW_QUOTE_FORM ? <QuoteForm /> : <QuoteLink fallback={quoteHref("truck")} />}
+          </div>
+        </section>
+      </ProductPickProvider>
     </div>
   );
 }

@@ -1,78 +1,132 @@
 import type { ProductPage } from "../types";
 
-// /vehicle-wraps. David doesn't quote or sell his own wraps: he writes up the
-// job, takes it to at least five installers and negotiates. The page itself is
-// src/views/VehicleWraps.tsx; this file holds its title, description and the
-// longer text at the bottom. The old /fleet-wraps page moved in here on
-// 2026-12-28 and now redirects. Never put a wrap price in this file.
+// Full wraps (price only, its own view in src/views/VehicleWraps.tsx) and the DIY
+// fleet decal sets. Never put a wrap price in this file.
 export const VEHICLE_PAGES: ProductPage[] = [
   {
     slug: "vehicle-wraps",
     group: "vehicles",
-    navLabel: "Wraps and fleets",
-    blurb: "Tell me the job. At least five installers bid on it, I negotiate and you pick.",
-    metaTitle: "Vehicle Wraps and Fleet Lettering in Columbus: 5 Bids",
-    metaDescription:
-      "Full wraps, partial wraps and fleet lettering around Columbus. I write up your job, get at least five installers to bid on it and negotiate. You pick.",
-    eyebrow: "Wraps and fleets",
-    h1: "One wrap job. At least five installers bidding on it.",
-    tagline: "Tell me the job. I get the bids.",
-    lede: "Full wraps, partial wraps and fleet lettering around Columbus. I get the quotes, negotiate the price and bring you the best of them.",
+    navLabel: "Full wraps",
+    blurb: "Send photos and I'll price it.",
+    metaTitle: "Get a Full Van or Truck Wrap Priced in Columbus, Ohio",
+    metaDescription: "Need a full wrap on a work van or truck around Columbus? Send photos and I'll send back a price. Most work trucks do fine with a door decal kit from $99.",
+    h1: "Need a full wrap? I'll price it.",
+    lede: "Send photos of the vehicle and what you want on it. I'll send back a price. Most work trucks don't need one, though.",
     hero: {
-      src: "/photos/diy/auc.jpg",
-      alt: "Five installers hold up numbered bidding paddles in front of a blank white van",
+      src: "/photos/diy/fleet.jpg",
+      alt: "Five matching white vans numbered 07 to 11 against a red wall",
     },
     options: [],
-    uses: [],
+    sections: [],
+    faqs: [],
+    related: ["vehicle-lettering", "fleet-wraps"],
+    industries: ["roofing", "construction", "lawn-care-landscaping", "fleet-and-logistics", "food-and-beverage"],
+  },
+  {
+    slug: "fleet-wraps",
+    group: "vehicles",
+    navLabel: "Fleet decal sets",
+    blurb: "The same layout on every truck, with a numbered bag for each one.",
+    metaTitle: "DIY Fleet Decal Sets and Unit Numbers, Columbus, Ohio",
+    metaDescription: "Match every truck with a DIY fleet decal set: both doors, USDOT and unit numbers, one numbered bag per truck. 5 trucks from $645. Start with one truck.",
+    h1: "Fleet decal sets for Columbus service trucks",
+    lede: "The same layout on every truck, with its own numbered bag, unit number and USDOT. Your crew puts them on when a truck is parked.",
+    layout: "decal",
+    hero: {
+      src: "/photos/diy/fleet.jpg",
+      alt: "Five matching white vans numbered 07 to 11 against a red wall",
+    },
+    wide: true,
+    prices: ["kit-fleet-5", "kit-truck-doors", "kit-usdot"],
+    optionsTitle: "What each truck gets",
+    options: [
+      {
+        name: "Its own numbered bag",
+        detail: "Everything for truck 07 is in the bag marked 07. Nobody sorts letters in the parking lot.",
+        image: {
+          src: "/photos/diy/t3.jpg",
+          alt: "A fleet kit with one numbered bag for each truck",
+        },
+      },
+      {
+        name: "Both doors, same spot",
+        detail: "Every truck gets the same logo, colors and phone number, measured from the same edge.",
+        image: {
+          src: "/photos/diy/s2.jpg",
+          alt: "A decal taped to a truck door with a hand holding a tape measure under it",
+        },
+      },
+      {
+        name: "Unit numbers and USDOT",
+        detail: "Unit numbers so you know who called about truck 9. USDOT on both sides, sized to read from 50 feet.",
+      },
+      {
+        name: "Different body styles",
+        detail: "Vans, pickups and box trucks each get their own layout, and you approve a proof for each kind.",
+        image: {
+          src: "/photos/diy/truck.jpg",
+          alt: "A white work truck with red lettering on the door",
+        },
+      },
+    ],
+    how: {
+      title: "Start with one truck",
+      steps: [
+        ["Do one", "Put the first set on one truck. The practice decal comes first."],
+        ["Look at it", "Step back across the lot. If something needs to move, tell me before you do the rest."],
+        ["Do the others", "Take them one at a time as they're parked. There are two squeegees, so two people can work."],
+      ],
+      where: "Flat doors on factory paint. Send me a photo of each kind of truck you run and I'll tell you which ones your crew can do.",
+    },
+    choose: {
+      title: "Which trucks can your crew do?",
+      rows: [
+        ["Flat doors, factory paint", "Use the fleet set"],
+        ["Rivets, ribs or deep curves", "Send a photo first"],
+        ["Peeling clear coat or rust", "Fix the paint before any decal"],
+        ["A truck you'll sell this year", "[Magnets](/car-magnets), if the doors are steel"],
+      ],
+    },
     sections: [
       {
-        heading: "Full wrap, partial wrap or lettering?",
-        body: "A full wrap covers every painted panel. It gets the most attention and hides a tired paint job. It also costs the most, so it makes the most sense on a vehicle you plan to keep and drive hard. Box trucks and trailers have big flat sides, which makes them the best billboards you can own.\n\nA partial wrap covers the sides, doors and back and lets the paint fill in the rest. If the vehicle color works with your brand, a partial can look close to a full wrap for a lot less.\n\nLettering is your logo, name, phone and website in vinyl. If you have five trucks and a tight budget, lettering on all five usually beats a full wrap on one. You can do that with [a kit you put on yourself](/diy-decal-kits) or have me install it. See [vehicle lettering](/vehicle-lettering).",
+        heading: "Keep the next truck matching",
+        body: "I keep your art, colors and sizes on file. When you buy another van, send me the make and the unit number. It gets the same layout, so truck nine matches truck one.",
       },
       {
-        heading: "What affects the cost of a vehicle wrap?",
-        body: "Size is the big one. A box truck has a lot more surface than a pickup, and a full wrap on a high-roof van takes more vinyl and more install time than a partial on a smaller vehicle.\n\nAfter size comes coverage, design work and the shape of the vehicle. Deep curves, rivets and bumpers take longer to wrap clean. Paint condition matters too. Vinyl needs a solid surface, so peeling clear coat or rust has to be dealt with first.\n\nI don't set the price. The installers do, and they all bid on the same job sheet. The year, make and model plus a few photos are enough to start one.",
+        heading: "Why matching trucks matter",
+        body: "Five trucks with five different looks read like five companies. Five that match look like one business that's busy all over town.\n\nIt helps at the door too. When a homeowner sees the van in the driveway, they know who's knocking.",
       },
-      {
-        heading: "How long does a vehicle wrap last, and how do you care for it?",
-        body: "A good commercial wrap lasts for years, not months. How many depends on the vinyl, how much sun the vehicle sees, Ohio winters and road salt, and how it gets washed. Flat surfaces like the hood and roof take the most sun and usually wear first.\n\nCare is simple. Hand wash with mild soap. Skip the brush car washes. Keep a pressure washer away from the edges and seams. Get bird droppings, fuel and tree sap off quickly, before they bake in.\n\nWhen it's time to come off, a wrap that was installed and removed the right way on sound factory paint generally leaves the paint underneath in good shape. That helps at trade-in time.",
-      },
-      {
-        heading: "Why give every truck in the fleet the same look?",
-        body: "Five trucks with five different looks read like five different companies. Five trucks in the same design read like one established business that's busy all over town. People notice the repeat. See the same van in Westerville on Monday and Hilliard on Thursday, and your name sticks.\n\nA matching fleet also makes your crew easier to trust. When a homeowner sees a marked van pull into the driveway, they know who's at the door before anyone gets out.\n\nThe rules are simple: same logo, same colors, same phone number in the same spot on every vehicle.",
-      },
-      {
-        heading: "Do you have to wrap every truck?",
-        body: "No. Most fleets aren't all new. Put full or partial wraps on the vans you'll keep for years, and put matching door lettering on the older trucks you plan to replace. Same fonts, same colors, same logo. From the street it reads as one fleet.\n\nNobody can park the whole fleet for a week, either. Tell me which trucks can be down on which days. That goes on the job sheet, so installers bid on doing one truck, or a couple, at a time while the rest keep running jobs.",
-      },
+    ],
+    send: [
+      "How many trucks, and the make of each",
+      "One photo of each kind of truck, side on",
+      "Your logo, phone and USDOT number",
+      "The unit numbers you want on them",
     ],
     faqs: [
       {
-        q: "Is a partial wrap worth it?",
-        a: "For a lot of trades, yes. A partial covers the panels people actually look at and lets your paint do the rest. If the vehicle color works with your brand, you get most of the look for a lot less.",
+        q: "How much does it cost to letter a fleet?",
+        a: "A set for 5 trucks starts at $645, with both doors, USDOT and unit numbers in one color. You put it on. For more trucks, send me the count and I'll price it.",
       },
       {
-        q: "Will a vehicle wrap damage my paint?",
-        a: "On factory paint in good shape, a wrap that's installed and removed the right way generally won't. It can even shield the paint from sun and light scratches. Repainted panels and peeling clear coat are the exception, so I'll ask about paint condition up front.",
+        q: "Do I have to order for every truck at once?",
+        a: "No. Order one, put it on, and make sure you like it. I keep the file, so the rest match.",
       },
       {
-        q: "Can a leased vehicle be wrapped?",
-        a: "Usually, yes. Check your lease terms first. Because a wrap comes off, a lot of businesses wrap leased vans and have the graphics removed before turn-in.",
+        q: "Can you match vans, pickups and box trucks?",
+        a: "Yes. The layout gets fitted to each kind of truck, and the logo and phone number land in the same spot on all of them.",
       },
       {
-        q: "Can the look match across vans, pickups and box trucks?",
-        a: "Yes. The layout gets fitted to each body style, so the logo, colors and phone number land in the same place on every one.",
+        q: "Can you put them on for us?",
+        a: "Around Columbus, ask me. Tell me how many trucks and where they're parked.",
       },
       {
-        q: "Can I add vehicles to the fleet later?",
-        a: "Yes. I keep the art on file, so a new van can match the rest.",
-      },
-      {
-        q: "Which vehicles do you take on?",
-        a: "Ones that work for your business: work vans, pickups, box trucks, trailers and food trucks around Columbus and Central Ohio.",
+        q: "What if one gets messed up?",
+        a: "I cut you one replacement free. Tell me the unit number and which side.",
       },
     ],
-    related: [],
-    industries: ["roofing", "construction", "lawn-care-landscaping", "fleet-and-logistics", "food-and-beverage"],
+    also: "One truck to letter? See [truck door lettering](/vehicle-lettering). Shirts to match are on the [custom apparel](/custom-apparel) page. Need a full wrap? [Send photos and I'll price it](/vehicle-wraps).",
+    related: ["vehicle-lettering", "car-magnets", "custom-apparel", "vehicle-wraps"],
+    industries: ["fleet-and-logistics", "roofing", "construction", "lawn-care-landscaping"],
   },
 ];

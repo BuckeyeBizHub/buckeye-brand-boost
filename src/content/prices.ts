@@ -3,8 +3,8 @@
 // every page that shows it updates: product pages, the pricing page and the
 // structured data Google reads.
 //
-// No wrap price: since 2026-12-28 David doesn't quote his own wraps. He takes
-// the job to at least five installers. Don't add one back.
+// Wraps are price only: people send photos and get a price back. No wrap prices
+// on the site. No bids, no negotiating, no arranging installers.
 //
 // Never put vendor names or costs in this file. It ships to the browser.
 

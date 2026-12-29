@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { ArrowRight, Check, Phone } from "lucide-react";
 import { breadcrumbLd } from "@/lib/schema";
+import { responsive, SIZES } from "@/lib/responsive-image";
 import { davidPersonSchema } from "@/lib/structured-data";
+import { cn } from "@/lib/utils";
 import { CtaBand, Crumbs } from "@/components/site/blocks";
-import { ButtonLink, Container, Eyebrow, JsonLd, PHONE_DISPLAY, PHONE_HREF, Section, SectionHead } from "@/components/site/ui";
-
-const davidHero = "/assets/david-stein-portrait.jpg";
+import { Band, H2, WRAP } from "@/components/site/product";
+import { ButtonLink, JsonLd, PHONE_DISPLAY, PHONE_HREF } from "@/components/site/ui";
 
 const stats = [
   { value: "20+", label: "Years running Central Ohio businesses" },
@@ -33,22 +33,22 @@ const timeline = [
   {
     years: "Today",
     title: "Buckeye Biz Hub",
-    body: "Co-founder, and the person who runs it day to day. He lines up your printing, signs and fleet graphics through trusted print partners and installers, and you deal with him start to finish.",
+    body: "Co-founder, and the person who runs it day to day. He lines up your decals, printing, signs and shirts through trusted print partners, and you deal with him start to finish.",
   },
 ];
 
 const serviceCards = [
   {
-    title: "Branding concierge",
-    body: "Printing, promo products, vehicle graphics, signs and embroidered apparel, handled for you. David shops his print partners and installers for the right quality and price. You skip the markup of a single shop.",
+    title: "Printing, signs and shirts",
+    body: "Banners, yard signs, tents, cards, work orders, mailers, shirts and labels, handled for you. You send a photo or a logo, approve a proof, and it ships to your door.",
     linkText: "See what we make",
     href: "/services",
   },
   {
-    title: "Fleet branding",
-    body: "Most service businesses don't need full wraps. They need every vehicle branded at a price that makes sense. Truck or van door lettering starts at $249, installed. If you do want wraps, David gets at least five installers to bid.",
-    linkText: "See wraps and fleets",
-    href: "/vehicle-wraps",
+    title: "Truck and door decals",
+    body: "Kits you put on yourself, starting at $99 for both truck doors, with the tools and a card for every step. If you'd rather not, he installs door decals around Columbus from $249.",
+    linkText: "See the kits",
+    href: "/diy-decal-kits",
   },
   {
     title: "Marketing and business advisor",
@@ -61,7 +61,7 @@ const serviceCards = [
 const bestFit = [
   "Owner-operators who spend their own money and make their own calls",
   "Established Central Ohio businesses that have outgrown DIY but don't need a full agency",
-  "Service businesses with fleets: roofing, HVAC, plumbing, moving, landscaping. Every vehicle branded without blowing the budget.",
+  "Service businesses with fleets: roofing, HVAC, plumbing, moving, landscaping. Your name on every truck without blowing the budget.",
   "Owners at a turning point: scaling up, adding a service, getting ready to sell, or figuring out why marketing isn't working",
   "Owners who want straight advice from someone who has built businesses, not theory from someone who has only advised them",
 ];
@@ -71,102 +71,85 @@ export default function About() {
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
   ];
-
   return (
     <>
       <JsonLd data={[breadcrumbLd(crumbs), davidPersonSchema()]} />
 
-      {/* Hero */}
-      <section className="bg-paper">
-        <Container className="grid grid-cols-1 gap-10 pb-14 pt-8 md:grid-cols-[1.3fr_1fr] md:items-center md:gap-14 md:pb-20 md:pt-12">
+      <section className={cn(WRAP, "pb-10 pt-7 md:pb-14 md:pt-10")}>
+        <Crumbs items={[{ name: "Home", href: "/" }, { name: "About" }]} />
+        <h1 className="text-[clamp(2.3rem,5.4vw,4.6rem)]">Branding advice from someone who&apos;s built businesses</h1>
+        <div className="mt-9 grid gap-x-16 gap-y-8 md:grid-cols-[1fr_1.15fr]">
+          <figure>
+            <img
+              src="/assets/david-stein-portrait.jpg"
+              {...responsive("/assets/david-stein-portrait.jpg", SIZES.hero)}
+              alt="David Stein, co-founder of Buckeye Biz Hub in Central Ohio"
+              fetchPriority="high"
+              decoding="async"
+              className="aspect-[4/5] w-full bg-cream object-cover object-top"
+            />
+            <figcaption className="border-t-[3px] border-ink pt-3">
+              <b>David Stein</b>
+              <span className="block text-muted-foreground">Co-founder, Buckeye Biz Hub. Columbus, Ohio.</span>
+            </figcaption>
+          </figure>
           <div>
-            <Crumbs items={[{ name: "Home", href: "/" }, { name: "About" }]} />
-            <Eyebrow>About Buckeye Biz Hub</Eyebrow>
-            <h1 className="text-[clamp(2.5rem,5.6vw,4.5rem)]">Branding advice from someone who&apos;s built businesses</h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-body">
+            <p className="text-[1.25rem] leading-relaxed text-body">
               David Stein co-founded Buckeye Biz Hub and runs it day to day. He has managed a family repair shop,
               co-founded a patented product company and built a hospitality group. He&apos;s lived the problems
               you&apos;re dealing with, and that&apos;s what he brings to Central Ohio owners.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href="/contact">Get a free quote</ButtonLink>
+              <ButtonLink href="/contact">Get a price</ButtonLink>
               <ButtonLink href={PHONE_HREF} variant="outline">
-                <Phone className="h-4 w-4" aria-hidden />
                 {PHONE_DISPLAY}
               </ButtonLink>
             </div>
+            <dl className="mt-10 border-b-[3px] border-ink">
+              {stats.map((x) => (
+                <div key={x.label} className="grid items-baseline gap-x-6 gap-y-1 border-t-[3px] border-ink py-3.5 sm:grid-cols-[14rem_1fr]">
+                  <dt className="order-2 text-body">{x.label}</dt>
+                  <dd className="order-1 font-display text-[1.9rem] leading-none">{x.value}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
-          <figure className="mx-auto w-full max-w-[380px] overflow-hidden rounded-2xl border border-border bg-cream md:max-w-none">
-            <img
-              src={davidHero}
-              alt="David Stein, co-founder of Buckeye Biz Hub in Central Ohio"
-              fetchPriority="high"
-              decoding="async"
-              className="aspect-[4/5] w-full object-cover object-top"
-            />
-            <figcaption className="border-t border-border bg-white px-5 py-4">
-              <p className="font-semibold text-ink">David Stein</p>
-              <p className="text-sm text-muted-foreground">Co-founder, Buckeye Biz Hub. Columbus, Ohio.</p>
-            </figcaption>
-          </figure>
-        </Container>
+        </div>
       </section>
 
-      {/* Numbers */}
-      <section className="border-t border-border bg-white">
-        <Container className="py-12 md:py-16">
-          <dl className="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
-            {stats.map((s) => (
-              <div key={s.label} className="flex flex-col gap-2 bg-white p-6">
-                <dt className="order-2 text-sm text-muted-foreground">{s.label}</dt>
-                <dd className="order-1 font-display text-[2rem] leading-none text-ink">{s.value}</dd>
-              </div>
-            ))}
-          </dl>
-        </Container>
-      </section>
-
-      {/* Track record */}
-      <Section bordered>
-        <SectionHead
-          eyebrow="The operator behind Buckeye Biz Hub"
-          title="Three companies. Three industries. 20+ years of operating."
-          intro="Most marketing consultants have never run a business. They've worked at agencies and taken courses. David has helped run three."
-        />
-        <ol className="divide-y divide-border border-y border-border">
+      <Band tone="ink">
+        <h2 className={cn(H2, "max-w-4xl")}>Three companies. Three industries. 20+ years of operating.</h2>
+        <p className="mt-5 max-w-[60ch] text-[1.1rem]">
+          Most marketing consultants have never run a business. They&apos;ve worked at agencies and taken courses. David
+          has helped run three.
+        </p>
+        <ol className="mt-10">
           {timeline.map((t) => (
-            <li key={t.title} className="grid grid-cols-1 gap-2 py-7 md:grid-cols-[180px_1fr] md:gap-10">
-              <p className="pt-1.5 text-sm font-bold text-quiet">{t.years}</p>
-              <div>
-                <h3 className="font-display text-[1.6rem] leading-tight">{t.title}</h3>
-                <p className="mt-2 max-w-3xl text-body">{t.body}</p>
-              </div>
+            <li key={t.title} className="grid gap-x-10 gap-y-2 border-t-[3px] border-white py-6 md:grid-cols-[11rem_1fr_1.5fr]">
+              <p className="font-bold">{t.years}</p>
+              <h3 className="text-[1.5rem]">{t.title}</h3>
+              <p className="text-white/85">{t.body}</p>
             </li>
           ))}
         </ol>
-        <p className="mt-6 text-sm text-muted-foreground">He holds a psychology degree from The Ohio State University.</p>
-      </Section>
+        <p className="border-t-[3px] border-white pt-5 text-white/85">He holds a psychology degree from The Ohio State University.</p>
+      </Band>
 
-      {/* Quote */}
-      <Section tone="cream">
-        <figure className="mx-auto max-w-4xl">
-          <blockquote className="font-display text-[clamp(1.6rem,3.2vw,2.4rem)] leading-snug text-ink">
+      <Band>
+        <figure>
+          <blockquote className="max-w-[26ch] font-display text-[clamp(1.7rem,3.9vw,3.1rem)] leading-[1.08] sm:max-w-none">
             &ldquo;I&apos;ve spent over 20 years building businesses in Central Ohio. I&apos;ve failed, succeeded,
             scaled, sold and started again. Most owners don&apos;t need more marketing theory. They need someone
             who&apos;s been where they are and will tell them what works.&rdquo;
           </blockquote>
-          <figcaption className="mt-6 text-sm font-semibold text-muted-foreground">David Stein, co-founder</figcaption>
+          <figcaption className="mt-6 font-bold">David Stein, co-founder</figcaption>
         </figure>
-      </Section>
+      </Band>
 
-      {/* Why it matters */}
-      <Section tone="white" bordered>
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-[1fr_1.4fr] md:gap-16">
-          <div>
-            <Eyebrow>Advice from an operator</Eyebrow>
-            <h2 className="text-[clamp(2rem,4.2vw,3.25rem)]">Why this matters for your business</h2>
-          </div>
-          <div className="space-y-4 text-[1.0625rem] leading-relaxed text-body">
+      <Band tone="grey">
+        <div className="grid gap-x-16 gap-y-7 md:grid-cols-[1fr_1.4fr]">
+          <h2 className={H2}>Why this matters for your business</h2>
+          <div className="space-y-4 text-[1.1rem] leading-relaxed text-body">
             <p>
               Most consultants who tell you to spend on branding have never made Friday payroll with their own money.
               David has. He&apos;s also been up at 3 AM wondering if next month&apos;s revenue will land.
@@ -174,54 +157,43 @@ export default function About() {
             <p>
               That changes the advice. Sometimes the answer is spend less, on the one thing that moves your business.
               Sometimes the problem is operations, and marketing won&apos;t fix it. Sometimes you don&apos;t need a
-              full wrap on one truck. You need door lettering on every truck you own.
+              bigger campaign. You need door lettering on every truck you own.
             </p>
           </div>
         </div>
-      </Section>
+      </Band>
 
-      {/* Three ways */}
-      <Section bordered>
-        <SectionHead eyebrow="How David helps" title="Three ways to work with David" />
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
-          {serviceCards.map((card) => (
-            <Link
-              key={card.title}
-              href={card.href}
-              className="card-lift group flex flex-col rounded-xl border border-border bg-white p-6 md:p-7"
-            >
-              <h3 className="font-display text-[1.6rem] leading-tight text-ink">{card.title}</h3>
-              <p className="mt-3 flex-1 text-[0.975rem] text-body">{card.body}</p>
-              <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-ink">
-                {card.linkText}
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden />
-              </span>
-            </Link>
+      <Band>
+        <h2 className={cn(H2, "mb-9")}>Three ways to work with David</h2>
+        <ul>
+          {serviceCards.map((c) => (
+            <li key={c.title} className="grid gap-x-12 gap-y-2 border-t-[3px] border-ink py-6 md:grid-cols-[1fr_1.5fr_12rem] md:items-baseline">
+              <h3 className="text-[1.55rem]">{c.title}</h3>
+              <p className="text-body">{c.body}</p>
+              <Link href={c.href} className="font-semibold underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">
+                {c.linkText}
+              </Link>
+            </li>
           ))}
-        </div>
-      </Section>
+        </ul>
+      </Band>
 
-      {/* Best fit */}
-      <Section tone="white" bordered>
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-[1fr_1.4fr] md:gap-16">
-          <div>
-            <Eyebrow>Best-fit clients</Eyebrow>
-            <h2 className="text-[clamp(2rem,4.2vw,3.25rem)]">Who David works with best</h2>
-          </div>
-          <ul className="space-y-4">
-            {bestFit.map((item) => (
-              <li key={item} className="flex gap-3 text-body">
-                <Check className="mt-1 h-4 w-4 shrink-0 text-brand" aria-hidden />
-                <span>{item}</span>
+      <Band rule>
+        <div className="grid gap-x-16 gap-y-7 md:grid-cols-[1fr_1.4fr]">
+          <h2 className={H2}>Who David works with best</h2>
+          <ul className="border-b border-ink/40">
+            {bestFit.map((x) => (
+              <li key={x} className="border-t border-ink/40 py-4 text-[1.08rem] text-body">
+                {x}
               </li>
             ))}
           </ul>
         </div>
-      </Section>
+      </Band>
 
       <CtaBand
         title="Ready to work with an operator?"
-        body="Branding, fleet graphics or strategy, it starts the same way. We talk about what you're trying to do. No pressure, no obligation."
+        body="Decals, printing or strategy, it starts the same way. We talk about what you're trying to do. No pressure, no obligation."
       />
     </>
   );

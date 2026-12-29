@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Archivo } from "next/font/google";
+import { Archivo, Commissioner } from "next/font/google";
 import Providers from "./providers";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -13,8 +13,10 @@ import { META_DOMAIN_VERIFICATION } from "@/lib/tracking";
 import { SITE_URL } from "@/lib/structured-data";
 import "@/index.css";
 
-// Archivo, loaded once for the whole site (width axis for the wide headlines).
-const archivo = Archivo({ subsets: ["latin"], variable: "--font-archivo", display: "swap", axes: ["wdth"] });
+// Commissioner is the page font (flare and volume axes for the headlines).
+// Archivo is only for the lettering on the product pictures.
+const commissioner = Commissioner({ subsets: ["latin"], variable: "--font-commissioner", display: "swap", axes: ["FLAR", "VOLM"] });
+const archivo = Archivo({ subsets: ["latin"], variable: "--font-archivo", display: "swap", preload: false, axes: ["wdth"] });
 
 const GA4_ID = "G-WY6SCF05ZZ";
 
@@ -65,7 +67,7 @@ const localBusiness = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={archivo.variable}>
+    <html lang="en" className={`${commissioner.variable} ${archivo.variable}`}>
       <body>
         <script
           type="application/ld+json"

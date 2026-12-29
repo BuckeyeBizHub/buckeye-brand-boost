@@ -23,6 +23,9 @@ export function breadcrumbLd(items: { name: string; path: string }[]) {
   };
 }
 
+/** Page copy links look like [words](/page). Structured data gets the words only. */
+const plain = (t: string) => t.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1");
+
 export function faqLd(faqs: Faq[]) {
   return {
     "@context": "https://schema.org",
@@ -30,7 +33,7 @@ export function faqLd(faqs: Faq[]) {
     mainEntity: faqs.map((f) => ({
       "@type": "Question",
       name: f.q,
-      acceptedAnswer: { "@type": "Answer", text: f.a },
+      acceptedAnswer: { "@type": "Answer", text: plain(f.a) },
     })),
   };
 }

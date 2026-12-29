@@ -34,9 +34,11 @@ Vercel (team "Buckeye Biz Hub"), deployed by merging to `main`. Read
   customer names, results or statistics. Prices come only from
   `src/content/prices.ts` (approved by David). Photos are described as what
   they show, never as a past job unless the file name ends in `-real`.
-- **No wrap prices, ever.** We don't quote, sell or install our own wraps. We
-  write up the job, take it to at least five installers and negotiate; the
-  customer picks. `node scripts/check-site-copy.mjs` prints WAIT for answers
+- **Wraps are price only. No wrap prices on the site. No bids, no negotiating,
+  no arranging installers.** Someone can send photos and get a price. A wrap
+  shop does the work and the customer sets the dates with them. DIY decals
+  lead; installing truck door and shop door decals around Columbus is the
+  second option. `node scripts/check-site-copy.mjs` prints WAIT for answers
   David still owes. Never publish while one is open.
 - Pages are data: product and industry pages live in `src/content/` and
   render through `src/app/[slug]`. Add a page there, not as a new route.

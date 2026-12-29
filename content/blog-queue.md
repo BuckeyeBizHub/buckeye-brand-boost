@@ -4,8 +4,8 @@ The auto blogger (see docs/auto-blogger.md) takes the first unchecked topic,
 writes the post, and checks the box in the same pull request. Add, remove or
 reorder lines freely. Each line is: topic | page it must link | suggested image.
 
-Topics come from service and industry pages that no post supports yet,
-starting with the homepage targets (labels, decals, truck lettering).
+The order rotates: decal how-to, banners and signs, event displays, cards and
+forms. No posts about vehicle wraps, and none that lead with food labels.
 
 - [x] Roll labels vs sheet labels: which one a Columbus small business actually needs | /custom-labels | pick the closest image in public/assets
 - [x] What DOT numbers and USDOT lettering an Ohio work truck needs, and how to get them on the door | /vehicle-lettering | /assets/decal-dot-numbers.jpg
@@ -22,14 +22,21 @@ starting with the homepage targets (labels, decals, truck lettering).
 - [x] Raffle tickets and printing for a winter fundraiser: numbering, stubs and sponsor logos | /raffle-and-event-tickets | /assets/raffle-tickets-numbered-stubs.jpg
 - [x] Carbonless forms and work order books for contractors: setting them up before the new year | /carbonless-forms | /photos/roofing-carbonless-form.jpg
 - [ ] How to measure a truck door for lettering before you order | /diy-decal-kits | /photos/diy/s2.jpg
+- [ ] How to hang a banner on a fence so the wind doesn't tear it | /banners-and-flags | /assets/banner-mesh-product.jpg
+- [ ] What to bring for your first 10 x 10 booth: tent, table cover and banner | /event-tents | /assets/tents-table-throws-bar-rails.jpg
+- [ ] 2, 3 or 4 part work orders: who keeps which copy | /carbonless-forms | /photos/roofing-carbonless-form.jpg
 - [ ] How to take old vinyl lettering off a truck door or shop window | /diy-decal-kits | /photos/diy/t2.jpg
+- [ ] Yard signs, A-frames or aluminum: which one your shop needs out front | /yard-signs-and-signage | /assets/a-frame-signs-sidewalk.jpg
+- [ ] Retractable banners: what to print up high and what the table hides | /trade-show-displays | /assets/banner-retractable.jpg
+- [ ] Restaurant menus and table tents: paper, lamination and when to reprint | /menus-and-table-tents | /assets/menus-hero.jpg
 - [ ] Putting vinyl decals on in cold weather: what an Ohio winter changes | /diy-decal-kits | /photos/diy/s5.jpg
+- [ ] Vinyl or mesh: picking a banner for a job site | /banners-and-flags | /assets/banner-vinyl-product.jpg
+- [ ] Weighing down an event tent: stakes, sandbags and what a windy field does | /event-tents | /assets/tents-table-throws-bar-rails.jpg
+- [ ] Letterhead and envelopes still matter for contractors and professional offices: here's when | /letterhead-and-envelopes | /assets/letterhead-hero.jpg
 - [ ] Changing the store hours on your door without redoing the whole window | /diy-decal-kits | /photos/diy/sd.jpg
+- [ ] Catalogs and booklets: page counts, binding and planning a print run | /catalogs-and-booklets | /assets/catalogs-hero.jpg
 - [ ] Which surfaces a vinyl decal sticks to, and which ones to skip | /diy-decal-kits | /photos/diy/s1.jpg
 - [ ] How to line up lettering so both truck doors match | /diy-decal-kits | /photos/diy/truck.jpg
-- [ ] Restaurant menus and table tents: paper, lamination and when to reprint | /menus-and-table-tents | /assets/menus-hero.jpg
-- [ ] Letterhead and envelopes still matter for contractors and professional offices: here's when | /letterhead-and-envelopes | /assets/letterhead-hero.jpg
-- [ ] Catalogs and booklets: page counts, binding and planning a print run | /catalogs-and-booklets | /assets/catalogs-hero.jpg
 - [ ] Custom packaging for Ohio makers: boxes, inserts and labels that work together | /packaging | pick the closest image in public/assets
 - [ ] When a rebrand makes sense for a Columbus small business, and what to change first | /full-rebrand-kits | /assets/rebrand-kit-hero.jpg
 - [ ] Wall and floor graphics for offices, gyms and retail spaces | /wall-and-floor-graphics | /assets/decal-floor-wall.jpg

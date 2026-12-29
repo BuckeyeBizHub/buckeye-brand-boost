@@ -1,3 +1,4 @@
+import type { ArtId } from "@/components/diy/name-art";
 import type { PriceKey } from "./prices";
 
 export type ProductGroup = "labels" | "signs" | "print" | "apparel" | "vehicles" | "gear" | "more";
@@ -7,6 +8,8 @@ export interface Img {
   src: string;
   /** Describe what's in the picture. Never claim it's a past job. */
   alt: string;
+  /** Where to keep the picture centered when it's cropped, e.g. "80% 50%". */
+  pos?: string;
 }
 
 export interface Faq {
@@ -25,49 +28,83 @@ export interface GarmentStyle {
   image?: Img;
 }
 
+/** How the page is put together. Pages of different types must not look like each other. */
+export type ProductLayout = "decal" | "sign" | "event" | "paper" | "mailer" | "wear" | "label" | "hub" | "plain";
+
+export interface ProductOption {
+  name: string;
+  /** What it is and what it's good for. One or two short sentences. */
+  detail: string;
+  image?: Img;
+  /** A product picture with the typed name on it, instead of a photo. */
+  art?: ArtId;
+  /** Another page about this option. */
+  href?: string;
+}
+
 /** One product or service page, rendered by ProductPageView at /<slug>. */
 export interface ProductPage {
   slug: string;
   group: ProductGroup;
-  /** Short name for menus and cards, e.g. "Custom labels". */
+  /** Short name for menus and lists, e.g. "Yard signs". */
   navLabel: string;
-  /** One line for cards and menus (under 90 characters). */
+  /** One line for lists and menus (under 90 characters). */
   blurb: string;
-  /** <title>. 50 to 60 characters, primary keyword first, ends with "Columbus, Ohio" or "Columbus" when it fits. */
+  /** <title>. 50 to 60 characters, what it is first, with Columbus. */
   metaTitle: string;
-  /** Meta description, 140 to 160 characters, includes a starting price when there is one. */
+  /** Meta description, 140 to 160 characters, with a starting price when there is one. */
   metaDescription: string;
-  /** Short label used above section headings, e.g. "Labels and decals". */
-  eyebrow: string;
-  /** The page's H1: primary keyword plus city, e.g. "Custom Labels and Roll Labels in Columbus, Ohio". Shown as the small label above the tagline. */
+  /** What a person would say, with the product and Columbus in it. */
   h1: string;
-  /** The big headline under the H1, e.g. "Custom labels for the stuff you sell." */
-  tagline: string;
-  /** Two or three short sentences under the H1. */
+  /** One or two short lines under the H1. */
   lede: string;
-  /** Shows "Want to put it on yourself? See the kits." near the top, linked to /diy-decal-kits. */
-  diyKitLine?: boolean;
+  /** "plain" pages only: a bold line under the H1. */
+  tagline?: string;
+  layout?: ProductLayout;
+  /** Shows the "Try your business name" picture instead of the photo. */
+  art?: ArtId;
   hero: Img;
-  /** Starting prices shown on the page, in order. */
+  /** The photo runs the full width of the page. */
+  wide?: boolean;
+  /** Starting prices, from prices.ts. The first one sits beside the H1. */
   prices?: PriceKey[];
-  /** Hub pages only: groups of child page slugs, shown as cards right after the hero. */
-  children?: { heading: string; intro?: string; slugs: string[] }[];
+  /** Hub pages only: groups of page slugs, shown as photo rows. */
+  children?: { heading: string; slugs: string[] }[];
+  optionsTitle?: string;
+  options: ProductOption[];
   /** Garment pages only: popular styles, shown without prices. */
   styles?: GarmentStyle[];
-  /** What we make: 4 to 8 options, each one or two sentences. Photo tiles
-   *  replace the text list only when every option has an image. */
-  options: { name: string; detail: string; image?: Img }[];
-  /** Who buys it / what it's for. 4 to 8 short items. */
-  uses: string[];
-  /** Two to four longer sections, each an H2 and 1 to 3 short paragraphs (separate paragraphs with a blank line). Real SEO copy. Link another page with [words](/slug). */
+  /** Three real steps, and where it works. `six` shows the six photo steps from the kits page. */
+  how?: { title: string; steps?: [string, string][]; six?: boolean; where?: string; note?: string };
+  /** The material, size or fold question people get wrong: [when, pick this]. */
+  choose?: { title: string; body?: string; rows: [string, string][] };
+  /** Longer sections. Separate paragraphs with a blank line. Link another page with [words](/slug). */
   sections: { heading: string; body: string; image?: Img }[];
-  /** Optional short true story. Only facts David has stated. */
-  story?: { heading: string; body: string };
+  /** What to send David to get a price. */
+  send?: string[];
+  /** "plain" pages only: who it's for. */
+  uses?: string[];
   faqs: Faq[];
-  /** Slugs of related product pages, 3 to 4. */
+  /** A sentence or two that links to pages people also need. */
+  also?: string;
+  /** Slugs of related product pages. */
   related: string[];
   /** Industry slugs this product matters to, optional. */
   industries?: string[];
+}
+
+/** One of the three big photos an industry page opens with. */
+export interface IndustryFirst {
+  name: string;
+  text: string;
+  href: string;
+  image?: Img;
+  /** The product picture with a made-up name on it, instead of a photo. */
+  art?: ArtId;
+  /** The words on it until someone types a name, and the small line on banners. */
+  sample?: string;
+  tag?: string;
+  price?: PriceKey;
 }
 
 /** One industry page, rendered by IndustryPageView at /<slug>. */
@@ -77,20 +114,19 @@ export interface IndustryPage {
   blurb: string;
   metaTitle: string;
   metaDescription: string;
-  eyebrow: string;
-  /** Keyword H1, same rules as product pages. */
   h1: string;
-  /** The big headline under the H1. */
-  tagline: string;
   lede: string;
+  /** How the first three photos are laid out. */
+  look: "trade" | "office" | "wide" | "split";
+  /** Used on /industries and for link previews. */
   hero: Img;
-  /** The jobs this kind of business needs done, each pointing at product pages. 3 to 6. */
-  needs: { heading: string; body: string; products: string[] }[];
-  /** Two or three longer sections, same rules as product pages. */
+  /** The first three things this trade orders. */
+  first: [IndustryFirst, IndustryFirst, IndustryFirst];
+  restTitle: string;
+  /** Everything else: [name, one line, link]. */
+  rest: [string, string, string][];
   sections: { heading: string; body: string }[];
-  /** Product slugs to feature as cards, 4 to 8. */
-  featured: string[];
-  /** Starting prices to show, optional. */
   prices?: PriceKey[];
   faqs: Faq[];
+  ending: { title: string; body: string };
 }
