@@ -62,6 +62,7 @@ describe("photos, prices and endings", () => {
       ...SEND_STEPS.map((s) => s.img),
       ...diy.TOOL_JOBS.map((x) => x.img),
       ...diy.KITS.map((x) => x.img),
+      ...diy.DOOR_LEVELS.map((x) => x.img),
       ...diy.STEPS.map((x) => x.img),
       ...PRODUCTS.flatMap((p) => [p.hero.src, ...p.options.flatMap((o) => (o.image ? [o.image.src] : []))]),
       ...INDUSTRIES.flatMap((i) => [i.hero.src, ...i.first.flatMap((f) => (f.image ? [f.image.src] : []))]),
@@ -75,6 +76,8 @@ describe("photos, prices and endings", () => {
     expect(diy.KITS.flatMap((k) => k.kit.map((r) => r[1]))).toEqual([
       "from $99", "from $125", "from $27", "from $99", "from $139", "from $55", "from $645", "Ask us",
     ]);
+    expect(diy.DOOR_LEVELS.flatMap((d) => d.rows.map((r) => r[1]))).toEqual(["from $50", "from $99", "from $125"]);
+    expect(PRICES["car-magnets"].from).toBe(49);
     expect(PRICES["door-lettering"].from).toBe(249);
     expect(PRICES["window-lettering"].from).toBe(149);
     expect(PRICES["shop-door-color-installed"].from).toBe(199);

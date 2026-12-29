@@ -285,12 +285,21 @@ export const LABEL_PAGES: ProductPage[] = [
       src: "/photos/diy/s6.jpg",
       alt: "A hand pulling the transfer tape off the North Fork Plumbing logo on a white truck door",
     },
-    prices: ["kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-fleet-5", "door-lettering"],
+    prices: ["kit-truck-doors", "door-basic", "kit-truck-doors-large", "kit-usdot", "kit-fleet-5", "door-lettering"],
     optionsTitle: "Pick what you need",
     options: [
       {
-        name: "Truck door kits",
-        detail: "Company name, phone and logo for both doors, in one color of outdoor cut vinyl. You put it on.",
+        name: "Basic door decals",
+        detail: "Your logo and phone number, printed in full color on one piece for each door. No tape to peel, no tools in the box.",
+        image: {
+          src: "/photos/diy/door-basic.jpg",
+          alt: "A navy North Fork Plumbing decal with a phone number, printed as one piece, on a white truck door",
+        },
+        href: "/diy-decal-kits",
+      },
+      {
+        name: "Deluxe door kits",
+        detail: "Separate cut letters in one color for both doors, spaced on transfer tape. The tools and step cards are in the box.",
         image: {
           src: "/photos/diy/truck.jpg",
           alt: "A white work truck with the North Fork Plumbing logo and phone number on the door",
@@ -369,9 +378,10 @@ export const LABEL_PAGES: ProductPage[] = [
       where: "Flat doors, tailgates and trailer sides with factory paint in good shape. Rivets, ribs and deep curves need a photo first.",
     },
     choose: {
-      title: "Kit, installed or magnets?",
+      title: "Basic, Deluxe, installed or magnets?",
       rows: [
-        ["Flat doors and a second pair of hands", "Do it yourself with a kit"],
+        ["A logo with several colors, on a budget", "Basic door decals"],
+        ["Letters with no background around them", "The Deluxe kit"],
         ["Rivets, ribs or deep curves", "Send a photo and we'll tell you"],
         ["You'd rather not touch it", "Have us install it around Columbus"],
         ["It's your own car, and you want it off on weekends", "[Car magnets](/car-magnets)"],
@@ -380,7 +390,7 @@ export const LABEL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "How much does truck lettering cost?",
-        body: "A kit you put on yourself starts at $99 for both doors at 20 x 10 inches, or $125 at 24 x 14. Add USDOT numbers on both sides from $27. A kit for 5 trucks starts at $645. [See what comes in the box](/diy-decal-kits).\n\nHave us install it and both doors start at $249, around Columbus.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. A full-color printed logo costs more than cut letters.",
+        body: "Basic door decals start at $50 a pair at 24 x 12 inches, printed in full color on one piece. A Deluxe kit with cut letters and the tools starts at $99 for both doors at 20 x 10 inches, or $125 at 24 x 14. Add USDOT numbers on both sides from $27. A kit for 5 trucks starts at $645. [See what comes in the box](/diy-decal-kits).\n\nHave us install it and both doors start at $249, around Columbus.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. Cut letters cost more than a printed piece because every letter is cut out and lined up on tape.",
       },
       {
         heading: "DOT number decals: what goes on the truck",
@@ -432,16 +442,16 @@ export const LABEL_PAGES: ProductPage[] = [
     group: "labels",
     navLabel: "Car magnets",
     blurb: "Magnetic signs for personal cars and trucks you also use for work.",
-    metaTitle: "Custom Car Magnets for Your Business, a Pair From $35",
-    metaDescription: "Custom car magnets for your business. Your name and number on the car for work, off for the weekend. A pair from $35. We ship anywhere in the US.",
+    metaTitle: "Custom Car Magnets for Your Business, a Pair From $49",
+    metaDescription: "Custom car magnets for your business. Your name and number on the car for work, off for the weekend. A pair from $49, shipping included in the US.",
     h1: "Car magnets, on for work and off at home",
-    lede: "They only stick to flat steel. Try a fridge magnet on the door before you order. If it holds, a pair starts at $35.",
+    lede: "They only stick to flat steel. Try a fridge magnet on the door before you order. If it holds, a pair starts at $49, shipping included.",
     layout: "decal",
     hero: {
       src: "/photos/diy/car-magnet-navy.jpg",
       alt: "A navy magnet with rounded corners, the North Fork Plumbing logo and a phone number on a white car door",
     },
-    prices: ["car-magnets", "door-lettering"],
+    prices: ["car-magnets", "car-magnets-24", "car-magnets-large", "door-basic"],
     optionsTitle: "Pick a shape and a spot",
     options: [
       {
@@ -486,9 +496,9 @@ export const LABEL_PAGES: ProductPage[] = [
       title: "What size car magnet fits your door?",
       body: "Measure the flat part of the door first, between the body lines. Your magnet has to fit inside that. Sizes are height x width in inches.",
       rows: [
-        ["A small car, or a door with a lot of creases", "12 x 18. Logo and phone number"],
-        ["A sedan or SUV with a longer flat spot", "12 x 24. Room for your name, what you do and a phone number"],
-        ["A pickup or van with a big flat door", "18 x 24. You can read it from farther back"],
+        ["A small car, or a door with a lot of creases", "12 x 18, from $49. Logo and phone number"],
+        ["A sedan or SUV with a longer flat spot", "12 x 24, from $59. Room for your name, what you do and a phone number"],
+        ["A pickup or van with a big flat door", "18 x 24, from $75. You can read it from farther back"],
         ["A flat spot smaller than 12 x 18", "Cut to the shape of your logo"],
         ["An aluminum door", "[Lettering](/vehicle-lettering). A magnet won't stick"],
       ],
@@ -500,7 +510,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         heading: "Car magnets or vehicle lettering?",
-        body: "Get magnets if the car is yours, the business is part-time, or you share the car with family. They go on in seconds and come off just as fast.\n\nGet lettering if the truck works every day. Cut vinyl looks cleaner, stays put on the highway and can't be pulled off the door by someone walking by. [Truck door kits](/diy-decal-kits) start at $99, and lettering on both doors starts at $249 installed around Columbus.\n\nPlenty of people start with magnets and letter a work truck later. We can set up both from the same design.",
+        body: "Get magnets if the car is yours, the business is part-time, or you share the car with family. They go on in seconds and come off just as fast.\n\nGet lettering if the truck works every day. Cut vinyl looks cleaner, stays put on the highway and can't be pulled off the door by someone walking by. [Basic door decals](/diy-decal-kits) start at $50 a pair, a Deluxe kit starts at $99, and lettering on both doors starts at $249 installed around Columbus.\n\nPlenty of people start with magnets and letter a work truck later. We can set up both from the same design.",
       },
       {
         heading: "Real estate, home care and side jobs",
@@ -520,7 +530,7 @@ export const LABEL_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much do car magnets cost?",
-        a: "A pair of 12 x 18 car magnets, 30 mil with rounded corners, starts at $35. Bigger sizes, custom shapes and larger quantities change the price. Reorders cost less per piece.",
+        a: "A pair of 12 x 18 car magnets, 30 mil with rounded corners, starts at $49. A 12 x 24 pair starts at $59 and an 18 x 24 pair at $75. Shipping is included. Custom shapes and larger quantities change the price.",
       },
       {
         q: "What size car magnet is right?",
@@ -539,7 +549,7 @@ export const LABEL_PAGES: ProductPage[] = [
         a: "A magnet in full contact with a flat steel panel holds well. Trouble starts when it sits over a body line or an edge lifts and wind gets under it. Put it on flat steel, press it down edge to edge, and check it before long trips.",
       },
     ],
-    also: "Ready for something that stays on? [Truck door kits](/diy-decal-kits) start at $99. For magnets that go on a fridge, see [magnets and calendars](/magnets-and-calendars).",
+    also: "Ready for something that stays on? [Basic door decals](/diy-decal-kits) start at $50 a pair. For magnets that go on a fridge, see [magnets and calendars](/magnets-and-calendars).",
     related: ["vehicle-lettering", "window-perf", "decals-and-stickers", "yard-signs-and-signage"],
     industries: ["real-estate", "lawn-care-landscaping", "construction"],
   },

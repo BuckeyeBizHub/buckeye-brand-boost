@@ -123,9 +123,10 @@ export const CHOICES: Choice[] = [
       alt: "A truck door kit: two decals, a placement sheet, squeegee, tape, wipes, a practice decal and step cards",
     },
     others: [
+      { href: `${KITS_PAGE}#doors`, name: "Just need a basic door decal?", text: "Your logo and phone, printed in full color on one piece. No tools.", price: `pair ${from("door-basic")}` },
       { href: "/fleet-decals", name: "Running a few trucks?", text: "Same layout on every one, with a numbered bag for each truck.", price: `5 trucks ${from("kit-fleet-5")}` },
       { href: ASK, name: "Have it installed", text: "One truck, around Columbus. We bring the tools.", price: from("door-lettering") },
-      { href: "/car-magnets", name: "Leased or personal truck?", text: "Car magnets, cut to your logo if you want. Steel doors only, so try a fridge magnet first.", price: pair("car-magnets") },
+      { href: "/car-magnets", name: "Leased or personal truck?", text: "Car magnets, cut to your logo if you want. Steel doors only, so try a fridge magnet first. Shipping included.", price: pair("car-magnets") },
       { href: "/vehicle-wraps", name: "Want a full wrap?", text: "Send us photos. We'll price it.", price: GET },
     ],
   },
@@ -260,7 +261,7 @@ export const PROMISES: [string, string][] = [
 
 /** `ask` sets the quote form below the list, so nobody has to say it twice. */
 export const PRINT_LIST: { href: string; name: string; note: string; ask?: { product: QuoteProduct; vehicle?: Vehicle } }[] = [
-  { href: KITS_PAGE, name: "Truck and van decals", note: `kits ${from("kit-truck-doors")}` },
+  { href: KITS_PAGE, name: "Truck and van decals", note: `pair ${from("door-basic")}` },
   { href: "/fleet-decals", name: "Fleet decal sets", note: `5 trucks ${from("kit-fleet-5")}` },
   { href: "/trailer-decals", name: "Trailers", note: `pair ${from("trailer-pair")}` },
   { href: "/boat-lettering", name: "Boat names and numbers", note: `names ${from("boat-name")}` },

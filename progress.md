@@ -33,8 +33,11 @@ The site update is live (2026-12-29, PRs #58 to #61).
     $45, boat business pair $120, perf from $70, $90 and $110, clings $40 and 5 for $85.
   - Held back, still "Get a price": golf carts (small pieces need another quote),
     boat registration numbers (well above what they sell for online), large trailer
-    decals (may need a seam), bigger car magnets.
-  - Waiting on David: those four, and his PUBLISH. The
+    decals (may need a seam).
+  - Basic and Deluxe truck doors (David, Dec 29): Basic is a printed pair, 24 x 12,
+    no tools, from $50. Deluxe is the $99 kit, renamed. No free recut on Basic.
+  - Car magnets now include shipping: $49, $59 and $75 a pair (was $35 plus shipping).
+  - Waiting on David: golf carts, boat numbers, large trailer decals, and his PUBLISH. The
     decals are made by whichever shop fits the job, so no film is named and there
     is still no number of years on the site.
 - 2026-12-29 (analytics): PR #62, from another session. Merged to main

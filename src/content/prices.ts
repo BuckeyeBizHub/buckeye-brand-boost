@@ -16,6 +16,8 @@ export type PriceKey =
   | "roll-labels"
   | "vinyl-decals"
   | "car-magnets"
+  | "car-magnets-24"
+  | "car-magnets-large"
   | "vinyl-banner"
   | "yard-signs"
   | "retractable-banner"
@@ -24,6 +26,7 @@ export type PriceKey =
   | "window-lettering"
   | "embroidered-polos"
   | "screen-printed-tees"
+  | "door-basic"
   | "kit-truck-doors"
   | "kit-truck-doors-large"
   | "kit-usdot"
@@ -95,8 +98,20 @@ export const PRICES: Record<PriceKey, StartingPrice> = {
   },
   "car-magnets": {
     item: "Car magnets, pair",
-    spec: "12 x 18, 30 mil, rounded corners",
-    from: 35,
+    spec: "12 x 18, 30 mil, rounded corners, shipping included",
+    from: 49,
+    quantity: 2,
+  },
+  "car-magnets-24": {
+    item: "Car magnets, longer pair",
+    spec: "12 x 24, 30 mil, rounded corners, shipping included",
+    from: 59,
+    quantity: 2,
+  },
+  "car-magnets-large": {
+    item: "Car magnets, large pair",
+    spec: "18 x 24, 30 mil, rounded corners, shipping included",
+    from: 75,
     quantity: 2,
   },
   "vinyl-banner": {
@@ -152,14 +167,20 @@ export const PRICES: Record<PriceKey, StartingPrice> = {
     quantity: 24,
   },
   // DIY decal kits: you put them on. Approved by David on Dec 28, 2026.
+  "door-basic": {
+    item: "Basic door decals, pair",
+    spec: "24 x 12 in, each door, printed in full color, one piece, no tools",
+    from: 50,
+    quantity: 2,
+  },
   "kit-truck-doors": {
-    item: "Truck door decal kit",
+    item: "Deluxe truck door kit",
     spec: "20 x 10 in, each door, one color, tools and step cards",
     from: 99,
     quantity: 1,
   },
   "kit-truck-doors-large": {
-    item: "Truck door decal kit, larger",
+    item: "Deluxe truck door kit, larger",
     spec: "24 x 14 in, each door, one color, tools and step cards",
     from: 125,
     quantity: 1,

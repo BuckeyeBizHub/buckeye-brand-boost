@@ -11,6 +11,7 @@ import { JsonLd } from "@/components/site/ui";
 /** Prices by group, in the same order as /services. Anything in the group without one says "Get a price". */
 const KEYS: Record<string, [PriceKey, string][]> = {
   trucks: [
+    ["door-basic", "/diy-decal-kits"],
     ["kit-truck-doors", "/diy-decal-kits"],
     ["kit-truck-doors-large", "/diy-decal-kits"],
     ["kit-usdot", "/vehicle-lettering"],
@@ -19,6 +20,8 @@ const KEYS: Record<string, [PriceKey, string][]> = {
     ["boat-name", "/boat-lettering"],
     ["boat-business", "/boat-lettering"],
     ["car-magnets", "/car-magnets"],
+    ["car-magnets-24", "/car-magnets"],
+    ["car-magnets-large", "/car-magnets"],
     ["door-lettering", "/vehicle-lettering"],
   ],
   doors: [
@@ -62,7 +65,7 @@ const HUB_PAGES = new Set(["business-printing", "custom-apparel", "screen-printi
 const FAQS = [
   {
     q: "Are these the final prices?",
-    a: "They're where each job starts, for the spec listed. Shipping and sales tax are extra. Your quote comes back within 24 hours with your exact size, quantity and finish.",
+    a: "They're where each job starts, for the spec listed. Shipping and sales tax are extra, except on car magnets, where shipping is included. Your quote comes back within 24 hours with your exact size, quantity and finish.",
   },
   {
     q: "Why do bigger orders cost less per piece?",
