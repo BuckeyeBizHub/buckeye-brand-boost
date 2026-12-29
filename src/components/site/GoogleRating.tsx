@@ -1,27 +1,35 @@
-import { Star } from "lucide-react";
 import { GOOGLE_RATING } from "@/content/reviews";
+import { cn } from "@/lib/utils";
 
-/** Star rating with the real review count, linking to the Google Business Profile. */
-export function GoogleRating({ tone = "light" }: { tone?: "light" | "dark" }) {
-  const { rating, count, url } = GOOGLE_RATING;
-  const full = Math.round(rating);
-  const text = tone === "dark" ? "text-paper/85" : "text-body";
+const STAR = "M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z";
+
+/**
+ * Star badge that opens our Google reviews. It shows the stars and never a
+ * count. The words follow the real rating, so they can't say 5 when it isn't.
+ */
+export function GoogleRating({ className }: { className?: string }) {
+  const { rating, url } = GOOGLE_RATING;
+  const words = rating === 5 ? "5 stars on Google" : `${rating.toFixed(1)} stars on Google`;
   return (
     <a
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex items-center gap-2 text-[0.95rem] ${text} hover:underline`}
-      aria-label={`Rated ${rating.toFixed(1)} out of 5 on Google from ${count} reviews. Read them on Google.`}
+      aria-label={`${words}. Read our reviews on Google. Opens in a new tab.`}
+      className={cn(
+        "group inline-grid justify-items-start gap-1.5 rounded border-[3px] border-ink bg-white px-5 pb-3.5 pt-3 !text-ink no-underline focus-visible:outline-offset-4",
+        className,
+      )}
     >
-      <span className="flex" aria-hidden>
+      <span className="flex gap-0.5" aria-hidden>
         {Array.from({ length: 5 }, (_, i) => (
-          <Star key={i} className={`h-4 w-4 ${i < full ? "fill-[#F5B301] text-[#F5B301]" : "text-border"}`} />
+          <svg key={i} viewBox="0 0 24 24" className="h-7 w-7">
+            <path d={STAR} fill={i < Math.round(rating) ? "#f5b301" : "#d5dadd"} />
+          </svg>
         ))}
       </span>
-      <span>
-        <span className="font-semibold">{rating.toFixed(1)}</span> on Google ({count} {count === 1 ? "review" : "reviews"})
-      </span>
+      <span className="text-[1.3rem] font-extrabold leading-tight tracking-[-0.01em]">{words}</span>
+      <span className="text-[1rem] font-semibold leading-tight underline decoration-[#c8102e] decoration-2 underline-offset-4 group-hover:text-[#c8102e]">Read our reviews</span>
     </a>
   );
 }

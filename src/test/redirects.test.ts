@@ -37,8 +37,8 @@ describe("old apparel URLs", () => {
   });
 });
 
-it("/fleet-wraps is a page again, not a redirect", () => {
-  expect(redirects.find((r) => r.source === "/fleet-wraps")).toBeUndefined();
-  expect(SITE_ROUTES).toContain("/fleet-wraps");
+it("/fleet-wraps 301s to the fleet decals page", () => {
+  expect(redirects.find((r) => r.source === "/fleet-wraps")).toMatchObject({ destination: "/fleet-decals", statusCode: 301 });
+  expect(SITE_ROUTES).toContain("/fleet-decals");
   expect(SITE_ROUTES).toContain("/vehicle-wraps");
 });

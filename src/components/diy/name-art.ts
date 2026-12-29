@@ -5,7 +5,7 @@
 
 import { MARKS, markFor, splitName } from "./trade-marks";
 
-export type ArtId = "truck" | "door" | "banner" | "tent" | "yard-sign" | "print" | "shirt" | "label" | "cover" | "press" | "yardHand" | "form";
+export type ArtId = "truck" | "van" | "trailer" | "cart" | "atv" | "boat" | "door" | "banner" | "tent" | "yard-sign" | "print" | "shirt" | "label" | "cover" | "press" | "yardHand" | "form";
 
 const NS = "http://www.w3.org/2000/svg";
 const RED = "#c4122e";
@@ -188,6 +188,25 @@ const DRAW: Record<ArtId, (g: G, n: string, tag: string) => void> = {
   truck(g, n) {
     logo(g, n, 701, 406, 390, 84, { main: DECAL, cut: WHITE });
     text(g, PHONE, 701, 492, 390, 42, DECAL, { stretch: 112 });
+  },
+  van(g, n) {
+    logo(g, n, 660, 292, 600, 112, { main: DECAL, cut: WHITE });
+    text(g, PHONE, 660, 452, 440, 54, DECAL, { stretch: 112 });
+  },
+  trailer(g, n) {
+    logo(g, n, 890, 294, 800, 160, { main: DECAL, cut: WHITE });
+    text(g, PHONE, 890, 449, 620, 62, DECAL, { stretch: 112 });
+  },
+  cart(g, n) {
+    logo(g, n, 1270, 333, 222, 96, { main: DECAL, cut: WHITE });
+    text(g, PHONE, 1270, 417, 210, 28, DECAL, { stretch: 112 });
+  },
+  atv(g, n) {
+    logo(g, n, 826, 348, 132, 100, { main: DECAL, cut: WHITE });
+  },
+  boat(g, n) {
+    logo(g, n, 1010, 440, 460, 88, { main: DECAL, cut: WHITE });
+    text(g, "OH 0134 NF", 575, 412, 200, 36, "#1d2a44", { weight: 800, spacing: 0.02 });
   },
   door(g, n) {
     logo(g, n, 850, 222, 380, 158, { main: WHITE, cut: "#25292a" });

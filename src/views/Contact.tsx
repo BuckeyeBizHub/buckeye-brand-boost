@@ -91,8 +91,8 @@ export default function Contact() {
                 <dt>Where</dt>
                 <dd>
                   Based in Columbus, Ohio. No walk-in shop. We do it by phone and email, and your order ships to your door.
-                  Installing decals is available around Columbus, Dublin, Westerville, Gahanna, Hilliard, Grove City,
-                  Delaware, Newark and Mount Vernon.
+                  Installing decals is available around Columbus, including Dublin, Westerville, Gahanna, Hilliard and
+                  Grove City.
                 </dd>
               </div>
             </dl>

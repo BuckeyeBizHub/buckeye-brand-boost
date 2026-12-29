@@ -320,7 +320,7 @@ export const GEAR_PAGES: ProductPage[] = [
     navLabel: "Full rebrand kits",
     blurb: "New logo on the trucks, cards, signs, forms and shirts, all at once.",
     metaTitle: "Rebrand Kits for Service Companies in Columbus, Ohio",
-    metaDescription: "New logo or new name in Columbus? Get DIY truck decals, business cards, yard signs, work orders and shirts laid out from one file, so everything matches.",
+    metaDescription: "New logo or new name in Columbus? Get truck decals, business cards, yard signs, work orders and shirts laid out from one file, so everything matches.",
     h1: "New logo? Change it on everything at once in Columbus",
     lede: "Truck decals, cards, yard signs, work orders and shirts, laid out from one file so they all match.",
     layout: "label",
@@ -331,7 +331,7 @@ export const GEAR_PAGES: ProductPage[] = [
     optionsTitle: "What goes in the kit",
     options: [
       {
-        name: "DIY truck decals",
+        name: "Truck decals",
         detail: "The new name on both doors. Your crew puts it on when the truck is parked.",
         image: {
           src: "/photos/diy/truck.jpg",
@@ -405,7 +405,7 @@ export const GEAR_PAGES: ProductPage[] = [
       },
       {
         heading: "Opening a second location?",
-        body: "Same list, new address. Signs, door lettering, cards and staff shirts get planned around your opening day, in Dublin, Grove City, Delaware or anywhere around Columbus.",
+        body: "Same list, new address. Signs, door lettering, cards and staff shirts get planned around your opening day, in Dublin, Grove City, Westerville or anywhere around Columbus.",
       },
     ],
     send: [

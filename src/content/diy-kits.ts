@@ -1,5 +1,5 @@
 // DIY decal kits, installs and the short wraps page: the words, pictures and
-// rules shared by the home page, /diy-decal-kits, /fleet-wraps and /vehicle-wraps. Edit the words
+// rules shared by the home page, /diy-decal-kits, /fleet-decals and /vehicle-wraps. Edit the words
 // here. Prices are not typed here: they come from prices.ts (the one approved
 // price list), so a change there updates every page and /pricing.
 //
@@ -49,7 +49,7 @@ export const SLIDER_STEPS = [
   "3. Hinge it with one strip of tape",
   "4. Peel the paper off the back",
   "5. Squeegee from the center",
-  "6. Pull the clear tape away",
+  "6. Peel off the transfer tape",
   "Done. That's your name on the truck.",
 ];
 
@@ -58,7 +58,7 @@ export const SLIDER_STEPS = [
 export type ToolJob = "truck" | "glass" | "fleet" | "hours";
 
 const T = {
-  doorDecals: ["Two door decals", "On clear tape, already spaced"],
+  doorDecals: ["Two door decals", "On transfer tape, already spaced"],
   placement: ["Placement sheet", "Your photo, with measurements"],
   squeegee: ["Felt-edge squeegee", "Presses flat, won't scratch"],
   tape: ["Masking tape", "Holds it while you line it up"],
@@ -154,7 +154,7 @@ export const KITS: KitCard[] = [
     name: "Fleet",
     img: PHOTO("fleet"),
     alt: "Five matching white vans numbered 07 to 11, each with the North Fork Plumbing logo",
-    blurb: "Both doors, USDOT and unit numbers, one color.",
+    blurb: "Both doors, USDOT and a unit number on every truck, one color. That's $129 a truck.",
     kit: [
       ["5 trucks", from("kit-fleet-5")],
       ["More trucks", "Ask us"],
@@ -258,13 +258,31 @@ export const STEPS: { title: string; text: string; img: string; alt: string }[] 
   { title: "Clean it", text: "Soap and water, then rubbing alcohol. Let it dry. Wax and road film are the usual reason a decal lifts.", img: PHOTO("s1"), alt: "A hand wiping down a white truck door with a blue cloth" },
   { title: "Tape it up and step back", text: "Hold the whole sheet in place with tape. Measure from the door edge, then look at it from across the lot.", img: PHOTO("s2"), alt: "A decal taped to a truck door with a hand holding a tape measure under it" },
   { title: "Make a hinge", text: "Run one strip of tape across the top. Now the sheet flips up and drops back to the same spot every time.", img: PHOTO("s3"), alt: "One strip of blue tape across the top of the decal, with two hands holding the bottom edge" },
-  { title: "Peel the backing", text: "Flip it up and pull the paper off the back. The letters stay on the clear tape. Go slow at the corners.", img: PHOTO("s4"), alt: "The decal flipped up while the paper backing comes off" },
+  { title: "Peel the backing", text: "Flip it up and pull the paper off the back. The letters stay on the transfer tape. Go slow at the corners.", img: PHOTO("s4"), alt: "The decal flipped up while the paper backing comes off" },
   { title: "Squeegee from the center", text: "Lower it a little at a time. Press from the middle out, with each pass overlapping the last one.", img: PHOTO("s5"), alt: "A red squeegee pressing the decal flat on the door" },
-  { title: "Pull the clear tape back", text: "Fold it flat against itself and pull. If a letter lifts, lay it down, squeegee again and keep going.", img: PHOTO("s6"), alt: "A hand pulling the clear tape back off the lettering" },
+  { title: "Peel off the transfer tape", text: "Fold it flat against itself and pull. If a letter lifts, lay it down, squeegee again and keep going. Some printed decals don't have it, so you'd stop at step 5.", img: PHOTO("s6"), alt: "A hand pulling the transfer tape back off the lettering" },
 ];
 
 export const GOOD_FOR_A_KIT = ["Flat doors, tailgates, trailer sides and glass", "Factory paint in good shape", "A garage or a mild, dry day"];
 export const ASK_ME_FIRST = ["Rivets, ribs or deep curves", "Peeling clear coat, rust or fresh paint", "Anything you can't reach from the ground"];
+
+// ---------------------------------------------------------------- questions and next pages (kit page)
+
+export const KIT_FAQS: { q: string; a: string }[] = [
+  { q: "How long does an order take?", a: "Your price comes back within 24 hours, with a date on it. Got a deadline? Tell us first." },
+  { q: "How much is shipping?", a: "It depends on the size and where it's going. You see it on your price before you order." },
+  { q: "What colors are there?", a: "Tell us the color or send your logo. You'll see it on your own door in the proof before anything is cut." },
+  { q: "Who checks the spelling and the numbers?", a: "You do, on the proof. Read the name, phone and USDOT number out loud before you say yes. We cut what you approve." },
+  { q: "Can the decals come off later?", a: "Yes. On factory paint, vinyl usually comes off with heat and a little patience. Repainted panels are less predictable, so ask us first." },
+  { q: "Will a kit work on a trailer, a boat or a golf cart?", a: "Usually, if the spot is flat, smooth and clean. Send a photo and we'll tell you." },
+];
+
+export const KIT_NEXT: { href: string; name: string; text: string; price: string }[] = [
+  { href: "/vehicle-lettering", name: "Truck and van lettering", text: "USDOT numbers, trailers, back glass, or have it installed.", price: from("kit-usdot") },
+  { href: "/fleet-decals", name: "Fleet decal sets", text: "Same layout on every truck, one numbered bag each.", price: `5 trucks ${from("kit-fleet-5")}` },
+  { href: "/car-magnets", name: "Car magnets", text: "For a personal or leased car. Steel doors only.", price: `pair ${from("car-magnets")}` },
+  { href: "/window-graphics", name: "Door and window lettering", text: "Hours, frosted vinyl and see-through film.", price: from("kit-shop-door") },
+];
 
 // ---------------------------------------------------------------- the note above the quote form
 
@@ -276,7 +294,7 @@ const KIT_WORDS: Record<KitPick, string> = {
   install: "Installed decals, Columbus area",
   photo: "Send a photo first",
   "door-kit": "Door kit instead of a wrap",
-  kit: "DIY decal kit",
+  kit: "Decal kit",
 };
 
 /**

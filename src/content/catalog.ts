@@ -50,7 +50,7 @@ export const CATALOG: CatalogGroup[] = [
     id: "trucks",
     label: "Truck and fleet decals",
     note: "Put them on yourself, or have us put them on around Columbus.",
-    slugs: ["diy-decal-kits", "vehicle-lettering", "fleet-wraps", "car-magnets"],
+    slugs: ["diy-decal-kits", "vehicle-lettering", "fleet-decals", "car-magnets"],
   },
   {
     id: "doors",
@@ -136,7 +136,7 @@ export function catalogItem(slug: string) {
   if (slug === "diy-decal-kits") {
     return {
       href: "/diy-decal-kits",
-      name: "DIY truck and door kits",
+      name: "Truck and door decal kits",
       text: "Decals with the tools, a practice piece and a card for every step.",
       img: { src: "/photos/diy/t1.jpg", alt: "A truck door decal kit laid out on a green cutting mat" },
       prices: ["kit-truck-doors"] as ProductPage["prices"],

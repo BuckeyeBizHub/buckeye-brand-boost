@@ -19,16 +19,16 @@ export const VEHICLE_PAGES: ProductPage[] = [
     options: [],
     sections: [],
     faqs: [],
-    related: ["vehicle-lettering", "fleet-wraps"],
+    related: ["vehicle-lettering", "fleet-decals"],
     industries: ["roofing", "construction", "lawn-care-landscaping", "fleet-and-logistics", "food-and-beverage"],
   },
   {
-    slug: "fleet-wraps",
+    slug: "fleet-decals",
     group: "vehicles",
     navLabel: "Fleet decal sets",
     blurb: "The same layout on every truck, with a numbered bag for each one.",
-    metaTitle: "DIY Fleet Decal Sets and Unit Numbers, Columbus, Ohio",
-    metaDescription: "Match every truck with a DIY fleet decal set: both doors, USDOT and unit numbers, one numbered bag per truck. 5 trucks from $645. Start with one truck.",
+    metaTitle: "Fleet Truck Decals and Unit Numbers in Columbus, Ohio",
+    metaDescription: "Match every truck with decals your crew puts on: both doors, USDOT and unit numbers, one numbered bag per truck. 5 trucks from $645. Start with one.",
     h1: "Fleet decal sets for Columbus service trucks",
     lede: "The same layout on every truck, with its own numbered bag, unit number and USDOT. Your crew puts them on when a truck is parked.",
     layout: "decal",
@@ -106,7 +106,7 @@ export const VEHICLE_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much does it cost to letter a fleet?",
-        a: "A set for 5 trucks starts at $645, with both doors, USDOT and unit numbers in one color. You put it on. For more trucks, send us the count and we'll price it.",
+        a: "A set for 5 trucks starts at $645. That's $129 a truck, with both doors, USDOT and a unit number on each one, in one color. You put it on. For more trucks, send us the count and we'll price it.",
       },
       {
         q: "Do you have to order for every truck at once?",
@@ -117,7 +117,7 @@ export const VEHICLE_PAGES: ProductPage[] = [
         a: "Yes. The layout gets fitted to each kind of truck, and the logo and phone number land in the same spot on all of them.",
       },
       {
-        q: "Can you put them on for us?",
+        q: "Do you install fleet decals?",
         a: "Around Columbus, ask us. Tell us how many trucks and where they're parked.",
       },
       {

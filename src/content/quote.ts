@@ -4,7 +4,7 @@
 export type QuoteProduct = "truck" | "door" | "banner" | "tent" | "yard-sign" | "print" | "shirt" | "label" | "wrap" | "other";
 
 export const QUOTE_PRODUCTS: { id: QuoteProduct; label: string; sizeHint: string }[] = [
-  { id: "truck", label: "Truck or van decals", sizeHint: "Both doors on an F-150, 2 trucks" },
+  { id: "truck", label: "Truck, van, trailer or boat decals", sizeHint: "Both doors on an F-150, 2 trucks" },
   { id: "door", label: "Door or window decals", sizeHint: "One door, about 20 inches wide" },
   { id: "banner", label: "Banners or flags", sizeHint: "3 x 6 ft, 2 banners" },
   { id: "tent", label: "Event tent or display", sizeHint: "10 x 10 tent and one table cover" },
@@ -21,7 +21,7 @@ export const quoteProduct = (id: QuoteProduct) => QUOTE_PRODUCTS.find((p) => p.i
 
 /** Which choice each product page opens the form with. A test checks that every product page is here. */
 const SLUGS: Partial<Record<QuoteProduct, string>> = {
-  truck: "vehicle-lettering car-magnets fleet-wraps",
+  truck: "vehicle-lettering car-magnets fleet-decals",
   door: "window-graphics",
   tent: "event-tents trade-show-displays",
   banner: "banners-and-flags",

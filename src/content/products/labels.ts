@@ -275,15 +275,15 @@ export const LABEL_PAGES: ProductPage[] = [
     group: "labels",
     navLabel: "Truck and van lettering",
     blurb: "Door kits you put on yourself, USDOT numbers, and lettering installed around Columbus.",
-    metaTitle: "Truck Lettering and USDOT Decal Kits in Columbus, Ohio",
+    metaTitle: "Truck Lettering in Columbus, Ohio, as a Kit or Installed",
     metaDescription: "Truck door lettering kits from $99, with the tools and a card for every step. USDOT numbers from $27. Or have both doors installed around Columbus from $249.",
-    h1: "Truck and van lettering in Columbus you put on yourself",
-    lede: "Your name, number and logo for both doors, already spaced on clear tape. The tools come in the box. Mess one up putting it on? We cut that one decal again free, once per kit.",
+    h1: "Truck and van lettering in Columbus, as a kit or installed",
+    lede: "Your name, number and logo for both doors, already spaced on transfer tape. The tools come in the box. Mess one up putting it on? We cut that one decal again free, once per kit.",
     layout: "decal",
     art: "truck",
     hero: {
       src: "/photos/diy/s6.jpg",
-      alt: "A hand pulling the clear tape off the North Fork Plumbing logo on a white truck door",
+      alt: "A hand pulling the transfer tape off the North Fork Plumbing logo on a white truck door",
     },
     prices: ["kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-fleet-5", "door-lettering"],
     optionsTitle: "Pick what you need",
@@ -313,16 +313,32 @@ export const LABEL_PAGES: ProductPage[] = [
         name: "Van lettering",
         detail: "Doors and side panels on cargo and service vans, with room for a short service list.",
         image: {
-          src: "/assets/gallery-fleet-consistency.jpg",
-          alt: "Two white vans in a parking lot with matching North Fork Plumbing lettering",
+          src: "/photos/diy/van-name.jpg",
+          alt: "A white cargo van with the North Fork Plumbing logo and phone number on the side",
         },
       },
       {
         name: "Trailers and box trucks",
         detail: "Big flat panels take big letters. Name, phone and what you do.",
         image: {
-          src: "/assets/decal-opt-vinyl.jpg",
-          alt: "Large red and charcoal vinyl logo decal with a phone number on the side of a white trailer",
+          src: "/photos/diy/trailer-name.jpg",
+          alt: "A white enclosed trailer with a large North Fork Plumbing logo and phone number on the side",
+        },
+      },
+      {
+        name: "Boats",
+        detail: "Registration numbers, a name on the back, or your business on the side.",
+        image: {
+          src: "/photos/diy/boat-name.jpg",
+          alt: "A white boat on a trailer with registration numbers and the North Fork Plumbing logo on the hull",
+        },
+      },
+      {
+        name: "Golf carts and ATVs",
+        detail: "Cart numbers, sponsors or your logo. Smooth panels work best, so send a photo of rough plastic first.",
+        image: {
+          src: "/photos/diy/cart-name.jpg",
+          alt: "A white golf cart with the North Fork Plumbing logo on the cargo box",
         },
       },
       {
@@ -340,7 +356,7 @@ export const LABEL_PAGES: ProductPage[] = [
           src: "/photos/diy/fleet.jpg",
           alt: "Five white vans numbered 07 to 11, each with the North Fork Plumbing logo, against a red wall",
         },
-        href: "/fleet-wraps",
+        href: "/fleet-decals",
       },
     ],
     how: {
@@ -412,7 +428,7 @@ export const LABEL_PAGES: ProductPage[] = [
     group: "labels",
     navLabel: "Car magnets",
     blurb: "Magnetic signs for personal cars and trucks you also use for work.",
-    metaTitle: "Car Magnets and Magnetic Door Signs in Columbus, Ohio",
+    metaTitle: "Car Magnets for Business in Columbus, Ohio, From $35",
     metaDescription: "Custom car magnets for Columbus businesses. Your name and number on the car for work, off for the weekend. A pair from $35. Free quote in 24 hours.",
     h1: "Car magnets for Columbus businesses, on for work and off at home",
     lede: "They only stick to flat steel. Try a fridge magnet on the door before you order. If it holds, a pair starts at $35.",
@@ -470,7 +486,7 @@ export const LABEL_PAGES: ProductPage[] = [
     },
     sections: [
       {
-        heading: "Will a magnet stick to our car?",
+        heading: "Will a magnet stick to your car?",
         body: "Magnets need flat steel. They won't hold on aluminum, fiberglass or plastic panels, and some newer trucks use aluminum body panels. Test the door with a fridge magnet before you order.\n\nThe magnet also needs full contact. Body lines, ribs, deep curves and trim leave gaps, and a gap lets wind get under the edge at highway speed. Measure the flattest area of the door and send us a photo. We'll pick a size that fits inside it.\n\nCommon sizes are 12 x 18, 12 x 24 and 18 x 24. Bigger reads better from a distance, but only if the door has the flat space for it.",
       },
       {
@@ -515,10 +531,10 @@ export const LABEL_PAGES: ProductPage[] = [
     group: "labels",
     navLabel: "Door and window lettering",
     blurb: "Shop door kits you put on yourself, hours decals, frosted vinyl and perf film.",
-    metaTitle: "Shop Door and Window Lettering Kits in Columbus, Ohio",
+    metaTitle: "Window Decals for Business and Shop Doors, Columbus Ohio",
     metaDescription: "Shop door decal kits from $99 and new store hours from $55. Or have one door installed around Columbus from $149. Frosted vinyl and see-through film too.",
     h1: "Door and window lettering in Columbus, ready to stick on",
-    lede: "Your name, logo, phone and hours, spaced on clear tape. Glass is the easiest place to do it yourself, and the scraper is in the box.",
+    lede: "Your name, logo, phone and hours, spaced on transfer tape. Glass is the easiest place to do it yourself, and the scraper is in the box.",
     layout: "decal",
     art: "door",
     hero: {
@@ -579,7 +595,7 @@ export const LABEL_PAGES: ProductPage[] = [
       steps: [
         ["Scrape", "Take the old letters off with the plastic scraper, then clean the glass."],
         ["Tape and press", "Tape the new sheet where you want it, step back and look, then press it flat."],
-        ["Peel", "Pull the clear tape off and leave the letters."],
+        ["Peel", "Pull the transfer tape off and leave the letters."],
       ],
       where: "Flat, clean glass on a shop door or window. Most lettering goes on the inside, reversed so it reads right from the street.",
     },

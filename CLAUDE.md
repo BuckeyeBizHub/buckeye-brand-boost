@@ -33,7 +33,8 @@ Vercel (team "Buckeye Biz Hub"), deployed by merging to `main`. Read
 - No source, no number. Never invent prices, turnaround times, review counts,
   customer names, results or statistics. Prices come only from
   `src/content/prices.ts` (approved by David). Photos are described as what
-  they show, never as a past job unless the file name ends in `-real`.
+  they show, never as a past job unless David says which job it was. Never use
+  a photo that shows another company's name or work.
 - **Wraps are price only. No wrap prices on the site. No bids, no negotiating,
   no arranging installers.** Someone can send photos and get a price. A wrap
   shop does the work and the customer sets the dates with them. DIY decals
@@ -73,6 +74,14 @@ Fixed wording, word for word:
 - "Layout and setup are free on your first order. Logo design is priced
   separately."
 - Buttons say "Get a price".
+
+Words and claims (David, Dec 29, 2026):
+- Say "transfer tape", never "clear tape".
+- Don't use "DIY" in titles, menus or headings.
+- Installs are metro Columbus only. Never name Delaware, Newark, Mount Vernon or
+  anywhere farther out as an install area.
+- Show the Google stars, never a review count. The rating lives in
+  `src/content/reviews.ts`; check it once a month and never round up.
 
 Print times (David, Dec 29, 2026): "3 to 10 days, depending on the design and
 the card stock. We'll give you the date when you order." Always ask people in a

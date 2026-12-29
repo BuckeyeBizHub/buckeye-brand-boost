@@ -60,6 +60,11 @@ edited or pulled.
   staff. Don't say we own presses or do all the printing ourselves.
 - When a post mentions free design, use these words: "Layout and setup are free
   on your first order. Logo design is priced separately."
+- Say "transfer tape", never "clear tape".
+- Don't use "DIY" in the title, a heading or a menu label.
+- Installs are metro Columbus only. Never name Delaware, Newark, Mount Vernon or
+  anywhere farther out as an install area.
+- Never give a review count. The site shows the Google stars, and that's all.
 - Answer the question in the title in the first two paragraphs. Then use
   three to six `<h2>` sections, short paragraphs, and lists where they help.
   800 to 1,600 words.
@@ -80,9 +85,9 @@ edited or pulled.
   other related service or industry page, and link `/contact` near the end.
   Link at most one or two older posts where they genuinely help.
 - Images: use an existing file under `public/assets` or `public/photos` that
-  fits the topic. Describe what the image shows in `featuredAlt`. Don't
-  describe a mockup or stock image as Buckeye Biz Hub's own work unless the
-  file name ends in `-real`.
+  fits the topic. Describe what the image shows in `featuredAlt`. Never
+  describe a photo as Buckeye Biz Hub's own work unless David says which job
+  it was. Never use a photo that shows another company's name.
 - Don't repeat a topic or target keyword that an existing post already
   covers. Check titles in `content/blog/` first.
 - Topics lean toward how-to: posts that help an owner do the job, such as

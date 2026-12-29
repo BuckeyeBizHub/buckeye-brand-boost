@@ -40,6 +40,8 @@ export interface Choice {
   note?: string;
   promise: string;
   button?: { label: string; href: string };
+  /** What it costs if they put it on, and if we do. Real starting prices, side by side. */
+  save?: { you: string; us: string; note: string };
   /** The bigger picture in the details: a photo, or one with the typed name on it. */
   photo?: { src: string; alt: string; art?: ArtId; viewBox?: string; width?: number; height?: number };
   others: OtherWay[];
@@ -51,16 +53,69 @@ const KITS_PAGE = "/diy-decal-kits";
 const GET = "get a price";
 const CLOSE_UP = { viewBox: "0 0 1200 800", width: 1200, height: 800 };
 
+/** The truck choice covers anything with wheels or a hull. Each has its own photo. */
+export interface Ride {
+  id: "truck" | "van" | "trailer" | "cart" | "atv" | "boat";
+  name: string;
+  img: string;
+  cy: number;
+  /** Moves the photo left on narrow screens, so the lettering stays in view. Share of the photo's width. */
+  shift?: number;
+  viewWidth?: number;
+  title: string;
+  text: string;
+  button: { label: string; href: string };
+}
+
+export const RIDES: Ride[] = [
+  {
+    id: "truck", name: "Truck", img: DIY("a1"), cy: 425, viewWidth: 1402,
+    title: "Save money. You can do this.",
+    text: "The tools are in the box, with a card for every step.",
+    button: { label: "See truck door kits", href: "/diy-decal-kits" },
+  },
+  {
+    id: "van", name: "Van", img: DIY("van"), cy: 292, shift: -0.09,
+    title: "The van's a big blank sign.",
+    text: "Van doors use the same kit as a truck. Want the whole side panel? Send a photo and we'll price it.",
+    button: { label: "Get a price on a van", href: ASK },
+  },
+  {
+    id: "trailer", name: "Trailer", img: DIY("trailer"), cy: 294, shift: 0.024,
+    title: "Trailers have the most room.",
+    text: "Your name, number and what you do, big enough to read from the road. Rivets need a closer look, so send a photo of the side.",
+    button: { label: "Get a price on a trailer", href: ASK },
+  },
+  {
+    id: "cart", name: "Golf cart", img: DIY("cart"), cy: 345, shift: 0.07,
+    title: "Golf carts get looked at all day.",
+    text: "For courses, campgrounds, events and crews. Names, cart numbers, sponsors or your logo. Smooth panels work best.",
+    button: { label: "Get a price on a golf cart", href: ASK },
+  },
+  {
+    id: "atv", name: "ATV", img: DIY("atv"), cy: 350, shift: 0,
+    title: "ATVs depend on the plastic.",
+    text: "Smooth, glossy plastic holds a decal. Rough plastic often won't. Send a photo and we'll tell you before you spend anything.",
+    button: { label: "Get a price on an ATV", href: ASK },
+  },
+  {
+    id: "boat", name: "Boat", img: DIY("boat"), cy: 430, shift: 0,
+    title: "Boat names and numbers.",
+    text: "Registration numbers, a name on the back, or your business on the side. Clean, smooth gelcoat takes a decal well.",
+    button: { label: "Get a price on a boat", href: ASK },
+  },
+];
+
 export const CHOICES: Choice[] = [
   {
     id: "truck",
-    tile: "Truck or van",
+    tile: "Vehicles",
     img: DIY("a1"),
     cy: 425,
     viewWidth: 1402,
-    title: "Put them on yourself.",
-    steps: ["Clean the door and tape the decal up.", "Peel the backing and press it down.", "Pull off the clear tape."],
-    note: "The tools are in the box, with a card for all six steps.",
+    title: "Save money. You can do this.",
+    steps: ["Clean the spot and tape the decal up.", "Peel off the backing and press it down.", "If there's transfer tape on top, peel it off last."],
+    save: { you: from("kit-truck-doors"), us: from("door-lettering"), note: "One truck, both doors." },
     promise: RECUT,
     button: { label: `Truck door kits ${from("kit-truck-doors")}`, href: KITS_PAGE },
     photo: {
@@ -68,7 +123,7 @@ export const CHOICES: Choice[] = [
       alt: "A truck door kit: two decals, a placement sheet, squeegee, tape, wipes, a practice decal and step cards",
     },
     others: [
-      { href: "/fleet-wraps", name: "Running a few trucks?", text: "Same layout on every one, with a numbered bag for each truck.", price: `5 trucks ${from("kit-fleet-5")}` },
+      { href: "/fleet-decals", name: "Running a few trucks?", text: "Same layout on every one, with a numbered bag for each truck.", price: `5 trucks ${from("kit-fleet-5")}` },
       { href: ASK, name: "Have it installed", text: "One truck, around Columbus. We bring the tools.", price: from("door-lettering") },
       { href: "/car-magnets", name: "Leased or personal truck?", text: "Car magnets, cut to your logo if you want. Steel doors only, so try a fridge magnet first.", price: pair("car-magnets") },
       { href: "/vehicle-wraps", name: "Want a full wrap?", text: "Send us photos. We'll price it.", price: GET },
@@ -80,7 +135,8 @@ export const CHOICES: Choice[] = [
     img: DIY("glass"),
     cy: 222,
     title: "Glass is the easiest place to start.",
-    steps: ["Scrape off the old letters.", "Tape up the new ones and press them flat.", "Pull off the clear tape."],
+    steps: ["Scrape off the old letters.", "Tape up the new ones and press them flat.", "If there's transfer tape on top, peel it off last."],
+    save: { you: from("kit-shop-door"), us: from("window-lettering"), note: "One shop door." },
     note: "The scraper and squeegee are in the box.",
     promise: RECUT,
     button: { label: `Shop door kits ${from("kit-shop-door")}`, href: KITS_PAGE },
@@ -153,7 +209,7 @@ export const CHOICES: Choice[] = [
     photo: { src: DIY("form"), alt: "A hand signing a three-part work order pad on a truck tailgate", art: "form", ...CLOSE_UP },
     others: [
       { href: "/business-cards-printing", name: "Business cards", text: "Your name, number and logo.", price: `500 ${from("business-cards")}` },
-      { href: "/business-printing", name: "Flyers, postcards, door hangers", text: "If it goes on paper, we print it.", price: "see the list" },
+      { href: "/business-printing", name: "Flyers, postcards, door hangers", text: "If it goes on paper, ask us for a price.", price: "see the list" },
     ],
   },
   {
@@ -193,15 +249,19 @@ export const CHOICES: Choice[] = [
 /** David is confirming this wording and its limits. Don't change it without his word. */
 export const PROMISES: [string, string][] = [
   ["Anything we make for you:", "If it doesn't match the proof you approved, we redo it free."],
-  ["DIY kits:", "Mess one up putting it on? We cut that one decal again free, once per kit."],
-  ["Reorders:", "We keep your file, so the next one matches the first one."],
+  ["Decal kits:", "Mess one up putting it on? We cut that one decal again free, once per kit."],
+  ["Your artwork:", "When we create a file for your order, it's yours. Keep it and use it anywhere you need it."],
+  ["Reorders:", "We keep a copy too, so the next one matches the first one."],
 ];
 
 // ---------------------------------------------------------------- everything, with prices
 
 export const PRINT_LIST: { href: string; name: string; note: string }[] = [
   { href: KITS_PAGE, name: "Truck and van decals", note: `kits ${from("kit-truck-doors")}` },
-  { href: "/fleet-wraps", name: "Fleet decal sets", note: `5 trucks ${from("kit-fleet-5")}` },
+  { href: "/fleet-decals", name: "Fleet decal sets", note: `5 trucks ${from("kit-fleet-5")}` },
+  { href: ASK, name: "Trailers", note: GET },
+  { href: ASK, name: "Boat names and numbers", note: GET },
+  { href: ASK, name: "Golf carts and ATVs", note: GET },
   { href: "/event-tents", name: "Tents, flags and backdrops", note: GET },
   { href: "/banners-and-flags", name: "Banners", note: `3 x 6 ft ${from("vinyl-banner")}` },
   { href: "/yard-signs-and-signage", name: "Yard signs", note: `10 ${from("yard-signs")}` },
@@ -217,8 +277,8 @@ export const PRINT_LIST: { href: string; name: string; note: string }[] = [
   { href: "/services", name: "Everything else", note: "see the list" },
 ];
 
-export const SEND_STEPS: [string, string][] = [
-  ["Send it.", "A logo, an old form, a sketch, or a photo of the door."],
-  ["Approve the proof.", "We lay it out. You tell us what to fix."],
-  ["It ships to you.", "Ready to hang, hand out or put on."],
+export const SEND_STEPS: { name: string; text: string; img: string; alt: string }[] = [
+  { name: "Send it.", text: "A logo, an old form, a photo of the door. Even a napkin.", img: DIY("napkin"), alt: "A logo idea and phone number sketched in pen on a paper napkin" },
+  { name: "Approve the proof.", text: "We lay it out. You tell us what to fix.", img: DIY("proof"), alt: "A proof sheet showing the North Fork Plumbing logo on a truck door with its size and colors" },
+  { name: "It ships to you.", text: "Ready to hang, hand out or put on.", img: PHOTO("t1"), alt: "A finished truck door kit: two decals, the tools and the step cards" },
 ];

@@ -846,7 +846,7 @@ export const PRINT_PAGES: ProductPage[] = [
     },
     sections: [
       {
-        heading: "Will printed letterhead work in our office printer?",
+        heading: "Will printed letterhead work in an office printer?",
         body: "Yes, when the paper is right. Most letterhead is printed in color ahead of time, then your letters print on top in your office laser or inkjet printer. The logo and footer are already there, and you type the letter as usual.\n\nTell us what printer you use. We'll pick a paper that feeds through it cleanly and leave enough margin for your printer to work around the design.\n\nKeep the design simple. Logo at the top, contact info at the top or bottom, and plenty of white space. A letter that's hard to read because of the letterhead defeats the purpose.",
       },
       {
@@ -1300,7 +1300,7 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "It depends on the size, the number of parts, the quantity and the binding. Tell us what you use now and we'll send a quote.",
       },
       {
-        q: "Can you redo a form we already use?",
+        q: "Can you redo a form that's already in use?",
         a: "Yes. Send us a copy or a photo and we'll rebuild it with your logo. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],

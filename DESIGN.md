@@ -42,8 +42,8 @@ Archivo is only for the lettering on the product pictures (typed names).
 - `public/photos/diy/` are staged pictures. North Fork Plumbing and East Main
   Bakery are made up. Never call them customers or finished jobs, and keep the
   footer line that says so.
-- Never present a mockup or stock image as our own work unless the file name
-  ends in `-real`.
+- Never present a mockup or stock image as our own work. A photo is our job
+  only when David says so. Never show another company's name or work.
 
 - Never load a picture from a supplier's or distributor's website. Garment
   styles are a photo grid from our own copies in `public/photos/garments/`: photo,

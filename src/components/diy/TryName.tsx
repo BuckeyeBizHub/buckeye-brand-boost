@@ -7,6 +7,11 @@ import { useTypedName } from "./useTypedName";
 /** Photo, full view, and the closer crop phones get. */
 const PICTURE: Record<ArtId, { src: string; w: number; h: number; view: string; phone: string; alt: string }> = {
   truck: { src: "a1", w: 1700, h: 730, view: "0 0 1402 730", phone: "360 130 700 560", alt: "A white work truck with your business name and phone number on the door" },
+  van: { src: "van", w: 1700, h: 730, view: "150 0 1400 730", phone: "250 60 860 640", alt: "A white cargo van with your business name and phone number on the side" },
+  trailer: { src: "trailer", w: 1700, h: 730, view: "150 0 1400 730", phone: "400 60 980 640", alt: "A white enclosed trailer with your business name and phone number on the side" },
+  cart: { src: "cart", w: 1700, h: 730, view: "150 0 1400 730", phone: "640 60 820 620", alt: "A white golf cart with your business name on the cargo box" },
+  atv: { src: "atv", w: 1700, h: 730, view: "150 0 1400 730", phone: "420 60 860 640", alt: "A white ATV with your business name on the side" },
+  boat: { src: "boat", w: 1700, h: 730, view: "150 0 1400 730", phone: "420 60 960 640", alt: "A white boat on a trailer with registration numbers and your business name on the hull" },
   door: { src: "glass", w: 1700, h: 730, view: "250 40 1200 690", phone: "370 40 960 690", alt: "A shop door with your business name, hours and phone number on the glass" },
   banner: { src: "banner", w: 1700, h: 730, view: "150 0 1400 730", phone: "340 40 1020 650", alt: "A banner on a chain-link fence with your business name and phone number" },
   tent: { src: "tent", w: 1700, h: 730, view: "150 0 1400 730", phone: "340 20 1020 690", alt: "An event tent, back wall and table cover with your business name" },

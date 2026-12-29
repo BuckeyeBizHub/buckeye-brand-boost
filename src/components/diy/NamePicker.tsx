@@ -1,7 +1,7 @@
 "use client";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
-import { CHOICES, type Choice } from "@/content/home";
+import { CHOICES, type Choice, RIDES, type Ride } from "@/content/home";
 import { useProductPick } from "@/components/quote/ProductPick";
 import { responsive } from "@/lib/responsive-image";
 import NameArt from "./NameArt";
@@ -35,6 +35,8 @@ export default function NamePicker() {
   const [on, setOn] = useState<Id>("truck");
   const [opened, setOpened] = useState<Id[]>(["truck"]);
   const [name, setName] = useTypedName();
+  const [rideId, setRide] = useState<Ride["id"]>("truck");
+  const ride = RIDES.find((r) => r.id === rideId)!;
   const form = useProductPick();
   const root = useRef<HTMLDivElement>(null);
   const timer = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
@@ -108,16 +110,23 @@ export default function NamePicker() {
       <div className="acc" id="hp" role="radiogroup" aria-labelledby="pq" ref={root}>
         {CHOICES.map((c) => {
           const active = on === c.id;
+          // The first picture changes with the vehicle that's picked under it.
+          const r = c.id === "truck" ? ride : undefined;
+          const pic = r ?? c;
+          const place = { "--cy": pic.cy / 730, "--fx": `${(r?.shift ?? 0) * 100}%` } as CSSProperties;
           return [
-            <label key={c.id} className={active ? "tl7 on" : "tl7"} data-k={c.id} style={{ "--cy": c.cy / 730 } as CSSProperties}>
+            <label key={c.id} className={active ? "tl7 on" : "tl7"} data-k={c.id} data-r={r?.id} style={place}>
               <input type="radio" name="hp" value={c.id} checked={active} onChange={() => pick(c.id)} />
-              <svg viewBox={`0 0 ${c.viewWidth ?? 1700} 730`} preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-                <image href={c.img} width="1700" height="730" />
-                <NameArt art={c.id} name={name} />
+              <svg viewBox={`0 0 ${pic.viewWidth ?? 1700} 730`} preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <image href={pic.img} width="1700" height="730" />
+                <NameArt art={r ? r.id : c.id} name={name} />
               </svg>
-              <b>{c.tile}</b>
+              <b>{r && active ? <>{r.name}</> : c.tile}</b>
             </label>,
-            <Details key={`${c.id}-details`} c={c} active={active} load={opened.includes(c.id)} name={name} />,
+            <Details key={`${c.id}-details`} c={c} active={active} load={opened.includes(c.id)} name={name} ride={r} onRide={(id) => {
+              stop();
+              setRide(id);
+            }} />,
           ];
         })}
       </div>
@@ -125,7 +134,8 @@ export default function NamePicker() {
   );
 }
 
-function Details({ c, active, load, name }: { c: Choice; active: boolean; load: boolean; name: string }) {
+function Details({ c, active, load, name, ride, onRide }: { c: Choice; active: boolean; load: boolean; name: string; ride?: Ride; onRide: (id: Ride["id"]) => void }) {
+  const priced = !ride || ride.id === "truck";
   const { photo } = c;
   const others = (
     <ul className="al">
@@ -143,6 +153,17 @@ function Details({ c, active, load, name }: { c: Choice; active: boolean; load: 
   return (
     <section className={photo ? "hpn" : "hpn np"} data-p7={c.id} hidden={!active}>
       <div className="w">
+        {ride && (
+          <fieldset className="rd">
+            <legend>What&apos;s it going on?</legend>
+            {RIDES.map((r) => (
+              <label key={r.id} className={r.id === ride.id ? "on" : undefined}>
+                <input type="radio" name="ride" value={r.id} checked={r.id === ride.id} onChange={() => onRide(r.id)} />
+                {r.name}
+              </label>
+            ))}
+          </fieldset>
+        )}
         <div className="dg">
           {photo &&
             (photo.art ? (
@@ -160,7 +181,29 @@ function Details({ c, active, load, name }: { c: Choice; active: boolean; load: 
               />
             ))}
           <div>
-            <h2>{c.title}</h2>
+            {ride ? (
+              RIDES.map((r) => (
+                <div key={r.id} hidden={r.id !== ride.id}>
+                  <h2>{r.title}</h2>
+                  <p>{r.text}</p>
+                </div>
+              ))
+            ) : (
+              <h2>{c.title}</h2>
+            )}
+            {c.save && priced && (
+              <dl className="sv">
+                <div>
+                  <dt>You put it on</dt>
+                  <dd>{c.save.you}</dd>
+                </div>
+                <div>
+                  <dt>We put it on</dt>
+                  <dd>{c.save.us}</dd>
+                </div>
+                <p>{c.save.note} We install around Columbus.</p>
+              </dl>
+            )}
             {c.steps.length > 0 && (
               <ol>
                 {c.steps.map((s) => (
@@ -170,10 +213,10 @@ function Details({ c, active, load, name }: { c: Choice; active: boolean; load: 
             )}
             {c.note && <p>{c.note}</p>}
             <p className="hk">{c.promise}</p>
-            {c.button && (
+            {(ride?.button ?? c.button) && (
               <div className="bs">
-                <Go className="bt" href={c.button.href}>
-                  {c.button.label}
+                <Go className="bt" href={(ride?.button ?? c.button)!.href}>
+                  {(ride?.button ?? c.button)!.label}
                 </Go>
               </div>
             )}

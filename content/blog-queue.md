@@ -10,7 +10,7 @@ forms. No posts about vehicle wraps, and none that lead with food labels.
 - [x] Roll labels vs sheet labels: which one a Columbus small business actually needs | /custom-labels | pick the closest image in public/assets
 - [x] What DOT numbers and USDOT lettering an Ohio work truck needs, and how to get them on the door | /vehicle-lettering | /assets/decal-dot-numbers.jpg
 - [x] Vinyl decals vs printed stickers: picking the right one for trucks, windows and products | /decals-and-stickers | /assets/decals-hero.jpg
-- [x] Car magnets vs vehicle lettering for a part-time or shared work vehicle | /car-magnets | /assets/vehicle-wrap-magnetic-real.jpg
+- [x] Car magnets vs vehicle lettering for a part-time or shared work vehicle | /car-magnets | /photos/diy/truck.jpg
 - [x] Storefront window graphics in Columbus: hours, perforated vinyl and what reads from the street | /window-graphics | /assets/decal-window-clings.jpg
 - [x] Door hangers for roofers and lawn care crews: what to print and how to plan a route | /door-hangers | /assets/door-hangers-hero.jpg
 - [x] EDDM postcards in Central Ohio: how Every Door Direct Mail works for a neighborhood business | /eddm-postcards | /assets/postcards-hero.jpg
@@ -22,6 +22,7 @@ forms. No posts about vehicle wraps, and none that lead with food labels.
 - [x] Raffle tickets and printing for a winter fundraiser: numbering, stubs and sponsor logos | /raffle-and-event-tickets | /assets/raffle-tickets-numbered-stubs.jpg
 - [x] Carbonless forms and work order books for contractors: setting them up before the new year | /carbonless-forms | /photos/roofing-carbonless-form.jpg
 - [x] How to measure a truck door for lettering before you order | /diy-decal-kits | /photos/diy/s2.jpg
+- [ ] How to apply vinyl decals: clean it, tape it, peel it, press it, and what to do about bubbles | /diy-decal-kits | /photos/diy/s5.jpg
 - [ ] How to hang a banner on a fence so the wind doesn't tear it | /banners-and-flags | /assets/banner-mesh-product.jpg
 - [ ] What to bring for your first 10 x 10 booth: tent, table cover and banner | /event-tents | /assets/tents-table-throws-bar-rails.jpg
 - [ ] 2, 3 or 4 part work orders: who keeps which copy | /carbonless-forms | /photos/roofing-carbonless-form.jpg
