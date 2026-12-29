@@ -1,33 +1,55 @@
 import Link from "next/link";
-import { PRODUCTS } from "@/content/catalog";
+import { CATALOG, catalogItem, getProduct } from "@/content/catalog";
 import { PRICES, formatPrice, type PriceKey } from "@/content/prices";
-import { quoteHrefFor } from "@/content/quote";
+import { quoteHref, quoteHrefFor } from "@/content/quote";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
-import { CtaBand, Crumbs, FaqList } from "@/components/site/blocks";
-import { ButtonLink, Container, Eyebrow, JsonLd, Section, SectionHead } from "@/components/site/ui";
+import { cn } from "@/lib/utils";
+import { CtaBand, Crumbs } from "@/components/site/blocks";
+import { Questions, WRAP } from "@/components/site/product";
+import { JsonLd } from "@/components/site/ui";
 
-/** `ask` rows have no starting price yet. They link to the quote form. */
-const TABLES: { title: string; keys: PriceKey[]; href?: string; ask?: { item: string; spec: string; slug: string }[] }[] = [
-  {
-    title: "DIY decal kits",
-    keys: ["kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-shop-door", "kit-shop-door-color", "kit-new-hours", "kit-fleet-5"],
-    href: "/diy-decal-kits",
-  },
-  {
-    title: "Labels, decals and lettering",
-    keys: ["roll-labels", "vinyl-decals", "door-lettering", "car-magnets", "window-lettering", "shop-door-color-installed"],
-  },
-  { title: "Signs and banners", keys: ["yard-signs", "vinyl-banner", "aluminum-sign", "retractable-banner"] },
-  { title: "Business printing", keys: ["business-cards", "postcards", "flyers", "door-hangers"],
-    ask: [{ item: "Carbonless forms", spec: "Work orders and invoices, 2, 3 or 4 parts, sets, pads or books", slug: "carbonless-forms" }],
-  },
-  { title: "Apparel", keys: ["embroidered-polos", "screen-printed-tees"] },
-];
-
-// The first product page that leads with this price, for the "details" link.
-function pageFor(key: PriceKey) {
-  return PRODUCTS.find((p) => p.prices?.[0] === key) ?? PRODUCTS.find((p) => p.prices?.includes(key));
-}
+/** Prices by group, in the same order as /services. Anything in the group without one says "Get a price". */
+const KEYS: Record<string, [PriceKey, string][]> = {
+  trucks: [
+    ["kit-truck-doors", "/diy-decal-kits"],
+    ["kit-truck-doors-large", "/diy-decal-kits"],
+    ["kit-usdot", "/vehicle-lettering"],
+    ["kit-fleet-5", "/fleet-wraps"],
+    ["car-magnets", "/car-magnets"],
+    ["door-lettering", "/vehicle-lettering"],
+  ],
+  doors: [
+    ["kit-shop-door", "/diy-decal-kits"],
+    ["kit-shop-door-color", "/diy-decal-kits"],
+    ["kit-new-hours", "/window-graphics"],
+    ["window-lettering", "/window-graphics"],
+    ["shop-door-color-installed", "/window-graphics"],
+  ],
+  banners: [
+    ["vinyl-banner", "/banners-and-flags"],
+    ["retractable-banner", "/trade-show-displays"],
+  ],
+  signs: [
+    ["yard-signs", "/yard-signs-and-signage"],
+    ["aluminum-sign", "/aluminum-signs"],
+  ],
+  cards: [["business-cards", "/business-cards-printing"]],
+  mailers: [
+    ["postcards", "/postcards"],
+    ["flyers", "/flyers-and-brochures"],
+    ["door-hangers", "/door-hangers"],
+  ],
+  shirts: [
+    ["screen-printed-tees", "/custom-t-shirts"],
+    ["embroidered-polos", "/custom-polos"],
+  ],
+  stickers: [
+    ["vinyl-decals", "/decals-and-stickers"],
+    ["roll-labels", "/custom-labels"],
+  ],
+  promo: [],
+};
+const HUB_PAGES = new Set(["business-printing", "custom-apparel", "screen-printing", "embroidery"]);
 
 const FAQS = [
   {
@@ -36,7 +58,7 @@ const FAQS = [
   },
   {
     q: "Why do bigger orders cost less per piece?",
-    a: "Setup is the same whether you print 100 or 5,000. Spread over more pieces, each one costs less. That's why a small first order and a bigger reorder is a smart way to buy.",
+    a: "Setup is the same whether you print 100 or 5,000. Spread over more pieces, each one costs less. Small first orders are welcome, so try a few and reorder bigger when it works.",
   },
   {
     q: "Is design included?",
@@ -44,11 +66,7 @@ const FAQS = [
   },
   {
     q: "Do prices include installation?",
-    a: "Door and window lettering prices marked installed include installation around Columbus. DIY decal kits ship to you with the tools and step cards, and you put them on. Printed items ship to you.",
-  },
-  {
-    q: "Do I see it before it prints?",
-    a: "Yes. You get a proof to approve first. Nothing prints until you sign off on it.",
+    a: "Only the ones marked installed, and those are around Columbus. DIY decal kits ship to you with the tools and step cards. Printed items ship to you.",
   },
 ];
 
@@ -56,93 +74,69 @@ export default function Pricing() {
   return (
     <>
       <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Pricing", path: "/pricing" }]), faqLd(FAQS)]} />
-      <section className="bg-paper">
-        <Container className="pb-10 pt-8 md:pb-14 md:pt-12">
-          <Crumbs items={[{ name: "Home", href: "/" }, { name: "Pricing" }]} />
-          <Eyebrow>Starting prices</Eyebrow>
-          <h1 className="max-w-4xl text-[clamp(2.5rem,5.6vw,4.5rem)]">What things cost to start.</h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-body">
-            Most print and sign shops in Columbus make you call to find out. Here are the real starting numbers. Your exact
-            quote comes back within 24 hours. First order? Design and setup are free.
-          </p>
-        </Container>
+      <section className={cn(WRAP, "pb-9 pt-7 md:pb-12 md:pt-10")}>
+        <Crumbs items={[{ name: "Home", href: "/" }, { name: "Pricing" }]} />
+        <h1 className="text-[clamp(2.4rem,5.4vw,4.6rem)]">What things cost to start</h1>
+        <p className="mt-6 max-w-[58ch] text-[1.2rem] leading-relaxed text-body">
+          Real starting numbers, so you know before you call. Your exact price comes back within 24 hours. First order?
+          Design and setup are free.
+        </p>
       </section>
 
-      {TABLES.map((t, i) => (
-        <Section key={t.title} tone={i % 2 === 0 ? "white" : "paper"} bordered>
-          <SectionHead title={t.title} />
-          <div className="border-y-[3px] border-ink bg-white">
-            <table className="w-full text-left">
-              <thead className="hidden border-b border-border bg-cream text-sm text-muted-foreground sm:table-header-group">
-                <tr>
-                  <th className="px-5 py-3 font-medium">Item</th>
-                  <th className="px-5 py-3 font-medium">Spec</th>
-                  <th className="px-5 py-3 text-right font-medium">Starts at</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-border">
-                {t.keys.map((k) => {
-                  const p = PRICES[k];
-                  const page = pageFor(k);
-                  const href = t.href ?? (page ? `/${page.slug}` : undefined);
-                  return (
-                    <tr key={k} className="flex flex-col gap-1 px-5 py-4 sm:table-row sm:px-0 sm:py-0">
-                      <td className="font-semibold text-ink sm:px-5 sm:py-4">
-                        {href ? (
-                          <Link href={href} className="hover:text-brand">
-                            {p.item}
-                          </Link>
-                        ) : (
-                          p.item
-                        )}
-                      </td>
-                      <td className="text-sm text-muted-foreground sm:px-5 sm:py-4">{p.spec}</td>
-                      <td className="font-display text-[1.6rem] leading-none text-ink sm:px-5 sm:py-4 sm:text-right">
-                        {formatPrice(p)}
-                      </td>
-                    </tr>
-                  );
-                })}
-                {t.ask?.map((a) => (
-                  <tr key={a.slug} className="flex flex-col gap-1 px-5 py-4 sm:table-row sm:px-0 sm:py-0">
-                    <td className="font-semibold text-ink sm:px-5 sm:py-4">
-                      <Link href={`/${a.slug}`} className="hover:text-brand">
-                        {a.item}
+      <div className={cn(WRAP, "pb-14 md:pb-20")}>
+        {CATALOG.map((g) => {
+          const rows = KEYS[g.id];
+          const priced = new Set(rows.map(([, href]) => href));
+          const ask = g.slugs.filter((s) => s !== "diy-decal-kits" && !HUB_PAGES.has(s) && !priced.has(`/${s}`) && getProduct(s));
+          return (
+            <section key={g.id} id={g.id} className="grid gap-x-14 gap-y-5 border-t-[3px] border-ink py-8 md:grid-cols-[1fr_2.1fr] md:py-10">
+              <h2 className="text-[clamp(1.7rem,3vw,2.4rem)]">{g.label}</h2>
+              <ul>
+                {rows.map(([k, href]) => (
+                  <li key={k} className="grid grid-cols-[1fr_auto] items-baseline gap-x-6 border-b border-ink/40 pb-3.5 pt-3.5 first:pt-0">
+                    <span>
+                      <Link href={href} className="text-[1.2rem] font-bold leading-tight no-underline hover:text-brand">
+                        {PRICES[k].item}
                       </Link>
-                    </td>
-                    <td className="text-sm text-muted-foreground sm:px-5 sm:py-4">{a.spec}</td>
-                    <td className="sm:px-5 sm:py-4 sm:text-right">
-                      <Link href={quoteHrefFor(a.slug)} className="font-bold text-brand underline underline-offset-4">
+                      <span className="mt-0.5 block text-[0.98rem] text-muted-foreground">{PRICES[k].spec}</span>
+                    </span>
+                    <span className="whitespace-nowrap font-bold text-brand">
+                      from <span className="font-display text-[1.75rem] leading-none">{formatPrice(PRICES[k])}</span>
+                    </span>
+                  </li>
+                ))}
+                {ask.map((s) => {
+                  const p = catalogItem(s);
+                  return (
+                    <li key={s} className="grid grid-cols-[1fr_auto] items-baseline gap-x-6 border-b border-ink/40 pb-3.5 pt-3.5 first:pt-0">
+                      <Link href={p.href} className="text-[1.2rem] font-bold leading-tight no-underline hover:text-brand">
+                        {p.name}
+                      </Link>
+                      <Link href={quoteHrefFor(s)} className="whitespace-nowrap font-bold text-brand underline underline-offset-4">
                         Get a price
                       </Link>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </Section>
-      ))}
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          );
+        })}
+        <p className="border-t-[3px] border-ink pt-6 text-body">
+          Full vehicle wraps aren&apos;t on this list.{" "}
+          <Link href={quoteHref("wrap", "page-vehicle-wraps")} className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4">
+            Send photos and I&apos;ll price yours.
+          </Link>
+        </p>
+      </div>
 
-      <Section tone="cream">
-        <SectionHead
-          title="Wraps and fleets"
-          intro="I don't set wrap prices. I write up your job, take it to at least five installers and negotiate. You see the bids side by side and pick."
-        />
-        <ButtonLink href="/vehicle-wraps#job">Write up my job</ButtonLink>
-      </Section>
-
-      <Section>
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-[1fr_1.6fr] md:gap-16">
-          <div>
-            <Eyebrow>Questions</Eyebrow>
-            <h2 className="text-[clamp(2rem,4vw,3rem)]">About these prices</h2>
-          </div>
-          <FaqList faqs={FAQS} />
+      <section className="bg-cream">
+        <div className={cn(WRAP, "py-14 md:py-20")}>
+          <Questions title="About these prices" faqs={FAQS} />
         </div>
-      </Section>
+      </section>
 
-      <CtaBand />
+      <CtaBand title="Not on the list?" body="Tell me the size and how many. I'll price it within 24 hours." />
     </>
   );
 }

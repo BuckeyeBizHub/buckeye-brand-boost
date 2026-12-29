@@ -20,11 +20,9 @@ edited or pulled.
    `src/content/` that the queue and `content/blog/` don't already cover
    (or a clearly different question about one), with a fitting image path.
    Never repeat a topic or target keyword that an existing post covers.
-   Since 2026-12-28 (David's DIY decal theme), at least four of the six new
-   lines are how-to topics a business owner would search before putting a
-   decal on themselves, tied to `/diy-decal-kits` or a decal or lettering
-   page: measuring, removing old lettering, weather, surfaces, lining it up.
-   None may be about vehicle wraps.
+   Rotate the six lines through decal how-to (`/diy-decal-kits` or a
+   lettering page), banners and signs, event displays, and cards and forms.
+   None may be about vehicle wraps, and none may lead with food labels.
 3. Take the first unchecked line in `content/blog-queue.md`.
 4. Read the page that line names (its file in `src/content/`) so the post
    matches what Buckeye Biz Hub actually sells and how the page describes it.
@@ -84,14 +82,12 @@ edited or pulled.
 - Topics lean toward how-to: posts that help an owner do the job, such as
   measuring a truck door, taking off old lettering or putting decals on in
   cold weather. Link `/diy-decal-kits` where a kit fits the job.
-- Never sell our own wraps. We don't quote, print or install wraps. David
-  writes up the job, takes it to at least five installers and negotiates, and
-  the customer picks. If a post has to mention wraps, say that in one
-  sentence and link `/vehicle-wraps`. Never give a wrap price, and never say
-  "our wraps" or "we wrap".
-- No new posts about vehicle wraps. If the first unchecked queue line is
-  about wraps, skip it, leave it unchecked and take the next one. Older wrap
-  posts stay as they are.
+- No posts about vehicle wraps. If the first unchecked queue line is about
+  wraps, skip it, leave it unchecked and take the next one. If a post has to
+  mention wraps, say in one sentence that people can send photos and get a
+  price, and link `/vehicle-wraps`. Never give a wrap price.
+- Rotate four subjects, one after the other: decal how-to, banners and signs,
+  event displays, cards and forms.
 - Photos in `public/photos/diy/` are staged. North Fork Plumbing and East
   Main Bakery are made up. Never call them customers, clients or finished
   jobs, in the post or in `featuredAlt`.

@@ -5,6 +5,7 @@ import { responsive, SIZES } from "@/lib/responsive-image";
 import BoxPicker from "@/components/diy/BoxPicker";
 import TruckSlider from "@/components/diy/TruckSlider";
 import KitPicker from "@/components/diy/KitPicker";
+import TryName from "@/components/diy/TryName";
 
 /** /diy-decal-kits: decals you put on yourself, or have installed in Columbus. */
 export default function DiyDecalKits() {
@@ -51,10 +52,10 @@ export default function DiyDecalKits() {
                 </dl>
                 <h4>Installed, Columbus area</h4>
                 <dl>
-                  {k.installed.map(([dt, dd, href]) => (
+                  {k.installed.map(([dt, dd]) => (
                     <div key={dt}>
                       <dt>{dt}</dt>
-                      <dd>{href ? <Link href={href}>{dd}</Link> : dd}</dd>
+                      <dd>{dd}</dd>
                     </div>
                   ))}
                 </dl>
@@ -62,6 +63,31 @@ export default function DiyDecalKits() {
             ))}
           </div>
           <p className="nt">{KIT_PRICE_NOTE}</p>
+        </div>
+      </section>
+
+      <section className="sec cmp">
+        <div className="w dr">
+          <TryName art="door" input={false} />
+          <div>
+            <h2>Doors and windows are easier than trucks</h2>
+            <p className="l">
+              Glass is flat and it holds still. Scrape off the old letters, tape up the new sheet and press it flat. The
+              scraper is in the box.
+            </p>
+            <p className="l">
+              I can put your name, phone, hours and a QR code on the glass. If only the hours changed, order just the
+              hours.
+            </p>
+            <div className="bs">
+              <Link className="bt" href={kitHref("shop-door", "kits")}>
+                Price my door
+              </Link>
+              <Link className="bt o" href="/window-graphics">
+                More for doors and windows
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 

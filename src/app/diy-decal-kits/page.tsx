@@ -3,9 +3,9 @@ import DiyDecalKits from "@/views/DiyDecalKits";
 import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Truck Decals for Business: DIY Kits or Installed | Buckeye Biz Hub",
+  title: "DIY Truck Door Decals and Shop Door Kits, Columbus Ohio",
   description:
-    "Business decals for truck doors, storefronts and fleets, shipped with tools and step cards. Put them on yourself, or have them installed in Columbus.",
+    "Truck and shop door decals you put on yourself, with the tools and a card for every step. Kits from $99. Or have them installed around Columbus, Ohio.",
   path: "/diy-decal-kits",
 });
 

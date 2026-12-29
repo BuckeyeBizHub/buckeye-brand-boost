@@ -12,7 +12,7 @@ import path from "node:path";
 import { BANNED, stripComments } from "./house-style.mjs";
 
 const ROOT = process.cwd();
-const DIRS = ["src/content", "src/views", "src/components/site", "src/components/diy", "src/app"];
+const DIRS = ["src/content", "src/views", "src/components", "src/app"];
 
 // Lines that trip a rule on purpose. Each entry is a piece of the line and
 // why it's allowed. Keep this short; fix the copy instead when you can.
@@ -32,9 +32,11 @@ const WAITING_ON_DAVID = [];
 
 // Answers David still has to write. Listed as WAIT every run. The site must
 // not be published while one is open, even though the check stays green.
-const OPEN_ANSWERS = [
-  [/export const HOW_I_GET_PAID[^=]*= null/, "wraps page: \"How do you get paid?\" needs David's answer. DO NOT PUBLISH until it's written."],
-];
+const OPEN_ANSWERS = [];
+
+// Wraps are price only (David, Dec 28, 2026). None of the old wrap-shopping
+// words may come back in page copy.
+const NO_WRAP_SHOPPING = /five installers|negotiat|shop it (for you|out)|shop the installers|bid(s|ding)? (on (it|your|the)|out)|job sheet/i;
 
 const files = [];
 const walk = (dir) => {
@@ -61,6 +63,7 @@ for (const file of files) {
     const problems = [];
     if (/[—–]|&mdash;|&ndash;/.test(line)) problems.push("em or en dash");
     const prose = line.replace(/&apos;|&#39;|&rsquo;/g, "'");
+    if (NO_WRAP_SHOPPING.test(prose)) problems.push("wrap shopping: wraps are price only");
     for (const [pattern, reason] of BANNED) if (pattern.test(prose)) problems.push(reason);
     if (!problems.length) return;
     if (ALLOWED.some(([piece]) => line.includes(piece))) return;

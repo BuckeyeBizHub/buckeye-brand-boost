@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { GROUP_LABEL, INDUSTRIES, MENU_COLUMNS, productsInGroup } from "@/content/catalog";
+import { CATALOG, INDUSTRIES, catalogItem, productsInGroup } from "@/content/catalog";
 
 const logo = "/assets/buckeye-logo-256.png";
 
-// Kept in the footer since the main menu shrank to four items.
+// Kept in the footer: the main menu only has four links.
 const company = [
   { label: "Industries", href: "/industries" },
   { label: "Pricing", href: "/pricing" },
@@ -11,8 +11,11 @@ const company = [
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
   { label: "About David", href: "/about" },
-  { label: "All printing", href: "/services" },
+  { label: "Everything we print", href: "/services" },
 ];
+
+// Catalog groups stacked in five columns.
+const COLUMNS = [["trucks", "doors"], ["banners", "signs"], ["cards"], ["mailers", "stickers", "promo"], ["shirts"]];
 
 const linkCls = "text-[0.95rem] text-white/85 no-underline hover:text-white hover:underline";
 const headCls = "mb-3 text-[1.05rem] font-extrabold text-white";
@@ -33,8 +36,8 @@ export default function Footer() {
             </span>
           </Link>
           <p className="mt-4 max-w-md text-white/85">
-            Labels, decals, DIY truck lettering, signs, banners, business forms, printing and shirts for Central Ohio
-            businesses.
+              Do-it-yourself truck and door decals, banners, signs, event displays, cards, forms, shirts and labels for
+              Central Ohio businesses.
           </p>
           </div>
           <div className="space-y-1 sm:text-right">
@@ -48,43 +51,26 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 pt-10 sm:grid-cols-3 lg:grid-cols-7">
-          <div>
-            <p className={headCls}>Decals and wraps</p>
-            <ul className="space-y-2">
-              <li>
-                <Link href="/diy-decal-kits" className={linkCls}>
-                  DIY decal kits
-                </Link>
-              </li>
-              <li>
-                <Link href="/vehicle-wraps" className={linkCls}>
-                  Wraps and fleets
-                </Link>
-              </li>
-              <li>
-                <Link href="/fleet-wraps" className={linkCls}>
-                  Fleet decals and wraps
-                </Link>
-              </li>
-            </ul>
-          </div>
-          {MENU_COLUMNS.map((col) => (
-            <div key={col[0]}>
-              {col.map((g, i) => (
-                <div key={g} className={i > 0 ? "mt-8" : undefined}>
-                  <p className={headCls}>{GROUP_LABEL[g]}</p>
-                  <ul className="space-y-2">
-                    {productsInGroup(g).map((p) => (
-                      <li key={p.slug}>
-                        <Link href={`/${p.slug}`} className={linkCls}>
-                          {p.navLabel}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 pt-10 sm:grid-cols-3 lg:grid-cols-6">
+          {COLUMNS.map((ids) => (
+            <div key={ids[0]}>
+              {ids.map((id, i) => {
+                const g = CATALOG.find((x) => x.id === id)!;
+                return (
+                  <div key={id} className={i > 0 ? "mt-8" : undefined}>
+                    <p className={headCls}>{g.label}</p>
+                    <ul className="space-y-2">
+                      {g.slugs.map(catalogItem).map((p) => (
+                        <li key={p.href}>
+                          <Link href={p.href} className={linkCls}>
+                            {p.name}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                );
+              })}
             </div>
           ))}
           <div>
@@ -125,6 +111,9 @@ export default function Footer() {
             <a href="https://www.facebook.com/BuckeyeBizHub/" target="_blank" rel="noopener noreferrer" className="no-underline hover:text-white">
               Facebook
             </a>
+            <Link href="/vehicle-wraps" className="no-underline hover:text-white">
+              Full wraps
+            </Link>
             <Link href="/privacy-policy" className="no-underline hover:text-white">
               Privacy
             </Link>

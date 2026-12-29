@@ -44,3 +44,20 @@ Archivo is only for the lettering on the product pictures (typed names).
   footer line that says so.
 - Never present a mockup or stock image as our own work unless the file name
   ends in `-real`.
+
+## Page patterns
+
+- **Home, kits, wraps, fleet**: David's design files. Styles in
+  `src/styles/redesign.css`, scoped to `.x`.
+- **Product page** (`ProductPageView`): name and starting price, one big
+  picture (or the "try your business name" picture), "Pick what you need" as
+  ruled rows, how to put it up, on or out, choosing the right one, what to send,
+  questions, and the page's own ending. The order changes by page type
+  (`layout` in the page's data): `decal`, `sign`, `event`, `paper`, `mailer`,
+  `wear`, `label`, `hub`, `plain`. Two types must not look like one page with the
+  words swapped.
+- **Industry page** (`IndustryPageView`): opens with the first three things that
+  trade orders, as large photos with links. Then the jobs, the prices and the
+  questions.
+- Catalog order everywhere (services, pricing, footer): `CATALOG` in
+  `src/content/catalog.ts`.

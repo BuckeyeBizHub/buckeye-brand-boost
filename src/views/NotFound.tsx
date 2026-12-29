@@ -1,63 +1,47 @@
 import Link from "next/link";
-import { ArrowRight, Mail, Phone } from "lucide-react";
-import { ButtonLink, Container, EMAIL, Eyebrow, PHONE_DISPLAY, PHONE_HREF, Section } from "@/components/site/ui";
+import { cn } from "@/lib/utils";
+import { WRAP } from "@/components/site/product";
+import { EMAIL, PHONE_DISPLAY, PHONE_HREF } from "@/components/site/ui";
 import NotFoundTracker from "./NotFoundTracker";
 
-const popularPages = [
-  { label: "Everything we make", href: "/services", description: "Labels, signs, printing, vehicle graphics, apparel and promo." },
-  { label: "Pricing", href: "/pricing", description: "Starting prices for the most common jobs." },
-  { label: "Business cards", href: "/business-cards-printing", description: "Business cards with foil, raised print and custom finishes." },
-  { label: "Wraps and fleets", href: "/vehicle-wraps", description: "At least five installers bid on your job." },
-  { label: "Get a quote", href: "/contact", description: "Free quote within 24 hours. No obligation." },
-  { label: "Blog", href: "/blog", description: "Guides and branding tips for Ohio businesses." },
+const PAGES: [string, string, string][] = [
+  ["Truck and door kits", "/diy-decal-kits", "Decals you put on yourself, with the tools."],
+  ["Banners and signs", "/banners-and-flags", "Fences, curbs, booths and yards."],
+  ["Business cards", "/business-cards-printing", "500 from $29."],
+  ["Get a price", "/contact", "Send a photo and I'll price it within 24 hours."],
+  ["Everything I print", "/services", "The full list, with starting prices."],
 ];
 
 export default function NotFound() {
   return (
     <>
       <NotFoundTracker />
-
-      <section className="bg-paper">
-        <Container className="pb-14 pt-12 md:pb-20 md:pt-20">
-          <Eyebrow>Error 404</Eyebrow>
-          <h1 className="max-w-3xl text-[clamp(2.5rem,5.6vw,4.5rem)]">That page isn&apos;t here.</h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-body">
-            It may have moved, been renamed or been taken down. Try one of these pages or head back home.
+      <section className={cn(WRAP, "grid gap-x-16 gap-y-10 pb-16 pt-12 md:grid-cols-[1fr_1.3fr] md:pb-24 md:pt-20")}>
+        <div>
+          <h1 className="text-[clamp(2.7rem,6.4vw,5.2rem)]">That page isn&apos;t here.</h1>
+          <p className="mt-6 max-w-[38ch] text-[1.15rem] text-body">
+            It may have moved. Try one of these, call{" "}
+            <a href={PHONE_HREF} className="whitespace-nowrap font-bold text-ink">
+              {PHONE_DISPLAY}
+            </a>{" "}
+            or email{" "}
+            <a href={`mailto:${EMAIL}`} className="break-words font-bold text-ink">
+              {EMAIL}
+            </a>
+            .
           </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href="/">Back to the homepage</ButtonLink>
-            <ButtonLink href="/contact" variant="outline">
-              Contact David
-            </ButtonLink>
-          </div>
-        </Container>
-      </section>
-
-      <Section tone="white" bordered>
-        <h2 className="mb-8 text-[clamp(1.85rem,3.6vw,2.5rem)]">Popular pages</h2>
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {popularPages.map((p) => (
-            <Link key={p.href} href={p.href} className="group flex flex-col border-t-[3px] border-ink bg-white py-5">
-              <h3 className="font-display text-[1.45rem] leading-tight text-ink">{p.label}</h3>
-              <p className="mt-2 flex-1 text-[0.95rem] text-muted-foreground">{p.description}</p>
-              <ArrowRight className="mt-4 h-4 w-4 text-ink transition-transform group-hover:translate-x-1" aria-hidden />
-            </Link>
+        </div>
+        <ul className="border-b-[3px] border-ink">
+          {PAGES.map(([name, href, text]) => (
+            <li key={href} className="border-t-[3px] border-ink">
+              <Link href={href} className="group block py-5 no-underline">
+                <span className="font-display text-[clamp(1.5rem,2.8vw,2.1rem)] leading-tight group-hover:text-brand">{name}</span>
+                <span className="mt-1 block text-body">{text}</span>
+              </Link>
+            </li>
           ))}
-        </div>
-
-        <div className="mt-12 bg-cream p-6 md:p-8">
-          <h2 className="text-[1.75rem]">Think this page should be here?</h2>
-          <p className="mt-2 text-body">Let me know and I&apos;ll fix it.</p>
-          <div className="mt-4 flex flex-col gap-3 text-[0.975rem] sm:flex-row sm:gap-6">
-            <a href={PHONE_HREF} className="inline-flex items-center gap-2 font-semibold text-ink hover:text-brand">
-              <Phone className="h-4 w-4" aria-hidden /> {PHONE_DISPLAY}
-            </a>
-            <a href={`mailto:${EMAIL}`} className="inline-flex items-center gap-2 break-all font-semibold text-ink hover:text-brand">
-              <Mail className="h-4 w-4 shrink-0" aria-hidden /> {EMAIL}
-            </a>
-          </div>
-        </div>
-      </Section>
+        </ul>
+      </section>
     </>
   );
 }

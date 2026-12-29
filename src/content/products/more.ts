@@ -1,19 +1,18 @@
 import type { ProductPage } from "../types";
 
-// Non-print services: websites, local SEO and consulting. Order here is menu order.
+// David's other work: websites, local SEO and consulting.
 export const MORE_PAGES: ProductPage[] = [
   {
     slug: "website-design",
     group: "more",
     navLabel: "Website design",
     blurb: "Simple, fast websites for local businesses that bring in calls and quote requests.",
-    metaTitle: "Website Design for Small Business in Columbus",
-    metaDescription:
-      "Website design for Columbus and Central Ohio small businesses. Fast, phone-friendly sites with clear calls to action that bring in calls and quote requests.",
-    eyebrow: "Website design",
+    metaTitle: "Website Design for Small Businesses in Columbus, Ohio",
+    metaDescription: "Website design for Columbus and Central Ohio small businesses. Fast, phone-friendly sites with clear calls to action that bring in calls and quote requests.",
     h1: "Website Design for Small Business in Columbus",
-    tagline: "A website that gets the phone to ring.",
     lede: "Website design for Columbus small businesses that need more calls, not more animations. Fast, built for phones, and clear about what you do, where you work and how to reach you.",
+    tagline: "A website that gets the phone to ring.",
+    layout: "plain",
     hero: {
       src: "/assets/rebrand-website.jpg",
       alt: "Laptop on a white desk showing a bakery website with an orange order button and photo tiles",
@@ -40,14 +39,6 @@ export const MORE_PAGES: ProductPage[] = [
         detail: "Short forms and tap-to-call buttons that make it easy to reach you from a phone.",
       },
     ],
-    uses: [
-      "Contractors and home service businesses",
-      "Dental and medical offices",
-      "Restaurants and breweries",
-      "Real estate agents and teams",
-      "New businesses that need a first site",
-      "Businesses with a dated or broken site",
-    ],
     sections: [
       {
         heading: "What a small business website needs to do",
@@ -61,6 +52,14 @@ export const MORE_PAGES: ProductPage[] = [
         heading: "How a website project works",
         body: "It starts with a conversation about your business, your customers and what you want the site to do. I look at what you have now and what the people you compete with around Columbus are doing.\n\nThen comes the plan: which pages you need, what goes on each one and what you want visitors to do. You see the design before it's built, and you review the whole site before it goes live.\n\nYou'll have a quote within 24 hours of that first talk, with what's included spelled out. If you already have a domain and hosting, I'll work with what you have.",
       },
+    ],
+    uses: [
+      "Contractors and home service businesses",
+      "Dental and medical offices",
+      "Restaurants and breweries",
+      "Real estate agents and teams",
+      "New businesses that need a first site",
+      "Businesses with a dated or broken site",
     ],
     faqs: [
       {
@@ -96,13 +95,12 @@ export const MORE_PAGES: ProductPage[] = [
     group: "more",
     navLabel: "Local SEO",
     blurb: "Show up in Google Maps and local search when nearby customers look for you.",
-    metaTitle: "Local SEO and Google Maps Help in Columbus",
-    metaDescription:
-      "Local SEO for Columbus and Central Ohio businesses. Google Business Profile setup, reviews, listings and service area pages that help nearby customers find you.",
-    eyebrow: "Local SEO",
+    metaTitle: "Local SEO and Google Maps Help for Columbus Businesses",
+    metaDescription: "Local SEO for Columbus and Central Ohio businesses. Google Business Profile setup, reviews, listings and service area pages that help nearby customers find you.",
     h1: "Local SEO and Google Maps Help in Columbus",
-    tagline: "Get found when people nearby search for what you do.",
     lede: "Local SEO helps Columbus businesses show up in Google Maps and local search results. It starts with your Google Business Profile, your reviews and a website that says clearly what you do and where.",
+    tagline: "Get found when people nearby search for what you do.",
+    layout: "plain",
     hero: {
       src: "/assets/local-seo-hero.jpg",
       alt: "Tablet on a conference table showing a map with red location pins and a business listing",
@@ -133,14 +131,6 @@ export const MORE_PAGES: ProductPage[] = [
         detail: "A plain-language look at where you show up today, where you don't and what to fix first.",
       },
     ],
-    uses: [
-      "Roofers, HVAC, plumbers and electricians",
-      "Lawn care and landscaping companies",
-      "Dental and medical offices",
-      "Restaurants and breweries",
-      "Real estate agents",
-      "Any business that serves a local area",
-    ],
     sections: [
       {
         heading: "How Google decides who shows up in the map",
@@ -154,6 +144,14 @@ export const MORE_PAGES: ProductPage[] = [
         heading: "What local SEO can and can't promise",
         body: "Nobody honest can guarantee you the top spot. Google changes how it ranks results, and your competitors are working on it too. Anyone who promises page one by a certain date is guessing.\n\nWhat steady work does is stack the odds in your favor. A complete profile, a steady flow of reviews, a website with a page for each service and area, and clean listings all help. Results build over time.\n\nI work with Columbus and Central Ohio businesses that want to be found close to home: Dublin, Westerville, Gahanna, Hilliard, Grove City and beyond. You'll get a plain-language look at where you stand and what I'd fix first.",
       },
+    ],
+    uses: [
+      "Roofers, HVAC, plumbers and electricians",
+      "Lawn care and landscaping companies",
+      "Dental and medical offices",
+      "Restaurants and breweries",
+      "Real estate agents",
+      "Any business that serves a local area",
     ],
     faqs: [
       {
@@ -189,13 +187,12 @@ export const MORE_PAGES: ProductPage[] = [
     group: "more",
     navLabel: "Business consulting",
     blurb: "Operations and growth help for small business owners, from someone who's run them.",
-    metaTitle: "Small Business Consulting in Columbus, Ohio",
-    metaDescription:
-      "Small business consulting in Columbus and Central Ohio. Operations and growth help from David Stein, BeerTubes co-founder and SBC Hospitality Group founder.",
-    eyebrow: "Consulting",
+    metaTitle: "Small Business Consulting in Columbus and Central Ohio",
+    metaDescription: "Small business consulting in Columbus and Central Ohio. Operations and growth help from David Stein, BeerTubes co-founder and SBC Hospitality Group founder.",
     h1: "Small Business Consulting in Columbus, Ohio",
-    tagline: "Operations and growth help from someone who's run a business.",
     lede: "Small business consulting for Columbus and Central Ohio owners who are stuck, stretched thin or growing faster than their systems. I've built, run and sold businesses, and I help owners fix how the work gets done.",
+    tagline: "Operations and growth help from someone who's run a business.",
+    layout: "plain",
     hero: {
       src: "/assets/website-design-hero.jpg",
       alt: "Office desk with a large monitor showing a plumbing website, a closed laptop and potted plants by tall windows",
@@ -222,14 +219,6 @@ export const MORE_PAGES: ProductPage[] = [
         detail: "Regular check-ins for owners who want someone to call when something big comes up.",
       },
     ],
-    uses: [
-      "Owners doing too much themselves",
-      "Businesses growing faster than their systems",
-      "Adding a service or a location",
-      "Fixing a slow sales process",
-      "Getting ready to hire",
-      "Planning a sale or a handoff",
-    ],
     sections: [
       {
         heading: "Business advice from someone who's done the work",
@@ -243,6 +232,14 @@ export const MORE_PAGES: ProductPage[] = [
         heading: "Who it's for, and who it isn't",
         body: "This fits owner-run businesses in Columbus and Central Ohio that have real customers and real revenue but feel stuck: too busy to fix things, growing faster than their systems, or not growing at all. Trades, service businesses and professional offices are a good fit.\n\nIt isn't big-company consulting. If you need a specialist for something outside my lane, I'll tell you and point you to one.\n\nStart with a conversation. Tell me what's going on and you'll get an honest answer about whether I can help, plus a quote within 24 hours if I can. If I'm not the right fit, you'll hear that too.",
       },
+    ],
+    uses: [
+      "Owners doing too much themselves",
+      "Businesses growing faster than their systems",
+      "Adding a service or a location",
+      "Fixing a slow sales process",
+      "Getting ready to hire",
+      "Planning a sale or a handoff",
     ],
     faqs: [
       {

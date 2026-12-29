@@ -1,17 +1,18 @@
 // The quote form: what it can be about, and the links that open it with the
 // product already picked. Safe for the browser: no keys, no addresses.
 
-export type QuoteProduct = "truck" | "door" | "banner" | "label" | "yard-sign" | "shirt" | "print" | "wrap" | "other";
+export type QuoteProduct = "truck" | "door" | "banner" | "tent" | "yard-sign" | "print" | "shirt" | "label" | "wrap" | "other";
 
 export const QUOTE_PRODUCTS: { id: QuoteProduct; label: string; sizeHint: string }[] = [
   { id: "truck", label: "Truck or van decals", sizeHint: "Both doors on an F-150, 2 trucks" },
-  { id: "door", label: "Shop door or window decals", sizeHint: "One door, about 20 inches wide" },
-  { id: "banner", label: "Banner or flag", sizeHint: "3 x 6 ft, 2 banners" },
-  { id: "label", label: "Labels or stickers", sizeHint: "2 x 2 inch, 1,000 labels" },
-  { id: "yard-sign", label: "Yard signs", sizeHint: "18 x 24, 25 signs" },
+  { id: "door", label: "Door or window decals", sizeHint: "One door, about 20 inches wide" },
+  { id: "banner", label: "Banners or flags", sizeHint: "3 x 6 ft, 2 banners" },
+  { id: "tent", label: "Event tent or display", sizeHint: "10 x 10 tent and one table cover" },
+  { id: "yard-sign", label: "Yard signs or other signs", sizeHint: "18 x 24, 25 signs" },
+  { id: "print", label: "Cards, forms or mailers", sizeHint: "500 work orders, 3-part" },
   { id: "shirt", label: "Shirts or hats", sizeHint: "24 tees, mixed sizes" },
-  { id: "print", label: "Cards, forms or flyers", sizeHint: "500 work orders, 3-part" },
-  { id: "wrap", label: "Full wrap or fleet", sizeHint: "3 cargo vans, full wrap" },
+  { id: "label", label: "Labels or stickers", sizeHint: "2 x 2 inch, 1,000 labels" },
+  { id: "wrap", label: "Full wrap, price only", sizeHint: "2024 cargo van, full wrap" },
   { id: "other", label: "Something else", sizeHint: "Tell me the size and how many" },
 ];
 
@@ -20,18 +21,19 @@ export const quoteProduct = (id: QuoteProduct) => QUOTE_PRODUCTS.find((p) => p.i
 
 /** Which choice each product page opens the form with. A test checks that every product page is here. */
 const SLUGS: Partial<Record<QuoteProduct, string>> = {
-  truck: "vehicle-lettering car-magnets",
+  truck: "vehicle-lettering car-magnets fleet-wraps",
   door: "window-graphics",
+  tent: "event-tents trade-show-displays",
   banner: "banners-and-flags",
-  label: "custom-labels decals-and-stickers",
-  "yard-sign": "yard-signs-and-signage",
+  label: "custom-labels decals-and-stickers hang-tags",
+  "yard-sign": "yard-signs-and-signage aluminum-signs a-frame-signs safety-and-parking-signs",
   shirt:
     "custom-apparel screen-printing embroidery dtf-printing custom-t-shirts custom-polos custom-jackets custom-hats custom-hoodies-and-pullovers team-stores",
   print:
     "business-printing business-cards-printing postcards eddm-postcards flyers-and-brochures rack-cards door-hangers letterhead-and-envelopes greeting-cards plastic-cards raffle-and-event-tickets carbonless-forms presentation-folders catalogs-and-booklets menus-and-table-tents poster-printing magnets-and-calendars",
-  wrap: "vehicle-wraps fleet-wraps",
+  wrap: "vehicle-wraps",
   other:
-    "wall-and-floor-graphics aluminum-signs a-frame-signs safety-and-parking-signs trade-show-displays canvas-and-wall-art event-tents promotional-products packaging hang-tags full-rebrand-kits custom-coasters website-design local-seo business-consulting",
+    "wall-and-floor-graphics canvas-and-wall-art promotional-products packaging full-rebrand-kits custom-coasters website-design local-seo business-consulting",
 };
 const OF_SLUG = new Map<string, QuoteProduct>(
   Object.entries(SLUGS).flatMap(([id, slugs]) => slugs.split(" ").map((s) => [s, id as QuoteProduct] as [string, QuoteProduct])),

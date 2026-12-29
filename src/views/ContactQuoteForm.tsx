@@ -3,7 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { FilloutStandardEmbed } from "@fillout/react";
 import { FILLOUT_QUOTE_FORM_ID, TALLY_QUOTE_FORM_ID } from "@/content/forms";
-import { describeSource, isWrapJob, WRAP_REPLY } from "@/content/diy-kits";
+import { describeSource, WRAP_REPLY } from "@/content/diy-kits";
 import { trackQuoteLead } from "@/lib/tracking";
 
 type TallyWindow = Window & { Tally?: { loadEmbeds: () => void } };
@@ -14,14 +14,14 @@ type TallyWindow = Window & { Tally?: { loadEmbeds: () => void } };
  */
 export default function ContactQuoteForm() {
   const [submitted, setSubmitted] = useState(false);
-  // What they picked before they got here (kit button or job sheet). The form
+  // What they picked before they got here (a kit button or a product page). The form
   // gets the same value from the web address and saves it with the request.
   const [picked, setPicked] = useState<string | null>(null);
   const [wrap, setWrap] = useState(false);
   useEffect(() => {
     const source = new URLSearchParams(window.location.search).get("source");
     setPicked(describeSource(source));
-    setWrap(isWrapJob(source));
+    setWrap(new URLSearchParams(window.location.search).get("product") === "wrap");
   }, []);
 
   const onSubmitted = useCallback(() => {
@@ -40,7 +40,7 @@ export default function ContactQuoteForm() {
           id="quote-success"
           role="status"
           aria-live="polite"
-          className="mb-6 flex items-start gap-3 bg-cream p-5"
+          className="mb-6 flex items-start gap-3 bg-white p-5"
         >
           <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden />
           <p className="font-semibold text-ink">
@@ -50,7 +50,7 @@ export default function ContactQuoteForm() {
       )}
 
       {picked && !submitted && (
-        <div id="quote-picked" className="mb-6 bg-cream p-5">
+        <div id="quote-picked" className="mb-6 bg-white p-5">
           <p className="font-bold text-ink">{picked}</p>
           <p className="mt-1 text-[0.95rem] text-body">This goes with your request. Add a photo in the form if you have one.</p>
         </div>

@@ -72,7 +72,7 @@ export default function QuoteForm() {
         body: JSON.stringify({
           product,
           size: text("size"),
-          note: text("note"),
+          note: [text("note"), data.get("machine") === "on" ? "Goes on with a label machine." : ""].filter(Boolean).join("\n"),
           name: text("name"),
           reach: text("reach"),
           reorder: data.get("re") === "on",
@@ -152,9 +152,14 @@ export default function QuoteForm() {
           Take the file off
         </button>
       )}
+      {product === "label" && (
+        <label className="ck1">
+          <input type="checkbox" name="machine" /> I put these on with a label machine.
+        </label>
+      )}
       <label>
         What should it say?
-        <textarea name="note" rows={3} maxLength={3000} />
+        <textarea name="note" rows={3} maxLength={2900} />
       </label>
       <div className="q2">
         <label>

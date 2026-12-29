@@ -5,7 +5,7 @@ import { PICK_QUESTIONS, pickAnswer, type PickPlace, type PickSurface, type Pick
 
 type Q = keyof typeof PICK_QUESTIONS;
 
-/** "Kit or installed?" Three questions, 16 straight answers. Nothing is sent anywhere. */
+/** "Kit or installed?" Three questions, 12 straight answers. Nothing is sent anywhere. */
 export default function KitPicker() {
   const [v, setV] = useState<{ what: PickWhat; surf: PickSurface; loc: PickPlace }>({ what: "door", surf: "flat", loc: "cbus" });
   const a = pickAnswer(v.what, v.surf, v.loc);

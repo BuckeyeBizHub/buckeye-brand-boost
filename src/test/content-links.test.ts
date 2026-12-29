@@ -9,7 +9,7 @@ test("every product link, industry link and page photo resolves", () => {
     for (const s of p.industries ?? []) if (!getIndustry(s)) bad.push(`${p.slug} -> ind ${s}`);
     for (const img of [p.hero, ...p.sections.map((x) => x.image).filter(Boolean)]) if (!fs.existsSync("public" + img!.src)) bad.push(`${p.slug} img ${img!.src}`);
   }
-  for (const i of INDUSTRIES) for (const s of [...i.featured, ...i.needs.flatMap((n) => n.products)]) if (!getProduct(s)) bad.push(`${i.slug} -> ${s}`);
+  for (const i of INDUSTRIES) for (const s of [...i.first.map((f) => f.href), ...i.rest.map((r) => r[2])]) if (!getProduct(s.slice(1))) bad.push(`${i.slug} -> ${s}`);
   const slugs = PRODUCTS.map((p) => p.slug);
   expect(slugs.length).toBe(new Set(slugs).size);
   expect(bad).toEqual([]);
@@ -19,8 +19,9 @@ test("links inside page copy point at real product or industry pages", () => {
   const bad: string[] = [];
   let found = 0;
   for (const p of [...PRODUCTS, ...INDUSTRIES]) {
-    for (const s of p.sections) {
-      for (const m of s.body.matchAll(/\[[^\]]+\]\(([^)]*)\)/g)) {
+    // Sections, "also", answers, "when this, pick that": every string on the page.
+    for (const body of [JSON.stringify(p)]) {
+      for (const m of body.matchAll(/\[[^\]]+\]\(([^)]*)\)/g)) {
         found++;
         const slug = m[1].replace(/^\//, "");
         if (!m[1].startsWith("/") || (!getProduct(slug) && !getIndustry(slug) && !SITE_ROUTES.includes(m[1]))) bad.push(`${p.slug} -> ${m[1]}`);

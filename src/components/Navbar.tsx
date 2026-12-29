@@ -6,9 +6,9 @@ const logo = "/assets/buckeye-logo-256.png";
 
 // The main menu. Industries, Pricing, FAQ, Blog and Contact live in the footer.
 export const MAIN_MENU = [
-  { label: "DIY kits", href: "/diy-decal-kits" },
-  { label: "Wraps and fleets", href: "/vehicle-wraps" },
-  { label: "All printing", href: "/services" },
+  { label: "Printing", href: "/services" },
+  { label: "DIY truck kits", href: "/diy-decal-kits" },
+  { label: "Banners and signs", href: "/banners-and-flags" },
   { label: "About", href: "/about" },
 ];
 
@@ -37,7 +37,7 @@ export default function Navbar() {
         </a>
         <nav
           aria-label="Main"
-          className="order-3 flex w-full justify-between gap-2.5 overflow-x-auto text-[clamp(13.5px,3.9vw,15.5px)] scrollbar-hide lg:order-2 lg:w-auto lg:justify-start lg:gap-[26px] lg:text-[18px]"
+          className="order-3 flex w-full justify-between gap-2.5 overflow-x-auto text-[clamp(13.5px,3.85vw,16px)] scrollbar-hide lg:order-2 lg:w-auto lg:justify-start lg:gap-[26px] lg:text-[18px]"
         >
           {MAIN_MENU.map((l) => {
             const on = pathname === l.href || pathname.startsWith(`${l.href}/`);

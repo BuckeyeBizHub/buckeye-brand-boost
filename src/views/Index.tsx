@@ -25,8 +25,8 @@ export default function Index() {
               ))}
             </h1>
             <p className="l">
-              Trucks, shop doors, banners, labels, signs, shirts and forms. You approve a proof before I make a thing. A
-              lot of it you can put on yourself.
+              Truck decals, door lettering, banners, tents, signs, cards, shirts and labels. You approve a proof before I make
+              a thing. A lot of it you can put on yourself.
             </p>
           </div>
           <figure className="dv">
@@ -59,12 +59,12 @@ export default function Index() {
           <div className="w">
             <div className="hl">
               <h2>Everything I put names on</h2>
-              <p className="l">A Columbus bagel shop started with 500 labels to try them out. The next order was 5,000.</p>
+              <p className="l">Start with one truck or one box of cards. Add the rest when it works.</p>
             </div>
             <ul className="pr">
               {PRINT_LIST.map((x) => (
-                <li key={x.href}>
-                  <Link href={x.href}>{x.name}</Link>
+                <li key={x.name}>
+                  {x.href.startsWith("#") ? <a href={x.href}>{x.name}</a> : <Link href={x.href}>{x.name}</Link>}
                   <span>{x.note}</span>
                 </li>
               ))}

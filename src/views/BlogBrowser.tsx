@@ -52,14 +52,14 @@ export default function BlogBrowser({ posts: allPosts, categories }: BlogBrowser
 
   const chip = (active: boolean) =>
     cn(
-      "inline-flex min-h-[40px] items-center rounded-md border px-3.5 text-sm font-medium transition-colors",
-      active ? "border-ink bg-ink text-paper" : "border-border bg-white text-ink hover:border-ink/40",
+      "inline-flex min-h-[40px] items-center rounded border px-3.5 text-sm font-medium transition-colors",
+      active ? "border-[hsl(var(--blue))] bg-[hsl(var(--blue))] text-white" : "border-ink/40 bg-white text-ink hover:border-ink",
     );
 
   return (
     <>
       {/* Filter and search */}
-      <div className="mb-10 flex flex-col gap-4 border-b border-border pb-8 lg:flex-row lg:items-center lg:justify-between">
+      <div className="mb-9 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
         <ul className="flex flex-wrap gap-2" aria-label="Categories">
           <li>
             <button
@@ -102,12 +102,12 @@ export default function BlogBrowser({ posts: allPosts, categories }: BlogBrowser
             placeholder="Search articles"
             value={searchInput}
             onChange={(e) => setSearchInput(e.target.value)}
-            className="min-h-[44px] w-full min-w-0 rounded-md border border-border bg-white px-3.5 text-[0.975rem] text-ink placeholder:text-muted-foreground focus:border-ink focus:outline-none lg:w-64"
+            className="min-h-[44px] w-full min-w-0 rounded border border-border bg-white px-3.5 text-[0.975rem] text-ink placeholder:text-muted-foreground focus:border-ink focus:outline-none lg:w-64"
           />
           <button
             type="submit"
             aria-label="Search"
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-md border border-ink/25 bg-white text-ink transition-colors hover:border-ink"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded border border-ink/25 bg-white text-ink transition-colors hover:border-ink"
           >
             <Search className="h-4 w-4" aria-hidden />
           </button>
@@ -120,7 +120,7 @@ export default function BlogBrowser({ posts: allPosts, categories }: BlogBrowser
           <p className="mt-4 text-lg text-body">
             {filtering
               ? "Nothing matched that search. Try a different word or browse all posts."
-              : "Guides on printing, vehicle graphics and promo products for Ohio businesses are coming soon."}
+              : "Guides on decals, signs and printing are coming soon."}
           </p>
           {filtering && (
             <button
@@ -132,9 +132,9 @@ export default function BlogBrowser({ posts: allPosts, categories }: BlogBrowser
             </button>
           )}
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-            <ButtonLink href="/contact">Get a free quote</ButtonLink>
+            <ButtonLink href="/contact">Get a price</ButtonLink>
             <ButtonLink href="/services" variant="outline">
-              See what we make
+              See what I make
             </ButtonLink>
           </div>
         </div>
@@ -143,7 +143,7 @@ export default function BlogBrowser({ posts: allPosts, categories }: BlogBrowser
           <BlogCard post={posts[0]} featured />
 
           {posts.length > 1 && (
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="border-b-[3px] border-ink">
               {posts.slice(1).map((post) => (
                 <BlogCard key={post.slug} post={post} />
               ))}
@@ -156,7 +156,7 @@ export default function BlogBrowser({ posts: allPosts, categories }: BlogBrowser
                 type="button"
                 disabled={page <= 1}
                 onClick={() => setPage((p) => p - 1)}
-                className="inline-flex min-h-[44px] items-center rounded-md border border-ink/25 bg-white px-4 text-sm font-semibold text-ink transition-colors hover:border-ink disabled:pointer-events-none disabled:opacity-40"
+                className="inline-flex min-h-[44px] items-center rounded border border-ink/25 bg-white px-4 text-sm font-semibold text-ink transition-colors hover:border-ink disabled:pointer-events-none disabled:opacity-40"
               >
                 Previous
               </button>
@@ -167,7 +167,7 @@ export default function BlogBrowser({ posts: allPosts, categories }: BlogBrowser
                 type="button"
                 disabled={page >= totalPages}
                 onClick={() => setPage((p) => p + 1)}
-                className="inline-flex min-h-[44px] items-center rounded-md border border-ink/25 bg-white px-4 text-sm font-semibold text-ink transition-colors hover:border-ink disabled:pointer-events-none disabled:opacity-40"
+                className="inline-flex min-h-[44px] items-center rounded border border-ink/25 bg-white px-4 text-sm font-semibold text-ink transition-colors hover:border-ink disabled:pointer-events-none disabled:opacity-40"
               >
                 Next
               </button>

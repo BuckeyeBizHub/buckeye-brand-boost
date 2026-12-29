@@ -1,6 +1,6 @@
-/* Home, /diy-decal-kits and /vehicle-wraps, plus the quote form. Ported from
-   David's design file (Dec 28, 2026, the "Your name on it" version), scoped to
-   .x. The site header and footer are separate components. */
+/* Home, /diy-decal-kits, /vehicle-wraps and the quote form. Ported from David's
+   design file (Dec 28, 2026, the "Your name on it" version with tents and
+   service labels), scoped to .x. Header and footer are separate components. */
 .x{--k:#14171a;--r:#c8102e;--b:#2b7bb9;--m:#17513f;--g:#e7eaec;--s:#565d63;font:400 18px/1.5 var(--font-body);color:var(--k);background:#fff;font-variant-numeric:lining-nums}
 .x *{box-sizing:border-box;margin:0}
 .x .w{max-width:1320px;margin:auto;padding:0 40px}
@@ -51,20 +51,12 @@
 .x .tl span{display:block;font-size:16.5px;line-height:1.35;margin-top:4px}
 .x .yb{margin-top:44px;font-size:19px;background:var(--k);padding:16px 20px;display:inline-block}
 .x .cmp{background:var(--g)}
-.x .sw{margin-top:34px}
-.x table{width:100%;border-collapse:collapse;margin-top:26px;background:#fff}
-.x th,.x td{text-align:left;padding:17px 20px;border-bottom:2px solid var(--g);font-size:18px}
-.x th{background:var(--k);color:#fff;font-weight:700}
-.x td:first-child{font-weight:800}
-.x td.no{color:var(--r);font-weight:700}
 .x .nt{color:var(--s);font-size:16.5px;margin-top:14px}
-.x .vd{font-size:23px;font-weight:700;margin-top:26px;max-width:32em;line-height:1.3;min-height:2.6em}
 .x .pr{columns:3;column-gap:48px;list-style:none;padding:0;margin-top:40px}
 .x .pr li{break-inside:avoid;border-top:2px solid var(--k);padding:13px 0;display:flex;justify-content:space-between;gap:16px}
 .x .pr a{font-weight:700}
 .x .me{background:var(--r);color:#fff}
 .x .me .w{display:grid;grid-template-columns:300px minmax(0,1fr);gap:60px;align-items:center}
-.x .ph{background:#fff;color:var(--k);height:340px;display:grid;place-items:center;text-align:center;padding:24px;font-weight:700}
 .x .kt{display:grid;grid-template-columns:repeat(3,1fr);margin-top:46px;border:3px solid var(--k)}
 .x .kt>div{padding:28px 28px 30px}
 .x .kt>div+div{border-left:3px solid var(--k)}
@@ -90,20 +82,9 @@
 .x .two h2{font-size:42px}
 .x .two ul,.x .ck{list-style:none;padding:0;margin-top:24px}
 .x .two li{border-top:2px solid currentColor;padding:14px 0;font-size:19px}
-.x .js{background:#fff;color:var(--k);padding:0 0 26px;border:3px solid var(--k);align-self:start}
-.x .js h3{background:var(--k);color:#fff;padding:16px 24px;font-size:21px}
-.x .js svg{display:block;width:100%;background:var(--g);padding:20px 24px}
-.x .js dl{padding:8px 24px 0}
-.x .js dl div{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #c9ced2;padding:10px 0}
-.x .js dd{font-weight:700;text-align:right}
-.x .js .bs{padding:0 24px;margin-top:22px}
-.x .qt{display:flex;align-items:center;gap:0}
-.x .qt button{width:52px;height:52px;border:2px solid var(--k);background:#fff;font:700 26px/1 var(--font-body);color:var(--k);cursor:pointer}
-.x .qt output{min-width:74px;text-align:center;font-weight:800;font-size:26px;border-block:2px solid var(--k);height:52px;line-height:48px}
 .x .fl{list-style:none;padding:0;margin-top:44px;counter-reset:a}
 .x .fl li{counter-increment:a;display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1.4fr);gap:28px;border-top:3px solid var(--k);padding:24px 0;align-items:baseline}
 .x .fl li:before{content:counter(a);font-weight:800;font-stretch:118%;font-size:48px;line-height:.9;color:var(--r)}
-.x .tb{background:#ffd84d;color:var(--k);padding:1px 8px;font-weight:700}
 .x .fq h3{border-top:2px solid var(--k);padding-top:18px;margin-top:26px}
 .x .fq p{margin-top:8px;max-width:44em}
 .x [hidden]{display:none!important}
@@ -125,19 +106,12 @@
 .x .kt>div+div{border-left:0;border-top:3px solid var(--k)}
 .x .two{gap:48px}
 .x .pr{columns:1}
-.x .ph{height:220px}
 .x .st{gap:38px}
 .x .fl li{grid-template-columns:46px minmax(0,1fr);gap:8px 14px}
 .x .fl li:before{font-size:36px}
 .x .fl li p{grid-column:2}
 .x .an,.x .an h3{min-height:0}
-.x .an h3{font-size:31px}
-.x table,.x tbody{display:block}
-.x thead{position:absolute;clip-path:inset(50%)}
-.x tr{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;padding:15px 16px;border-bottom:3px solid var(--g)}
-.x td{border:0;padding:3px 0;font-size:16.5px}
-.x td:first-child{grid-column:1/-1;font-size:18px}
-.x td[data-l]:before{content:attr(data-l);display:block;color:var(--s);font-weight:400;font-size:15.5px;line-height:1.2}}
+.x .an h3{font-size:31px}}
 @media(prefers-reduced-motion:no-preference){.x .rt b{transition:color .15s}}
 
 .x img{display:block;width:100%;object-fit:cover}
@@ -161,11 +135,6 @@
 .x .mat .ch span{background:none}
 .x .kt img{height:220px;margin:-28px -28px 24px;width:calc(100% + 56px);max-width:none}
 .x .st img{aspect-ratio:4/3;object-position:36% 50%}
-.x .jb{background:var(--k);color:#fff}
-.x .jb .ch input:checked+span{background:var(--r);border-color:var(--r)}
-.x .js{border-color:#fff}
-.x .js img{aspect-ratio:16/9}
-.x .js h3{border-bottom:3px solid #fff}
 @media(max-width:900px){.x .tk svg{height:84vw}
 .x .rt a{grid-template-columns:minmax(0,1fr);gap:12px}
 .x .rt img{height:52vw}
@@ -175,12 +144,7 @@
 .x .tl{grid-template-columns:repeat(2,minmax(0,1fr))}
 .x .kt img{height:52vw}}
 @media(prefers-reduced-motion:no-preference){.x .fr,.x #art{transition:opacity .22s}}
-@media(max-width:900px){.x tr{grid-template-columns:repeat(3,1fr);gap:4px 10px}
-.x td{font-size:15.5px}
-.x td[data-l]:before{font-size:14.5px}
-.x .pn .w{padding:0 20px}}
-@media(max-width:900px){.x tr{grid-template-columns:repeat(3,minmax(0,1fr))}
-.x td{overflow-wrap:anywhere}}
+@media(max-width:900px){.x .pn .w{padding:0 20px}}
 
 .x h1,.x h2,.x h3,.x .rt b,.x .acc b,.x .al b,.x .dv b{font-variation-settings:"FLAR" 100,"VOLM" 55}
 .x h1{letter-spacing:-.025em;line-height:.97}
@@ -259,7 +223,6 @@
 .x .tl7 svg{height:77vw;max-height:420px;width:auto;min-width:0;aspect-ratio:1700/730;left:calc(50% + 62px);top:calc(31px - 77vw*var(--cy))}
 .x .tl7[data-k=truck] svg{aspect-ratio:1402/730}
 .x .tl7.on svg{left:50%;top:0}
-.x .tl7[data-k=wrap].on svg{height:auto;width:155vw;max-height:none}
 .x .tl7 b,.x .tl7.on b{right:auto;top:0;bottom:auto;height:62px;width:124px;font-size:17.5px;justify-items:start;text-align:left;padding:0 8px 0 20px}
 .x .tl7.on b{height:46px;width:auto;padding-right:16px;font-size:18px}
 .x .hpn{padding:34px 0 46px;background:#fff}
@@ -312,21 +275,24 @@
 .x .ht .l{margin-top:18px}
 .x .dv{margin-top:20px}
 .x .pk{padding:16px 0 18px}}
-
-.x .tl7[data-k=wrap]{background:#1b1512}
-@media(min-width:901px){.x .tl7[data-k=wrap] svg{height:auto;width:1060px;aspect-ratio:1700/730;left:calc(50% - 29px)}
-.x .hh h1{font-size:min(90px,7.2vw)}
+@media(min-width:901px){.x .hh h1{font-size:min(90px,7.2vw)}
 .x .ht{padding:28px 0 30px}
 .x .dv{margin-top:16px}
 .x .hh .w{grid-template-columns:minmax(0,1fr) minmax(0,306px)}
 .x .pk{padding:12px 0 15px}}
-@media(max-width:900px){.x .tl7[data-k=wrap].on svg{width:148vw;left:46%}}
 @media(min-width:901px){.x .tl7 svg{width:auto;aspect-ratio:1700/730}
 .x .tl7[data-k=truck] svg{aspect-ratio:1402/730}
-.x .tl7[data-k=wrap] svg{width:78vw;left:calc(50% - 2vw)}
 .x .ht .l{max-width:none;text-wrap:balance}}
 @media(max-width:900px){.x .tl7[data-k=yard-sign]:not(.on) svg{height:39vw;top:calc(31px - 39vw*var(--cy))}}
-@media(max-width:900px){.x .tl7[data-k=wrap].on{height:63.5vw}}
+
+@media(min-width:901px){.x .al:has(li:nth-child(4)){grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.x .tl7[data-k=print]:not(.on) svg{height:36vw;top:calc(31px - 36vw*var(--cy))}
+.x .tl7[data-k=shirt]:not(.on) svg{height:42vw;top:calc(31px - 42vw*var(--cy))}
+.x .tl7[data-k=label]:not(.on) svg{height:52vw;top:calc(31px - 52vw*var(--cy))}
+.x .tl7 b{font-size:16.5px;line-height:1.15}}
+
+.x .mat a{color:#fff}
+@media(max-width:900px){.x .tl7[data-k=tent]:not(.on) svg{height:50vw;top:calc(31px - 50vw*var(--cy))}}
 
 /* ---------------------------------------------------------------- ours */
 /* Each picture is followed by its own details, so the words for all eight are
@@ -340,23 +306,12 @@
 @media(max-width:900px){.x .tl7:not(.on){transition:none}}
 .x .bt:hover{filter:brightness(.92)}
 .x .bt.o:hover{filter:none;background:var(--k);color:#fff;box-shadow:none}
-.x .an .bt.o:hover,.x .jb .bt.o:hover{background:#fff;color:var(--k)}
+.x .an .bt.o:hover{background:#fff;color:var(--k)}
 .x .rt a{text-decoration:none}
 .x .pr a{text-decoration:underline;text-decoration-color:var(--r);text-decoration-thickness:2px;text-underline-offset:4px}
-.x .ph{padding:0;overflow:hidden}
-.x .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .x .kt dd a{color:var(--r)}
 .x .fq a{color:var(--r);font-weight:700}
-.x .old>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px 56px;border-top:3px solid var(--k);padding:34px 0 44px}
-.x .old h2{font-size:34px;line-height:1.04}
-.x .old .tx p+p{margin-top:14px}
-.x .old .tx h3:first-child{border:0;padding-top:0;margin-top:0}
-@media(max-width:900px){.x .old>div{grid-template-columns:minmax(0,1fr)}
-.x .old h2{font-size:29px}}
-.x .first{padding-top:0}
-.x .first .kt{margin-top:0}
 .x .me .l,.x .two .l{margin-top:20px}
-.x .old a{font-weight:700;color:var(--r)}
 .x #qf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .x #qf .pkd{background:var(--g);padding:13px 15px}
 .x #qf .pkd b,.x #qf .pkd span{display:block}
@@ -371,3 +326,15 @@
 .x.bare{background:none}
 .x.bare #qf{padding:0}
 .x #qf .off{justify-self:start;margin-top:-10px;background:none;border:0;padding:6px 0;font:700 16px/1.3 var(--font-body);color:var(--r);text-decoration:underline;cursor:pointer}
+/* The door section on the kits page, and the try-your-name picture used on product pages. */
+.x .dr{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 64px;align-items:center}
+.x .dr .tn svg{height:min(46vw,620px)}
+.x .dr dl{margin-top:26px;border-bottom:3px solid var(--k)}
+.x .dr dl div{display:flex;justify-content:space-between;gap:16px;border-top:3px solid var(--k);padding:13px 0;font-size:19px}
+.x .dr dd{font-weight:700;color:var(--r);white-space:nowrap}
+.x .full.sh img{object-position:50% 40%}
+@media(max-width:900px){.x .dr{grid-template-columns:minmax(0,1fr);gap:30px}
+.x .dr .tn svg{height:96vw}}
+.tn{position:relative;background:#a81a22;line-height:0}
+.tn svg{display:block;width:100%;height:100%}
+.tn .nx{font-family:var(--font-archivo);font-weight:800;font-stretch:112%;letter-spacing:-.5px}

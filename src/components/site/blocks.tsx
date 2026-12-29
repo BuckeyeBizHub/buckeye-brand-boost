@@ -1,108 +1,7 @@
 import Link from "next/link";
-import { ArrowRight, ChevronRight, Phone, Plus } from "lucide-react";
-import { PRICES, formatPrice, type PriceKey } from "@/content/prices";
-import type { Faq, Img } from "@/content/types";
-import { cn } from "@/lib/utils";
+import { ChevronRight } from "lucide-react";
 import { OrderFlow } from "./OrderFlow";
 import { ButtonLink, Container, PHONE_DISPLAY, PHONE_HREF } from "./ui";
-import { responsive, SIZES } from "@/lib/responsive-image";
-
-/** Starting prices, one ruled row each. */
-export function PriceCards({ keys, className, compact }: { keys: PriceKey[]; className?: string; compact?: boolean }) {
-  return (
-    <ul className={cn("border-b-[3px] border-ink", className)}>
-      {keys.map((k) => {
-        const p = PRICES[k];
-        return (
-          <li key={k} className="flex items-baseline justify-between gap-6 border-t-[3px] border-ink py-5">
-            <div>
-              <p className="text-[1.3rem] font-extrabold leading-tight text-ink">{p.item}</p>
-              {!compact && <p className="mt-1 text-muted-foreground">{p.spec}</p>}
-            </div>
-            <p className="whitespace-nowrap font-bold text-brand">
-              from <span className="font-display text-[2rem] leading-none">{formatPrice(p)}</span>
-            </p>
-          </li>
-        );
-      })}
-    </ul>
-  );
-}
-
-export function PriceFootnote({ className }: { className?: string }) {
-  return (
-    <p className={cn("mt-4 text-sm text-muted-foreground", className)}>
-      Starting prices for the spec shown. Your quote comes back within 24 hours with your exact size, quantity and
-      finish. Bigger runs cost less per piece.
-    </p>
-  );
-}
-
-/** FAQ list using native disclosure, so answers are in the HTML for search engines. */
-export function FaqList({ faqs }: { faqs: Faq[] }) {
-  return (
-    <div className="divide-y divide-border border-y border-border">
-      {faqs.map((f) => (
-        <details key={f.q} className="group py-5">
-          <summary className="flex cursor-pointer items-start justify-between gap-6 text-left">
-            <h3 className="font-sans text-[1.0625rem] font-semibold leading-snug text-ink">{f.q}</h3>
-            <Plus className="faq-plus mt-0.5 h-5 w-5 shrink-0 text-muted-foreground transition-transform" aria-hidden />
-          </summary>
-          <p className="mt-3 max-w-3xl text-body">{f.a}</p>
-        </details>
-      ))}
-    </div>
-  );
-}
-
-export interface CardItem {
-  href: string;
-  title: string;
-  blurb: string;
-  image?: Img;
-  price?: PriceKey;
-}
-
-export function LinkCards({ items, className }: { items: CardItem[]; className?: string }) {
-  return (
-    <div className={cn("grid grid-cols-1 gap-x-9 gap-y-12 sm:grid-cols-2 lg:grid-cols-3", className)}>
-      {items.map((it) => (
-        <Link
-          key={it.href}
-          href={it.href}
-          className="group flex flex-col border-t-[3px] border-ink"
-        >
-          {it.image && (
-            <div className="aspect-[16/10] overflow-hidden bg-cream">
-              <img
-                src={it.image.src}
-                {...responsive(it.image.src, SIZES.card)}
-                alt={it.image.alt}
-                loading="lazy"
-                decoding="async"
-                className="h-full w-full object-cover"
-              />
-            </div>
-          )}
-          <div className="flex flex-1 flex-col pt-4">
-            <h3 className="font-display text-[1.45rem] leading-tight text-ink group-hover:text-brand">{it.title}</h3>
-            <p className="mt-2 flex-1 text-[0.95rem] text-muted-foreground">{it.blurb}</p>
-            <div className="mt-4 flex items-center justify-between text-sm font-semibold text-ink">
-              {it.price ? (
-                <span>
-                  from <span className="text-brand">{formatPrice(PRICES[it.price])}</span>
-                </span>
-              ) : (
-                <span>See options</span>
-              )}
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden />
-            </div>
-          </div>
-        </Link>
-      ))}
-    </div>
-  );
-}
 
 export function Crumbs({ items }: { items: { name: string; href?: string }[] }) {
   return (
@@ -141,7 +40,7 @@ export function HowItWorks({ title = "How ordering works" }: { title?: string })
 /** Closing call to action. */
 export function CtaBand({
   title = "Tell me what you need.",
-  body = "Free quote within 24 hours. Small first orders are welcome. You approve a proof before anything prints.",
+  body = "I'll have a price back to you within 24 hours. You approve a proof before anything prints.",
   href = "/contact",
 }: {
   title?: string;
@@ -156,9 +55,8 @@ export function CtaBand({
           <p className="mt-5 max-w-xl text-lg text-body">{body}</p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row md:justify-end">
-          <ButtonLink href={href}>Get a free quote</ButtonLink>
+          <ButtonLink href={href}>Get a price</ButtonLink>
           <ButtonLink href={PHONE_HREF} variant="outline">
-            <Phone className="h-4 w-4" aria-hidden />
             {PHONE_DISPLAY}
           </ButtonLink>
         </div>

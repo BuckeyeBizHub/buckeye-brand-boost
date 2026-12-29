@@ -1,6 +1,8 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { SLIDER_FRAMES, SLIDER_PLACEHOLDER, SLIDER_START, SLIDER_STEPS } from "@/content/diy-kits";
+import { PLACEHOLDER_NAME as SLIDER_PLACEHOLDER } from "./name-art";
+import { useTypedName } from "./useTypedName";
+import { SLIDER_FRAMES, SLIDER_START, SLIDER_STEPS } from "@/content/diy-kits";
 
 const LAST = SLIDER_STEPS.length - 1;
 
@@ -14,7 +16,7 @@ const LAST = SLIDER_STEPS.length - 1;
 export default function TruckSlider() {
   const [step, setStep] = useState(LAST);
   const [label, setLabel] = useState("Drag to put it on");
-  const [name, setName] = useState("");
+  const [name, setName] = useTypedName();
   const [phone, setPhone] = useState(false);
   const nameRef = useRef<SVGTextElement>(null);
   const timer = useRef<ReturnType<typeof setInterval> | undefined>(undefined);

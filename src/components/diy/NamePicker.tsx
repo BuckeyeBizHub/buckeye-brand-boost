@@ -1,16 +1,16 @@
 "use client";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import Link from "next/link";
-import { CHOICES, NAME_MAX, NAME_SPOTS, PLACEHOLDER_NAME, type Choice, type NameSpotId } from "@/content/home";
+import { CHOICES, type Choice } from "@/content/home";
 import { useProductPick } from "@/components/quote/ProductPick";
 import { responsive } from "@/lib/responsive-image";
 import NameArt from "./NameArt";
+import { NAME_MAX, PLACEHOLDER_NAME } from "./name-art";
+import { useTypedName } from "./useTypedName";
 
 const PHONE = "(max-width: 900px)";
 const TOUR_MS = 1900;
 type Id = Choice["id"];
-
-const spotFor = (id: Id): NameSpotId | null => (id in NAME_SPOTS ? (id as NameSpotId) : null);
 
 function Go({ href, className, children }: { href: string; className?: string; children: React.ReactNode }) {
   return href.startsWith("#") ? (
@@ -34,7 +34,7 @@ function Go({ href, className, children }: { href: string; className?: string; c
 export default function NamePicker() {
   const [on, setOn] = useState<Id>("truck");
   const [opened, setOpened] = useState<Id[]>(["truck"]);
-  const [name, setName] = useState("");
+  const [name, setName] = useTypedName();
   const form = useProductPick();
   const root = useRef<HTMLDivElement>(null);
   const timer = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
@@ -107,14 +107,12 @@ export default function NamePicker() {
       <div className="acc" id="hp" role="radiogroup" aria-labelledby="pq" ref={root}>
         {CHOICES.map((c) => {
           const active = on === c.id;
-          const spot = spotFor(c.id);
-          const cy = spot ? NAME_SPOTS[spot].cy : 300;
           return [
-            <label key={c.id} className={active ? "tl7 on" : "tl7"} data-k={c.id} style={{ "--cy": cy / 730 } as CSSProperties}>
+            <label key={c.id} className={active ? "tl7 on" : "tl7"} data-k={c.id} style={{ "--cy": c.cy / 730 } as CSSProperties}>
               <input type="radio" name="hp" value={c.id} checked={active} onChange={() => pick(c.id)} />
               <svg viewBox={`0 0 ${c.viewWidth ?? 1700} 730`} preserveAspectRatio="xMidYMid slice" aria-hidden="true">
                 <image href={c.img} width="1700" height="730" />
-                {spot && <NameArt spot={spot} name={name} />}
+                <NameArt art={c.id} name={name} />
               </svg>
               <b>{c.tile}</b>
             </label>,
@@ -146,10 +144,10 @@ function Details({ c, active, load, name }: { c: Choice; active: boolean; load: 
       <div className="w">
         <div className="dg">
           {photo &&
-            (photo.name ? (
+            (photo.art ? (
               <svg className="lv" viewBox={photo.viewBox} preserveAspectRatio="xMidYMid slice" role="img" aria-label={photo.alt}>
                 {load && <image href={photo.src} width={photo.width} height={photo.height} />}
-                <NameArt spot={photo.name} name={name} show={active} />
+                <NameArt art={photo.art} name={name} show={active} />
               </svg>
             ) : (
               <img

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { format } from "date-fns";
 import BlogCard from "@/components/blog/BlogCard";
 import { CtaBand, Crumbs } from "@/components/site/blocks";
-import { ButtonLink, Container, Eyebrow, JsonLd, Section, SectionHead } from "@/components/site/ui";
+import { ButtonLink, Container, JsonLd, Section } from "@/components/site/ui";
 import { breadcrumbLd } from "@/lib/schema";
 import { articleSchema, DAVID_STEIN, SITE_URL } from "@/lib/structured-data";
 import { getExcerpt, toPlainText, type BlogPost as BlogPostData, type BlogPostSummary } from "@/lib/blog-utils";
@@ -13,13 +13,13 @@ interface BlogPostProps {
   related?: BlogPostSummary[];
 }
 
-const SERVICE_LINKS = [
-  { href: "/promotional-products", label: "Promotional products" },
-  { href: "/business-cards-printing", label: "Business cards" },
-  { href: "/vehicle-wraps", label: "Wraps and fleets" },
-  { href: "/custom-apparel", label: "Custom apparel" },
-  { href: "/banners-and-flags", label: "Banners and flags" },
-  { href: "/yard-signs-and-signage", label: "Signs" },
+const LINKS: [string, string][] = [
+  ["Truck and door decal kits", "/diy-decal-kits"],
+  ["Banners and flags", "/banners-and-flags"],
+  ["Yard signs", "/yard-signs-and-signage"],
+  ["Business cards", "/business-cards-printing"],
+  ["Shirts and hats", "/custom-apparel"],
+  ["Everything I print", "/services"],
 ];
 
 export default function BlogPost({ post, related = [] }: BlogPostProps) {
@@ -73,12 +73,11 @@ export default function BlogPost({ post, related = [] }: BlogPostProps) {
       />
 
       {/* Header */}
-      <section className="bg-paper">
-        <Container className="pb-10 pt-8 md:pb-14 md:pt-12">
-          <div className="mx-auto max-w-3xl">
+      <section>
+        <Container className="pb-8 pt-7 md:pb-10 md:pt-10">
+          <div>
             <Crumbs items={[{ name: "Home", href: "/" }, { name: "Blog", href: "/blog" }, { name: post.title }]} />
-            {categories.length > 0 && <Eyebrow>{categories.map((c) => c.name).join(" · ")}</Eyebrow>}
-            <h1 className="text-[clamp(2.25rem,5vw,3.75rem)]">{post.title}</h1>
+            <h1 className="max-w-[24ch] text-[clamp(2.2rem,5vw,4.2rem)]">{post.title}</h1>
             <p className="mt-6 text-sm text-muted-foreground">
               <time dateTime={post.date}>{date}</time>
               <span aria-hidden> · </span>
@@ -89,9 +88,9 @@ export default function BlogPost({ post, related = [] }: BlogPostProps) {
       </section>
 
       {/* Article */}
-      <article className="border-t border-border bg-white">
-        <Container className="py-12 md:py-16">
-          <div className="mx-auto max-w-3xl">
+      <article>
+        <Container className="pb-14 md:pb-20">
+          <div>
             {image && (
               <img
                 src={image}
@@ -100,31 +99,26 @@ export default function BlogPost({ post, related = [] }: BlogPostProps) {
                 fetchPriority="high"
                 width={960}
                 height={540}
-                className="mb-10 w-full"
+                className="mb-10 aspect-[16/9] max-h-[620px] w-full bg-cream object-cover md:mb-14"
               />
             )}
             <div
-              className="blog-body prose prose-lg max-w-none break-words
-                prose-headings:font-display prose-headings:font-normal prose-headings:text-ink
+              className="blog-body prose prose-lg max-w-[68ch] break-words md:ml-auto md:mr-[8%]
+                prose-headings:font-display prose-headings:font-extrabold prose-headings:text-ink
                 prose-p:text-body prose-li:text-body prose-strong:text-ink
                 prose-a:font-semibold prose-a:text-brand prose-a:underline-offset-4
-                prose-img:rounded-lg
+                prose-img:rounded-none
                 prose-blockquote:border-l-brand prose-blockquote:font-normal prose-blockquote:text-ink"
               dangerouslySetInnerHTML={{ __html: post.content }}
             />
 
-            {/* Service cross-links */}
-            <div className="mt-14 bg-cream p-6 md:p-8">
-              <h2 className="text-[1.75rem]">Need this done?</h2>
-              <p className="mt-2 text-body">Here&apos;s what I make for Columbus and Central Ohio businesses.</p>
-              <ul className="mt-5 flex flex-wrap gap-2">
-                {SERVICE_LINKS.map((s) => (
-                  <li key={s.href}>
-                    <Link
-                      href={s.href}
-                      className="inline-flex min-h-[40px] items-center rounded-md border border-border bg-white px-3.5 text-sm font-medium text-ink transition-colors hover:border-ink/40"
-                    >
-                      {s.label}
+            <div className="mt-14 grid gap-x-16 gap-y-6 border-t-[3px] border-ink pt-8 md:grid-cols-[1fr_1.5fr]">
+              <h2 className="text-[clamp(1.8rem,3.4vw,2.6rem)]">Need this done?</h2>
+              <ul className="grid gap-x-10 sm:grid-cols-2">
+                {LINKS.map(([name, href]) => (
+                  <li key={href} className="border-b border-ink/40 py-3">
+                    <Link href={href} className="text-[1.15rem] font-bold no-underline hover:text-brand">
+                      {name}
                     </Link>
                   </li>
                 ))}
@@ -136,8 +130,8 @@ export default function BlogPost({ post, related = [] }: BlogPostProps) {
 
       {related.length > 0 && (
         <Section bordered>
-          <SectionHead eyebrow="Keep reading" title="Related articles" />
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <h2 className="mb-8 text-[clamp(1.95rem,3.9vw,3.1rem)]">Keep reading</h2>
+          <div className="border-b-[3px] border-ink">
             {related.map((r) => (
               <BlogCard key={r.slug} post={r} />
             ))}

@@ -3,9 +3,9 @@ import Index from "@/views/Index";
 import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata: Metadata = pageMetadata({
-  title: "DIY Business Decals, Truck Lettering and Labels | Buckeye Biz Hub",
+  title: "DIY Truck Decals, Banners, Signs and Printing, Columbus Ohio",
   description:
-    "Truck and shop door decals you put on yourself, with the tools and steps for your job. Or have them installed in Columbus. Labels, signs and printing too.",
+    "Truck decals you put on yourself, banners, signs, event tents, cards, forms and shirts for Columbus businesses. Done right, or I redo it free. Kits from $99.",
   path: "/",
 });
 

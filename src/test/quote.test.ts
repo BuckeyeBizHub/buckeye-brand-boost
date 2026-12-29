@@ -33,7 +33,7 @@ describe("quote links", () => {
 describe("quote request", () => {
   it("reads an email or a phone number out of one box", () => {
     const a = parseQuote(good);
-    expect(a.ok && a.request).toMatchObject({ email: "test@example.com", phone: "", need: "Banner or flag", reorder: "No" });
+    expect(a.ok && a.request).toMatchObject({ email: "test@example.com", phone: "", need: "Banners or flags", reorder: "No" });
     const b = parseQuote({ ...good, reach: "(614) 555-0134", reorder: true });
     expect(b.ok && b.request).toMatchObject({ email: "", phone: "(614) 555-0134", reorder: "Yes" });
   });
@@ -67,7 +67,7 @@ describe("the /api/quote route", () => {
     vi.stubGlobal("fetch", send);
     expect((await post(good)).status).toBe(502);
     expect((await post({ ...good, file: { url: file, filename: "door.jpg" } })).status).toBe(200);
-    expect(JSON.parse(send.mock.calls[1][1].body)).toMatchObject({ need: "Banner or flag", files: [{ url: file, filename: "door.jpg" }] });
+    expect(JSON.parse(send.mock.calls[1][1].body)).toMatchObject({ need: "Banners or flags", files: [{ url: file, filename: "door.jpg" }] });
   });
   it("drops bots without sending anything", async () => {
     vi.stubEnv("QUOTE_WEBHOOK_URL", "https://hook.test/x");
