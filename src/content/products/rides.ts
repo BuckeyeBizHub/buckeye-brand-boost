@@ -12,7 +12,7 @@ export const RIDE_PAGES: ProductPage[] = [
     navLabel: "Trailer decals",
     blurb: "Your name, phone and what you do, big enough to read from the road.",
     metaTitle: "Custom Trailer Decals and Lettering for Work Trailers",
-    metaDescription: "Custom trailer decals for enclosed, landscaping, dump and food trailers. Name, phone and logo, sized to fit yours. We ship anywhere in the US.",
+    metaDescription: "Custom trailer decals for enclosed, landscaping, dump and food trailers. Name, phone and logo. A 48 x 24 pair from $85. We ship anywhere in the US.",
     h1: "Trailer decals people can read from the road",
     lede: "It sits at the curb the whole time you work. Put your name, your number and what you do on the side, and on the back doors too.",
     layout: "decal",
@@ -21,6 +21,7 @@ export const RIDE_PAGES: ProductPage[] = [
       src: "/photos/diy/trailer-name.jpg",
       alt: "A white enclosed trailer with a large North Fork Plumbing logo and phone number on the side",
     },
+    prices: ["trailer-pair"],
     optionsTitle: "What kind of trailer is it?",
     options: [
       {
@@ -106,7 +107,7 @@ export const RIDE_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much do trailer decals cost?",
-        a: "It depends on the size, the number of colors and how many sides you want. Send a photo and the measurements and you'll have a price within 24 hours.",
+        a: "A pair of full-color 48 x 24 decals starts at $85 for smooth, flat sides. Rivets and curves need a film that stretches, and that costs more. Shipping is extra. Send a photo and the measurements and you'll have a price within 24 hours.",
       },
       {
         q: "Can trailer decals go over rivets?",
@@ -135,7 +136,7 @@ export const RIDE_PAGES: ProductPage[] = [
     navLabel: "Boat lettering and numbers",
     blurb: "Registration numbers, a name for the back, or your business on the side.",
     metaTitle: "Boat Registration Numbers, Boat Lettering and Name Decals",
-    metaDescription: "Boat registration numbers in plain block letters, 3 inches or taller, plus boat name decals and business lettering. We ship anywhere in the US.",
+    metaDescription: "Boat registration numbers in plain block letters, 3 inches or taller. Full-color decals for the boat name start at $45. We ship anywhere in the US.",
     h1: "Boat registration numbers, names and lettering",
     lede: "Numbers for both sides of the bow, a name for the back, or your business on the hull. Spaced and ready to stick on.",
     layout: "decal",
@@ -144,6 +145,7 @@ export const RIDE_PAGES: ProductPage[] = [
       src: "/photos/diy/boat-name.jpg",
       alt: "A white boat on a trailer with registration numbers near the front and the North Fork Plumbing logo toward the back",
     },
+    prices: ["boat-name", "boat-business"],
     optionsTitle: "What does the boat need?",
     options: [
       {
@@ -345,7 +347,7 @@ export const RIDE_PAGES: ProductPage[] = [
       },
       {
         q: "Do golf cart sponsor decals come off after the event?",
-        a: "Ask for removable vinyl and they should peel off clean if you do it soon after. Leave one in the sun all summer and it gets harder. Tell us the event date and we'll match the vinyl to it.",
+        a: "Yes. Ask for removable vinyl, warm it with a hair dryer and peel it slowly. Do it soon after. Leave one in the sun all summer and it gets harder. Tell us the event date and we'll match the vinyl to it.",
       },
       {
         q: "Will a decal stick to ATV plastic?",

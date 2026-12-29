@@ -144,8 +144,8 @@ export const CHOICES: Choice[] = [
     others: [
       { href: ASK, name: "Have it installed", text: "One shop door, around Columbus. We bring the tools.", price: from("window-lettering") },
       { href: KITS_PAGE, name: "Only the hours changed?", text: "One decal, letters already lined up. Use the tools you have.", price: from("kit-new-hours") },
-      { href: "/window-perf", name: "Cover the whole window?", text: "A full-color picture outside. You still see out. Storefronts and truck back glass.", price: GET },
-      { href: "/window-clings", name: "Sale this weekend?", text: "Window clings. No glue, and you can use them again.", price: GET },
+      { href: "/window-perf", name: "Cover the whole window?", text: "A full-color picture outside. You still see out. Storefronts and truck back glass.", price: from("perf-truck") },
+      { href: "/window-clings", name: "Sale this weekend?", text: "Window clings. No glue, and you can use them again.", price: from("cling") },
     ],
   },
   {
@@ -262,8 +262,8 @@ export const PROMISES: [string, string][] = [
 export const PRINT_LIST: { href: string; name: string; note: string; ask?: { product: QuoteProduct; vehicle?: Vehicle } }[] = [
   { href: KITS_PAGE, name: "Truck and van decals", note: `kits ${from("kit-truck-doors")}` },
   { href: "/fleet-decals", name: "Fleet decal sets", note: `5 trucks ${from("kit-fleet-5")}` },
-  { href: "/trailer-decals", name: "Trailers", note: GET },
-  { href: "/boat-lettering", name: "Boat names and numbers", note: GET },
+  { href: "/trailer-decals", name: "Trailers", note: `pair ${from("trailer-pair")}` },
+  { href: "/boat-lettering", name: "Boat names and numbers", note: `names ${from("boat-name")}` },
   { href: "/golf-cart-decals", name: "Golf carts and ATVs", note: GET },
   { href: "/event-tents", name: "Tents, flags and backdrops", note: GET },
   { href: "/banners-and-flags", name: "Banners", note: `3 x 6 ft ${from("vinyl-banner")}` },
@@ -277,8 +277,8 @@ export const PRINT_LIST: { href: string; name: string; note: string; ask?: { pro
   { href: "/car-magnets", name: "Car magnets", note: pair("car-magnets") },
   { href: ASK, name: "Logo design", note: GET, ask: { product: "other" } },
   { href: "/window-graphics", name: "Window lettering", note: `kits ${from("kit-shop-door")}` },
-  { href: "/window-perf", name: "Window perf", note: GET },
-  { href: "/window-clings", name: "Window clings", note: GET },
+  { href: "/window-perf", name: "Window perf", note: from("perf-truck") },
+  { href: "/window-clings", name: "Window clings", note: from("cling") },
   { href: "/services", name: "Everything else", note: "see the list" },
 ];
 

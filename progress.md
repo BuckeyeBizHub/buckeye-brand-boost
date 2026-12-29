@@ -29,7 +29,12 @@ The site update is live (2026-12-29, PRs #58 to #61).
     the back glass lets less than half the light through.
   - US searches a month (Semrush): window clings 9,900, car window decals 5,400,
     custom window clings 1,600, perforated window vinyl 1,300, window perf 590.
-  - Waiting on David: prices for perf, clings, trailers, boats and golf carts. The
+  - Starting prices added from David's sheet (Dec 29): trailer pair $85, boat name
+    $45, boat business pair $120, perf from $70, $90 and $110, clings $40 and 5 for $85.
+  - Held back, still "Get a price": golf carts (small pieces need another quote),
+    boat registration numbers (well above what they sell for online), large trailer
+    decals (may need a seam), bigger car magnets.
+  - Waiting on David: those four, and his PUBLISH. The
     decals are made by whichever shop fits the job, so no film is named and there
     is still no number of years on the site.
 - 2026-12-29 (analytics): PR #62, from another session. Merged to main

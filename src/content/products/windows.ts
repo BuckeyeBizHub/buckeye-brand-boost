@@ -10,7 +10,7 @@ export const WINDOW_PAGES: ProductPage[] = [
     navLabel: "Window perf",
     blurb: "Full-color graphics for back glass and storefronts that you can still see out of.",
     metaTitle: "Window Perf for Truck Back Glass and Storefront Windows",
-    metaDescription: "Custom window perf for truck and van back glass and storefront windows. People outside see your ad. You still see out. Send a photo and get a price.",
+    metaDescription: "Custom window perf for truck and van back glass and storefront windows. People outside see your ad. You still see out. Pickup back glass from $90.",
     h1: "Window perf for back glass and storefronts",
     lede: "Outside, it's a full-color ad. Inside, you still see the street. The film is full of small holes, and your eye looks right past them.",
     layout: "decal",
@@ -18,6 +18,7 @@ export const WINDOW_PAGES: ProductPage[] = [
       src: "/photos/diy/perf-truck.jpg",
       alt: "The back window of a white pickup covered with a navy North Fork Plumbing graphic and phone number",
     },
+    prices: ["perf-truck", "perf-van", "perf-storefront"],
     optionsTitle: "Which glass is it going on?",
     options: [
       {
@@ -54,7 +55,7 @@ export const WINDOW_PAGES: ProductPage[] = [
       steps: [
         ["Clean the outside", "Soap and water first, then rubbing alcohol. Do the corners twice. Let the glass dry all the way."],
         ["Tape it up and check it", "Get it level, stay on the glass and keep off the rubber seal. Step back and look before you peel anything."],
-        ["Work down from the top", "Peel a few inches of backing, press from the middle out, and keep going. Put it on dry. Water gets caught in the holes."],
+        ["Press it down, then trim", "Work down from the top, pressing from the middle out. Keep it dry, because water gets caught in the holes. It comes as a rectangle, so trim it just inside the seal with a fresh blade."],
       ],
       where: "Flat or gently curved glass, on the outside. Skip windows that roll down or have a wiper running across them.",
     },
@@ -70,7 +71,7 @@ export const WINDOW_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "What does it look like from inside?",
-        body: "Like a dark window screen. The back of the film is black, so your eye goes to the light coming through the holes.\n\nIt depends on which side is brighter. In the daytime you see out fine. At night, a lit street is easier to see than a dark one. Rain can fill the holes and blur the view, so for trucks and vans, ask us about a clear layer over the print. It keeps water and dirt out of them.\n\nSteep glass is harder. On a sedan or hatchback the back window leans so far that you're looking through the holes at an angle, and you see less. Pickups, vans and storefronts are the best places for it.",
+        body: "Like a dark window screen. The back of the film is black, so your eye goes to the light coming through the holes.\n\nIt depends on which side is brighter. In the daytime you see out fine. At night, a lit street is easier to see than a dark one. Rain can fill the holes and blur the view, so our prices include a clear layer over the print. It keeps water and dirt out of them.\n\nSteep glass is harder. On a sedan or hatchback the back window leans so far that you're looking through the holes at an angle, and you see less. Pickups, vans and storefronts are the best places for it.",
         image: {
           src: "/photos/diy/perf-inside.jpg",
           alt: "Looking out a shop window through perforated film, with parked cars and a brick building across the street",
@@ -102,7 +103,7 @@ export const WINDOW_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much does window perf cost?",
-        a: "It goes by the size of the glass and how many windows you have. Send the width, the height and a photo, and we'll quote it within 24 hours.",
+        a: "A pickup back window starts at $90, a pair of van back doors at $70, and one 36 x 60 shop window at $110. Shipping is extra. Send the width, the height and a photo, and we'll quote yours within 24 hours.",
       },
       {
         q: "Can you see out of perforated window film?",
@@ -114,7 +115,7 @@ export const WINDOW_PAGES: ProductPage[] = [
       },
       {
         q: "Can you put window perf on yourself?",
-        a: "A pickup window, yes. Take your time and get a second set of hands. A big storefront pane is harder, and we can install that one for you around Columbus.",
+        a: "A pickup window, yes. Get a second set of hands, and trim it slowly with a new blade so you don't scratch the glass or cut the seal. A big storefront pane is harder, and we can install that one for you around Columbus.",
       },
       {
         q: "How do you take window perf off?",
@@ -131,7 +132,7 @@ export const WINDOW_PAGES: ProductPage[] = [
     navLabel: "Window clings",
     blurb: "No-glue window signs for sales, specials and holidays.",
     metaTitle: "Custom Window Clings for Stores, Restaurants and Sales",
-    metaDescription: "Custom window clings for sales, specials and holidays. No glue. Put them up, peel them off and use them again. We ship anywhere in the US. Free quote.",
+    metaDescription: "Custom window clings for sales, specials and holidays. No glue, and you can use them again. One 24 x 18 from $40. We ship anywhere in the US.",
     h1: "Window clings, up for the sale and down after",
     lede: "No glue. They grip smooth, clean glass, peel off in one piece and go back up next time.",
     layout: "decal",
@@ -139,6 +140,7 @@ export const WINDOW_PAGES: ProductPage[] = [
       src: "/photos/diy/cling-sale.jpg",
       alt: "A round yellow Sidewalk Sale window cling on the front window of a clothing shop",
     },
+    prices: ["cling", "cling-5"],
     optionsTitle: "What's it for?",
     options: [
       {
@@ -212,7 +214,7 @@ export const WINDOW_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much do custom window clings cost?",
-        a: "The size, the shape and how many you need set the price. Send those with the date it goes up, and we'll quote it within 24 hours.",
+        a: "One 24 x 18 cling starts at $40, and five start at $85. Shipping is extra. Send the size, how many and the date it goes up, and we'll quote it within 24 hours.",
       },
       {
         q: "Can you reuse window clings?",

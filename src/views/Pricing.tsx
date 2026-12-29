@@ -15,6 +15,9 @@ const KEYS: Record<string, [PriceKey, string][]> = {
     ["kit-truck-doors-large", "/diy-decal-kits"],
     ["kit-usdot", "/vehicle-lettering"],
     ["kit-fleet-5", "/fleet-decals"],
+    ["trailer-pair", "/trailer-decals"],
+    ["boat-name", "/boat-lettering"],
+    ["boat-business", "/boat-lettering"],
     ["car-magnets", "/car-magnets"],
     ["door-lettering", "/vehicle-lettering"],
   ],
@@ -24,6 +27,11 @@ const KEYS: Record<string, [PriceKey, string][]> = {
     ["kit-new-hours", "/window-graphics"],
     ["window-lettering", "/window-graphics"],
     ["shop-door-color-installed", "/window-graphics"],
+    ["perf-truck", "/window-perf"],
+    ["perf-van", "/window-perf"],
+    ["perf-storefront", "/window-perf"],
+    ["cling", "/window-clings"],
+    ["cling-5", "/window-clings"],
   ],
   banners: [
     ["vinyl-banner", "/banners-and-flags"],
@@ -54,7 +62,7 @@ const HUB_PAGES = new Set(["business-printing", "custom-apparel", "screen-printi
 const FAQS = [
   {
     q: "Are these the final prices?",
-    a: "They're where each job starts, for the spec listed. Your quote comes back within 24 hours with your exact size, quantity and finish.",
+    a: "They're where each job starts, for the spec listed. Shipping and sales tax are extra. Your quote comes back within 24 hours with your exact size, quantity and finish.",
   },
   {
     q: "Why do bigger orders cost less per piece?",
