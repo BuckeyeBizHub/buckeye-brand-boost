@@ -9,12 +9,13 @@ Every page rebuilt and published on David's word (2026-12-29, PR #53; it
 included PR #52). Live check: 101 pages load, analytics and pixel present.
 Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
-In review: branch claude/we-voice (below), waiting for PUBLISH.
+The "we" pass and the new sample logo are live too (2026-12-29, PR #54).
 
 ## Outputs
 
-- 2026-12-29 (morning): "we" across the site, branch claude/we-voice, draft PR.
-  NOT published: waits for PUBLISH.
+- 2026-12-29 (morning): "we" across the site and the new sample logo, PR #54.
+  Published on David's word. Live check: 101 pages load, new photos showing,
+  analytics and pixel present, contact page still on Fillout.
   - "We" on every page, form message, title, description, picture description
     and post. The rule and the fixed wording are in CLAUDE.md. New checks:
     FIRST_PERSON in scripts/house-style.mjs, used by check-site-copy.mjs and
