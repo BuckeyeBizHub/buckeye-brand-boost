@@ -834,7 +834,7 @@ export const SIGN_PAGES: ProductPage[] = [
           src: "/assets/printing-murals.jpg",
           alt: "Full-wall printed mural of orange canyons and a passenger jet in an office with desks and chairs",
         },
-        href: "/wall-and-floor-graphics",
+        href: "/custom-wallpaper",
       },
     ],
     how: {

@@ -11,12 +11,24 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #65).
+The site update is live (2026-12-29, PRs #58 to #66).
 
 ## Outputs
 
-- 2026-12-29 (table covers): draft PR, branch claude/table-covers. Not published.
-  Waiting on David's PUBLISH.
+- 2026-12-29 (wallpaper): draft PR, branch claude/custom-wallpaper. Not published.
+  LOCKED: the copy check prints WAIT until David confirms the print source.
+  - New page /custom-wallpaper for offices first, then architects and designers, then
+    homes, plus how to measure. No price, so it says Get a price.
+  - Murals moved here from /wall-and-floor-graphics so the two pages don't compete.
+  - The menu group "Door and window decals" is now "Doors, windows and walls".
+  - Needs from David: materials, fire rating sheet, samples, widths, minimum, a price
+    per square foot, US shipping, and whether we hang it around Columbus. Then remove
+    the line in OPEN_ANSWERS (scripts/check-site-copy.mjs).
+  - The only mural photo is 800 px wide. Better pictures need his OK.
+  - Next pages, in his order: frosted glass and privacy film, office door signs, an
+    office section on /window-graphics, front desks on the wall graphics page.
+- 2026-12-29 (table covers): PR #66. Published on David's word. Live check: 106
+  pages load, the menu link is on all of them, Fillout still on /contact.
   - New page /custom-table-covers: throws, fitted, stretch, runners, high-tops, with
     a size guide. No price yet, so it says Get a price. In the menu and footer.
   - The tent and trade show pages link to it. The tent page title no longer says
