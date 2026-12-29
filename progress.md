@@ -5,15 +5,45 @@ each section, dates as YYYY-MM-DD.
 
 ## Current task
 
-Site rebuild from the vendor catalog map (2026-10-22, plan:
-https://claude.ai/artifact/L3QPvpjGSQLh94xBUrkuaj). Five sections, one PR
-each: apparel (done, PR #17), signs (done, PR #18), printing (done, PR #19),
-labels and packaging (done, PR #22), then menus and home page (draft PR).
+Every page rebuilt (2026-12-29), branch claude/all-pages, draft PR. NOT
+published: waits for David to type PUBLISH. It includes everything on
+claude/name-on-it (PR #52), so publishing this one covers both.
 
 ## Outputs
 
+- 2026-12-29 (overnight): every page rebuilt from David's fourth design file.
+  This beats all older notes below about wraps.
+  - The offer: do-it-yourself decals lead, then printing. Wraps are price only:
+    no wrap prices, no bids, no lining up installers. A wrap shop does the work.
+    Installing truck and shop door decals around Columbus is the second option.
+  - Menu: Printing, DIY truck kits, Banners and signs, About, phone. Footer and
+    every list come from CATALOG in src/content/catalog.ts, in one order.
+  - Home, /diy-decal-kits and /vehicle-wraps match the design. A typed business
+    name shows on eight items, and it carries to other pages until reload.
+  - /fleet-wraps kept its address and is now the fleet decal set page.
+  - Product pages: src/views/ProductPageView.tsx puts the same parts in a
+    different order for each page type (decal, sign, event, paper, mailer, wear,
+    label, hub, plain). Industry pages: src/views/IndustryPageView.tsx has four
+    layouts. Both patterns are written up in DESIGN.md.
+  - Every title is 50 to 60 characters, every description 140 to 160, all
+    different. Tests check that, plus prices, catalog and wrap wording.
+  - Blog: old wrap offer taken out of the posts, the wrap shop link removed, 28
+    dead links fixed in the branded apparel post, queue rotated to decals,
+    banners and signs, event displays, cards and forms.
+  - Checked in a real browser at 360, 390, 768, 1024 and 1360 px. No pictures
+    bought or generated. Nothing sent.
+  - Choices made without David: no 24-hour promise on wrap prices; food page is
+    called "Restaurants and food shops"; consulting and promo questions left
+    /faq; the brewery photo of David on /contact swapped for his headshot (it
+    shows another company's logo); the label machine answer rides in the notes.
+  - Waiting on David: PUBLISH; a test send of the new quote form; the promise
+    wording ("I redo it free", one free recut per kit); his title (co-founder is
+    on /about and /business-consulting); BeerTubes sales figures on /about and
+    /business-consulting; garment photos on five shirt pages load from the
+    distributor's own website; the banner post's price table that isn't in
+    prices.ts.
 - 2026-12-28 (evening): "Your name on it" rebuild from David's third design
-  file, branch claude/name-on-it, draft PR. NOT published: waits for PUBLISH.
+  file, branch claude/name-on-it, draft PR #52. Now part of claude/all-pages.
   Home, /diy-decal-kits and /vehicle-wraps rebuilt. Commissioner on every page.
   Home picker words, prices and name spots: src/content/home.ts. New quote form
   (src/components/quote, src/app/api/quote), explained in docs/quote-form.md:
