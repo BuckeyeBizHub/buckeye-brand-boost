@@ -34,6 +34,8 @@ export interface ProductOption {
   /** What it is and what it's good for. One or two short sentences. */
   detail: string;
   image?: Img;
+  /** A product picture with the typed name on it, instead of a photo. */
+  art?: ArtId;
   /** Another page about this option. */
   href?: string;
 }
@@ -71,7 +73,7 @@ export interface ProductPage {
   /** Garment pages only: popular styles, shown without prices. */
   styles?: GarmentStyle[];
   /** Three real steps, and where it works. `six` shows the six photo steps from the kits page. */
-  how?: { title: string; steps?: [string, string][]; six?: boolean; where?: string };
+  how?: { title: string; steps?: [string, string][]; six?: boolean; where?: string; note?: string };
   /** The material, size or fold question people get wrong: [when, pick this]. */
   choose?: { title: string; body?: string; rows: [string, string][] };
   /** Longer sections. Separate paragraphs with a blank line. Link another page with [words](/slug). */
@@ -97,6 +99,9 @@ export interface IndustryFirst {
   image?: Img;
   /** The product picture with a made-up name on it, instead of a photo. */
   art?: ArtId;
+  /** The words on it until someone types a name, and the small line on banners. */
+  sample?: string;
+  tag?: string;
   price?: PriceKey;
 }
 

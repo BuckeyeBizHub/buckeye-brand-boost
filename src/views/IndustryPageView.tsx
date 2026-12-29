@@ -11,7 +11,7 @@ import { ButtonLink, JsonLd, PHONE_DISPLAY, PHONE_HREF } from "@/components/site
 
 function Pic({ f, ratio, eager }: { f: IndustryFirst; ratio: string; eager?: boolean }) {
   return f.art ? (
-    <TryName art={f.art} input={false} className={cn("[&_.tn]:h-full [&_svg]:absolute [&_svg]:inset-0", ratio)} />
+    <TryName art={f.art} sample={f.sample} tag={f.tag} input={false} className={cn("[&_.tn]:h-full [&_svg]:absolute [&_svg]:inset-0", ratio)} />
   ) : (
     <Photo img={f.image!} sizes="(min-width: 768px) 60vw, 100vw" eager={eager} className={ratio} />
   );

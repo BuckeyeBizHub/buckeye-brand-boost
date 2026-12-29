@@ -34,7 +34,7 @@ describe("kit picker", () => {
 
 describe("wraps are price only", () => {
   it("never offers bids, negotiating or installers, and shows no wrap price", () => {
-    const banned = /five installers|negotiat|\bbid(s|ding|der|ders)?\b(?! folders)|shop it|job sheet|wrap price/i;
+    const banned = /five installers|negotiat|\bbid(s|ding|der|ders)?\b(?! folders)|shop it|job sheet|wrap prices?\b/i;
     const hit = COPY.replace(/proposals and bids|Bid folders|A bid with photos/g, "").match(banned);
     expect(hit?.[0]).toBeUndefined();
     expect(Object.keys(PRICES).filter((k) => k.includes("wrap"))).toEqual([]);

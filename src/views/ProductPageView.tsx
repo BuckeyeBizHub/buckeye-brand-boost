@@ -27,6 +27,9 @@ const ORDER: Record<ProductLayout, Part[]> = {
   plain: ["options", "reading", "uses", "faqs"],
 };
 
+/** Hubs with only a line or two of their own show the pages first. */
+const CHILDREN_FIRST: Part[] = ["children", "options", "how", "choose", "send", "reading", "faqs", "also"];
+
 const HUBS: Record<string, string> = { banners: "banners-and-flags", signs: "banners-and-flags", cards: "business-printing", mailers: "business-printing", shirts: "custom-apparel" };
 
 function StyleGrid({ styles }: { styles: GarmentStyle[] }) {
@@ -219,7 +222,7 @@ function Ending({ page, layout }: { page: ProductPage; layout: ProductLayout }) 
   );
 }
 
-const HOW_TONE = { decal: "green", sign: "white", event: "blue", paper: "grey", mailer: "white", wear: "ink", label: "green", hub: "green", plain: "white" } as const;
+const HOW_TONE = { decal: "green", sign: "white", event: "ink", paper: "grey", mailer: "white", wear: "green", label: "green", hub: "green", plain: "white" } as const;
 const HOW_LOOK = { decal: "big", sign: "side", event: "big", paper: "side", mailer: "line", wear: "line", label: "side", hub: "line", plain: "line" } as const;
 
 export default function ProductPageView({ page }: { page: ProductPage }) {
@@ -313,7 +316,7 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
         ]}
       />
       <Head page={page} layout={layout} crumbs={<Crumbs items={crumbs.map((c, i) => ({ name: c.name, href: i < crumbs.length - 1 ? c.path : undefined }))} />} />
-      {ORDER[layout].map((p) => parts[p])}
+      {(page.children && page.options.length < 3 ? CHILDREN_FIRST : ORDER[layout]).map((p) => parts[p])}
       <Ending page={page} layout={layout} />
     </>
   );

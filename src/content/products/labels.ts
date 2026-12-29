@@ -5,7 +5,7 @@ export const LABEL_PAGES: ProductPage[] = [
   {
     slug: "custom-labels",
     group: "labels",
-    navLabel: "Custom labels",
+    navLabel: "Service stickers and labels",
     blurb: "Service stickers for equipment, plus labels for boxes and products.",
     metaTitle: "Service Stickers and Custom Roll Labels in Columbus, Ohio",
     metaDescription: "Service stickers for equipment you install and fix, plus roll labels for boxes and products. 1,000 roll labels from $179 in Columbus. Quote in 24 hours.",
@@ -23,10 +23,7 @@ export const LABEL_PAGES: ProductPage[] = [
       {
         name: "Equipment and appliances",
         detail: "Your name, your number, and lines for the date and the tech. White plastic film with a clear coat.",
-        image: {
-          src: "/photos/diy/press.webp",
-          alt: "A hand pressing a blank service label onto a water heater, with the roll in the other hand",
-        },
+        art: "press",
       },
       {
         name: "Boxes and shipping",
@@ -68,7 +65,7 @@ export const LABEL_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Paper or film?",
-      body: "The wrong label material is the most common mistake I see.\n\nPaper labels cost the least and work for dry goods and shipping boxes. They smear when they get wet. White film, called BOPP, costs a little more and survives the fridge, the cooler and wet hands. Clear film disappears on glass, so the design looks printed right on the bottle. Silver metallic film gives a jar a premium shelf look. Kraft paper looks natural and handmade, which suits coffee, soap and baked goods.\n\nTell me what the label goes on and where it lives: shelf, fridge, freezer or outdoors. I'll match the material before anything prints.",
+      body: "The wrong material is the most common label mistake I see.\n\nPaper costs the least and works for dry goods and shipping boxes. It smears when it gets wet. White film, called BOPP, costs a little more and survives water and wet hands. Clear film disappears on glass. Silver film looks like metal.",
       rows: [
         ["It could get wet or dirty", "White film with a clear coat"],
         ["It stays dry and gets thrown out", "Paper"],
@@ -78,16 +75,12 @@ export const LABEL_PAGES: ProductPage[] = [
     },
     sections: [
       {
-        heading: "Label materials, in plain words",
-        body: "The wrong material is the most common label mistake I see.\n\nPaper costs the least and works for dry goods and shipping boxes. It smears when it gets wet. White film, called BOPP, costs a little more and survives water and wet hands. Clear film disappears on glass. Silver film looks like metal.",
-      },
-      {
         heading: "What to put on a service sticker",
         body: "Put your phone number on it, big. Then your name, a line for the date and a line for the tech's initials. That's enough.\n\nStick it where the next person will look: the front of the water heater, the inside of the panel door, the side of the furnace. Whoever opens it next sees who worked on it last.",
       },
       {
         heading: "Finishes: gloss, matte and laminate",
-        body: "The finish is the top layer of the label. Gloss makes colors bright and looks clean on a jar. Matte cuts the glare under store lights and feels more natural in the hand.\n\nA laminate adds a clear protective layer on top of the print. It's worth it for labels that get handled a lot, rub against each other in a box, or live in the cold.\n\nNot sure which look fits? Tell me how the product is sold and I'll suggest one. You see a proof before anything prints.",
+        body: "Gloss makes colors bright. Matte cuts the glare and is easier to write on.\n\nA laminate is a clear layer over the print. It's worth it for anything that gets handled, rubbed or wiped down. You see a proof before anything prints.",
       },
     ],
     send: [
@@ -124,7 +117,7 @@ export const LABEL_PAGES: ProductPage[] = [
     ],
     also: "Need them cut to shape for hard hats or trucks? See [decals and stickers](/decals-and-stickers). For boxes and mailers, see [packaging](/packaging).",
     related: ["decals-and-stickers", "packaging", "hang-tags", "magnets-and-calendars"],
-    industries: ["food-and-beverage"],
+    industries: ["construction", "fleet-and-logistics", "food-and-beverage"],
   },
   {
     slug: "decals-and-stickers",
@@ -231,10 +224,6 @@ export const LABEL_PAGES: ProductPage[] = [
       {
         heading: "Hard hat stickers and safety labels for job sites",
         body: "Crews go through hard hat stickers fast. A logo sticker on every hat tells the site who's who. Role stickers like First Aid and CPR Trained or Safety Officer help people find the right person in a hurry. Reflective vinyl shows up when headlights or a flashlight hit it.\n\nFor shop walls and machines, I print caution, warning and notice labels in the standard OSHA-style layout: a colored header, a symbol and a short instruction. Send me the wording you need, or tell me the hazard and I'll lay it out.\n\nOne honest note: you're responsible for what the label says and where it goes. My job is making sure it prints clean, reads from a distance and holds up where you put it.",
-        image: {
-          src: "/assets/construction-safety-decals.jpg",
-          alt: "Round First Aid and CPR Trained hard hat stickers next to green Safety Officer stickers",
-        },
       },
       {
         heading: "What's the difference between a decal and a sticker?",
@@ -270,7 +259,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "Do you make DOT number decals?",
-        a: "Yes. DOT and MC number lettering for trucks and trailers is on my vehicle lettering page, along with door lettering for your company name and phone.",
+        a: "Yes. DOT and MC number lettering for trucks and trailers is on my truck lettering page, along with door lettering for your company name and phone.",
       },
       {
         q: "Can you design my sticker?",
@@ -284,7 +273,7 @@ export const LABEL_PAGES: ProductPage[] = [
   {
     slug: "vehicle-lettering",
     group: "labels",
-    navLabel: "Vehicle lettering",
+    navLabel: "Truck and van lettering",
     blurb: "Door kits you put on yourself, DOT numbers,.",
     metaTitle: "Truck Lettering and USDOT Decal Kits in Columbus, Ohio",
     metaDescription: "Truck door lettering kits from $99, with the tools and a card for every step. USDOT numbers from $27. Or have both doors installed around Columbus from $249.",
@@ -524,7 +513,7 @@ export const LABEL_PAGES: ProductPage[] = [
   {
     slug: "window-graphics",
     group: "labels",
-    navLabel: "Window graphics",
+    navLabel: "Door and window lettering",
     blurb: "Shop door kits you put on yourself, hours decals, frosted vinyl and perf film.",
     metaTitle: "Shop Door and Window Lettering Kits in Columbus, Ohio",
     metaDescription: "Shop door decal kits from $99 and new store hours from $55. Or have one door installed around Columbus from $149. Frosted vinyl and see-through film too.",
@@ -706,7 +695,7 @@ export const LABEL_PAGES: ProductPage[] = [
         ["Send a photo first", "Brick, block, orange peel, fresh paint and any floor."],
         ["Have it put up", "Full murals and big logo walls. I line up the install, and you deal with me."],
       ],
-      where: "Paint has to cure before vinyl goes on. Tell me when the wall was painted.",
+      note: "Paint has to cure before vinyl goes on. Tell me when the wall was painted.",
     },
     choose: {
       title: "Removable or permanent wall vinyl?",

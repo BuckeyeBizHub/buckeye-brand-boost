@@ -5,7 +5,7 @@ export const SIGN_PAGES: ProductPage[] = [
   {
     slug: "yard-signs-and-signage",
     group: "signs",
-    navLabel: "Yard signs and signage",
+    navLabel: "Yard signs",
     blurb: "18 x 24 yard signs with stakes, by the stack.",
     metaTitle: "Custom Yard Signs with Stakes in Columbus, Ohio, From $95",
     metaDescription: "Custom 18 x 24 yard signs for Columbus contractors, realtors and events. 10 signs printed on both sides, stakes included, from $95. Quote in 24 hours.",
@@ -67,7 +67,7 @@ export const SIGN_PAGES: ProductPage[] = [
       where: "Lawns and soft ground. Ask the homeowner first.",
     },
     choose: {
-      title: "Coroplast, aluminum or A-frame: which sign fits the job",
+      title: "Which sign fits the job?",
       body: "Coroplast is the corrugated plastic most yard signs are made of. It's light, waterproof and cheap enough to order by the dozen. It's built for months outside, not years. Use it for job sites, listings, events and campaigns.\n\nAluminum is the one to buy when the sign stays put. Parking spots, gates, building entrances, fences. A 12 x 18 aluminum sign starts at $35 and holds up far longer than plastic.\n\nA-frame sidewalk signs stand outside your door while you're open and come in at night. Good for storefronts, salons, cafes and anyone on a busy Central Ohio sidewalk. My aluminum signs and A-frame signs pages go deeper on both. Tell me where the sign goes and how long it needs to last, and I'll point you to the right one.",
       rows: [
         ["A job, a listing or an event", "A plastic yard sign"],
@@ -137,10 +137,6 @@ export const SIGN_PAGES: ProductPage[] = [
       {
         name: "Outside on a post, gate or fence: aluminum",
         detail: "Takes rain and snow and holds its shape. Ask for rounded corners and mounting holes.",
-        image: {
-          src: "/assets/yard-sign-event-directional-real.jpg",
-          alt: "Printed parking, event parking, no parking and restroom signs mounted on a concrete wall",
-        },
       },
       {
         name: "Big sign on a building: ACM",
@@ -338,8 +334,8 @@ export const SIGN_PAGES: ProductPage[] = [
     lede: "Stock wording people know, with your name on it. Send me the list and where each one goes.",
     layout: "sign",
     hero: {
-      src: "/assets/yard-sign-event-directional-real.jpg",
-      alt: "Printed parking, event parking, no parking and restroom signs mounted on a concrete wall, with a blue parking post on the pavement",
+      src: "/assets/construction-hero.jpg",
+      alt: "Orange Road Work Ahead sign with workers in safety vests and a dump truck on a dirt road behind it",
     },
     prices: ["aluminum-sign", "yard-signs"],
     optionsTitle: "Pick the spot",
@@ -347,14 +343,14 @@ export const SIGN_PAGES: ProductPage[] = [
       {
         name: "Reserved and visitor parking",
         detail: "Customer parking, visitor, employee and numbered spaces. Most go on 12 x 18 aluminum, on a post or a wall.",
+        image: {
+          src: "/assets/yard-sign-event-directional-real.jpg",
+          alt: "Printed parking, event parking, no parking and restroom signs mounted on a concrete wall",
+        },
       },
       {
         name: "Job site safety signs",
         detail: "Hard hat area, authorized personnel only and site rules for the fence or the trailer.",
-        image: {
-          src: "/assets/construction-hero.jpg",
-          alt: "Orange Road Work Ahead sign with workers in safety vests and a dump truck on a dirt road behind it",
-        },
       },
       {
         name: "Shop and warehouse signs",
@@ -590,10 +586,7 @@ export const SIGN_PAGES: ProductPage[] = [
       {
         name: "Table throws and runners",
         detail: "Printed covers for 6 ft and 8 ft tables. Your name on the front, and the boxes underneath stay out of sight.",
-        image: {
-          src: "/photos/diy/cover.webp",
-          alt: "Two hands pulling a blank white table cover square over a folding table",
-        },
+        art: "cover",
       },
       {
         name: "Backdrops and fabric walls",
@@ -624,7 +617,7 @@ export const SIGN_PAGES: ProductPage[] = [
         ["Approve the proof", "I match the colors across every piece, and you check the whole set."],
         ["Set it up once at home", "Open the stand and drape the table before you load the truck."],
       ],
-      where: "Check your exhibitor kit for the booth size and any height limits.",
+      note: "Check your exhibitor kit for the booth size and any height limits.",
     },
     choose: {
       title: "Trade show display rental or buy: which costs less?",
@@ -638,7 +631,7 @@ export const SIGN_PAGES: ProductPage[] = [
     },
     sections: [
       {
-        heading: "What goes in a 10 x 10 trade show booth",
+        heading: "What goes in your booth",
         body: "Most booths at Columbus and Ohio shows are 10 x 10. You get a table, a back wall or pipe and drape, and an aisle full of people walking past. Here's what fills it well.\n\nStart with one or two retractable banners at the back corners. Add a printed table throw so the front of the table carries your name and hides the boxes underneath. If the show allows it, a backdrop across the back wall makes the booth readable from down the aisle.\n\nOutdoor show or festival? Swap the backdrop for a branded 10 x 10 pop-up tent and add a feather flag out front. Keep the colors and logo the same on every piece. A booth that matches looks bigger and more put together than one built from leftovers.",
       },
       {
@@ -803,14 +796,12 @@ export const SIGN_PAGES: ProductPage[] = [
       {
         name: "Tent with frame",
         detail: "A 10 x 10 pop-up frame and a printed canopy, with a carry bag. Everything you need for the first event.",
+        art: "tent",
       },
       {
         name: "Table covers",
         detail: "A printed cover for the front of the booth, so your name shows at eye level too.",
-        image: {
-          src: "/photos/diy/cover.webp",
-          alt: "Two hands pulling a blank white table cover square over a folding table",
-        },
+        art: "cover",
       },
       {
         name: "Replacement canopy",
@@ -819,6 +810,10 @@ export const SIGN_PAGES: ProductPage[] = [
       {
         name: "Feather flags",
         detail: "A tall flag beside the tent that people see from the road or the far end of the market.",
+        image: {
+          src: "/assets/banner-feather-flags.jpg",
+          alt: "Bright solid-color flags on tall poles along a building",
+        },
       },
       {
         name: "Sandbags and carry bags",
@@ -827,6 +822,10 @@ export const SIGN_PAGES: ProductPage[] = [
       {
         name: "Retractable banner",
         detail: "A 33 x 81 banner inside the tent with your offer on it.",
+        image: {
+          src: "/photos/1774656440646-dk0ofu2vvh.jpeg",
+          alt: "Two blank white retractable banner stands in a glass lobby",
+        },
         href: "/trade-show-displays",
       },
     ],

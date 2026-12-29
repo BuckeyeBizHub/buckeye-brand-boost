@@ -245,8 +245,8 @@ export const PRINT_PAGES: ProductPage[] = [
     lede: "First question: who's getting it? Past customers, a new neighborhood, or the person who just paid you?",
     layout: "mailer",
     hero: {
-      src: "/assets/gallery/direct-mail-deli-postcard.jpg",
-      alt: "Row of curbside mailboxes with a free coffee postcard sticking out of the open one",
+      src: "/assets/diecut-postcards-sample.jpg",
+      alt: "Fanned stack of rounded-corner photo postcards on a black surface",
     },
     prices: ["postcards", "door-hangers"],
     optionsTitle: "Pick a card",
@@ -283,10 +283,6 @@ export const PRINT_PAGES: ProductPage[] = [
       {
         name: "Rounded corners and shapes",
         detail: "Softer corners or a custom cut.",
-        image: {
-          src: "/assets/diecut-postcards-sample.jpg",
-          alt: "Fanned stack of rounded-corner photo postcards on a black surface",
-        },
       },
     ],
     how: {
@@ -464,8 +460,8 @@ export const PRINT_PAGES: ProductPage[] = [
     lede: "Who gets it, and what do they have to know? One thing is a flyer. The whole story is a brochure.",
     layout: "mailer",
     hero: {
-      src: "/assets/printing-brochures.jpg",
-      alt: "Open and folded bakery menus and brochures spread out on a dark wood table",
+      src: "/assets/brochures-flyers-layou.jpg",
+      alt: "Folded brochures, booklets and cards printed with a red Ohio-shaped Buckeye logo",
     },
     prices: ["flyers"],
     optionsTitle: "Pick a format",

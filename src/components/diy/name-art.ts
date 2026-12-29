@@ -106,7 +106,7 @@ function yardSign(g: G, n: string, x: number, y: number, w: number, h: number) {
   text(g, PHONE, c, y + h * 0.905, w * 0.88, h * 0.2, YELLOW, { weight: 900 });
 }
 
-const DRAW: Record<ArtId, (g: G, n: string) => void> = {
+const DRAW: Record<ArtId, (g: G, n: string, tag: string) => void> = {
   truck(g, n) {
     nameIn(g, n, 701, 424, 405, 60, "#b8102b", { one: true, stretch: 112, max: 52 });
     text(g, PHONE, 701, 490, 405, 46, "#b8102b", { stretch: 112 });
@@ -121,16 +121,16 @@ const DRAW: Record<ArtId, (g: G, n: string) => void> = {
     box(g, 690, 466, 320, 4, WHITE);
     text(g, PHONE, 850, 515, 320, 40, WHITE);
   },
-  banner(g, n) {
+  banner(g, n, tag) {
     const x = 373, y = 127, w = 956, h = 480;
     box(g, x, y, w, h, INK);
     el(g, "path", { d: `M${x + w * 0.74} ${y}h${w * 0.09}l${-h * 0.3} ${h}h${-w * 0.09}z M${x + w * 0.87} ${y}h${w * 0.045}l${-h * 0.3} ${h}h${-w * 0.045}z`, fill: "#2a2f34" });
-    text(g, "Free estimates", 850, y + h * 0.23, w * 0.8, h * 0.115, YELLOW, { weight: 700 });
+    text(g, tag, 850, y + h * 0.23, w * 0.8, h * 0.115, YELLOW, { weight: 700 });
     nameIn(g, n, 850, y + h * 0.455, w * 0.88, h * 0.33, WHITE, { one: true, max: h * 0.3 });
     box(g, x, y + h * 0.68, w, h * 0.32, RED);
     text(g, PHONE, 850, y + h * 0.9, w * 0.8, h * 0.21, WHITE, { weight: 900, stretch: 108 });
   },
-  tent(g, n) {
+  tent(g, n, tag) {
     const a = el(g, "g", {});
     const b = el(g, "g", {});
     a.style.mixBlendMode = "multiply";
@@ -142,7 +142,7 @@ const DRAW: Record<ArtId, (g: G, n: string) => void> = {
     text(a, PHONE, 850, 502, 400, 38, YELLOW, { weight: 900 });
     b.style.opacity = ".9";
     nameIn(b, n, 850, 588, 300, 50, WHITE, { one: true, max: 40 });
-    text(b, "Free estimates", 850, 636, 240, 26, YELLOW, { weight: 700 });
+    text(b, tag, 850, 636, 240, 26, YELLOW, { weight: 700 });
   },
   cover(g, n) {
     nameIn(g, n, 604, 405, 760, 170, INK, { max: 118 });
@@ -191,10 +191,10 @@ const DRAW: Record<ArtId, (g: G, n: string) => void> = {
 const LIT = new Set<ArtId>(["label", "press", "door", "shirt", "tent", "cover"]);
 
 /** Draws the name on one picture. The <g> has to be visible, or text can't be measured. */
-export function drawName(g: SVGGElement, id: ArtId, typed: string) {
-  const name = typed.trim().replace(/\s+/g, " ") || PLACEHOLDER_NAME;
+export function drawName(g: SVGGElement, id: ArtId, typed: string, sample = PLACEHOLDER_NAME, tag = "Free estimates") {
+  const name = typed.trim().replace(/\s+/g, " ") || sample;
   g.textContent = "";
-  DRAW[id](g, name);
+  DRAW[id](g, name, tag);
   const ink = !LIT.has(id) || id === "press" || id === "cover";
   g.style.mixBlendMode = ink ? "multiply" : "normal";
   g.style.opacity = id === "tent" ? "1" : id === "label" ? ".97" : ink ? ".96" : ".92";

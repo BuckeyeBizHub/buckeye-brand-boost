@@ -269,6 +269,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         text: "Sales, service and parts, on the glass where people park.",
         href: "/window-graphics",
         art: "door",
+        sample: "Service and Parts",
         price: "kit-shop-door",
       },
       {
@@ -330,7 +331,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         name: "Cards for every showing",
         text: "Your face, your number, and a QR code to your listings.",
         href: "/business-cards-printing",
-        art: "print",
+        image: { src: "/assets/business-cards-letterhead-stack.jpg", alt: "Stacks of white business cards printed with a red Ohio-shaped Buckeye Biz Hub logo" },
         price: "business-cards",
       },
       {
@@ -386,6 +387,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         text: "Put it on yourself after the last patient, or have me install it.",
         href: "/window-graphics",
         art: "door",
+        sample: "Dental Office",
         price: "kit-shop-door",
       },
       {
@@ -454,6 +456,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         text: "One design, a card for each provider.",
         href: "/business-cards-printing",
         art: "print",
+        sample: "Walk-In Clinic",
         price: "business-cards",
       },
       {
@@ -521,6 +524,8 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         text: "Now open. Patio's open. Fish fry Friday.",
         href: "/banners-and-flags",
         art: "banner",
+        sample: "East Main Bakery",
+        tag: "Now open",
         price: "vinyl-banner",
       },
     ],

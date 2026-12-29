@@ -11,7 +11,7 @@ const company = [
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
   { label: "About David", href: "/about" },
-  { label: "Everything we print", href: "/services" },
+  { label: "Everything I print", href: "/services" },
 ];
 
 // Catalog groups stacked in five columns.
