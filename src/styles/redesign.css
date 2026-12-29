@@ -228,6 +228,7 @@
 .x .hpn{padding:34px 0 46px;background:#fff}
 .x .dg{grid-template-columns:minmax(0,1fr);gap:24px}
 .x .dg>img,.x .lv{height:62vw}
+.x .dg>img{height:auto;aspect-ratio:16/9}
 .x .hpn h2{font-size:35px}
 .x .hpn ol li{font-size:18.5px}
 .x .al{grid-template-columns:minmax(0,1fr);margin-top:30px}
