@@ -42,7 +42,7 @@ const GROUPS: { id: string; heading: string; items: Faq[] }[] = [
       { q: "How does getting a price work?", a: "Fill out [the form](/contact), call or text (614) 561-3358, or email david@buckeyebizhub.com. You'll have a price within 24 hours, or the questions we need answered to get you one." },
       { q: "Is there a minimum?", a: "It depends on the item. Signs and banners can be a single piece. Printed tees start at 24 and stitched polos at 12. Ask and we'll tell you for yours." },
       { q: "Do you send a proof before you make it?", a: "Yes. You approve a proof before we make anything. If what you get doesn't match the proof you approved, we redo it free." },
-      { q: "How long does it take?", a: "It depends on the item and how many. Your price comes back with a date. If you have a hard deadline, tell us first." },
+      { q: "How long does it take?", a: "Most printing gets to you in 3 to 10 days, depending on the design and the card stock. Signs, shirts and decals depend on the item and how many. Either way, we'll give you the date when you order. In a time crunch? Tell us first and we'll help you choose what fits." },
       { q: "Do you ship?", a: "Yes. Everything ships to your door, ready to hang, hand out or put on." },
       { q: "How do reorders work?", a: "We keep your file, so the next one matches the first one. Tell us what's low and how many." },
       { q: "What are the ways to pay?", a: "Credit card, ACH bank transfer or business check. Net payment terms are available for established customers." },

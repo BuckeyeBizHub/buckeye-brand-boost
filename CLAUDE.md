@@ -74,8 +74,13 @@ Fixed wording, word for word:
   separately."
 - Buttons say "Get a price".
 
-No pictures loaded or copied from a distributor's website unless David
-confirms we're allowed to.
+Print times (David, Dec 29, 2026): "3 to 10 days, depending on the design and
+the card stock. We'll give you the date when you order." Always ask people in a
+time crunch to say so up front. This is for printing only, not signs or shirts.
+
+The apparel distributor's garment photos are OK to use (David, Dec 29, 2026).
+Keep our own copies in `public/`, never load them from the distributor's site,
+and never name the distributor.
 
 Public copy follows David's writing rules: sound like David, short
 sentences, active voice, you/your, real numbers or none, no em dashes, no
