@@ -239,7 +239,7 @@ export function pickAnswer(what: PickWhat, surf: PickSurface, loc: PickPlace): P
         title: "Either one works.",
         text: `Put it on yourself from ${usd(glass ? "kit-shop-door" : "kit-truck-doors")}, or have us do it from ${usd(glass ? "window-lettering" : "door-lettering")}.`,
         buttons: [
-          { label: "Get a kit price", href: contact(pick) },
+          { label: "Get a price", href: contact(pick) },
           { label: "Have it installed", href: contact("install"), outline: true },
         ],
       }
@@ -248,7 +248,7 @@ export function pickAnswer(what: PickWhat, surf: PickSurface, loc: PickPlace): P
         text: glass
           ? "Glass is the easiest place to start. Clean it well and take your time."
           : "Flat doors are made for this. Take your time and grab a second pair of hands.",
-        buttons: [{ label: "Get a kit price", href: contact(pick) }],
+        buttons: [{ label: "Get a price", href: contact(pick) }],
       };
 }
 

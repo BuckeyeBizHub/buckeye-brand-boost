@@ -148,7 +148,7 @@ function SendList({ page, grey }: { page: ProductPage; grey?: boolean }) {
             {page.group !== "vehicles" && " Layout and setup are free on your first order. Logo design is priced separately."}
           </p>
           <ButtonLink href={quoteHrefFor(page.slug)} variant={grey ? "ink" : "primary"}>
-            Send it over
+            Get a price
           </ButtonLink>
         </div>
       </div>
