@@ -7,9 +7,9 @@ export const LABEL_PAGES: ProductPage[] = [
     group: "labels",
     navLabel: "Service stickers and labels",
     blurb: "Service stickers for equipment, plus labels for boxes and products.",
-    metaTitle: "Service Stickers and Custom Roll Labels in Columbus, Ohio",
-    metaDescription: "Service stickers for equipment you install and fix, plus roll labels for boxes and products. 1,000 roll labels from $179 in Columbus. Quote in 24 hours.",
-    h1: "Service stickers and roll labels in Columbus",
+    metaTitle: "Service Stickers and Custom Roll Labels for Business",
+    metaDescription: "Service stickers for equipment you install and fix, plus roll labels for boxes and products. 1,000 roll labels from $179. We ship anywhere in the US.",
+    h1: "Service stickers and roll labels with your number on them",
     lede: "Put your number on every water heater, furnace and panel you work on. When it breaks, they call you.",
     layout: "label",
     art: "label",
@@ -124,9 +124,9 @@ export const LABEL_PAGES: ProductPage[] = [
     group: "labels",
     navLabel: "Decals and stickers",
     blurb: "Die-cut stickers, vinyl decals, hard hat stickers and safety labels.",
-    metaTitle: "Custom Decals and Vinyl Stickers in Columbus, Ohio",
-    metaDescription: "Custom vinyl decals, die-cut stickers, hard hat stickers and safety labels for Columbus businesses. 100 vinyl decals from $85. Free quote in 24 hours.",
-    h1: "Decals and stickers in Columbus for gear, glass and giveaways",
+    metaTitle: "Custom Vinyl Decals and Stickers for Business, From $85",
+    metaDescription: "Custom vinyl decals, die-cut stickers, hard hat stickers and safety labels for your business. 100 vinyl decals from $85. We ship anywhere in the US.",
+    h1: "Decals and stickers for gear, glass and giveaways",
     lede: "Tell us where it's going to live. We match the vinyl to the spot, cut it to shape and send you a proof.",
     layout: "label",
     hero: {
@@ -275,9 +275,9 @@ export const LABEL_PAGES: ProductPage[] = [
     group: "labels",
     navLabel: "Truck and van lettering",
     blurb: "Door kits you put on yourself, USDOT numbers, and lettering installed around Columbus.",
-    metaTitle: "Truck Lettering in Columbus, Ohio, as a Kit or Installed",
-    metaDescription: "Truck door lettering kits from $99, with the tools and a card for every step. USDOT numbers from $27. Or have both doors installed around Columbus from $249.",
-    h1: "Truck and van lettering in Columbus, as a kit or installed",
+    metaTitle: "Truck Lettering and USDOT Numbers, Door Kits From $99",
+    metaDescription: "Truck door lettering kits from $99, with the tools, shipped anywhere in the US. USDOT numbers from $27. Installed around Columbus, Ohio from $249.",
+    h1: "Truck and van lettering, as a kit or installed",
     lede: "Your name, number and logo for both doors, already spaced on transfer tape. The tools come in the box. Mess one up putting it on? We cut that one decal again free, once per kit.",
     layout: "decal",
     art: "truck",
@@ -375,7 +375,7 @@ export const LABEL_PAGES: ProductPage[] = [
     },
     sections: [
       {
-        heading: "How much does truck lettering cost in Columbus?",
+        heading: "How much does truck lettering cost?",
         body: "A kit you put on yourself starts at $99 for both doors at 20 x 10 inches, or $125 at 24 x 14. Add USDOT numbers on both sides from $27. A kit for 5 trucks starts at $645. [See what comes in the box](/diy-decal-kits).\n\nHave us install it and both doors start at $249, around Columbus.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. A full-color printed logo costs more than cut letters.",
       },
       {
@@ -384,7 +384,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         heading: "Letter one truck now, match the fleet later",
-        body: "A lot of small companies letter one truck and add from there. We keep the layout, colors and sizes on file, so truck two matches truck one and the reorder is quick.\n\nIf you run a small fleet in Central Ohio, ask about a decal kit: the same name, phone, logo and unit number on every vehicle. It's easier to budget, and your crews are easy to spot when they're out on jobs.\n\nOn leased vehicles, cut vinyl on factory paint usually comes off with heat when the lease ends. Check your lease terms first, and tell us the truck is leased so we can plan for it. Repainted panels can be less predictable, so mention any body work too.",
+        body: "A lot of small companies letter one truck and add from there. We keep the layout, colors and sizes on file, so truck two matches truck one and the reorder is quick.\n\nIf you run a small fleet, ask about a decal kit: the same name, phone, logo and unit number on every vehicle. It's easier to budget, and your crews are easy to spot when they're out on jobs.\n\nOn leased vehicles, cut vinyl on factory paint usually comes off with heat when the lease ends. Check your lease terms first, and tell us the truck is leased so we can plan for it. Repainted panels can be less predictable, so mention any body work too.",
       },
     ],
     send: [
@@ -428,9 +428,9 @@ export const LABEL_PAGES: ProductPage[] = [
     group: "labels",
     navLabel: "Car magnets",
     blurb: "Magnetic signs for personal cars and trucks you also use for work.",
-    metaTitle: "Car Magnets for Business in Columbus, Ohio, From $35",
-    metaDescription: "Custom car magnets for Columbus businesses. Your name and number on the car for work, off for the weekend. A pair from $35. Free quote in 24 hours.",
-    h1: "Car magnets for Columbus businesses, on for work and off at home",
+    metaTitle: "Custom Car Magnets for Your Business, a Pair From $35",
+    metaDescription: "Custom car magnets for your business. Your name and number on the car for work, off for the weekend. A pair from $35. We ship anywhere in the US.",
+    h1: "Car magnets, on for work and off at home",
     lede: "They only stick to flat steel. Try a fridge magnet on the door before you order. If it holds, a pair starts at $35.",
     layout: "decal",
     hero: {
@@ -491,7 +491,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         heading: "How to take care of car magnets",
-        body: "Take them off once a week, wipe the magnet and the door, and let both dry before you put them back. Dirt and moisture trapped underneath can mark the paint. Paint under a magnet that never moves can also fade differently from the rest of the door. In a Columbus winter, check for salt and slush under there too.\n\nPull them off before a car wash. Brushes and high pressure will catch an edge. If an edge has started to lift, take the magnet off for long highway drives.\n\nStore them flat or on a steel surface like a fridge or filing cabinet. Don't roll them tight or fold them, and keep them out of a hot trunk in summer.",
+        body: "Take them off once a week, wipe the magnet and the door, and let both dry before you put them back. Dirt and moisture trapped underneath can mark the paint. Paint under a magnet that never moves can also fade differently from the rest of the door. In winter, check for salt and slush under there too.\n\nPull them off before a car wash. Brushes and high pressure will catch an edge. If an edge has started to lift, take the magnet off for long highway drives.\n\nStore them flat or on a steel surface like a fridge or filing cabinet. Don't roll them tight or fold them, and keep them out of a hot trunk in summer.",
       },
     ],
     send: [
@@ -532,8 +532,8 @@ export const LABEL_PAGES: ProductPage[] = [
     navLabel: "Door and window lettering",
     blurb: "Shop door kits you put on yourself, hours decals, frosted vinyl and perf film.",
     metaTitle: "Window Decals for Business and Shop Doors, Columbus Ohio",
-    metaDescription: "Shop door decal kits from $99 and new store hours from $55. Or have one door installed around Columbus from $149. Frosted vinyl and see-through film too.",
-    h1: "Door and window lettering in Columbus, ready to stick on",
+    metaDescription: "Shop door decal kits from $99 and new store hours from $55, shipped anywhere in the US. Or have one door installed around Columbus, Ohio from $149.",
+    h1: "Door and window lettering, ready to stick on",
     lede: "Your name, logo, phone and hours, spaced on transfer tape. Glass is the easiest place to do it yourself, and the scraper is in the box.",
     layout: "decal",
     art: "door",
@@ -616,7 +616,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         heading: "Inside or outside the glass?",
-        body: "Most storefront lettering goes on the inside of the glass, reversed so it reads right from the street. It's out of the weather, out of reach of scrapers and squeegees, and it lasts longer for it.\n\nSome jobs belong outside. Tinted or reflective glass can hide graphics applied on the inside, and perforated film usually goes on the outside so the print shows. We'll look at your glass and tell you which side makes sense.\n\nOn vehicles, perf goes on the back glass and rear side windows. We keep it off the windshield and front door windows, because state law limits what can go there. That applies to work vans all over Central Ohio, so it's worth knowing before you design the back of the van.",
+        body: "Most storefront lettering goes on the inside of the glass, reversed so it reads right from the street. It's out of the weather, out of reach of scrapers and squeegees, and it lasts longer for it.\n\nSome jobs belong outside. Tinted or reflective glass can hide graphics applied on the inside, and perforated film usually goes on the outside so the print shows. We'll look at your glass and tell you which side makes sense.\n\nOn vehicles, perf goes on the back glass and rear side windows. We keep it off the windshield and front door windows, because state law limits what can go there. It's worth knowing before you design the back of the van.",
       },
     ],
     send: [
@@ -661,8 +661,8 @@ export const LABEL_PAGES: ProductPage[] = [
     navLabel: "Wall and floor graphics",
     blurb: "Wall murals, logo walls, wall decals and floor decals for wayfinding.",
     metaTitle: "Wall and Floor Graphics for Business in Columbus, Ohio",
-    metaDescription: "Wall murals, office logo walls, wall decals and floor graphics for Columbus businesses. Removable or permanent vinyl, matched to your surface. Free quote.",
-    h1: "Wall and floor graphics for Columbus shops and offices",
+    metaDescription: "Wall murals, office logo walls, wall decals and floor graphics for shops and offices. Removable or permanent vinyl, matched to your surface. Free quote.",
+    h1: "Wall and floor graphics for shops and offices",
     lede: "Lettering on a smooth painted wall you can do yourself. Brick, block, floors and full murals, send us a photo first.",
     layout: "decal",
     hero: {
@@ -709,7 +709,7 @@ export const LABEL_PAGES: ProductPage[] = [
       steps: [
         ["Do it yourself", "Smooth painted drywall, a door or a counter front. Lettering and small logos."],
         ["Send a photo first", "Brick, block, orange peel, fresh paint and any floor."],
-        ["Have it put up", "Full murals and big logo walls. We line up the install."],
+        ["Have it put up", "Full murals and big logo walls. We line up the install around Columbus."],
       ],
       note: "Paint has to cure before vinyl goes on. Tell us when the wall was painted.",
     },
@@ -730,7 +730,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         heading: "Planning a logo wall or mural for your office",
-        body: "Start with the wall people see first: behind the front desk, in the waiting room or across from the entrance. Send us the wall measurements and a few photos, including outlets, switches, thermostats and door frames. Those are what trip up a layout.\n\nA cut vinyl logo looks like it was painted on and suits most front desks. A printed mural covers the whole wall with photos, color or a big scene, and works for gyms, break rooms and kids' areas.\n\nYou'll see a mockup on a photo of your wall before anything prints. Trusted installers put it up, and we'll give you a date with the quote. We work with offices and shops across Columbus and Central Ohio. One team from the proof to the delivery.",
+        body: "Start with the wall people see first: behind the front desk, in the waiting room or across from the entrance. Send us the wall measurements and a few photos, including outlets, switches, thermostats and door frames. Those are what trip up a layout.\n\nA cut vinyl logo looks like it was painted on and suits most front desks. A printed mural covers the whole wall with photos, color or a big scene, and works for gyms, break rooms and kids' areas.\n\nYou'll see a mockup on a photo of your wall before anything prints. Around Columbus, we can line up the install and give you a date with the quote. Anywhere else, we ship it ready for your own installer.",
       },
     ],
     send: [
@@ -762,7 +762,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "Do you install wall graphics?",
-        a: "Yes. Trusted installers put them up, and we handle the rest. One team from the proof to the delivery.",
+        a: "Around Columbus, yes. We line up the install with people we trust. Anywhere else in the US, we ship the graphics and your own installer puts them up.",
       },
     ],
     also: "For glass, see [door and window lettering](/window-graphics). For something you hang on the wall, see [canvas and wall art](/canvas-and-wall-art).",

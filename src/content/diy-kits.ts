@@ -270,7 +270,7 @@ export const ASK_ME_FIRST = ["Rivets, ribs or deep curves", "Peeling clear coat,
 
 export const KIT_FAQS: { q: string; a: string }[] = [
   { q: "How long does an order take?", a: "Your price comes back within 24 hours, with a date on it. Got a deadline? Tell us first." },
-  { q: "How much is shipping?", a: "It depends on the size and where it's going. You see it on your price before you order." },
+  { q: "How much is shipping?", a: "We ship anywhere in the US. The cost depends on the size and where it's going, and you see it on your price before you order." },
   { q: "What colors are there?", a: "Tell us the color or send your logo. You'll see it on your own door in the proof before anything is cut." },
   { q: "Who checks the spelling and the numbers?", a: "You do, on the proof. Read the name, phone and USDOT number out loud before you say yes. We cut what you approve." },
   { q: "How long do the decals last?", a: "It depends on the vinyl, the color, the sun and how the truck gets washed. Wash by hand, keep the pressure washer off the edges, and they'll last longer." },

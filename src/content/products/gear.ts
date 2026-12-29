@@ -8,8 +8,8 @@ export const GEAR_PAGES: ProductPage[] = [
     navLabel: "Promotional products",
     blurb: "Drinkware, pens, bags and client gifts with your logo.",
     metaTitle: "Promotional Products and Client Gifts in Columbus, Ohio",
-    metaDescription: "Promotional products for Columbus and Central Ohio businesses: tumblers, pens, bags and client gifts with your logo. Tell us the headcount and the budget.",
-    h1: "Promotional products for Columbus businesses",
+    metaDescription: "Promotional products with your logo: tumblers, pens, bags and client gifts. Tell us the headcount and the budget and we'll send a short list. Free quote.",
+    h1: "Promotional products for your business",
     lede: "What's the event, and who gets one? We'll send a short list instead of a 400-page catalog.",
     layout: "label",
     hero: {
@@ -70,7 +70,7 @@ export const GEAR_PAGES: ProductPage[] = [
         body: "The best promo item is one people use every week. A good tumbler gets filled every morning. A decent pen lives in a truck console for a year. A cheap gadget nobody needs goes straight in the junk drawer, and your logo goes with it.\n\nMatch the item to the person. Contractors keep koozies, hats and tape measures. Office staff keep drinkware, notebooks and phone stands. Families at a community event grab totes and water bottles.\n\nSpend more per piece on the people who send you work, and less per piece on the crowd at a home show. Tell us who it's for and what you want to spend, and we'll pull a short list that fits.",
       },
       {
-        heading: "Trade show giveaways in Central Ohio",
+        heading: "Trade show giveaways",
         body: "Home shows, job fairs, chamber events, school fundraisers and 5Ks all run on giveaways. Plan for the crowd: plenty of low-cost pieces for the table, plus a few better items for the people who stop and talk to you.\n\nMost promo items are made to order, and some take longer than others. Tell us the date up front.",
       },
       {
@@ -107,8 +107,8 @@ export const GEAR_PAGES: ProductPage[] = [
     navLabel: "Packaging",
     blurb: "Custom product boxes, mailer boxes, pouches, hang tags and branded tape.",
     metaTitle: "Custom Boxes, Mailers and Packaging in Columbus, Ohio",
-    metaDescription: "Custom packaging for Columbus small businesses: mailer boxes, product boxes, pouches, sleeves and printed tape. Start with a label on a plain box.",
-    h1: "Custom boxes and packaging for Columbus businesses",
+    metaDescription: "Custom packaging for small businesses: mailer boxes, product boxes, pouches, sleeves and printed tape. Start with a label on a plain box. Free quote.",
+    h1: "Custom boxes and packaging for small businesses",
     lede: "Send us what goes in the box. Start with a sticker on a plain one, and print the box when the orders pick up.",
     layout: "label",
     hero: {
@@ -203,9 +203,9 @@ export const GEAR_PAGES: ProductPage[] = [
     group: "gear",
     navLabel: "Hang tags and retail tags",
     blurb: "Printed hang tags, price tags, gift tags and bottle neck tags for retail products.",
-    metaTitle: "Custom Hang Tags, Price Tags and Gift Tags, Columbus",
-    metaDescription: "Custom hang tags for Columbus boutiques, makers and gift shops: apparel tags, price tags, gift tags and neck tags in custom shapes. Free quote in 24 hours.",
-    h1: "Hang tags for Columbus shops and makers",
+    metaTitle: "Custom Hang Tags, Price Tags and Gift Tags for Shops",
+    metaDescription: "Custom hang tags for boutiques, makers and gift shops: apparel tags, price tags, gift tags and neck tags in custom shapes. Free quote in 24 hours.",
+    h1: "Hang tags for shops and makers",
     lede: "Your name on the front, the details on the back, and a string or a fastener that fits what it's hanging on.",
     layout: "label",
     hero: {
@@ -319,9 +319,9 @@ export const GEAR_PAGES: ProductPage[] = [
     group: "gear",
     navLabel: "Full rebrand kits",
     blurb: "New logo on the trucks, cards, signs, forms and shirts, all at once.",
-    metaTitle: "Rebrand Kits for Service Companies in Columbus, Ohio",
-    metaDescription: "New logo or new name in Columbus? Get truck decals, business cards, yard signs, work orders and shirts laid out from one file, so everything matches.",
-    h1: "New logo? Change it on everything at once in Columbus",
+    metaTitle: "Rebrand Kits for Service Companies, Trucks to Shirts",
+    metaDescription: "New logo or new name? Get truck decals, business cards, yard signs, work orders and shirts laid out from one file, so everything matches. Free quote.",
+    h1: "New logo? Change it on everything at once",
     lede: "Truck decals, cards, yard signs, work orders and shirts, laid out from one file so they all match.",
     layout: "label",
     hero: {
@@ -405,7 +405,7 @@ export const GEAR_PAGES: ProductPage[] = [
       },
       {
         heading: "Opening a second location?",
-        body: "Same list, new address. Signs, door lettering, cards and staff shirts get planned around your opening day, in Dublin, Grove City, Westerville or anywhere around Columbus.",
+        body: "Same list, new address. Signs, door lettering, cards and staff shirts get planned around your opening day. We ship it all to the new place. If it's around Columbus, we can put the door lettering on too.",
       },
     ],
     send: [
@@ -451,9 +451,9 @@ export const GEAR_PAGES: ProductPage[] = [
     group: "gear",
     navLabel: "Custom coasters",
     blurb: "Printed bar coasters with your logo for bars, breweries, restaurants and events.",
-    metaTitle: "Custom Bar Coasters for Breweries in Columbus, Ohio",
-    metaDescription: "Custom printed coasters for Columbus bars, breweries, restaurants and events. Thick pulpboard, round or square, full color on one or both sides. Free quote.",
-    h1: "Custom coasters for Columbus bars and breweries",
+    metaTitle: "Custom Printed Bar Coasters for Breweries and Events",
+    metaDescription: "Custom printed coasters for bars, breweries, restaurants and events. Thick pulpboard, round or square, full color on one or both sides. Free quote.",
+    h1: "Custom coasters for bars and breweries",
     lede: "Your logo under every drink. Thick board, round or square, printed on one side or both.",
     layout: "label",
     hero: {

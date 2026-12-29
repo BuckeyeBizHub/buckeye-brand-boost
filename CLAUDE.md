@@ -78,7 +78,13 @@ Fixed wording, word for word:
 Words and claims (David, Dec 29, 2026):
 - Say "transfer tape", never "clear tape".
 - Don't use "DIY" in titles, menus or headings.
-- Installs are metro Columbus only. Never name Delaware, Newark, Mount Vernon or
+- We ship anywhere in the US and install around metro Columbus only (David,
+  Dec 29, 2026). The two lines live in `src/content/area.ts`. Write headings
+  and copy for a buyer in any state. Columbus goes in a title only where people
+  search for it that way or we already rank for it, and in install copy.
+- No city pages. Google treats near-copies aimed at towns as doorway pages, and
+  the suburbs have almost no searches. Build pages for products people look up.
+- Never name Delaware, Newark, Mount Vernon or
   anywhere farther out as an install area.
 - "We check every proof", never "David checks every proof".
 - Installed truck doors (from $249) include the logo, same as the kits.

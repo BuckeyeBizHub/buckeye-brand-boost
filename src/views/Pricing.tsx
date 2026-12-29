@@ -66,7 +66,7 @@ const FAQS = [
   },
   {
     q: "Do prices include installation?",
-    a: "Only the ones marked installed, and those are around Columbus. Decal kits ship to you with the tools and step cards. Printed items ship to you.",
+    a: "Only the ones marked installed, and those are around Columbus. Everything else ships anywhere in the US. Decal kits come with the tools and step cards.",
   },
 ];
 

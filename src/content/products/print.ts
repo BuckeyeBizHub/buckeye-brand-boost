@@ -8,8 +8,8 @@ export const PRINT_PAGES: ProductPage[] = [
     navLabel: "Business printing",
     blurb: "Cards, forms, flyers, mailers and everything else on paper.",
     metaTitle: "Business Printing and Easy Reorders in Columbus, Ohio",
-    metaDescription: "Business cards, work orders, postcards, flyers and door hangers in Columbus, Ohio. 500 cards from $29. We keep your files, so reorders are easy.",
-    h1: "Business printing in Columbus, with reorders made easy",
+    metaDescription: "Business cards, work orders, postcards, flyers and door hangers, shipped anywhere in the US. 500 cards from $29. We keep your files for easy reorders.",
+    h1: "Business printing, with reorders made easy",
     lede: "Send us what you're running low on, even a photo of it. We keep the file, so next time you just tell us how many.",
     layout: "hub",
     hero: {
@@ -68,7 +68,7 @@ export const PRINT_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Order pieces together",
-        body: "Cards, forms, envelopes and folders printed as a set share the same colors and logo. Ordered one at a time from four places, nothing quite matches.\n\nThere's no walk-in shop. We're in Central Ohio, we do it by phone and email, and it ships to you.",
+        body: "Cards, forms, envelopes and folders printed as a set share the same colors and logo. Ordered one at a time from four places, nothing quite matches.\n\nThere's no walk-in shop. We do it by phone and email, and it ships anywhere in the US.",
       },
     ],
     send: [
@@ -84,7 +84,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         q: "Do you have a walk-in print shop?",
-        a: "No. We're home-based in Central Ohio. We handle it by phone and email, and the job ships to you. One team from the proof to the delivery.",
+        a: "No. We're home-based in Central Ohio. We handle it by phone and email, and the job ships anywhere in the US. One team from the proof to the delivery.",
       },
       {
         q: "Do you send a proof before it prints?",
@@ -239,9 +239,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Postcards",
     blurb: "Postcard printing, direct mail postcards, reminders and leave-behind cards.",
-    metaTitle: "Business Postcards and Direct Mail in Columbus, Ohio",
-    metaDescription: "Postcard printing and direct mail postcards for Columbus businesses. 500 full-color 4 x 6 postcards from $55. Proof before print. Free quote in 24 hours.",
-    h1: "Postcards for Columbus businesses, mailed or handed out",
+    metaTitle: "Business Postcards and Direct Mail Printing, 500 From $55",
+    metaDescription: "Postcard printing and direct mail postcards for your business. 500 full-color 4 x 6 postcards from $55. Proof before print. We ship anywhere in the US.",
+    h1: "Postcards for your business, mailed or handed out",
     lede: "First question: who's getting it? Past customers, a new neighborhood, or the person who just paid you?",
     layout: "mailer",
     hero: {
@@ -295,7 +295,7 @@ export const PRINT_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Direct mail postcards: your list or every door?",
-      body: "There are two ways to mail a postcard. The first is to mail it to a list: your past customers, your patients, or a list you buy for a certain area. Each card has a name and address on it, so it goes exactly where you want.\n\nThe second is Every Door Direct Mail, or EDDM. You pick USPS carrier routes, and every address on those routes gets a card. No list to buy and no addresses to print. It's built for reaching whole neighborhoods, and we cover it in detail on the EDDM page.\n\nFor direct mail marketing in Columbus, a lot of businesses do both: EDDM to reach new neighborhoods, and list mail to stay in front of people who already know them. USPS sets the postage rates, and we'll keep your card within its rules.",
+      body: "There are two ways to mail a postcard. The first is to mail it to a list: your past customers, your patients, or a list you buy for a certain area. Each card has a name and address on it, so it goes exactly where you want.\n\nThe second is Every Door Direct Mail, or EDDM. You pick USPS carrier routes, and every address on those routes gets a card. No list to buy and no addresses to print. It's built for reaching whole neighborhoods, and we cover it in detail on the EDDM page.\n\nA lot of businesses do both: EDDM to reach new neighborhoods, and list mail to stay in front of people who already know them. USPS sets the postage rates, and we'll keep your card within its rules.",
       rows: [
         ["People who already know you", "Your own list"],
         ["A whole neighborhood", "[Every door on the route](/eddm-postcards)"],
@@ -355,8 +355,8 @@ export const PRINT_PAGES: ProductPage[] = [
     navLabel: "EDDM postcards",
     blurb: "Every Door Direct Mail: pick carrier routes and reach every home, no list needed.",
     metaTitle: "EDDM Postcards and Route Mailing in Columbus, Ohio",
-    metaDescription: "EDDM postcards for Columbus, Ohio. Pick USPS carrier routes and reach every door with no mailing list. We help you pick routes and walk you through drop-off.",
-    h1: "Mail every house on the route with EDDM in Columbus",
+    metaDescription: "EDDM postcards: pick USPS carrier routes and reach every door with no mailing list. We help you pick the routes and walk you through drop-off. Free quote.",
+    h1: "Mail every house on the route with EDDM",
     lede: "You pick the USPS carrier routes. Every address on them gets your card. No mailing list to buy.",
     layout: "mailer",
     hero: {
@@ -414,8 +414,8 @@ export const PRINT_PAGES: ProductPage[] = [
         body: "EDDM is a USPS program. Every mail route has a carrier, and the carrier visits every address on it. With EDDM, you pick the routes and the carrier delivers your postcard to every home on them. You don't need anyone's name or address.\n\nThe post office has an online map that shows each route, how many homes are on it, and general info about the area, like age and household income ranges. You can usually choose homes only or include businesses too.\n\nEDDM pieces have their own rules for size and postage. USPS sets the postage rate and size rules, and we'll keep your piece within them. We get the cards printed, trimmed and bundled the way the post office wants them, and we'll walk you through the drop-off.",
       },
       {
-        heading: "Picking carrier routes in Columbus and Central Ohio",
-        body: "Start with where your customers already are. A roofer might pick the routes around last month's jobs. A pizza shop might pick every route within its delivery area. A dentist might pick the neighborhoods closest to the office.\n\nRoutes follow ZIP codes, but they don't line up with subdivision names or city limits. A route in Hilliard or Westerville can cover a few streets or a big chunk of a neighborhood. Look at the map before you decide, and skip routes that are mostly businesses if you sell to homeowners.\n\nIf you're not sure where to start, send us your address, your service area and who your best customers are. We'll help you sort the routes before anything prints.",
+        heading: "How to pick your carrier routes",
+        body: "Start with where your customers already are. A roofer might pick the routes around last month's jobs. A pizza shop might pick every route within its delivery area. A dentist might pick the neighborhoods closest to the office.\n\nRoutes follow ZIP codes, but they don't line up with subdivision names or city limits. One route can cover a few streets or a big chunk of a neighborhood. Look at the map before you decide, and skip routes that are mostly businesses if you sell to homeowners.\n\nIf you're not sure where to start, send us your address, your service area and who your best customers are. We'll help you sort the routes before anything prints.",
       },
     ],
     send: ["ZIP codes or streets", "The offer", "About how many homes", "When you want it to land"],
@@ -454,9 +454,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Flyers and brochures",
     blurb: "Flyers, sell sheets, tri-fold and bi-fold brochures and rack cards.",
-    metaTitle: "Flyer and Brochure Printing in Columbus, Ohio, From $119",
-    metaDescription: "Flyer and brochure printing in Columbus, Ohio: flyers, sell sheets, tri-fold and bi-fold brochures and rack cards. 500 flyers from $119. Free quote in 24 hours.",
-    h1: "Flyers and brochures for Columbus businesses",
+    metaTitle: "Flyer and Brochure Printing for Business, 500 From $119",
+    metaDescription: "Flyer and brochure printing: flyers, sell sheets, tri-fold and bi-fold brochures and rack cards. 500 flyers from $119. We ship anywhere in the US.",
+    h1: "Flyers and brochures for your business",
     lede: "Who gets it, and what do they have to know? One thing is a flyer. The whole story is a brochure.",
     layout: "mailer",
     hero: {
@@ -525,7 +525,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Paper that matches how it gets used",
-        body: "Flyers handed out at events are usually on 100lb gloss text. It's sturdy enough to hold without flopping and makes color look sharp. Lighter paper costs less and works for big runs that get tossed fast.\n\nBrochures fold better on text weight paper. Rack cards and sell sheets that sit on a counter for weeks do better on heavier cover stock.\n\nPick matte when there's a lot of reading, or when someone might write on it. Pick gloss when photos sell the product. We work with businesses all over Columbus and Central Ohio, and the right paper is part of every quote.",
+        body: "Flyers handed out at events are usually on 100lb gloss text. It's sturdy enough to hold without flopping and makes color look sharp. Lighter paper costs less and works for big runs that get tossed fast.\n\nBrochures fold better on text weight paper. Rack cards and sell sheets that sit on a counter for weeks do better on heavier cover stock.\n\nPick matte when there's a lot of reading, or when someone might write on it. Pick gloss when photos sell the product. The right paper is part of every quote.",
       },
     ],
     send: ["Your words, even rough", "Photos and logo", "How people will get it", "About how many"],
@@ -560,9 +560,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Rack cards and counter cards",
     blurb: "Tall rack cards and counter cards for lobbies, front desks and visitor racks.",
-    metaTitle: "Rack Card and Counter Card Printing in Columbus, Ohio",
-    metaDescription: "Rack card printing for Columbus hotels, offices, shops and attractions. 4 x 9 cards on heavy stock for display racks and front counters. Free quote in 24 hours.",
-    h1: "Rack cards and counter cards in Columbus",
+    metaTitle: "Rack Card and Counter Card Printing for Front Desks",
+    metaDescription: "Rack card printing for hotels, offices, shops and attractions. 4 x 9 cards on heavy stock for display racks and front counters. Free quote in 24 hours.",
+    h1: "Rack cards and counter cards for the spot people wait",
     lede: "For the spot where people wait. 4 x 9, stiff, printed on both sides.",
     layout: "paper",
     hero: {
@@ -684,9 +684,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Door hangers",
     blurb: "Door hangers with tear-off cards for roofers, lawn crews and restaurants.",
-    metaTitle: "Door Hanger Printing in Columbus, Ohio, 500 From $179",
-    metaDescription: "Door hanger printing in Columbus, Ohio for roofers, lawn care and restaurants. 500 full-color door hangers from $179. Proof first. Free quote in 24 hours.",
-    h1: "Door hangers for the Columbus streets you already work",
+    metaTitle: "Door Hanger Printing for Roofers and Lawn Care, From $179",
+    metaDescription: "Door hanger printing for roofers, lawn care and restaurants. 500 full-color door hangers from $179. Proof first. We ship anywhere in the US.",
+    h1: "Door hangers for the streets you already work",
     lede: "Your crew is on the street anyway. Hang one on every knob on the block. 500 start at $179, hole and slit included.",
     layout: "mailer",
     hero: {
@@ -736,7 +736,7 @@ export const PRINT_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Door hangers or postcards?",
-      body: "Door hangers are delivered by hand, so there's no postage. You pick the exact streets, even the exact houses, and your crew can drop them on the way to a job. They hang at eye level on the front door, where people have to touch them to get inside.\n\nPostcards go through the mail, so nobody has to walk the street. They reach more homes with less effort, but you pay postage on every card.\n\n500 door hangers start at $179. 500 postcards start at $55, plus postage. Plenty of Columbus businesses use both: postcards to cover a wide area, and door hangers for the streets around a current job.",
+      body: "Door hangers are delivered by hand, so there's no postage. You pick the exact streets, even the exact houses, and your crew can drop them on the way to a job. They hang at eye level on the front door, where people have to touch them to get inside.\n\nPostcards go through the mail, so nobody has to walk the street. They reach more homes with less effort, but you pay postage on every card.\n\n500 door hangers start at $179. 500 postcards start at $55, plus postage. Plenty of businesses use both: postcards to cover a wide area, and door hangers for the streets around a current job.",
       rows: [
         ["The streets around one job", "Door hangers"],
         ["A whole ZIP code", "[Postcards to every door](/eddm-postcards)"],
@@ -751,7 +751,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "How to hand out door hangers the right way",
-        body: "Hang them on the knob or the handle of the front door. Never put them in a mailbox. Federal law reserves the mailbox for postage-paid mail.\n\nRespect no-soliciting signs, and check your city's rules before a big drop. Some communities in Central Ohio have their own rules about leaving materials at the door. A quick call to the city or township office saves headaches.\n\nPlan the route before you print. Count the homes on the streets you want, add a few extra, and order that number. Leftovers make good leave-behinds for estimates and service calls.",
+        body: "Hang them on the knob or the handle of the front door. Never put them in a mailbox. Federal law reserves the mailbox for postage-paid mail.\n\nRespect no-soliciting signs, and check your city's rules before a big drop. Some communities have their own rules about leaving materials at the door. A quick call to the city or township office saves headaches.\n\nPlan the route before you print. Count the homes on the streets you want, add a few extra, and order that number. Leftovers make good leave-behinds for estimates and service calls.",
       },
     ],
     send: ["About how many doors", "The offer", "When your crew goes out", "Your logo and phone"],
@@ -786,9 +786,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Letterhead and envelopes",
     blurb: "Letterhead, envelopes and notepads that match your card.",
-    metaTitle: "Letterhead and Envelope Printing in Columbus, Ohio",
-    metaDescription: "Letterhead, envelopes and notepads for Columbus, Ohio offices, matched to your business cards and made to run through your printer. Quote in 24 hours.",
-    h1: "Letterhead and envelopes for Columbus offices",
+    metaTitle: "Letterhead, Envelope and Notepad Printing for Offices",
+    metaDescription: "Letterhead, envelopes and notepads for your office, matched to your business cards and made to run through your printer. We ship anywhere in the US.",
+    h1: "Letterhead and envelopes for your office",
     lede: "For the letter that has to look like it came from a real company. It runs through the printer you have.",
     layout: "paper",
     hero: {
@@ -887,9 +887,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Greeting and holiday cards",
     blurb: "Custom holiday, thank-you and greeting cards with your logo, plus envelopes.",
-    metaTitle: "Business Holiday Cards and Thank-You Cards, Columbus",
-    metaDescription: "Custom business holiday cards, thank-you cards and greeting cards in Columbus, Ohio. Folded cards with your logo, a writable inside and envelopes. Free quote.",
-    h1: "Business holiday cards and thank-you cards in Columbus",
+    metaTitle: "Business Holiday Cards and Thank-You Cards With Your Logo",
+    metaDescription: "Custom business holiday cards, thank-you cards and greeting cards. Folded cards with your logo, a writable inside and envelopes. Free quote in 24 hours.",
+    h1: "Business holiday cards and thank-you cards",
     lede: "A card people keep on the desk. Runs start at 25, with an inside you can sign.",
     layout: "mailer",
     hero: {
@@ -987,9 +987,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Plastic gift and loyalty cards",
     blurb: "Plastic gift cards, loyalty cards and membership cards, plus paper gift certificates.",
-    metaTitle: "Plastic Gift Cards and Loyalty Cards, Columbus, Ohio",
-    metaDescription: "Custom plastic gift cards, loyalty cards and membership cards in Columbus, Ohio. White, frosted or clear plastic that won't tear or soak through. Free quote.",
-    h1: "Plastic gift cards and loyalty cards for Columbus shops",
+    metaTitle: "Plastic Gift Cards and Loyalty Cards for Small Shops",
+    metaDescription: "Custom plastic gift cards, loyalty cards and membership cards. White, frosted or clear plastic that won't tear or soak through. Free quote in 24 hours.",
+    h1: "Plastic gift cards and loyalty cards for your shop",
     lede: "Printed plastic that lives in a wallet. Tell us what the card has to do, and what system reads it.",
     layout: "paper",
     hero: {
@@ -1096,9 +1096,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Raffle and event tickets",
     blurb: "Numbered raffle tickets, event tickets and drink tickets with tear-off stubs.",
-    metaTitle: "Raffle Tickets and Event Tickets in Columbus, Ohio",
-    metaDescription: "Custom raffle tickets, event tickets and drink tickets in Columbus, Ohio. Full color, numbered in order, with perforated tear-off stubs. Free quote.",
-    h1: "Raffle tickets and event tickets, numbered in Columbus",
+    metaTitle: "Numbered Raffle Tickets and Event Tickets, Custom Printed",
+    metaDescription: "Custom raffle tickets, event tickets and drink tickets. Full color, numbered in order, with perforated tear-off stubs. We ship anywhere in the US.",
+    h1: "Raffle tickets and event tickets, numbered in order",
     lede: "Numbered in order, with a stub that tears off clean. Tell us the date and what number to start on.",
     layout: "paper",
     hero: {
@@ -1156,7 +1156,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "What goes on a raffle ticket",
-        body: "The buyer's half needs the event, the drawing date and the ticket number. Add the prize if it helps sell tickets.\n\nThe stub needs the same number and blank lines for a name and a phone number. That's how you reach the winner if they've gone home.\n\nCheck your local rules before you sell. Raffles in Ohio have their own rules for who can hold one, so ask your organization first.",
+        body: "The buyer's half needs the event, the drawing date and the ticket number. Add the prize if it helps sell tickets.\n\nThe stub needs the same number and blank lines for a name and a phone number. That's how you reach the winner if they've gone home.\n\nCheck your local rules before you sell. States have their own rules for who can hold a raffle, so ask your organization first.",
       },
       {
         heading: "Drink tickets for events and breweries",
@@ -1204,9 +1204,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Carbonless forms and work orders",
     blurb: "2, 3 and 4 part carbonless forms for invoices, estimates and work orders.",
-    metaTitle: "Work Orders and Carbonless Forms in Columbus, Ohio",
-    metaDescription: "Custom carbonless (NCR) form printing in Columbus, Ohio. 2, 3 and 4 part invoices, estimates and work orders, numbered in order, in sets or books. Free quote.",
-    h1: "Work orders and carbonless forms, printed for Columbus trades",
+    metaTitle: "Custom Carbonless Forms and Work Orders, 2 to 4 Part",
+    metaDescription: "Custom carbonless (NCR) form printing. 2, 3 and 4 part invoices, estimates and work orders, numbered in order, in sets or books. Free quote in 24 hours.",
+    h1: "Work orders and carbonless forms for the trades",
     lede: "Send us a photo of the work order you use now. We rebuild it with your logo and send you a proof.",
     layout: "paper",
     art: "form",
@@ -1313,9 +1313,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Presentation folders",
     blurb: "Pocket folders with business card slits for proposals and welcome packets.",
-    metaTitle: "Presentation Folders with Pockets in Columbus, Ohio",
-    metaDescription: "Presentation folders in Columbus, Ohio. Two-pocket folders with business card slits, foil, spot UV and soft-touch. Proof before print. Free quote in 24 hours.",
-    h1: "Presentation folders for Columbus proposals and bids",
+    metaTitle: "Custom Presentation Folders with Pockets and Your Logo",
+    metaDescription: "Custom two-pocket presentation folders with business card slits, foil, spot UV and soft-touch. Proof before print. We ship anywhere in the US.",
+    h1: "Presentation folders for proposals and bids",
     lede: "Your estimate, your card and your references in one folder with your name on it.",
     layout: "paper",
     hero: {
@@ -1377,7 +1377,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Match the folder to everything inside it",
-        body: "A folder works best when it matches the pages inside. Use the same logo, colors and fonts as your letterhead, business cards and brochures, and the whole package looks like one company put it together.\n\nPrint the inside pockets too. It's a good spot for a short list of services, your website or a few words about how you work.\n\nWe handle folders, cards, letterhead and inserts together for businesses in Columbus and Central Ohio, so everything matches and reorders are easy. You'll see a proof of the folder flat and folded before anything prints.",
+        body: "A folder works best when it matches the pages inside. Use the same logo, colors and fonts as your letterhead, business cards and brochures, and the whole package looks like one company put it together.\n\nPrint the inside pockets too. It's a good spot for a short list of services, your website or a few words about how you work.\n\nWe handle folders, cards, letterhead and inserts together so everything matches and reorders are easy. You'll see a proof of the folder flat and folded before anything prints.",
       },
     ],
     send: ["What goes inside", "How thick the packet gets", "Your logo", "How many meetings you do in a year"],
@@ -1416,9 +1416,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Catalogs and booklets",
     blurb: "Product catalogs, booklets, programs and manuals in stapled or bound formats.",
-    metaTitle: "Catalog, Booklet and Manual Printing in Columbus, Ohio",
-    metaDescription: "Catalog and booklet printing in Columbus, Ohio. Stapled booklets, glued catalogs and wire-bound manuals, with a proof you approve. Free quote in 24 hours.",
-    h1: "Catalogs and booklets, printed for Columbus businesses",
+    metaTitle: "Catalog, Booklet and Manual Printing for Your Business",
+    metaDescription: "Catalog and booklet printing. Stapled booklets, glued catalogs and wire-bound manuals, with a proof you approve first. We ship anywhere in the US.",
+    h1: "Catalogs, booklets and manuals for your business",
     lede: "Tell us about how many pages. That decides whether it's stapled, glued or wired.",
     layout: "paper",
     hero: {
@@ -1485,7 +1485,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Short runs and reorders",
-        body: "A short run is a smart way to test a new catalog, print programs for a one-day event or put a handful of manuals in the trucks.\n\nBigger runs cost less per book. If you know you'll hand out a lot of them over the year, ordering more at once usually saves money. If your catalog changes often, smaller and more frequent runs keep you from throwing out old books.\n\nWe work with manufacturers, retailers, contractors and nonprofits around Columbus and Central Ohio. Tell us the page count, the size and how many you need, and we'll quote a few quantities so you can compare.",
+        body: "A short run is a smart way to test a new catalog, print programs for a one-day event or put a handful of manuals in the trucks.\n\nBigger runs cost less per book. If you know you'll hand out a lot of them over the year, ordering more at once usually saves money. If your catalog changes often, smaller and more frequent runs keep you from throwing out old books.\n\nWe work with manufacturers, retailers, contractors and nonprofits. Tell us the page count, the size and how many you need, and we'll quote a few quantities so you can compare.",
       },
     ],
     send: ["A rough page count", "The trim size", "How many copies", "Photos and product list"],
@@ -1520,9 +1520,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Menus and table tents",
     blurb: "Laminated menus, takeout menus, table tents and specials inserts.",
-    metaTitle: "Restaurant Menus and Table Tents in Columbus, Ohio",
-    metaDescription: "Menu printing in Columbus, Ohio for restaurants, bars and cafes. Laminated menus, takeout menus, table tents and specials inserts. Quote in 24 hours.",
-    h1: "Menus and table tents for Columbus restaurants and bars",
+    metaTitle: "Restaurant Menu Printing, Takeout Menus and Table Tents",
+    metaDescription: "Menu printing for restaurants, bars and cafes. Laminated menus, takeout menus, table tents and specials inserts. We ship anywhere in the US.",
+    h1: "Menus and table tents for restaurants and bars",
     lede: "How often does the menu change? Every month, print cheap and often. Once a year, laminate it.",
     layout: "paper",
     hero: {
@@ -1578,7 +1578,7 @@ export const PRINT_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Laminated, cardstock or paper menus?",
-      body: "Laminated menus are for places where menus get handled all day. The lamination seals the paper, so you can wipe off spills and grease and keep using it. Diners, family restaurants and bars usually go this route.\n\nCardstock menus without lamination feel nicer in the hand and cost less, but they wear faster. They work for places with a calmer dining room or menus that change often.\n\nPaper menus are the cheapest per piece. Use them for takeout, events and catering, or if you hand a fresh menu to every guest. A lot of Columbus restaurants mix all three: laminated for the dining room, paper for the bag.",
+      body: "Laminated menus are for places where menus get handled all day. The lamination seals the paper, so you can wipe off spills and grease and keep using it. Diners, family restaurants and bars usually go this route.\n\nCardstock menus without lamination feel nicer in the hand and cost less, but they wear faster. They work for places with a calmer dining room or menus that change often.\n\nPaper menus are the cheapest per piece. Use them for takeout, events and catering, or if you hand a fresh menu to every guest. A lot of restaurants mix all three: laminated for the dining room, paper for the bag.",
       rows: [
         ["Handled all day", "Laminated"],
         ["A quieter dining room", "Cardstock"],
@@ -1593,7 +1593,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Takeout menus and keeping prices current",
-        body: "Food costs change, and menus have to keep up. If your prices move often, print smaller runs more often instead of a big stack that goes out of date. Specials inserts let you change the seasonal items without reprinting the whole menu.\n\nTakeout menus should do one job: get the next order. Put your phone number and ordering link at the top, list your hours, and add a QR code that opens your online menu.\n\nA takeout menu works in the bag, at the counter and on the doorstep. Pair it with door hangers or EDDM postcards to reach the homes around your kitchen in Columbus and Central Ohio.",
+        body: "Food costs change, and menus have to keep up. If your prices move often, print smaller runs more often instead of a big stack that goes out of date. Specials inserts let you change the seasonal items without reprinting the whole menu.\n\nTakeout menus should do one job: get the next order. Put your phone number and ordering link at the top, list your hours, and add a QR code that opens your online menu.\n\nA takeout menu works in the bag, at the counter and on the doorstep. Pair it with door hangers or EDDM postcards to reach the homes around your kitchen.",
       },
     ],
     send: ["The menu you use now", "What changes and how often", "Photos and logo", "How many tables"],
@@ -1632,9 +1632,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Posters",
     blurb: "Custom posters for windows, lobbies, events and in-store promotions.",
-    metaTitle: "Custom Poster Printing and Mounting in Columbus, Ohio",
-    metaDescription: "Custom poster printing in Columbus for storefront windows, lobbies, events and in-store promos. Paper posters, foam board mounting and big sizes. Free quote.",
-    h1: "Posters for Columbus windows, lobbies and events",
+    metaTitle: "Custom Poster Printing and Foam Board Mounted Posters",
+    metaDescription: "Custom poster printing for storefront windows, lobbies, events and in-store promos. Paper posters, foam board mounting and big sizes. Free quote.",
+    h1: "Posters for windows, lobbies and events",
     lede: "How far away will people read it? That sets the size. Paper for a stack, foam board for an easel.",
     layout: "paper",
     hero: {
@@ -1753,9 +1753,9 @@ export const PRINT_PAGES: ProductPage[] = [
     group: "print",
     navLabel: "Magnets and calendars",
     blurb: "Fridge magnets, business card magnets and wall calendars that stay in the house.",
-    metaTitle: "Custom Fridge Magnets and Calendars in Columbus, Ohio",
-    metaDescription: "Custom fridge magnets, business card magnets, schedule magnets and wall calendars for Columbus businesses. Your number on the fridge. Free quote in 24 hours.",
-    h1: "Fridge magnets and calendars for Columbus service companies",
+    metaTitle: "Custom Fridge Magnets and Calendars for Your Business",
+    metaDescription: "Custom fridge magnets, business card magnets, schedule magnets and wall calendars. Put your number on the fridge. We ship anywhere in the US.",
+    h1: "Fridge magnets and calendars for service companies",
     lede: "When the furnace quits, people look at the fridge. Put your number there.",
     layout: "paper",
     hero: {

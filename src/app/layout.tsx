@@ -10,7 +10,7 @@ import BackToTop from "@/components/BackToTop";
 import MobileCTABar from "@/components/MobileCTABar";
 import MetaPixel from "@/components/MetaPixel";
 import { META_DOMAIN_VERIFICATION } from "@/lib/tracking";
-import { METRO } from "@/lib/schema";
+import { METRO, SHIPS_TO } from "@/lib/schema";
 import { SITE_URL } from "@/lib/structured-data";
 import "@/index.css";
 
@@ -43,7 +43,7 @@ const localBusiness = {
   "@id": `${SITE_URL}/#localbusiness`,
   name: "Buckeye Biz Hub",
   description:
-    "Custom labels, decals, vehicle lettering, signs, business printing, custom apparel and decal kits for Columbus and Central Ohio businesses.",
+    "Custom labels, decals, vehicle lettering, signs, business printing, custom apparel and decal kits. Based in Columbus, Ohio, shipping anywhere in the US. Decal installs around Columbus only.",
   url: `${SITE_URL}/`,
   telephone: "+1-614-561-3358",
   email: "david@buckeyebizhub.com",
@@ -58,7 +58,7 @@ const localBusiness = {
   },
   image: `${SITE_URL}/assets/product-collage-hero.jpg`,
   logo: `${SITE_URL}/assets/buckeye-logo.png`,
-  areaServed: METRO.map((name) => ({ "@type": "City", name })),
+  areaServed: [SHIPS_TO, ...METRO.map((name) => ({ "@type": "City", name }))],
   sameAs: [
     "https://www.facebook.com/BuckeyeBizHub",
   ],

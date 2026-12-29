@@ -10,8 +10,8 @@ export const APPAREL_PAGES: ProductPage[] = [
     navLabel: "Custom apparel",
     blurb: "Shirts, polos, jackets, hats and hoodies with your logo, printed or embroidered.",
     metaTitle: "Custom Apparel with Your Logo for Columbus, Ohio Crews",
-    metaDescription: "Custom apparel for Columbus businesses, schools and teams: screen printing, embroidery and DTF on tees, polos, jackets, hats and hoodies. Tees from $14 each.",
-    h1: "Custom shirts, hats and jackets for Columbus crews",
+    metaDescription: "Custom apparel for businesses, schools and teams: screen printing, embroidery and DTF on tees, polos, jackets, hats and hoodies. Tees from $14 each.",
+    h1: "Custom shirts, hats and jackets for your crew",
     lede: "Tell us who's wearing it. A crew on a roof and a front desk need different shirts, and we'll tell you how to put the logo on each.",
     layout: "hub",
     hero: {
@@ -106,7 +106,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     blurb: "Screen printed tees and hoodies. The lowest cost per shirt on bigger runs.",
     metaTitle: "Custom Screen Printing for Shirts in Columbus, Ohio",
     metaDescription: "Custom screen printing in Columbus, Ohio for crew shirts, events, schools and giveaways. Bold prints on tees and hoodies. Screen printed tees from $14 each.",
-    h1: "Screen printed shirts in Columbus, from $14 each",
+    h1: "Screen printed shirts, from $14 each",
     lede: "The right pick for 24 or more shirts with one bold design. The price per shirt drops as you order more.",
     layout: "wear",
     hero: {
@@ -176,7 +176,7 @@ export const APPAREL_PAGES: ProductPage[] = [
         body: "Each color in your design gets its own screen. Ink gets pushed through the screen onto the shirt, one color at a time, then cured with heat so it holds up in the wash.\n\nBecause every color needs its own screen, setup is the same whether you print a few shirts or a few hundred. That's why the price per shirt drops as the order grows, and why screen printing is the go-to for bigger runs.\n\nIt also keeps your colors bright and solid. A one or two color logo is the sweet spot. Full color photos and lots of gradients are better done with DTF.",
       },
       {
-        heading: "Ordering screen printing in Columbus",
+        heading: "How ordering screen printing works",
         body: "There's no walk-in shop. Send us your design, the shirt you want, the colors and a size breakdown. We send back a price and a proof, and nothing prints until you approve it.\n\nYour screens and art stay set up, so reorders are easy.",
       },
     ],
@@ -281,7 +281,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     },
     sections: [
       {
-        heading: "What custom embroidery costs in Columbus",
+        heading: "What custom embroidery costs",
         body: "Embroidered polos start at $29 each with a left chest logo, 12 minimum. That price includes the polo. Hats, jackets, quarter-zips and work shirts get quoted by the piece, because the cost of the garment varies so much.\n\nFour things move the price: the garment you pick, how many you order, how big and detailed the logo is, and how many spots get stitched. A bigger logo takes more stitches and more time on the machine. A second logo on the sleeve or a name on each shirt adds to it.\n\nThe easiest way to keep the cost down is to put one logo on the left chest and order the whole team at once. Layout and setup are free on your first order. Logo design is priced separately. Send us the items, sizes and your logo, and you'll have a free quote within 24 hours.",
       },
       {
@@ -297,8 +297,8 @@ export const APPAREL_PAGES: ProductPage[] = [
         body: "Before anything gets stitched, your logo is set up for embroidery. The machine follows a stitch file, not a picture, so the logo gets rebuilt for thread.\n\nTiny text and thin lines don't always stitch clean, especially on a hat. We'll flag anything that needs a simpler version and show you a proof. You approve it before the first garment gets sewn.\n\nOnce your logo is set up, reorders are easy. New hire? Order a few more polos and they match the rest of the crew.",
       },
       {
-        heading: "How ordering embroidery works in Columbus",
-        body: "There's no walk-in shop. The whole job runs by phone and email, and it ships to you. Send your logo and tell us the items, sizes and colors, and we'll send a quote and a proof.\n\nThe stitching is done in Central Ohio. One team from the proof to the delivery. We serve Columbus, Dublin, Westerville, Hilliard, Grove City and the rest of Central Ohio.",
+        heading: "How ordering embroidery works",
+        body: "There's no walk-in shop. The whole job runs by phone and email, and it ships anywhere in the US. Send your logo and tell us the items, sizes and colors, and we'll send a quote and a proof.\n\nThe stitching is done in Central Ohio. One team from the proof to the delivery.",
       },
     ],
     send: ["Your logo", "What it's going on", "Sizes, men's and women's", "Names, if you want them"],
@@ -339,7 +339,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     blurb: "Full color DTF prints for small runs, photos and a different name on every shirt.",
     metaTitle: "DTF Printing for Small Shirt Orders in Columbus, Ohio",
     metaDescription: "DTF printing in Columbus, Ohio: full color designs, photos and names on tees, hoodies and hats, with no setup per color. A good fit for small apparel runs.",
-    h1: "DTF printing in Columbus for small runs and full color",
+    h1: "DTF printing for small runs and full color",
     lede: "The right pick when you need a few shirts, a photo, or a different name on every back.",
     layout: "wear",
     hero: {
@@ -425,7 +425,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     blurb: "Custom T-shirts and heavyweight work tees for crews, events and teams.",
     metaTitle: "Custom T-Shirts and Work Tees for Columbus, Ohio Crews",
     metaDescription: "Custom T-shirts in Columbus, Ohio: crew shirts, heavyweight work tees and event shirts, screen printed or DTF printed. Screen printed tees from $14 each.",
-    h1: "Custom T-shirts for Columbus crews",
+    h1: "Custom T-shirts for your crew",
     lede: "The shirt your guys pull on at six in the morning. Your name on the chest, your number on the back.",
     layout: "wear",
     art: "shirt",
@@ -514,9 +514,9 @@ export const APPAREL_PAGES: ProductPage[] = [
     group: "apparel",
     navLabel: "Polos",
     blurb: "Embroidered polos for offices, techs and customer-facing staff.",
-    metaTitle: "Custom Embroidered Polo Shirts in Columbus, From $29",
-    metaDescription: "Custom embroidered polo shirts in Columbus, Ohio for offices, service techs and sales teams. Snag-resistant, moisture-wicking and cotton options. From $29 each.",
-    h1: "Embroidered polos for Columbus offices and techs",
+    metaTitle: "Custom Embroidered Polo Shirts for Work, From $29 Each",
+    metaDescription: "Custom embroidered polo shirts for offices, service techs and sales teams. Snag-resistant, moisture-wicking and cotton options. From $29 each.",
+    h1: "Embroidered polos for offices and techs",
     lede: "For the person at the door and the person at the desk. Your logo stitched on the chest, from $29 each, 12 or more.",
     layout: "wear",
     hero: {
@@ -600,9 +600,9 @@ export const APPAREL_PAGES: ProductPage[] = [
     group: "apparel",
     navLabel: "Jackets",
     blurb: "Soft shells, work jackets, fleece and vests with your logo.",
-    metaTitle: "Custom Work Jackets with Your Logo in Columbus, Ohio",
-    metaDescription: "Custom jackets in Columbus, Ohio: soft shells, work jackets, fleece, puffers and vests with an embroidered logo or a big back print. Built for Ohio winters.",
-    h1: "Custom work jackets for Columbus crews",
+    metaTitle: "Custom Work Jackets with Your Logo, Stitched or Printed",
+    metaDescription: "Custom jackets with your logo: soft shells, work jackets, fleece, puffers and vests with a stitched chest logo or a big back print. Free quote.",
+    h1: "Custom work jackets for your crew",
     lede: "How cold is the job? A soft shell for estimates and an insulated coat for January are different orders.",
     layout: "wear",
     hero: {
@@ -646,7 +646,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       ],
     },
     choose: {
-      title: "Picking a jacket for an Ohio winter",
+      title: "Picking a jacket for winter work",
       body: "Match the jacket to the work. Crews outside all day need an insulated work jacket. Sales teams and office staff get more use out of a soft shell or fleece they can wear to a meeting.\n\nVests are the easy middle ground. They layer over a polo or a hoodie and keep the logo visible.\n\nJackets cost more per piece than shirts, so pick one style for the whole team and order it in a range of sizes.",
       rows: [
         ["On a roof in January", "Insulated work jacket"],
@@ -689,9 +689,9 @@ export const APPAREL_PAGES: ProductPage[] = [
     group: "apparel",
     navLabel: "Hats and beanies",
     blurb: "Ballcaps, trucker hats and winter beanies with a stitched logo or patch.",
-    metaTitle: "Custom Hats, Trucker Caps and Beanies in Columbus, Ohio",
-    metaDescription: "Custom hats in Columbus, Ohio: embroidered ballcaps, trucker hats, patch hats and winter beanies with your logo. For crews, teams, schools and giveaways.",
-    h1: "Custom hats and beanies for Columbus crews",
+    metaTitle: "Custom Hats, Trucker Caps and Beanies With Your Logo",
+    metaDescription: "Custom hats: embroidered ballcaps, trucker hats, patch hats and winter beanies with your logo. For crews, teams, schools and giveaways. Free quote.",
+    h1: "Custom hats and beanies for your crew",
     lede: "The one thing everybody keeps. Trucker, fitted or beanie, with your logo stitched on or sewn on as a patch.",
     layout: "wear",
     hero: {
@@ -778,9 +778,9 @@ export const APPAREL_PAGES: ProductPage[] = [
     group: "apparel",
     navLabel: "Hoodies and pullovers",
     blurb: "Hoodies, crewnecks and quarter-zips, printed or embroidered.",
-    metaTitle: "Custom Hoodies, Crewnecks and Quarter-Zips, Columbus",
-    metaDescription: "Custom hoodies, crewnecks and quarter-zip pullovers in Columbus, Ohio, screen printed, embroidered or DTF printed. For crews, teams, schools and staff.",
-    h1: "Custom hoodies for Columbus crews, teams and staff",
+    metaTitle: "Custom Hoodies, Crewnecks and Quarter-Zips for Crews",
+    metaDescription: "Custom hoodies, crewnecks and quarter-zip pullovers, screen printed, embroidered or DTF printed. For crews, teams, schools and staff. Free quote.",
+    h1: "Custom hoodies for crews, teams and staff",
     lede: "For the crew or to sell? Crews need tough. Merch needs soft. Tell us which.",
     layout: "wear",
     hero: {
@@ -867,9 +867,9 @@ export const APPAREL_PAGES: ProductPage[] = [
     group: "apparel",
     navLabel: "Team and spirit stores",
     blurb: "Online stores for schools, teams and companies. Everyone orders their own sizes.",
-    metaTitle: "Team Stores and School Spirit Stores, Columbus, Ohio",
-    metaDescription: "Online team stores and school spirit stores for Columbus schools, teams and companies. Everyone picks their own items and sizes. Apparel, decals and more.",
-    h1: "Team stores for Columbus schools, teams and companies",
+    metaTitle: "Online Team Stores and School Spirit Stores for Schools",
+    metaDescription: "Online team stores and school spirit stores for schools, teams and companies. Everyone picks their own items and sizes. Apparel, decals and more.",
+    h1: "Team stores for schools, teams and companies",
     lede: "No more collecting sizes on a clipboard. Everyone picks their own, pays when they order, and you never touch the cash.",
     layout: "wear",
     hero: {
@@ -935,7 +935,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         heading: "More than shirts",
-        body: "Spirit stores can carry more than apparel. Car decals, window stickers, magnets, yard signs and banners sell well next to the hoodies.\n\nWe already make those items for Central Ohio businesses, so they match the apparel with the same logo and colors.",
+        body: "Spirit stores can carry more than apparel. Car decals, window stickers, magnets, yard signs and banners sell well next to the hoodies.\n\nWe already make those items, so they match the apparel with the same logo and colors.",
       },
     ],
     send: [

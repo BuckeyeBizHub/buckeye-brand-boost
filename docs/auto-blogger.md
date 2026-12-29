@@ -15,8 +15,8 @@ edited or pulled.
    with `blog/auto-` already exists, finish that one first (step 8) instead
    of writing a new post.
 2. If fewer than four unchecked lines are left in `content/blog-queue.md`,
-   add six new lines first, in the same format: topics a Columbus or Central
-   Ohio buyer would search, each tied to a service or industry page in
+   add six new lines first, in the same format: topics a small-business
+   buyer anywhere in the US would search (we ship nationwide), each tied to a service or industry page in
    `src/content/` that the queue and `content/blog/` don't already cover
    (or a clearly different question about one), with a fitting image path.
    Never repeat a topic or target keyword that an existing post covers.
@@ -52,8 +52,9 @@ edited or pulled.
 
 ## Writing rules
 
-- Audience: owners and office managers of small businesses in Columbus and
-  Central Ohio. Plain and practical.
+- Audience: owners and office managers of small businesses anywhere in the US.
+  We ship nationwide and install around metro Columbus only, so say Columbus
+  when it's about installing, or when the topic is local. Plain and practical.
 - The business is "we", "us" and "our", never "I", "me" or "my". The check
   fails a post that slips. Only a question a reader would ask ("What size
   should I order?") may use "I". Don't write "you deal with one person" or name

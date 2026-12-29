@@ -281,5 +281,5 @@ export const PRINT_LIST: { href: string; name: string; note: string; ask?: { pro
 export const SEND_STEPS: { name: string; text: string; img: string; alt: string }[] = [
   { name: "Send it.", text: "A logo, an old form, a photo of the door. Even a napkin. Logo design is priced separately.", img: DIY("napkin"), alt: "A logo idea and phone number sketched in pen on a paper napkin" },
   { name: "Approve the proof.", text: "We lay it out. You tell us what to fix.", img: DIY("proof"), alt: "A proof sheet showing the North Fork Plumbing logo on a truck door with its size and colors" },
-  { name: "It ships to you.", text: "Ready to hang, hand out or put on.", img: PHOTO("t1"), alt: "A finished truck door kit: two decals, the tools and the step cards" },
+  { name: "It ships to you.", text: "Anywhere in the US, ready to hang, hand out or put on.", img: PHOTO("t1"), alt: "A finished truck door kit: two decals, the tools and the step cards" },
 ];

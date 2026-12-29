@@ -8,8 +8,8 @@ export const SIGN_PAGES: ProductPage[] = [
     navLabel: "Yard signs",
     blurb: "18 x 24 yard signs with stakes, by the stack.",
     metaTitle: "Custom Yard Signs with Stakes in Columbus, Ohio, From $95",
-    metaDescription: "Custom 18 x 24 yard signs for Columbus contractors, realtors and events. 10 signs printed on both sides, stakes included, from $95. Quote in 24 hours.",
-    h1: "Yard signs in Columbus, a stack for every truck",
+    metaDescription: "Custom 18 x 24 yard signs for contractors, realtors and events. 10 signs printed on both sides, stakes included, from $95. We ship anywhere in the US.",
+    h1: "Yard signs, a stack for every truck",
     lede: "Put one in at every job and pull it when you leave. Ten 18 x 24 signs start at $95, and the stakes are included.",
     layout: "sign",
     art: "yard-sign",
@@ -68,7 +68,7 @@ export const SIGN_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Which sign fits the job?",
-      body: "Coroplast is the corrugated plastic most yard signs are made of. It's light, waterproof and cheap enough to order by the dozen. It's built for months outside, not years. Use it for job sites, listings, events and campaigns.\n\nAluminum is the one to buy when the sign stays put. Parking spots, gates, building entrances, fences. A 12 x 18 aluminum sign starts at $35 and holds up far longer than plastic.\n\nA-frame sidewalk signs stand outside your door while you're open and come in at night. Good for storefronts, salons, cafes and anyone on a busy Central Ohio sidewalk. Our aluminum signs and A-frame signs pages go deeper on both. Tell us where the sign goes and how long it needs to last, and we'll point you to the right one.",
+      body: "Coroplast is the corrugated plastic most yard signs are made of. It's light, waterproof and cheap enough to order by the dozen. It's built for months outside, not years. Use it for job sites, listings, events and campaigns.\n\nAluminum is the one to buy when the sign stays put. Parking spots, gates, building entrances, fences. A 12 x 18 aluminum sign starts at $35 and holds up far longer than plastic.\n\nA-frame sidewalk signs stand outside your door while you're open and come in at night. Good for storefronts, salons, cafes and anyone on a busy sidewalk. Our aluminum signs and A-frame signs pages go deeper on both. Tell us where the sign goes and how long it needs to last, and we'll point you to the right one.",
       rows: [
         ["A job, a listing or an event", "A plastic yard sign"],
         ["It stays up for years", "[An aluminum sign](/aluminum-signs)"],
@@ -122,9 +122,9 @@ export const SIGN_PAGES: ProductPage[] = [
     group: "signs",
     navLabel: "Aluminum and rigid signs",
     blurb: "Aluminum, ACM, PVC and acrylic signs for lots, gates, entrances and lobbies.",
-    metaTitle: "Custom Aluminum Signs for Business in Columbus, Ohio",
-    metaDescription: "Aluminum, ACM, PVC and acrylic signs for Columbus parking lots, gates, entrances and lobbies. 12 x 18 aluminum sign from $35. Free quote within 24 hours.",
-    h1: "Aluminum signs in Columbus for spots that don't change",
+    metaTitle: "Custom Aluminum Signs for Business, 12 x 18 From $35",
+    metaDescription: "Aluminum, ACM, PVC and acrylic signs for parking lots, gates, entrances and lobbies. 12 x 18 aluminum sign from $35. We ship anywhere in the US.",
+    h1: "Aluminum signs for spots that don't change",
     lede: "Parking, gates, entrances and walls. Tell us where it hangs and we'll tell you what holds up there.",
     layout: "sign",
     hero: {
@@ -182,7 +182,7 @@ export const SIGN_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Where an aluminum sign beats a yard sign",
-        body: "Coroplast yard signs are great for a job that ends: a roof, a listing, an event. They're cheap and light, and nobody minds tossing one after a season.\n\nA sign that stays put is different. The reserved spot by your front door, the gate to the yard, the dumpster enclosure, the visitor lot. Those signs sit out in Central Ohio weather year round. Aluminum holds its shape and stays readable where plastic would sag or fade first.\n\nIf you're replacing a faded or bent sign, send us a photo and the size. We'll match it or clean up the layout so it reads better than the old one.",
+        body: "Coroplast yard signs are great for a job that ends: a roof, a listing, an event. They're cheap and light, and nobody minds tossing one after a season.\n\nA sign that stays put is different. The reserved spot by your front door, the gate to the yard, the dumpster enclosure, the visitor lot. Those signs sit out in the weather year round. Aluminum holds its shape and stays readable where plastic would sag or fade first.\n\nIf you're replacing a faded or bent sign, send us a photo and the size. We'll match it or clean up the layout so it reads better than the old one.",
       },
       {
         heading: "Get the size and the mounting right",
@@ -206,7 +206,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         q: "Can aluminum signs go outside?",
-        a: "Yes. Aluminum is made for outdoor use and handles Ohio rain and snow. Full sun fades any printed sign over time.",
+        a: "Yes. Aluminum is made for outdoor use and handles rain and snow. Full sun fades any printed sign over time.",
       },
       {
         q: "What is ACM?",
@@ -226,9 +226,9 @@ export const SIGN_PAGES: ProductPage[] = [
     group: "signs",
     navLabel: "A-frame sidewalk signs",
     blurb: "Double-sided sidewalk signs for storefronts, open houses and events.",
-    metaTitle: "A-Frame Sidewalk Signs for Shops in Columbus, Ohio",
-    metaDescription: "Custom A-frame sidewalk signs for Columbus storefronts, salons, cafes and open houses. Metal, plastic and chalkboard frames with printed panels. Free quote.",
-    h1: "A-frame sidewalk signs for Columbus storefronts",
+    metaTitle: "Custom A-Frame Sidewalk Signs for Shops and Salons",
+    metaDescription: "Custom A-frame sidewalk signs for storefronts, salons, cafes and open houses. Metal, plastic and chalkboard frames. We ship anywhere in the US.",
+    h1: "A-frame sidewalk signs for your storefront",
     lede: "Out in the morning, in at night. Buy the frame once and swap the printed panels when the message changes.",
     layout: "sign",
     hero: {
@@ -328,9 +328,9 @@ export const SIGN_PAGES: ProductPage[] = [
     group: "signs",
     navLabel: "Safety and parking signs",
     blurb: "Parking, no trespassing, job site and warehouse safety signs with your name on them.",
-    metaTitle: "Parking Signs and Job Site Safety Signs, Columbus, Ohio",
-    metaDescription: "Reserved parking, tow-away, no trespassing and job site safety signs for Columbus businesses. 12 x 18 aluminum sign from $35. Free quote within 24 hours.",
-    h1: "Safety and parking signs for Columbus lots, docks and job sites",
+    metaTitle: "Parking Signs and Job Site Safety Signs, From $35 Each",
+    metaDescription: "Reserved parking, tow-away, no trespassing and job site safety signs with your name on them. 12 x 18 aluminum sign from $35. Free quote in 24 hours.",
+    h1: "Safety and parking signs for lots, docks and job sites",
     lede: "Stock wording people know, with your name on it. Send us the list and where each one goes.",
     layout: "sign",
     hero: {
@@ -395,7 +395,7 @@ export const SIGN_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Parking signs that keep your spaces open",
-        body: "The spots closest to your door should go to your customers. A clear \"Reserved for customers\" sign with your logo keeps them open. Add visitor, employee and numbered spaces as your lot needs them.\n\nMost parking signs are 12 x 18 aluminum, mounted on a post or a wall. A 12 x 18 aluminum sign starts at $35.\n\nPlanning to tow? Ohio law sets out what a private tow-away sign has to show. Get the wording from your towing company before you order, and we'll print exactly what they give you.",
+        body: "The spots closest to your door should go to your customers. A clear \"Reserved for customers\" sign with your logo keeps them open. Add visitor, employee and numbered spaces as your lot needs them.\n\nMost parking signs are 12 x 18 aluminum, mounted on a post or a wall. A 12 x 18 aluminum sign starts at $35.\n\nPlanning to tow? State law sets out what a private tow-away sign has to show. Get the wording from your towing company before you order, and we'll print exactly what they give you.",
       },
       {
         heading: "Job site safety signs for contractors",
@@ -419,7 +419,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         q: "What does a tow-away sign need to say?",
-        a: "Ohio law sets out what a private tow-away sign has to show. Get the wording from your towing company, and we'll print it to match.",
+        a: "State law sets out what a private tow-away sign has to show. Get the wording from your towing company, and we'll print it to match.",
       },
       {
         q: "Aluminum or plastic for a safety sign?",
@@ -443,9 +443,9 @@ export const SIGN_PAGES: ProductPage[] = [
     group: "signs",
     navLabel: "Banners and flags",
     blurb: "Vinyl and mesh banners, feather flags and stand-up banners in any size.",
-    metaTitle: "Custom Banners, Mesh and Feather Flags in Columbus, Ohio",
-    metaDescription: "Vinyl banners, mesh fence banners, feather flags and stand-up banners for Columbus businesses. 3 x 6 ft vinyl banner from $39. Free quote in 24 hours.",
-    h1: "Banners and flags in Columbus, from the fence to the curb",
+    metaTitle: "Custom Vinyl Banners, Mesh and Feather Flags, From $39",
+    metaDescription: "Vinyl banners, mesh fence banners, feather flags and stand-up banners for your business. 3 x 6 ft vinyl banner from $39. We ship anywhere in the US.",
+    h1: "Banners and flags, from the fence to the curb",
     lede: "Tell us where it hangs. That decides the material. A 3 x 6 ft banner starts at $39, hemmed with grommets.",
     layout: "hub",
     art: "banner",
@@ -528,7 +528,7 @@ export const SIGN_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Feather flags and grand opening banners that pull people in",
-        body: "Feather flags work because they move. A banner on the wall blends in after a few days. A flag waving by the road keeps catching eyes. Car lots, tire shops, cafes and new stores use them for exactly that reason.\n\nFor a grand opening, we'd pair one big vinyl banner on the building with two or three feather flags at the curb. The banner says who you are. The flags get drivers to look.\n\nFlags go in the ground on a stake or sit on a base on pavement. Tell us which one your spot needs. And pull them inside when a storm rolls through. A hard Central Ohio wind can bend a pole.",
+        body: "Feather flags work because they move. A banner on the wall blends in after a few days. A flag waving by the road keeps catching eyes. Car lots, tire shops, cafes and new stores use them for exactly that reason.\n\nFor a grand opening, we'd pair one big vinyl banner on the building with two or three feather flags at the curb. The banner says who you are. The flags get drivers to look.\n\nFlags go in the ground on a stake or sit on a base on pavement. Tell us which one your spot needs. And pull them inside when a storm rolls through. A hard wind can bend a pole.",
       },
     ],
     send: ["The size, or a photo of the spot", "What it's hanging on", "What it has to say", "The date you need it up"],
@@ -676,9 +676,9 @@ export const SIGN_PAGES: ProductPage[] = [
     group: "signs",
     navLabel: "Canvas prints and wall art",
     blurb: "Canvas, acrylic, metal and framed prints for lobbies, offices and dining rooms.",
-    metaTitle: "Canvas Prints and Office Wall Art in Columbus, Ohio",
-    metaDescription: "Custom canvas prints, acrylic, metal and framed wall art for Columbus offices, lobbies, waiting rooms and restaurants. Your photos or your brand. Free quote.",
-    h1: "Canvas prints and wall art for Columbus offices",
+    metaTitle: "Custom Canvas Prints and Office Wall Art From Your Photos",
+    metaDescription: "Custom canvas prints, acrylic, metal and framed wall art for offices, lobbies, waiting rooms and restaurants. Your photos or your brand. Free quote.",
+    h1: "Canvas prints and wall art for your office",
     lede: "Send us the photo and the width of the wall. We'll tell you how big it can go before it looks soft.",
     layout: "sign",
     hero: {
@@ -782,9 +782,9 @@ export const SIGN_PAGES: ProductPage[] = [
     group: "signs",
     navLabel: "Custom event tents",
     blurb: "10 x 10 pop-up canopy tents printed with your logo for festivals, games and shows.",
-    metaTitle: "Custom Event Tents and Table Covers in Columbus, Ohio",
-    metaDescription: "Custom 10 x 10 pop-up tents printed with your logo for Columbus festivals, markets, games and outdoor shows. Frame, canopy, carry bag and table covers.",
-    h1: "Event tents for Columbus festivals, games and shows",
+    metaTitle: "Custom Event Tents and Table Covers With Your Logo",
+    metaDescription: "Custom 10 x 10 pop-up tents printed with your logo for festivals, markets, games and outdoor shows. Frame, canopy, carry bag and table covers too.",
+    h1: "Event tents for festivals, games and shows",
     lede: "One order for the whole booth: the tent, the table cover, the flag and the banner, all in your colors.",
     layout: "event",
     art: "tent",

@@ -10,7 +10,7 @@ import TruckSlider from "@/components/diy/TruckSlider";
 import KitPicker from "@/components/diy/KitPicker";
 import TryName from "@/components/diy/TryName";
 
-/** /diy-decal-kits: decals you put on yourself, or have installed in Columbus. */
+/** /diy-decal-kits: decals you put on yourself, or have installed around Columbus. */
 export default function DiyDecalKits() {
   return (
     <div className="x">
@@ -71,7 +71,7 @@ export default function DiyDecalKits() {
                     </div>
                   ))}
                 </dl>
-                <h4>Installed, Columbus area</h4>
+                <h4>Installed, Columbus area only</h4>
                 <dl>
                   {k.installed.map(([dt, dd]) => (
                     <div key={dt}>

@@ -6,10 +6,12 @@ import { SITE_URL } from "@/lib/structured-data";
 
 export const BUSINESS_ID = `${SITE_URL}/#localbusiness`;
 
-/** Metro Columbus only (David, Dec 29, 2026). The same list goes in the site-wide record in layout.tsx. */
+/** Where we install: metro Columbus only (David, Dec 29, 2026). Orders ship anywhere in the US. */
 export const METRO = ["Columbus", "Dublin", "Westerville", "Gahanna", "Hilliard", "Grove City"];
 
-const AREA = METRO.map(
+export const SHIPS_TO = { "@type": "Country", name: "United States" };
+
+const INSTALL_AREA = METRO.map(
   (name) => ({ "@type": "City", name, containedInPlace: { "@type": "State", name: "Ohio" } }),
 );
 
@@ -48,6 +50,8 @@ export function serviceLd(opts: {
   serviceType: string;
   image?: string;
   prices?: PriceKey[];
+  /** Local work (wraps, websites, consulting). Everything else ships anywhere in the US. */
+  local?: boolean;
 }) {
   const url = `${SITE_URL}${opts.path}`;
   const offers = (opts.prices ?? []).map((k) => {
@@ -78,7 +82,7 @@ export function serviceLd(opts: {
     url,
     ...(opts.image ? { image: `${SITE_URL}${opts.image}` } : {}),
     provider: { "@id": BUSINESS_ID },
-    areaServed: AREA,
+    areaServed: opts.local ? INSTALL_AREA : SHIPS_TO,
     ...(offers.length ? { offers } : {}),
   };
 }

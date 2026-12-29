@@ -5,6 +5,7 @@ import { ENDINGS } from "@/content/endings";
 import { PRICES, formatPrice } from "@/content/prices";
 import { quoteHrefFor } from "@/content/quote";
 import type { GarmentStyle, Img, ProductLayout, ProductPage } from "@/content/types";
+import { INSTALLED_TOO, INSTALLS, NOT_SHIPPED, SHIPS } from "@/content/area";
 import { breadcrumbLd, faqLd, serviceLd } from "@/lib/schema";
 import { cn } from "@/lib/utils";
 import TryName from "@/components/diy/TryName";
@@ -69,7 +70,17 @@ function Head({ page, layout, crumbs }: { page: ProductPage; layout: ProductLayo
       <p className="max-w-[46ch] text-[1.18rem] leading-relaxed text-body">{page.lede}</p>
     </>
   );
-  const buttons = <QuoteButtons slug={page.slug} label="Get a price" />;
+  const buttons = (
+    <>
+      <QuoteButtons slug={page.slug} label="Get a price" />
+      {!NOT_SHIPPED.includes(page.slug) && (
+        <p className="mt-5 max-w-[46ch] font-semibold">
+          {SHIPS}
+          {INSTALLED_TOO.includes(page.slug) && ` ${INSTALLS}`}
+        </p>
+      )}
+    </>
+  );
 
   // Big picture across the page: the name on it, or a photo.
   if (page.art || page.wide || layout === "wear") {
@@ -314,7 +325,7 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
     <>
       <JsonLd
         data={[
-          serviceLd({ name: page.navLabel, description: page.metaDescription, path, serviceType: page.navLabel, image: page.hero.src, prices: page.prices }),
+          serviceLd({ name: page.navLabel, description: page.metaDescription, path, serviceType: page.navLabel, image: page.hero.src, prices: page.prices, local: NOT_SHIPPED.includes(page.slug) }),
           faqLd(page.faqs),
           breadcrumbLd(crumbs),
         ]}
