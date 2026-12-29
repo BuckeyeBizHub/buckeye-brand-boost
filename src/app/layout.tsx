@@ -42,7 +42,7 @@ const localBusiness = {
   "@id": `${SITE_URL}/#localbusiness`,
   name: "Buckeye Biz Hub",
   description:
-    "Custom labels, decals, vehicle lettering, signs, business printing, custom apparel and DIY decal kits for Columbus and Central Ohio businesses.",
+    "Custom labels, decals, vehicle lettering, signs, business printing, custom apparel and decal kits for Columbus and Central Ohio businesses.",
   url: `${SITE_URL}/`,
   telephone: "+1-614-561-3358",
   email: "david@buckeyebizhub.com",

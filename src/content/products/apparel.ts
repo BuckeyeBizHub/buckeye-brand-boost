@@ -297,7 +297,7 @@ export const APPAREL_PAGES: ProductPage[] = [
         body: "Before anything gets stitched, your logo is set up for embroidery. The machine follows a stitch file, not a picture, so the logo gets rebuilt for thread.\n\nTiny text and thin lines don't always stitch clean, especially on a hat. We'll flag anything that needs a simpler version and show you a proof. You approve it before the first garment gets sewn.\n\nOnce your logo is set up, reorders are easy. New hire? Order a few more polos and they match the rest of the crew.",
       },
       {
-        heading: "Embroidery near us in Columbus",
+        heading: "How ordering embroidery works in Columbus",
         body: "There's no walk-in shop. The whole job runs by phone and email, and it ships to you. Send your logo and tell us the items, sizes and colors, and we'll send a quote and a proof.\n\nThe stitching is done in Central Ohio. One team from the proof to the delivery. We serve Columbus, Dublin, Westerville, Hilliard, Grove City and the rest of Central Ohio.",
       },
     ],

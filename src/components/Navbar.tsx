@@ -7,7 +7,7 @@ const logo = "/assets/buckeye-logo-256.png";
 // The main menu. Industries, Pricing, FAQ, Blog and Contact live in the footer.
 export const MAIN_MENU = [
   { label: "Printing", href: "/services" },
-  { label: "DIY truck kits", href: "/diy-decal-kits" },
+  { label: "Truck decals", href: "/diy-decal-kits" },
   { label: "Banners and signs", href: "/banners-and-flags" },
   { label: "About", href: "/about" },
 ];

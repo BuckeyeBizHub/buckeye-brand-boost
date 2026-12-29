@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { PRICES } from "@/content/prices";
 import { CATALOG, INDUSTRIES, OUTSIDE_CATALOG, PRODUCTS } from "@/content/catalog";
 import { ENDINGS } from "@/content/endings";
-import { CHOICES, PRINT_LIST } from "@/content/home";
+import { CHOICES, PRINT_LIST, RIDES, SEND_STEPS } from "@/content/home";
 import * as diy from "@/content/diy-kits";
 import type { PickPlace, PickSurface, PickWhat } from "@/content/diy-kits";
 
@@ -13,7 +13,7 @@ const LOC: PickPlace[] = ["cbus", "away"];
 const combos = WHAT.flatMap((w) => SURF.flatMap((s) => LOC.map((l) => [w, s, l] as const)));
 const file = (src: string) => fs.existsSync(`public${src}`);
 /** Every word of page copy the site builds from src/content. */
-const COPY = JSON.stringify([PRODUCTS, INDUSTRIES, ENDINGS, CHOICES, PRINT_LIST, CATALOG, diy]);
+const COPY = JSON.stringify([PRODUCTS, INDUSTRIES, ENDINGS, CHOICES, RIDES, SEND_STEPS, PRINT_LIST, CATALOG, diy]);
 
 describe("kit picker", () => {
   it("answers all 12 combinations with a button to the quote form", () => {
@@ -58,6 +58,8 @@ describe("photos, prices and endings", () => {
       diy.SLIDER_START,
       ...diy.SLIDER_FRAMES,
       ...CHOICES.flatMap((c) => [c.img, ...(c.photo ? [c.photo.src] : [])]),
+      ...RIDES.map((r) => r.img),
+      ...SEND_STEPS.map((s) => s.img),
       ...diy.TOOL_JOBS.map((x) => x.img),
       ...diy.KITS.map((x) => x.img),
       ...diy.STEPS.map((x) => x.img),

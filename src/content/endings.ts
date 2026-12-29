@@ -12,7 +12,7 @@ export const ENDINGS: Record<string, Ending> = {
   "custom-labels": { title: "What are you putting your number on?", body: "A water heater, a panel, a box or a bag. Send a photo, the size and about how many, and we'll match the material." },
   "decals-and-stickers": { title: "Where is the decal going?", body: "Glass, paint, a laptop or a toolbox each want a different vinyl. Tell us the surface, the size and how many." },
   "vehicle-lettering": { title: "Send us a photo of the truck door.", body: "We lay your name and number out on your own door. You see it before anything is cut." },
-  "fleet-wraps": { title: "What do you drive, and how many?", body: "Send the makes, the count and a photo of each kind of truck. We'll tell you which ones your crew can do, and price the set." },
+  "fleet-decals": { title: "What do you drive, and how many?", body: "Send the makes, the count and a photo of each kind of truck. We'll tell you which ones your crew can do, and price the set." },
   "car-magnets": { title: "Check the door with a fridge magnet first.", body: "If it sticks, send us your logo and the door size. If it falls off, the panel is probably aluminum and lettering is the better buy." },
   "window-graphics": { title: "Send us a photo of the glass.", body: "Include the width and height, and your hours if you want them on the door. We'll show you the layout on your own window." },
   "wall-and-floor-graphics": { title: "Got a wall or a floor in mind?", body: "Send a photo, the measurements and what the surface is made of. Smooth paint, brick and sealed concrete each need a different film." },

@@ -36,8 +36,8 @@ export default function Footer() {
             </span>
           </Link>
           <p className="mt-4 max-w-md text-white/85">
-              Do-it-yourself truck and door decals, banners, signs, event displays, cards, forms, shirts and labels for
-              Central Ohio businesses.
+              Truck decals, door lettering, banners, signs, event displays, cards, forms, shirts and labels for Central
+              Ohio businesses. Put the decals on yourself and save, or ask us about installing them.
           </p>
           </div>
           <div className="space-y-1 sm:text-right">
@@ -83,6 +83,11 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <a href="/review" target="_blank" rel="noopener noreferrer" className={linkCls}>
+                  Leave us a Google review
+                </a>
+              </li>
             </ul>
             <p className={`${headCls} mt-8`}>Industries</p>
             <ul className="space-y-2">

@@ -343,3 +343,47 @@
 .tn svg{display:block;width:100%;height:100%}
 .tn .nx{font-family:var(--font-archivo);font-weight:800;font-stretch:112%;letter-spacing:-.5px}
 .x .dr .l{margin-top:20px}
+
+/* ---------------------------------------------------------------- home, Dec 29: vehicles, savings, pictures for the three steps */
+.x .rd{border:0;margin:0 0 40px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.x .rd legend{font-weight:700;font-size:19px;padding:0;margin-bottom:12px}
+.x .rd label{position:relative;border:2px solid var(--k);border-radius:4px;padding:11px 20px;font-weight:700;font-size:18px;line-height:1.2;cursor:pointer}
+.x .rd label.on{background:var(--k);color:#fff}
+.x .rd input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.x .rd label:has(input:focus-visible){outline:3px solid var(--b);outline-offset:3px}
+@media(hover:hover){.x .rd label:not(.on):hover{background:#e7eaec}}
+.x .sv{display:grid;grid-template-columns:1fr 1fr;margin:24px 0 0;border-top:3px solid var(--k);border-bottom:3px solid var(--k)}
+.x .sv>div{padding:14px 0 12px}
+.x .sv>div+div{border-left:2px solid var(--k);padding-left:22px}
+.x .sv dt{font-weight:600;font-size:17px}
+.x .sv dd{margin:0;font-size:34px;font-weight:800;line-height:1.1;color:var(--r)}
+.x .sv>div+div dd{color:var(--k)}
+.x .hpn .dg .sv p{grid-column:1/-1;margin:0;padding:9px 0 11px;border-top:2px solid var(--k);font-size:16px}
+.x .tl7[data-r]:not([data-r=truck]) svg{aspect-ratio:1700/730}
+@media(max-width:1560px){.x .tl7.on[data-r] svg{transform:translateX(calc(-50% - var(--fx,0%)))}}
+.x .sp{list-style:none;padding:0;margin:36px 0 60px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;counter-reset:n}
+.x .sp li{counter-increment:n}
+.x .sp img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.x .sp p{position:relative;padding:16px 0 0 44px;font-size:19px;line-height:1.4}
+.x .sp p:before{content:counter(n);position:absolute;left:0;top:6px;font-size:34px;font-weight:800;color:#ff5a68}
+.x .sp b{display:block;font-size:23px;line-height:1.2}
+.x .dq{font-size:27px;font-weight:700;line-height:1.3;text-wrap:balance}
+@media(max-width:900px){.x .rd{gap:8px;margin-bottom:28px}
+.x .rd label{padding:10px 14px;font-size:17px}
+.x .sv dd{font-size:28px}
+.x .sv>div+div{padding-left:16px}
+.x .sp{grid-template-columns:minmax(0,1fr);gap:30px;margin:26px 0 44px}
+.x .dq{font-size:23px}}
+
+/* kit page: questions and next pages */
+.x .pk2{margin-bottom:34px}
+.x .kq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:30px 60px}
+.x .kq .fq>div:first-child h3{margin-top:0}
+.x .kn{margin-top:88px}
+.x .kn .al{margin-top:30px}
+@media(max-width:900px){.x .kq{grid-template-columns:minmax(0,1fr)}
+.x .kn{margin-top:60px}}
+
+/* Google badge under a heading */
+.x .gr{margin-top:32px}
+@media(max-width:900px){.x .gr{margin-top:22px}}

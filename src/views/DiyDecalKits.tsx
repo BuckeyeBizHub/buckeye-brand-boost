@@ -1,7 +1,10 @@
 import Link from "next/link";
 import "@/styles/redesign.css";
-import { ASK_ME_FIRST, GOOD_FOR_A_KIT, KITS, KIT_PRICE_NOTE, STEPS, kitHref } from "@/content/diy-kits";
+import { ASK_ME_FIRST, GOOD_FOR_A_KIT, KITS, KIT_FAQS, KIT_NEXT, KIT_PRICE_NOTE, STEPS, kitHref } from "@/content/diy-kits";
+import { JsonLd } from "@/components/site/ui";
+import { breadcrumbLd, faqLd, serviceLd } from "@/lib/schema";
 import { responsive, SIZES } from "@/lib/responsive-image";
+import { GoogleRating } from "@/components/site/GoogleRating";
 import BoxPicker from "@/components/diy/BoxPicker";
 import TruckSlider from "@/components/diy/TruckSlider";
 import KitPicker from "@/components/diy/KitPicker";
@@ -11,9 +14,26 @@ import TryName from "@/components/diy/TryName";
 export default function DiyDecalKits() {
   return (
     <div className="x">
+      <JsonLd
+        data={[
+          serviceLd({
+            name: "Truck and shop door decal kits",
+            description: "Truck and shop door decals for your business, with the tools and a card for every step. Put them on yourself, or have them installed around Columbus.",
+            path: "/diy-decal-kits",
+            serviceType: "Vinyl decals and lettering",
+            image: "/photos/diy/t1.jpg",
+            prices: ["kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-shop-door", "kit-shop-door-color", "kit-new-hours", "kit-fleet-5"],
+          }),
+          faqLd(KIT_FAQS),
+          breadcrumbLd([
+            { name: "Home", path: "/" },
+            { name: "Truck and door decal kits", path: "/diy-decal-kits" },
+          ]),
+        ]}
+      />
       <section className="hd">
         <div className="w">
-          <h1>Truck and shop door decals you put on yourself</h1>
+          <h1>Truck and shop door decals for your business, ready to put on yourself</h1>
           <div>
             <p className="l">
               Mess one up putting it on? We cut that one decal again free, once per kit. Send a photo of the door, and we&apos;ll
@@ -35,6 +55,7 @@ export default function DiyDecalKits() {
 
       <section className="sec">
         <div className="w">
+          <h2 className="pk2">Pick a kit</h2>
           <div className="kt">
             {KITS.map((k) => (
               <div key={k.name}>
@@ -139,6 +160,40 @@ export default function DiyDecalKits() {
               ))}
             </ul>
           </div>
+        </div>
+      </section>
+
+      <section className="sec">
+        <div className="w kq">
+          <div>
+            <h2>Before you order</h2>
+            <div className="gr"><GoogleRating /></div>
+          </div>
+          <div className="fq">
+            {KIT_FAQS.map((f) => (
+              <div key={f.q}>
+                <h3>{f.q}</h3>
+                <p>{f.a}</p>
+              </div>
+            ))}
+            <p>
+              <Link href="/faq">More questions and answers</Link>
+            </p>
+          </div>
+        </div>
+        <div className="w kn">
+          <h2>Not quite what you need?</h2>
+          <ul className="al">
+            {KIT_NEXT.map((o) => (
+              <li key={o.href}>
+                <Link href={o.href}>
+                  <b>{o.name}</b>
+                  <span>{o.text}</span>
+                  <em>{o.price}</em>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     </div>

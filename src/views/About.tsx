@@ -76,7 +76,7 @@ export default function About() {
 
       <section className={cn(WRAP, "pb-10 pt-7 md:pb-14 md:pt-10")}>
         <Crumbs items={[{ name: "Home", href: "/" }, { name: "About" }]} />
-        <h1 className="text-[clamp(2.3rem,5.4vw,4.6rem)]">Branding advice from someone who&apos;s built businesses</h1>
+        <h1 className="text-[clamp(2.3rem,5.4vw,4.6rem)]">David Stein runs Buckeye Biz Hub in Columbus</h1>
         <div className="mt-9 grid gap-x-16 gap-y-8 md:grid-cols-[1fr_1.15fr]">
           <figure>
             <img
@@ -119,8 +119,7 @@ export default function About() {
       <Band tone="ink">
         <h2 className={cn(H2, "max-w-4xl")}>Three companies. Three industries. 20+ years of operating.</h2>
         <p className="mt-5 max-w-[60ch] text-[1.1rem]">
-          Most marketing consultants have never run a business. They&apos;ve worked at agencies and taken courses. David
-          has helped run three.
+          David helped run three companies before this one: a repair shop, a product company and a restaurant group.
         </p>
         <ol className="mt-10">
           {timeline.map((t) => (
@@ -157,8 +156,7 @@ export default function About() {
           <h2 className={H2}>Why this matters for your business</h2>
           <div className="space-y-4 text-[1.1rem] leading-relaxed text-body">
             <p>
-              Most consultants who tell you to spend on branding have never made Friday payroll with their own money.
-              David has. He&apos;s also been up at 3 AM wondering if next month&apos;s revenue will land.
+              David has made Friday payroll with his own money. He&apos;s also been up at 3 AM wondering if next month&apos;s revenue will land.
             </p>
             <p>
               That changes the advice. Sometimes the answer is spend less, on the one thing that moves your business.

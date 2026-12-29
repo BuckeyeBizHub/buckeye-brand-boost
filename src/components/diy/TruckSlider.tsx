@@ -75,7 +75,7 @@ export default function TruckSlider() {
           viewBox={phone ? "330 0 780 730" : "0 0 1700 730"}
           preserveAspectRatio="xMidYMid slice"
           role="img"
-          aria-label="A white work truck in front of a red wall. A decal is taped to the door, peeled, pressed flat with a squeegee, and the clear tape is pulled away."
+          aria-label="A white work truck in front of a red wall. A decal is taped to the door, peeled, pressed flat with a squeegee, and the transfer tape is pulled away."
         >
           <image href={SLIDER_START} width="1700" height="730" />
           {SLIDER_FRAMES.map((src, k) => (

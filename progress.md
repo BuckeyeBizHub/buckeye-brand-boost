@@ -9,12 +9,26 @@ Every page rebuilt and published on David's word (2026-12-29, PR #53; it
 included PR #52). Live check: 101 pages load, analytics and pixel present.
 Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
-The "we" pass and the new sample logo are live too (2026-12-29, PR #54).
+The "we" pass, new sample logo, print times and shirt photos are live too
+(2026-12-29, PRs #54 to #56).
+In review: branch claude/site-update, waits for PUBLISH.
 
 ## Outputs
 
-- 2026-12-29 (shirt photos): branch claude/shirt-photos. NOT published: waits for
-  PUBLISH. 33 garment photos saved in public/photos/garments/ and back on
+- 2026-12-29 (site update): David's site-update.patch on branch
+  claude/site-update. NOT published: waits for PUBLISH.
+  - Home: six vehicles to pick from (truck, van, trailer, golf cart, ATV, boat),
+    "You put it on" next to "We put it on" prices, pictures for the three steps,
+    a Google stars badge with no review count.
+  - /fleet-wraps moved to /fleet-decals (301). /vehicle-branding goes to
+    /vehicle-lettering. Two old wrap posts are gone and forward to the fleet post.
+  - /review opens Google's review box and /reviews opens the listing (302s). The
+    printed review card's QR code points to /review, so publish before printing.
+  - "Transfer tape", no "DIY" in titles or menus, installs are metro Columbus.
+  - Merged by hand: content/blog-queue.md, because PR #57 landed first. Its new
+    post now links to /fleet-decals.
+- 2026-12-29 (shirt photos): PR #56. Published on David's word. 33
+  garment photos saved in public/photos/garments/ and back on
   /custom-t-shirts, /custom-polos, /custom-jackets, /custom-hats and the hoodies
   page. Nothing loads from the distributor's site.
 - 2026-12-29 (after PR #54): David's answers, PR #55. Published on his word.

@@ -14,7 +14,7 @@ const KEYS: Record<string, [PriceKey, string][]> = {
     ["kit-truck-doors", "/diy-decal-kits"],
     ["kit-truck-doors-large", "/diy-decal-kits"],
     ["kit-usdot", "/vehicle-lettering"],
-    ["kit-fleet-5", "/fleet-wraps"],
+    ["kit-fleet-5", "/fleet-decals"],
     ["car-magnets", "/car-magnets"],
     ["door-lettering", "/vehicle-lettering"],
   ],
@@ -66,7 +66,7 @@ const FAQS = [
   },
   {
     q: "Do prices include installation?",
-    a: "Only the ones marked installed, and those are around Columbus. DIY decal kits ship to you with the tools and step cards. Printed items ship to you.",
+    a: "Only the ones marked installed, and those are around Columbus. Decal kits ship to you with the tools and step cards. Printed items ship to you.",
   },
 ];
 

@@ -128,7 +128,7 @@ export const SIGN_PAGES: ProductPage[] = [
     lede: "Parking, gates, entrances and walls. Tell us where it hangs and we'll tell you what holds up there.",
     layout: "sign",
     hero: {
-      src: "/assets/yard-sign-event-directional-real.jpg",
+      src: "/assets/parking-and-restroom-signs.jpg",
       alt: "Printed parking, event parking, no parking and restroom signs mounted on a concrete wall, with a blue parking post on the pavement",
     },
     prices: ["aluminum-sign"],
@@ -213,7 +213,7 @@ export const SIGN_PAGES: ProductPage[] = [
         a: "Aluminum composite material: two thin sheets of aluminum with a plastic core in between. It stays flatter than plain aluminum at bigger sizes, so it's common for building and wall signs.",
       },
       {
-        q: "Can you make a lobby sign with our logo?",
+        q: "Can you make a lobby sign with a logo?",
         a: "Yes. Acrylic or PVC with your logo, sized for the wall behind the front desk. Send the logo file and a photo of the wall, and we'll mock it up.",
       },
     ],
@@ -311,7 +311,7 @@ export const SIGN_PAGES: ProductPage[] = [
         a: "A heavy frame or a plastic one with a weighted base holds up best. On a windy corner, bring it in when the weather turns.",
       },
       {
-        q: "Can you print panels for a frame we already own?",
+        q: "Can you print panels for a frame that's already in use?",
         a: "Yes. Measure the panel area and send us the size. We'll print panels to fit.",
       },
       {
@@ -345,7 +345,7 @@ export const SIGN_PAGES: ProductPage[] = [
         name: "Reserved and visitor parking",
         detail: "Customer parking, visitor, employee and numbered spaces. Most go on 12 x 18 aluminum, on a post or a wall.",
         image: {
-          src: "/assets/yard-sign-event-directional-real.jpg",
+          src: "/assets/parking-and-restroom-signs.jpg",
           alt: "Printed parking, event parking, no parking and restroom signs mounted on a concrete wall",
         },
       },

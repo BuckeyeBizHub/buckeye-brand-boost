@@ -134,7 +134,7 @@ export const MORE_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "How Google decides who shows up in the map",
-        body: "When someone searches for a roofer near us or a dentist in Westerville, Google shows a map with a few businesses at the top. Google says local results come down to three things: relevance, distance and prominence.\n\nRelevance is how well your profile and website match the search. Distance is how close you are to the person searching. Prominence is how well known you are: your reviews, your listings, links to your site and what's said about you online.\n\nYou can't move your address. You can make your profile complete, make your website clear about what you do and where, and keep reviews coming in. That's where the work goes.",
+        body: "When someone looks up a roofer nearby or a dentist in Westerville, Google shows a map with a few businesses at the top. Google says local results come down to three things: relevance, distance and prominence.\n\nRelevance is how well your profile and website match the search. Distance is how close you are to the person searching. Prominence is how well known you are: your reviews, your listings, links to your site and what's said about you online.\n\nYou can't move your address. You can make your profile complete, make your website clear about what you do and where, and keep reviews coming in. That's where the work goes.",
       },
       {
         heading: "Start with your Google Business Profile",
@@ -263,7 +263,7 @@ export const MORE_PAGES: ProductPage[] = [
         a: "Yes. David can stay involved to set up the process, train the team and check that it sticks. If the fix involves print, signs, apparel or vehicle graphics, we handle that too.",
       },
       {
-        q: "Will you keep what we share private?",
+        q: "Will you keep business details private?",
         a: "Yes. What you share about your numbers, your staff and your customers stays between us. We don't name clients or share their numbers.",
       },
     ],
