@@ -13,8 +13,7 @@ The "we" pass and the new sample logo are live too (2026-12-29, PR #54).
 
 ## Outputs
 
-- 2026-12-29 (shirt photos): branch claude/shirt-photos. NOT published: waits for
-  PUBLISH. 33 garment photos saved in public/photos/garments/ and back on
+- 2026-12-29 (shirt photos): PR #56. Published on David's word. 33 garment photos saved in public/photos/garments/ and back on
   /custom-t-shirts, /custom-polos, /custom-jackets, /custom-hats and the hoodies
   page. Nothing loads from the distributor's site.
 - 2026-12-29 (after PR #54): David's answers, PR #55. Published on his word.
