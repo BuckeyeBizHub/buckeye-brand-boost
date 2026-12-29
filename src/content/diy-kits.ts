@@ -19,7 +19,7 @@ export const PHOTO = (name: string) => `/photos/diy/${name}.jpg`;
 
 /** Where a button came from. Sent to the quote form so David sees it. */
 export type KitPage = "home" | "kits" | "wraps" | "fleet";
-export type KitPick = "truck-door" | "shop-door" | "fleet" | "new-hours" | "install" | "photo" | "door-kit" | "kit";
+export type KitPick = "truck-door" | "door-basic" | "shop-door" | "fleet" | "new-hours" | "install" | "photo" | "door-kit" | "kit";
 
 /**
  * Every kit button goes to /contact with the product picked. The kit and the
@@ -30,6 +30,7 @@ export const kitHref = (pick: KitPick, page: KitPage, product: QuoteProduct = PI
   quoteHref(product, `diy-${pick}-${page}`);
 const PICK_PRODUCT: Record<KitPick, QuoteProduct> = {
   "truck-door": "truck",
+  "door-basic": "truck",
   "shop-door": "door",
   "new-hours": "door",
   fleet: "truck",
@@ -107,6 +108,56 @@ export const TOOL_JOBS: { id: ToolJob; label: string; img: string; alt: string; 
   },
 ];
 
+// ---------------------------------------------------------------- Basic or Deluxe doors (kit page)
+
+export interface DoorLevel {
+  pick: KitPick;
+  name: string;
+  img: string;
+  alt: string;
+  blurb: string;
+  rows: [string, string][];
+  points: string[];
+  button: string;
+}
+
+/** Two ways to do a truck door yourself (David, Dec 29, 2026). */
+export const DOOR_LEVELS: DoorLevel[] = [
+  {
+    pick: "door-basic",
+    name: "Basic",
+    img: PHOTO("door-basic"),
+    alt: "A navy North Fork Plumbing decal with a phone number, printed as one piece, on a white truck door",
+    blurb: "Your logo and phone number, printed on one piece of vinyl.",
+    rows: [["24 x 12 in, each door", from("door-basic")]],
+    points: [
+      "Full color, so every color in your logo is fine",
+      "One shape with a background color, so nothing to line up",
+      "Peel it and press it on. There's no transfer tape",
+      "No tools in the box. You'll need a squeegee, tape and rubbing alcohol",
+    ],
+    button: "Price Basic",
+  },
+  {
+    pick: "truck-door",
+    name: "Deluxe",
+    img: PHOTO("truck"),
+    alt: "Separate red letters reading North Fork Plumbing and a phone number on a white truck door",
+    blurb: "Separate cut letters, so the paint shows between them.",
+    rows: [
+      ["20 x 10 in, each door", from("kit-truck-doors")],
+      ["24 x 14 in, each door", from("kit-truck-doors-large")],
+    ],
+    points: [
+      "One color of cut vinyl, logo included",
+      "Letters already spaced on transfer tape",
+      "Squeegee, tape, wipes, a practice decal and step cards",
+      "Your free recut, if you mess one up putting it on",
+    ],
+    button: "Price Deluxe",
+  },
+];
+
 // ---------------------------------------------------------------- the three kits (kit page)
 
 export interface KitCard {
@@ -115,6 +166,8 @@ export interface KitCard {
   img: string;
   alt: string;
   blurb: string;
+  /** The plain printed version, no tools. */
+  basic?: [string, string][];
   kit: [string, string][];
   installed: [string, string][];
 }
@@ -125,7 +178,8 @@ export const KITS: KitCard[] = [
     name: "Truck doors",
     img: PHOTO("truck"),
     alt: "A white truck with the North Fork Plumbing logo on the door",
-    blurb: "Name, phone and logo in one color, both doors.",
+    blurb: "Name, phone and logo, both doors.",
+    basic: [["24 x 12 in, each door", from("door-basic")]],
     kit: [
       ["20 x 10 in, each door", from("kit-truck-doors")],
       ["24 x 14 in, each door", from("kit-truck-doors-large")],
@@ -164,7 +218,7 @@ export const KITS: KitCard[] = [
 ];
 
 export const KIT_PRICE_NOTE =
-  "Starting prices. Layout, setup and a proof are included. Mess one up putting it on? We cut that one decal again free, once per kit. Shipping and sales tax are extra.";
+  "Starting prices. Layout, setup and a proof are included. Mess one up putting it on? We cut that one decal again free, once per kit. Basic decals don't come with the recut or the tools. Shipping and sales tax are extra.";
 
 // ---------------------------------------------------------------- picker (kit page, #pick)
 
@@ -237,7 +291,9 @@ export function pickAnswer(what: PickWhat, surf: PickSurface, loc: PickPlace): P
   return here
     ? {
         title: "Either one works.",
-        text: `Put it on yourself from ${usd(glass ? "kit-shop-door" : "kit-truck-doors")}, or have us do it from ${usd(glass ? "window-lettering" : "door-lettering")}.`,
+        text: glass
+          ? `Put it on yourself from ${usd("kit-shop-door")}, or have us do it from ${usd("window-lettering")}.`
+          : `Put it on yourself, ${usd("door-basic")} for Basic or ${usd("kit-truck-doors")} for Deluxe, or have us do it from ${usd("door-lettering")}.`,
         buttons: [
           { label: "Get a price", href: contact(pick) },
           { label: "Have it installed", href: contact("install"), outline: true },
@@ -282,13 +338,14 @@ export const KIT_NEXT: { href: string; name: string; text: string; price: string
   { href: "/vehicle-lettering", name: "Truck and van lettering", text: "USDOT numbers, trailers, back glass, or have it installed.", price: from("kit-usdot") },
   { href: "/fleet-decals", name: "Fleet decal sets", text: "Same layout on every truck, one numbered bag each.", price: `5 trucks ${from("kit-fleet-5")}` },
   { href: "/car-magnets", name: "Car magnets", text: "For a personal or leased car. Steel doors only.", price: `pair ${from("car-magnets")}` },
-  { href: "/window-graphics", name: "Door and window lettering", text: "Hours, frosted vinyl and see-through film.", price: from("kit-shop-door") },
+  { href: "/window-graphics", name: "Door and window lettering", text: "Name, phone, hours and frosted vinyl.", price: from("kit-shop-door") },
 ];
 
 // ---------------------------------------------------------------- the note above the quote form
 
 const KIT_WORDS: Record<KitPick, string> = {
   "truck-door": "Truck door kit",
+  "door-basic": "Basic door decals",
   "shop-door": "Shop door kit",
   fleet: "Fleet kit",
   "new-hours": "New hours decal",
@@ -341,6 +398,6 @@ export const WRAP_ANSWERS: { q: string; a: string }[] = [
   },
   {
     q: "Is it OK to start with the doors?",
-    a: `Yes, and most people should. A truck door kit starts at ${usd("kit-truck-doors")}.`,
+    a: `Yes, and most people should. Basic door decals start at ${usd("door-basic")} a pair, and a Deluxe kit with the tools starts at ${usd("kit-truck-doors")}.`,
   },
 ];

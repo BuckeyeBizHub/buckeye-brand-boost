@@ -101,6 +101,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     restTitle: "For the fence, the crew and the office",
     rest: [
       ["Trailer decals", "Your name on the side that faces the road all day.", "/trailer-decals"],
+      ["Back glass on the pickups", "A full-color ad you can still see out of.", "/window-perf"],
       ["Mesh banners", "Run your name along the chain-link. The wind goes through.", "/banners-and-flags"],
       ["Safety signs", "Hard hat area, authorized personnel only, site rules.", "/safety-and-parking-signs"],
       ["Hard hat stickers", "A logo on every hat, and roles like Safety Officer.", "/decals-and-stickers"],
@@ -285,6 +286,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     rest: [
       ["Customer parking signs", "So the spots by the door stay open.", "/safety-and-parking-signs"],
       ["Floor arrows", "To service, to parts, to the cashier.", "/wall-and-floor-graphics"],
+      ["Showroom window clings", "This month's offer, and off on the first.", "/window-clings"],
       ["Buyer gifts", "Keychains, ice scrapers and travel mugs that stay in the car.", "/promotional-products"],
       ["Service reminders", "Postcards with a new offer each time.", "/postcards"],
       ["Repair orders", "Numbered, in the parts you need.", "/carbonless-forms"],
@@ -534,6 +536,8 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     restTitle: "Inside, and out the door",
     rest: [
       ["Sidewalk signs", "Chalkboard for the special, your logo on top.", "/a-frame-signs"],
+      ["Window clings", "Soup season, patio season. Peel one off, put the next one up.", "/window-clings"],
+      ["Window perf", "Your food on the glass. The table inside keeps its view.", "/window-perf"],
       ["Coasters", "Your logo under every drink.", "/custom-coasters"],
       ["Staff shirts", "Tees for the kitchen, a few extra to sell.", "/custom-t-shirts"],
       ["Gift cards", "By the register before Thanksgiving.", "/plastic-cards"],

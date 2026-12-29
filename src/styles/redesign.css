@@ -387,3 +387,11 @@
 /* Google badge under a heading */
 .x .gr{margin-top:32px}
 @media(max-width:900px){.x .gr{margin-top:22px}}
+
+/* Basic or Deluxe, side by side */
+.x .k2 img{height:340px}
+.x .k2 dl{margin-top:18px}
+.x .k2 ul{list-style:none;padding:0;margin:0 0 26px}
+.x .k2 li{border-bottom:1px solid #c9ced2;padding:10px 0}
+@media(min-width:901px){.x .kt.k2{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.x .k2 img{height:60vw}}

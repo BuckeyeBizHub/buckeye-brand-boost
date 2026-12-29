@@ -1,6 +1,6 @@
 import Link from "next/link";
 import "@/styles/redesign.css";
-import { ASK_ME_FIRST, GOOD_FOR_A_KIT, KITS, KIT_FAQS, KIT_NEXT, KIT_PRICE_NOTE, STEPS, kitHref } from "@/content/diy-kits";
+import { ASK_ME_FIRST, DOOR_LEVELS, GOOD_FOR_A_KIT, KITS, KIT_FAQS, KIT_NEXT, KIT_PRICE_NOTE, STEPS, kitHref } from "@/content/diy-kits";
 import { JsonLd } from "@/components/site/ui";
 import { breadcrumbLd, faqLd, serviceLd } from "@/lib/schema";
 import { responsive, SIZES } from "@/lib/responsive-image";
@@ -22,7 +22,7 @@ export default function DiyDecalKits() {
             path: "/diy-decal-kits",
             serviceType: "Vinyl decals and lettering",
             image: "/photos/diy/t1.jpg",
-            prices: ["kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-shop-door", "kit-shop-door-color", "kit-new-hours", "kit-fleet-5"],
+            prices: ["door-basic", "kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-shop-door", "kit-shop-door-color", "kit-new-hours", "kit-fleet-5"],
           }),
           faqLd(KIT_FAQS),
           breadcrumbLd([
@@ -53,16 +53,60 @@ export default function DiyDecalKits() {
 
       <TruckSlider />
 
+      <section className="sec" id="doors">
+        <div className="w">
+          <h2 className="pk2">Truck doors: Basic or Deluxe?</h2>
+          <div className="kt k2">
+            {DOOR_LEVELS.map((d) => (
+              <div key={d.name}>
+                <img src={d.img} {...responsive(d.img, SIZES.hero)} alt={d.alt} loading="lazy" decoding="async" />
+                <h3>{d.name}</h3>
+                <p>{d.blurb}</p>
+                <dl>
+                  {d.rows.map(([dt, dd]) => (
+                    <div key={dt}>
+                      <dt>{dt}</dt>
+                      <dd>{dd}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <ul>
+                  {d.points.map((t) => (
+                    <li key={t}>{t}</li>
+                  ))}
+                </ul>
+                <Link className="bt" href={kitHref(d.pick, "kits")}>
+                  {d.button}
+                </Link>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="sec">
         <div className="w">
-          <h2 className="pk2">Pick a kit</h2>
+          <h2 className="pk2">Every kit and price</h2>
           <div className="kt">
             {KITS.map((k) => (
               <div key={k.name}>
                 <img src={k.img} {...responsive(k.img, SIZES.card)} alt={k.alt} loading="lazy" decoding="async" />
                 <h3>{k.name}</h3>
                 <p>{k.blurb}</p>
-                <h4>Kit, you put it on</h4>
+                {k.basic && (
+                  <>
+                    <h4>Basic, no tools</h4>
+                    <dl>
+                      {k.basic.map(([dt, dd]) => (
+                        <div key={dt}>
+                          <dt>{dt}</dt>
+                          <dd>{dd}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  </>
+                )}
+                <h4>{k.basic ? "Deluxe kit, one color, tools in the box" : "Kit, you put it on"}</h4>
                 <dl>
                   {k.kit.map(([dt, dd]) => (
                     <div key={dt}>

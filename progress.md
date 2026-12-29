@@ -11,17 +11,42 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58, #59 and #60).
+The site update is live (2026-12-29, PRs #58 to #61).
 
 ## Outputs
 
-- 2026-12-29 (analytics): branch claude/analytics-first-view. NOT published: waits for
-  PUBLISH.
+- 2026-12-29 (windows and magnets): draft PR #63, branch claude/window-and-magnet-pages.
+  Not published. Waiting on David's PUBLISH.
+  - New pages: /window-perf (truck back glass and storefronts) and /window-clings
+    (sales, restaurants, holidays). Copy lives in src/content/products/windows.ts.
+    Restaurants and shops are sections and links, not their own pages: too few
+    searches (restaurant window decals 90 a month).
+  - /car-magnets: a magnet photo, a size chart, a section for agents and staff cars.
+  - /window-graphics: "Window decals for business" in the main heading, plus how to
+    measure, store hours and frosted logos.
+  - 12 staged pictures (11 made in Higgsfield, one is a crop), about 8 credits.
+  - Ohio back glass rule: 4501-41-03, linked. Mirrors on both sides are needed when
+    the back glass lets less than half the light through.
+  - US searches a month (Semrush): window clings 9,900, car window decals 5,400,
+    custom window clings 1,600, perforated window vinyl 1,300, window perf 590.
+  - Starting prices added from David's sheet (Dec 29): trailer pair $85, boat name
+    $45, boat business pair $120, perf from $70, $90 and $110, clings $40 and 5 for $85.
+  - Held back, still "Get a price": golf carts (small pieces need another quote),
+    boat registration numbers (well above what they sell for online), large trailer
+    decals (may need a seam).
+  - Basic and Deluxe truck doors (David, Dec 29): Basic is a printed pair, 24 x 12,
+    no tools, from $50. Deluxe is the $99 kit, renamed. No free recut on Basic.
+  - Car magnets now include shipping: $49, $59 and $75 a pair (was $35 plus shipping).
+  - Waiting on David: golf carts, boat numbers, large trailer decals, and his PUBLISH. The
+    decals are made by whichever shop fits the job, so no film is named and there
+    is still no number of years on the site.
+- 2026-12-29 (analytics): PR #62, from another session. Merged to main
+  2026-12-29.
   - Google Analytics missed the first page of most visits (235 of 346 since Oct 9 show
     no landing page). The gtag snippet now runs before React, so the first page counts.
   - After it is live: check in Analytics that "(not set)" drops on the Landing page report.
-- 2026-12-29 (vehicle pages): branch claude/vehicle-pages. NOT published: waits for
-  PUBLISH.
+- 2026-12-29 (vehicle pages): PR #61. Published on David's word. Waiting on David:
+  starting prices, and whether the shops do removable vinyl and single carts.
   - New pages: /trailer-decals, /boat-lettering, /golf-cart-decals (ATVs are a
     section on it). Home tiles, the home list, truck lettering, fleet, lawn care
     and construction link to them. Copy lives in src/content/products/rides.ts.
@@ -30,8 +55,7 @@ The site update is live (2026-12-29, PRs #58, #59 and #60).
   - US searches a month (Semrush): boat registration numbers 3,600, boat decals
     2,900, boat lettering 1,900, golf cart decals 1,000, trailer decals 720, ATV
     decals 210. No prices on the pages yet.
-  - Next: car magnets (size chart, a real magnet photo) and window decals (how to
-    measure, store hours, frosted logos). Then custom table covers.
+  - After car magnets and window decals: custom table covers.
 - 2026-12-29 (ships anywhere): PR #60. Published on David's word. Live check:
   100 pages load, the shipping line is on 56 pages.
   - "We're in Columbus, Ohio, and we ship anywhere in the US" on every product
