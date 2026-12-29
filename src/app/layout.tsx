@@ -72,6 +72,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusiness) }}
         />
+        {/* Plain script, not next/script: gtag has to exist before React runs, or
+            GA4PageTracker skips the first page of the visit. The library below
+            still loads late and works through the queue. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA4_ID}',{send_page_view:false});`,
+          }}
+        />
         <Providers>
           <ScrollToTop />
           <GA4PageTracker />
@@ -83,9 +91,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <MobileCTABar />
         </Providers>
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`} strategy="afterInteractive" />
-        <Script id="ga4" strategy="afterInteractive">
-          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA4_ID}',{send_page_view:false});`}
-        </Script>
       </body>
     </html>
   );
