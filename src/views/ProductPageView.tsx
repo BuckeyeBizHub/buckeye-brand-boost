@@ -32,22 +32,20 @@ const CHILDREN_FIRST: Part[] = ["children", "options", "how", "choose", "send", 
 
 const HUBS: Record<string, string> = { banners: "banners-and-flags", signs: "banners-and-flags", cards: "business-printing", mailers: "business-printing", shirts: "custom-apparel" };
 
-function StyleList({ styles, image }: { styles: GarmentStyle[]; image?: Img }) {
+function StyleGrid({ styles }: { styles: GarmentStyle[] }) {
   return (
-    <div className={cn("grid gap-x-14 gap-y-9", image && "md:grid-cols-[1fr_1.15fr]")}>
-      {image && <Photo img={image} sizes="(min-width: 768px) 45vw, 100vw" className="aspect-[4/3] self-start" />}
-      <ul className={cn("border-b border-ink/40", !image && "gap-x-14 md:grid md:grid-cols-2 md:border-b-0")}>
-        {styles.map((s) => (
-          <li key={`${s.brand}-${s.style}`} className="border-t border-ink/40 py-4">
-            <h3 className="text-[1.25rem] leading-tight">{s.name}</h3>
-            <p className="mt-1 font-semibold text-muted-foreground">
-              {s.brand} {s.style}
-            </p>
-            <p className="mt-1 text-body">{s.colors.join(", ")}</p>
-          </li>
-        ))}
-      </ul>
-    </div>
+    <ul className="grid grid-cols-2 gap-x-6 gap-y-9 md:grid-cols-4">
+      {styles.map((s) => (
+        <li key={`${s.brand}-${s.style}`}>
+          <img src={s.image.src} alt={s.image.alt} width={500} height={625} loading="lazy" decoding="async" className="h-auto w-full bg-white" />
+          <h3 className="mt-3 text-[1.2rem] leading-tight">{s.name}</h3>
+          <p className="mt-1 font-semibold text-muted-foreground">
+            {s.brand} {s.style}
+          </p>
+          <p className="mt-1 text-body">{s.colors.join(", ")}</p>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -272,7 +270,7 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
       <Band key="styles" rule>
         <h2 className={cn(H2, "max-w-3xl")}>Styles people pick most</h2>
         <p className="mb-9 mt-4 max-w-[60ch] text-body">There are hundreds more. If you have a brand in mind, tell us and we&apos;ll find it.</p>
-        <StyleList styles={page.styles} image={page.stylesImage} />
+        <StyleGrid styles={page.styles} />
       </Band>
     ),
     send: page.send && (

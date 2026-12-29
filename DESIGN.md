@@ -46,7 +46,8 @@ Archivo is only for the lettering on the product pictures (typed names).
   ends in `-real`.
 
 - Never load a picture from a supplier's or distributor's website. Garment
-  styles are a plain ruled list (name, brand and style number, colors).
+  styles are a photo grid from our own copies in `public/photos/garments/`: photo,
+  name, brand and style number, colors.
 - No blank banners. Banner photos carry the made-up North Fork Plumbing artwork.
 - The sample logo is drawn from the typed name: `name-art.ts` lays it out and
   `trade-marks.ts` picks the picture for the trade (initials when none fits).
