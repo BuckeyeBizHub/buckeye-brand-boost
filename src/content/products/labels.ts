@@ -286,6 +286,20 @@ export const LABEL_PAGES: ProductPage[] = [
       alt: "A hand pulling the transfer tape off the North Fork Plumbing logo on a white truck door",
     },
     prices: ["kit-truck-doors", "door-basic", "kit-truck-doors-large", "kit-usdot", "kit-fleet-5", "door-lettering"],
+    jobs: [
+      {
+        image: { src: "/photos/jobs/van-side.jpg", alt: "A white GMC cargo van with the blue Ross Builders and Design logo and a phone number on the side" },
+        caption: "Logo and phone number, high on the side of a cargo van.",
+      },
+      {
+        image: { src: "/photos/jobs/van-back.jpg", alt: "The back doors of a white van with the blue Ross Builders and Design logo and a phone number" },
+        caption: "The same van from behind. The logo runs across both doors and still reads.",
+      },
+      {
+        image: { src: "/photos/jobs/usdot-tape.jpg", alt: "Black USDOT number lettering under transfer tape beside a tape measure, with most of the number blurred" },
+        caption: "USDOT numbers in cut vinyl, under transfer tape and ready to go on. We blurred the number.",
+      },
+    ],
     optionsTitle: "Pick what you need",
     options: [
       {
@@ -569,6 +583,16 @@ export const LABEL_PAGES: ProductPage[] = [
       alt: "White store hours going on a bakery door by hand",
     },
     prices: ["kit-shop-door", "kit-shop-door-color", "kit-new-hours", "window-lettering", "shop-door-color-installed"],
+    jobs: [
+      {
+        image: { src: "/photos/jobs/window-logo.jpg", alt: "White Sports Academy logo and lettering on an interior window that looks into a gym" },
+        caption: "One color of cut vinyl on a gym window.",
+      },
+      {
+        image: { src: "/photos/jobs/storefront.jpg", alt: "A shop front with Details Plus Ohio lettering on the glass door and printed film on the windows beside it" },
+        caption: "Name, phone and address on the door, printed film on the glass around it.",
+      },
+    ],
     optionsTitle: "Pick what goes on the glass",
     options: [
       {

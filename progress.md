@@ -15,8 +15,13 @@ The site update is live (2026-12-29, PRs #58 to #65).
 
 ## Outputs
 
-- 2026-12-29 (table covers): draft PR, branch claude/table-covers. Not published.
-  Waiting on David's PUBLISH.
+- 2026-12-29 (job photos): draft PR, branch claude/job-photos. Not published.
+  Waiting on David's PUBLISH. David said all the pictures are OK to use.
+  - New "Jobs we've handled" strip on truck lettering, trailer decals, window perf,
+    window decals and promotional products. David handled all of these jobs.
+  - Files in public/photos/jobs. A plate, a temp tag and a USDOT number are cropped or
+    blurred, and the GPS data is gone.
+- 2026-12-29 (table covers): PR #66. Published on David's word. Live check: 106 pages load.
   - New page /custom-table-covers: throws, fitted, stretch, runners, high-tops, with
     a size guide. No price yet, so it says Get a price. In the menu and footer.
   - The tent and trade show pages link to it. The tent page title no longer says

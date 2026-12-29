@@ -19,6 +19,16 @@ export const WINDOW_PAGES: ProductPage[] = [
       alt: "The back window of a white pickup covered with a navy North Fork Plumbing graphic and phone number",
     },
     prices: ["perf-truck", "perf-van", "perf-storefront"],
+    jobs: [
+      {
+        image: { src: "/photos/jobs/storefront.jpg", alt: "A shop front with printed photo film on the windows and Details Plus Ohio lettering on the glass door" },
+        caption: "Printed film on the windows, cut lettering on the door.",
+      },
+      {
+        image: { src: "/photos/jobs/metal-door.jpg", alt: "A metal door covered in a red and white Details Plus Ohio print with a phone number and QR code" },
+        caption: "The metal door at the same shop. It isn't glass, so it gets a solid print with no holes.",
+      },
+    ],
     optionsTitle: "Which glass is it going on?",
     options: [
       {
