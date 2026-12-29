@@ -21,7 +21,7 @@ forms. No posts about vehicle wraps, and none that lead with food labels.
 - [x] Year-end thank-you gifts for clients and staff that don't end up in a drawer | /promotional-products | pick the closest image in public/assets
 - [x] Raffle tickets and printing for a winter fundraiser: numbering, stubs and sponsor logos | /raffle-and-event-tickets | /assets/raffle-tickets-numbered-stubs.jpg
 - [x] Carbonless forms and work order books for contractors: setting them up before the new year | /carbonless-forms | /photos/roofing-carbonless-form.jpg
-- [ ] How to measure a truck door for lettering before you order | /diy-decal-kits | /photos/diy/s2.jpg
+- [x] How to measure a truck door for lettering before you order | /diy-decal-kits | /photos/diy/s2.jpg
 - [ ] How to hang a banner on a fence so the wind doesn't tear it | /banners-and-flags | /assets/banner-mesh-product.jpg
 - [ ] What to bring for your first 10 x 10 booth: tent, table cover and banner | /event-tents | /assets/tents-table-throws-bar-rails.jpg
 - [ ] 2, 3 or 4 part work orders: who keeps which copy | /carbonless-forms | /photos/roofing-carbonless-form.jpg
