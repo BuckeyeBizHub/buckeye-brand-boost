@@ -24,8 +24,9 @@ labels and packaging (done, PR #22), then menus and home page (draft PR).
   price". /faq has a DIY kits group and the same wrap answers as the wraps page.
   Waiting on David: the promise wording ("I redo it free", one free recut per
   kit), his title (co-founder shows on /about, /faq and /business-consulting),
-  and hooking up the new form (Zapier emails and saves files to Drive, and is on; still
-  needs QUOTE_WEBHOOK_URL and a Blob store in Vercel, checked Dec 28).
+  and hooking up the new form (all wired on Dec 28 with David's OK: the Zapier
+  workflow, QUOTE_WEBHOOK_URL, and the public Blob store bbh-quote-uploads; next is his
+  own test from the preview, then NEW_QUOTE_FORM=on when he publishes).
 - 2026-12-28 (later): Archivo redesign from David's second design file, branch
   claude/redesign-archivo, draft PR. New look on every page (white, grey, red,
   Archivo, new header with four links, footer with the rest). New home, kit

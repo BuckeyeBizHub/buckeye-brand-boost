@@ -23,7 +23,7 @@ Preview links show the new form. The live site shows Fillout until
 | Name | What it does |
 |---|---|
 | `QUOTE_WEBHOOK_URL` | Where requests go. The Zapier webhook address (see below). |
-| `BLOB_READ_WRITE_TOKEN` | Lets the form take a photo. Vercel adds it when a public Blob store is connected. |
+| `BLOB_READ_WRITE_TOKEN` | Lets the form take a photo. Vercel added it with the public Blob store `bbh-quote-uploads` (the "read-write token" box has to be checked). |
 | `NEW_QUOTE_FORM` | `on` switches the live site to the new form. Set it only after David has tested. |
 
 ## The Zapier side
