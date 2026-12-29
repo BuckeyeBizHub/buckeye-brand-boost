@@ -11,12 +11,12 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58, #59 and #60).
+The site update is live (2026-12-29, PRs #58 to #61).
 
 ## Outputs
 
-- 2026-12-29 (vehicle pages): branch claude/vehicle-pages. NOT published: waits for
-  PUBLISH.
+- 2026-12-29 (vehicle pages): PR #61. Published on David's word. Waiting on David:
+  starting prices, and whether the shops do removable vinyl and single carts.
   - New pages: /trailer-decals, /boat-lettering, /golf-cart-decals (ATVs are a
     section on it). Home tiles, the home list, truck lettering, fleet, lawn care
     and construction link to them. Copy lives in src/content/products/rides.ts.
