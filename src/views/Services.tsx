@@ -27,9 +27,10 @@ export default function Services() {
       <JsonLd data={breadcrumbLd([{ name: "Home", path: "/" }, { name: "Printing", path: "/services" }])} />
       <section className={cn(WRAP, "pb-9 pt-7 md:pb-12 md:pt-10")}>
         <Crumbs items={[{ name: "Home", href: "/" }, { name: "Printing" }]} />
-        <h1 className="text-[clamp(2.4rem,5.4vw,4.6rem)]">Everything we print for Columbus businesses</h1>
+        <h1 className="text-[clamp(2.4rem,5.4vw,4.6rem)]">Everything we print</h1>
         <p className="mt-6 max-w-[56ch] text-[1.2rem] leading-relaxed text-body">
           Truck decals to table covers. Pick what you need, or call and describe it. One team from the proof to the delivery.
+          We ship anywhere in the US.
         </p>
         <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-[1.05rem] font-semibold">
           {CATALOG.map((g) => (

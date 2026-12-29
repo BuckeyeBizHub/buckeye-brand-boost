@@ -36,8 +36,8 @@ export default function Blog({ posts, categories }: BlogProps) {
         <Crumbs items={[{ name: "Home", href: "/" }, { name: "Blog" }]} />
         <h1 className="text-[clamp(2.4rem,5.4vw,4.6rem)]">How to measure it, hang it and order it</h1>
         <p className="mt-6 max-w-[58ch] text-[1.2rem] leading-relaxed text-body">
-          Measuring a truck door, hanging a banner, picking paper. Plain guides on decals, signs and printing for Columbus
-          and Central Ohio businesses.
+          Measuring a truck door, hanging a banner, picking paper. Plain guides on decals, signs and printing for
+          small businesses.
         </p>
       </section>
 

@@ -11,12 +11,24 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PR #58).
+The site update is live (2026-12-29, PRs #58 and #59).
 
 ## Outputs
 
-- 2026-12-29 (after the site update): branch claude/carry-vehicle. NOT
-  published: waits for PUBLISH.
+- 2026-12-29 (ships anywhere): branch claude/ship-us. NOT published: waits for
+  PUBLISH.
+  - "We're in Columbus, Ohio, and we ship anywhere in the US" on every product
+    and industry page. Install pages add "We only install around Columbus."
+    Both lines are in src/content/area.ts.
+  - Columbus is out of most headlines and out of 41 of 60 Google titles. It stays
+    on 19 pages where people search that way, the page already shows up for it, or
+    the work is local.
+  - Google's business details say we serve the United States, and install in metro
+    Columbus. The weekly blog brief now writes for any state.
+  - No city pages: near-zero searches for the suburbs, and Google's spam policy.
+    Better next pages: boat lettering, golf cart decals, trailer decals.
+- 2026-12-29 (after the site update): PR #59. Published on David's word. Live
+  check: 100 pages load, a boat pick reaches the contact page and Fillout.
   - The vehicle picked on the home page goes with the request. It rides in
     "source" (home-boat), which Fillout and the new form both take. With the new
     form the email's "need" reads "Boat decals". No Zapier change.
@@ -26,7 +38,7 @@ The site update is live (2026-12-29, PR #58).
   - David's answers (Dec 29): $249 installed includes the logo, and it now says
     so. "We check every proof" on the home page and /about. The kit page has a
     "How long do the decals last?" answer with no number of years.
-  - Waiting on David: which film the one-color kits use, and real job photos (he
+  - Waiting on David: who makes the kit decals and which film, and real job photos (he
     has none yet).
 - 2026-12-29 (site update): David's site-update.patch, PR #58.
   Published on his word. Live check: 100 pages load, forwards and /review work.

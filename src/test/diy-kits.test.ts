@@ -106,6 +106,12 @@ describe("the full list and the search details", () => {
     expect(off.map((p) => p.slug)).toEqual([]);
     for (const k of ["metaTitle", "metaDescription", "h1"] as const) expect(new Set(pages.map((p) => p[k])).size, k).toBe(pages.length);
   });
+  it("writes headlines for buyers in any state", () => {
+    // Pages found through Ohio searches today, and local work.
+    const local = ["business-cards-printing", "embroidery", "trade-show-displays", "website-design", "local-seo", "business-consulting"];
+    const named = [...PRODUCTS, ...INDUSTRIES].filter((p) => /Columbus|Ohio/.test(p.h1)).map((p) => p.slug);
+    expect(named.filter((s) => !local.includes(s))).toEqual([]);
+  });
   it("asks 3 to 6 questions a page and never the same one twice", () => {
     const pages = [...PRODUCTS, ...INDUSTRIES].filter((p) => p.slug !== "vehicle-wraps");
     expect(pages.filter((p) => p.faqs.length < 3 || p.faqs.length > 6).map((p) => p.slug)).toEqual([]);

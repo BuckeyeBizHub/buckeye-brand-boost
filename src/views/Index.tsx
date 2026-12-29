@@ -27,8 +27,8 @@ export default function Index() {
               ))}
             </h1>
             <p className="l">
-              Truck decals, door lettering, banners, tents, signs, cards, shirts and labels for Columbus businesses. You approve a proof before we make
-              a thing. Put the decals on yourself and save.
+              Truck decals, door lettering, banners, tents, signs, cards, shirts and labels, shipped anywhere in the US. You approve a proof
+              before we make a thing. Put the decals on yourself and save.
             </p>
           </div>
           <figure className="dv">

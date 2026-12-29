@@ -1,8 +1,8 @@
 # Product: buckeyebizhub.com
 
 Buckeye Biz Hub, LLC is a home-based Columbus, Ohio business (no walk-ins)
-run day to day by David Stein. It sells to small businesses in Columbus and
-Central Ohio:
+run day to day by David Stein. It ships to small businesses anywhere in the
+US and installs decals around metro Columbus only:
 
 - DIY decals for trucks, vans, fleets, shop doors and windows, shipped with the
   tools and steps (what the site leads with).

@@ -20,6 +20,7 @@ export default function VehicleWraps({ page }: { page: ProductPage }) {
             path: `/${page.slug}`,
             serviceType: "Vehicle wrap pricing",
             image: page.hero.src,
+            local: true,
           }),
           faqLd(WRAP_ANSWERS),
           breadcrumbLd([

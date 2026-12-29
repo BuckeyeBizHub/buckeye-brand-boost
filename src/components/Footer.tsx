@@ -36,8 +36,8 @@ export default function Footer() {
             </span>
           </Link>
           <p className="mt-4 max-w-md text-white/85">
-              Truck decals, door lettering, banners, signs, event displays, cards, forms, shirts and labels for Central
-              Ohio businesses. Put the decals on yourself and save, or ask us about installing them.
+              Truck decals, door lettering, banners, signs, event displays, cards, forms, shirts and labels, shipped
+              anywhere in the US. Put the decals on yourself and save, or ask us about installing them around Columbus.
           </p>
           </div>
           <div className="space-y-1 sm:text-right">
@@ -47,7 +47,7 @@ export default function Footer() {
             <a href="mailto:david@buckeyebizhub.com" className="block no-underline hover:underline">
               david@buckeyebizhub.com
             </a>
-            <p className="text-white/80">Based in Columbus, Ohio. Shipped to your door.</p>
+            <p className="text-white/80">Based in Columbus, Ohio. We ship anywhere in the US.</p>
           </div>
         </div>
 

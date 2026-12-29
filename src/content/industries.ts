@@ -8,10 +8,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     slug: "roofing",
     navLabel: "Roofers",
     blurb: "Truck decals, yard signs, estimate forms and door hangers for roofing crews.",
-    metaTitle: "Roofing Truck Decals, Yard Signs and Forms in Columbus",
+    metaTitle: "Roofing Truck Decals, Yard Signs, Door Hangers and Forms",
     metaDescription:
-      "Truck door decal kits, yard signs, estimate forms and door hangers for Columbus roofing companies. Truck kits from $99, 10 yard signs from $95.",
-    h1: "Truck decals, yard signs and forms for Columbus roofers",
+      "Truck door decal kits, yard signs, estimate forms and door hangers for roofing companies. Truck kits from $99, 10 yard signs from $95. Free quote.",
+    h1: "Truck decals, yard signs and forms for roofers",
     lede: "The next roof is usually on the same street. Make sure every neighbor can read your name while the crew is up there.",
     look: "trade",
     hero: { src: "/photos/roofing-hero-sunset-crew.jpg", alt: "A roofing crew working on a frame at sunset" },
@@ -49,7 +49,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     sections: [
       {
         heading: "Get your signs before storm season",
-        body: "When hail or high wind comes through Central Ohio, every roofer in town wants signs and door hangers the same week. Order a stack before the season starts and you're knocking doors while others wait on print.\n\nKeep your files set up with us, so a reorder is one phone call. Want a storm version with a different offer? We'll make a second design and keep both on file.\n\nKnow the rules where you knock. Some communities want a permit for door-to-door sales or limit yard signs.",
+        body: "When hail or high wind comes through, every roofer in town wants signs and door hangers the same week. Order a stack before the season starts and you're knocking doors while others wait on print.\n\nKeep your files set up with us, so a reorder is one phone call. Want a storm version with a different offer? We'll make a second design and keep both on file.\n\nKnow the rules where you knock. Some communities want a permit for door-to-door sales or limit yard signs.",
       },
       {
         heading: "What to put on a roofing sign",
@@ -69,10 +69,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     slug: "construction",
     navLabel: "Contractors",
     blurb: "Truck and trailer decals, job site signs, work orders and hard hat stickers.",
-    metaTitle: "Contractor Truck Decals and Job Site Signs in Columbus",
+    metaTitle: "Contractor Truck Decals, Job Site Signs and Work Orders",
     metaDescription:
-      "Truck and trailer decals, job site signs, work orders, hard hat stickers and workwear for Columbus contractors. Truck door kits from $99, USDOT from $27.",
-    h1: "Truck decals, job site signs and work orders for Columbus contractors",
+      "Truck and trailer decals, job site signs, work orders, hard hat stickers and workwear for contractors. Truck door kits from $99, USDOT from $27.",
+    h1: "Truck decals, job site signs and work orders for contractors",
     lede: "You build it for months. Put your name on the truck, the trailer and the fence the whole time.",
     look: "trade",
     hero: { src: "/assets/construction-hero.jpg", alt: "Orange Road Work Ahead sign with workers in safety vests and a dump truck on a dirt road behind it" },
@@ -130,10 +130,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     slug: "lawn-care-landscaping",
     navLabel: "Lawn care companies",
     blurb: "Truck and trailer decals, yard signs, estimate pads and door hangers.",
-    metaTitle: "Lawn Care Truck Decals and Yard Signs, Columbus Ohio",
+    metaTitle: "Lawn Care Truck Decals, Yard Signs and Door Hangers",
     metaDescription:
-      "Truck and trailer decals, yard signs, estimate pads and door hangers for Columbus lawn care and landscaping crews. Truck door decal kits start at $99.",
-    h1: "Truck decals, yard signs and estimate pads for Columbus lawn crews",
+      "Truck and trailer decals, yard signs, estimate pads and door hangers for lawn care and landscaping crews. Truck door decal kits start at $99.",
+    h1: "Truck decals, yard signs and estimate pads for lawn crews",
     lede: "You're already on the street where your next customer lives. Let them read your number.",
     look: "trade",
     hero: { src: "/assets/decal-opt-equipment.jpg", alt: "Red riding mower on a trailer ramp with a white Unit 12 and phone number decal" },
@@ -170,7 +170,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     sections: [
       {
         heading: "Order in the slow months",
-        body: "Spring hits fast in Central Ohio. Once the grass starts growing, you won't have time to chase print. Get shirts, signs and door hangers on the shelf in the winter.\n\nTime the message to the season. Spring signups go out in late winter, fall cleanup in late summer, and snow removal before the first storm. One offer per piece.",
+        body: "Spring hits fast. Once the grass starts growing, you won't have time to chase print. Get shirts, signs and door hangers on the shelf in the winter.\n\nTime the message to the season. Spring signups go out in late winter, fall cleanup in late summer, and snow removal before the first storm. One offer per piece.",
       },
       {
         heading: "The trailer is your biggest sign",
@@ -192,8 +192,8 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     blurb: "Fleet decal sets, USDOT and unit numbers, delivery tickets and dock signs.",
     metaTitle: "Delivery Tickets, Dock Signs and Fleet Decals, Columbus",
     metaDescription:
-      "Fleet decal sets, USDOT and unit numbers, delivery tickets and dock signs for Columbus fleets. Sets for 5 trucks from $645, one numbered bag per truck.",
-    h1: "Delivery tickets, dock signs and fleet decals in Columbus",
+      "Fleet decal sets, USDOT and unit numbers, delivery tickets and dock signs for service fleets. Sets for 5 trucks from $645, one numbered bag per truck.",
+    h1: "Delivery tickets, dock signs and fleet decals",
     lede: "Truck 14 should look like truck 3. We keep the layout on file, so the newest one matches the oldest one.",
     look: "wide",
     hero: { src: "/photos/diy/fleet.jpg", alt: "Five white vans numbered 07 to 11, each with the North Fork Plumbing logo, against a red wall" },
@@ -249,10 +249,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     slug: "auto-dealers",
     navLabel: "Auto dealers",
     blurb: "Lot banners and flags, service door hours, staff polos and buyer gifts.",
-    metaTitle: "Car Dealer Banners, Flags and Lot Signs in Columbus",
+    metaTitle: "Car Dealer Banners, Feather Flags and Lot Signs, From $39",
     metaDescription:
-      "Lot banners, feather flags, service door lettering, staff polos and buyer gifts for Columbus car dealers. 3 x 6 ft vinyl banners start at $39.",
-    h1: "Banners, flags and service door signs for Columbus car dealers",
+      "Lot banners, feather flags, service door lettering, staff polos and buyer gifts for car dealers. 3 x 6 ft vinyl banners start at $39. Free quote.",
+    h1: "Banners, flags and service door signs for car dealers",
     lede: "Drivers pass your lot at speed. They get a second or two, so use big words and one message.",
     look: "wide",
     hero: { src: "/assets/industry-auto.jpg", alt: "Cars parked outside a lit glass showroom at dusk" },
@@ -292,7 +292,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     sections: [
       {
         heading: "Before you flag the whole frontage",
-        body: "Check the local sign code first. Some Central Ohio cities limit banners and flags by size or by how many days they can stay up.\n\nKeep one set that works all year, then swap a banner for each sale. Feather flags go in the grass on a stake or on a base on pavement, so tell us which you have.",
+        body: "Check the local sign code first. Some cities limit banners and flags by size or by how many days they can stay up.\n\nKeep one set that works all year, then swap a banner for each sale. Feather flags go in the grass on a stake or on a base on pavement, so tell us which you have.",
       },
       {
         heading: "Working inside brand standards",
@@ -312,10 +312,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     slug: "real-estate",
     navLabel: "Real estate agents",
     blurb: "Open house signs, business cards, just listed postcards and car magnets.",
-    metaTitle: "Open House Signs, Cards and Mailers for Columbus Agents",
+    metaTitle: "Open House Signs, Cards and Mailers for Real Estate Agents",
     metaDescription:
-      "Open house signs, business cards, just listed postcards and car magnets for Columbus real estate agents and teams. 10 yard signs from $95, stakes included.",
-    h1: "Open house signs, cards and mailers for Columbus agents",
+      "Open house signs, business cards, just listed postcards and car magnets for real estate agents and teams. 10 yard signs from $95, stakes included.",
+    h1: "Open house signs, cards and mailers for agents",
     lede: "People meet you on a sign, a card and a postcard before they shake your hand. Make them match.",
     look: "split",
     hero: { src: "/assets/industry-realestate.jpg", alt: "Blue Open House sign with a white arrow in front of a house" },
@@ -354,7 +354,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     sections: [
       {
         heading: "Open house signs that get people to the door",
-        body: "A lot of open house traffic comes from people who see a sign and turn. Keep each one simple: Open House, an arrow and your name. Make the arrow big and the words bigger.\n\nFollow your brokerage's rules and the local rules on signs near the road. Some Central Ohio communities and homeowner associations limit where they can go and how long they can stay.",
+        body: "A lot of open house traffic comes from people who see a sign and turn. Keep each one simple: Open House, an arrow and your name. Make the arrow big and the words bigger.\n\nFollow your brokerage's rules and the local rules on signs near the road. Some communities and homeowner associations limit where they can go and how long they can stay.",
       },
       {
         heading: "Switching brokerages?",
@@ -374,10 +374,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     slug: "dental",
     navLabel: "Dental practices",
     blurb: "Door lettering, appointment cards and referral pieces for dental offices.",
-    metaTitle: "Dental Office Door Lettering and Cards in Columbus, Ohio",
+    metaTitle: "Dental Office Door Lettering, Cards and Referral Pads",
     metaDescription:
-      "Door lettering, appointment cards, referral pads and staff polos for Columbus dental offices. Door kits from $99, 500 business cards from $29.",
-    h1: "Door lettering, cards and referral pads for Columbus dental offices",
+      "Door lettering, appointment cards, referral pads and staff polos for dental offices. Door kits from $99, 500 business cards from $29. Free quote.",
+    h1: "Door lettering, cards and referral pads for dental offices",
     lede: "A new patient sees the door first, then the card you hand them on the way out.",
     look: "office",
     hero: { src: "/assets/dental-printed-materials.jpg", alt: "A white card with a tooth logo beside a card with lines for the next visit" },
@@ -436,10 +436,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     slug: "medical-specialty",
     navLabel: "Medical practices",
     blurb: "Window lettering, frosted glass, patient forms and referral folders.",
-    metaTitle: "Medical Office Window Lettering and Forms in Columbus",
+    metaTitle: "Medical Office Window Lettering, Forms and Folders",
     metaDescription:
-      "Window lettering, frosted glass, patient forms, cards and referral folders for Columbus clinics, chiropractors, PT offices and specialists. Quote in 24 hours.",
-    h1: "Window lettering, patient forms and referral folders for Columbus clinics",
+      "Window lettering, frosted glass, patient forms, cards and referral folders for clinics, chiropractors, PT offices and specialists. Quote in 24 hours.",
+    h1: "Window lettering, patient forms and referral folders for clinics",
     lede: "For clinics, chiropractors, physical therapists, vets and specialists. Start with the glass, then fix the paper.",
     look: "wide",
     hero: { src: "/assets/industry-medical.jpg", alt: "Four people in business clothes and scrubs around a laptop" },
@@ -499,10 +499,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     slug: "food-and-beverage",
     navLabel: "Restaurants and food shops",
     blurb: "Hours on the door, menus, banners and staff shirts for restaurants and shops.",
-    metaTitle: "Restaurant Door Hours, Menus and Banners in Columbus",
+    metaTitle: "Restaurant Door Hours, Menus, Banners and Staff Shirts",
     metaDescription:
-      "Hours on the door, menus, banners, coasters and staff shirts for Columbus restaurants, bakeries, bars and food trucks. New door hours decal from $55.",
-    h1: "Door hours, menus and banners for Columbus restaurants",
+      "Hours on the door, menus, banners, coasters and staff shirts for restaurants, bakeries, bars and food trucks. New door hours decal from $55.",
+    h1: "Door hours, menus and banners for restaurants",
     lede: "David ran a brewery and restaurants before this, so we know how often the hours and the menu change.",
     look: "split",
     hero: { src: "/photos/diy/sd.jpg", alt: "White store hours going on a bakery door by hand" },

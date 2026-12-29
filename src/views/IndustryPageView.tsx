@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { IndustryFirst, IndustryPage } from "@/content/types";
 import { PRICES, formatPrice } from "@/content/prices";
 import { quoteHrefForIndustry } from "@/content/quote";
+import { INSTALLS, SHIPS } from "@/content/area";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
 import { cn } from "@/lib/utils";
 import TryName from "@/components/diy/TryName";
@@ -112,6 +113,9 @@ export default function IndustryPageView({ page }: { page: IndustryPage }) {
         <Crumbs items={crumbs.map((c, i) => ({ name: c.name, href: i < crumbs.length - 1 ? c.path : undefined }))} />
         <h1 className="max-w-[20ch] text-[clamp(2.3rem,5.2vw,4.4rem)] md:max-w-none">{page.h1}</h1>
         <p className="mt-6 max-w-[54ch] text-[1.2rem] leading-relaxed text-body">{page.lede}</p>
+        <p className="mt-4 max-w-[54ch] font-semibold">
+          {SHIPS} {INSTALLS}
+        </p>
       </section>
 
       <First page={page} />

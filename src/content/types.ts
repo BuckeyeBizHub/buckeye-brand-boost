@@ -50,11 +50,11 @@ export interface ProductPage {
   navLabel: string;
   /** One line for lists and menus (under 90 characters). */
   blurb: string;
-  /** <title>. 50 to 60 characters, what it is first, with Columbus. */
+  /** <title>. 50 to 60 characters, what it is first. Columbus only where people search for it (CLAUDE.md). */
   metaTitle: string;
   /** Meta description, 140 to 160 characters, with a starting price when there is one. */
   metaDescription: string;
-  /** What a person would say, with the product and Columbus in it. */
+  /** What a person would say, with the product in it. */
   h1: string;
   /** One or two short lines under the H1. */
   lede: string;

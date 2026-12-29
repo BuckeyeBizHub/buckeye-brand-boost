@@ -47,7 +47,7 @@ describe("the vehicle picked on the home page", () => {
   });
 });
 
-it("names only metro Columbus as our area", () => {
+it("names only metro Columbus as our install area", () => {
   expect(METRO.filter((t) => ["Delaware", "Newark", "Mount Vernon"].includes(t))).toEqual([]);
 });
 

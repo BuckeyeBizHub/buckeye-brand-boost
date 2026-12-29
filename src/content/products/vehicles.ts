@@ -27,9 +27,9 @@ export const VEHICLE_PAGES: ProductPage[] = [
     group: "vehicles",
     navLabel: "Fleet decal sets",
     blurb: "The same layout on every truck, with a numbered bag for each one.",
-    metaTitle: "Fleet Truck Decals and Unit Numbers in Columbus, Ohio",
+    metaTitle: "Fleet Truck Decals and Unit Numbers, 5 Trucks From $645",
     metaDescription: "Match every truck with decals your crew puts on: both doors, USDOT and unit numbers, one numbered bag per truck. 5 trucks from $645. Start with one.",
-    h1: "Fleet decal sets for Columbus service trucks",
+    h1: "Fleet decal sets for service trucks",
     lede: "The same layout on every truck, with its own numbered bag, unit number and USDOT. Your crew puts them on when a truck is parked.",
     layout: "decal",
     hero: {

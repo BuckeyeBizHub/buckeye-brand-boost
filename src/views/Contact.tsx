@@ -90,8 +90,8 @@ export default function Contact() {
               <div className="grid grid-cols-[6.5rem_1fr] border-t-[3px] border-ink py-3.5">
                 <dt>Where</dt>
                 <dd>
-                  Based in Columbus, Ohio. No walk-in shop. We do it by phone and email, and your order ships to your door.
-                  Installing decals is available around Columbus, including Dublin, Westerville, Gahanna, Hilliard and
+                  Based in Columbus, Ohio. No walk-in shop. We do it by phone and email, and we ship anywhere in
+                  the US. We install decals around Columbus only, including Dublin, Westerville, Gahanna, Hilliard and
                   Grove City.
                 </dd>
               </div>
