@@ -34,6 +34,13 @@ The site update is live (2026-12-29, PRs #58 to #61).
     is still no number of years on the site.
 - 2026-12-29 (vehicle pages): PR #61. Published on David's word. Waiting on David:
   starting prices, and whether the shops do removable vinyl and single carts.
+- 2026-12-29 (analytics): branch claude/analytics-first-view. NOT published: waits for
+  PUBLISH.
+  - Google Analytics missed the first page of most visits (235 of 346 since Oct 9 show
+    no landing page). The gtag snippet now runs before React, so the first page counts.
+  - After it is live: check in Analytics that "(not set)" drops on the Landing page report.
+- 2026-12-29 (vehicle pages): branch claude/vehicle-pages. NOT published: waits for
+  PUBLISH.
   - New pages: /trailer-decals, /boat-lettering, /golf-cart-decals (ATVs are a
     section on it). Home tiles, the home list, truck lettering, fleet, lawn care
     and construction link to them. Copy lives in src/content/products/rides.ts.
