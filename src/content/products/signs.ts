@@ -588,6 +588,7 @@ export const SIGN_PAGES: ProductPage[] = [
         name: "Table throws and runners",
         detail: "Printed covers for 6 ft and 8 ft tables. Your name on the front, and the boxes underneath stay out of sight.",
         art: "cover",
+        href: "/custom-table-covers",
       },
       {
         name: "Backdrops and fabric walls",
@@ -661,7 +662,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         q: "Do you sell table throws for trade shows?",
-        a: "Yes. Printed table throws and runners for 6 ft and 8 ft tables, fitted or draped. Tell us your table size and we'll match it.",
+        a: "Yes. Printed table throws and runners for 6 ft and 8 ft tables, fitted or draped. The [table covers](/custom-table-covers) page has the sizes.",
       },
       {
         q: "How far ahead should you order trade show displays?",
@@ -670,6 +671,125 @@ export const SIGN_PAGES: ProductPage[] = [
     ],
     also: "Handouts for the table are on [flyers and brochures](/flyers-and-brochures) and [business cards](/business-cards-printing). Giveaways are on [promotional products](/promotional-products).",
     related: ["banners-and-flags", "promotional-products", "flyers-and-brochures", "custom-apparel"],
+  },
+  {
+    slug: "custom-table-covers",
+    group: "signs",
+    navLabel: "Custom table covers",
+    blurb: "Printed covers, throws and runners for 6 ft, 8 ft and high-top tables.",
+    metaTitle: "Custom Table Covers and Tablecloths With Your Logo",
+    metaDescription: "Custom table covers for 6 ft and 8 ft tables, printed with your logo. Draped throws, fitted and stretch covers, runners and high-tops. Shipped across the US.",
+    h1: "Custom table covers with your logo on the front",
+    lede: "A folding table looks like a folding table until you cover it. Tell us 6 ft or 8 ft and send your logo. You see a proof before we print.",
+    layout: "event",
+    art: "cover",
+    hero: {
+      src: "/assets/tents-table-throws-bar-rails.jpg",
+      alt: "A black table throw printed with the red Buckeye Biz Hub logo, next to a high-top table cover and a banner",
+    },
+    optionsTitle: "Throw, fitted, stretch or runner?",
+    options: [
+      {
+        name: "Draped table throw",
+        detail: "A printed cloth that hangs loose to the floor, with folds at the corners. It goes on fast and folds up small.",
+        image: {
+          src: "/assets/tents-table-throws-bar-rails.jpg",
+          alt: "Outdoor booth with a black table throw, a high-top table cover, tents and a banner, all with the Buckeye Biz Hub logo",
+          pos: "45% 80%",
+        },
+      },
+      {
+        name: "Fitted table cover",
+        detail: "Sewn to the shape of the table with square corners, so there's no loose cloth to trip on. Order it for the exact table you use.",
+        art: "cover",
+      },
+      {
+        name: "Stretch table cover",
+        detail: "Snug, stretchy fabric that hooks under the table legs and pulls smooth. It fits one table size only.",
+      },
+      {
+        name: "Table runner",
+        detail: "A printed strip down the middle of the table. Put it over a plain cloth you already own.",
+      },
+      {
+        name: "High-top cover",
+        detail: "A stretch cover for a cocktail table, to match the main table.",
+      },
+      {
+        name: "The rest of the booth",
+        detail: "A banner beside the table and a backdrop behind it, in the same colors.",
+        href: "/trade-show-displays",
+      },
+    ],
+    how: {
+      title: "On the table in three moves",
+      steps: [
+        ["Shake it out", "Pack it rolled or loosely folded and you'll have fewer creases to deal with."],
+        ["Center the logo", "Stand where your customers will stand. Line the logo up with the middle of the table."],
+        ["Pull it square", "Even up the sides, then slide your boxes underneath."],
+      ],
+      where: "Trade shows, job fairs, farmers markets, school events and front lobbies.",
+    },
+    choose: {
+      title: "Which table cover should you order?",
+      rows: [
+        ["You borrow a different table every time", "A draped throw. It's the most forgiving"],
+        ["You always use the same table", "Fitted or stretch"],
+        ["You sit behind the table", "An open back, so your knees and your boxes have room"],
+        ["People walk all the way around it", "A full cover that hangs on all four sides"],
+        ["You already own a plain tablecloth", "A runner with your logo"],
+        ["It's windy", "Fitted or stretch, and [a tent](/event-tents) with weights on every leg"],
+      ],
+    },
+    sections: [
+      {
+        heading: "What size table cover do you need?",
+        body: "Measure the table before you order. Most folding tables are 30 inches deep and about 30 inches high. A 6 ft table is 72 x 30 inches on top. An 8 ft table is 96 x 30 inches.\n\nFor a cloth that reaches the floor on all four sides, that works out to about 132 x 90 inches for a 6 ft table and 156 x 90 inches for an 8 ft table.\n\nSome tables are only 24 inches deep, and classroom tables are often that size. A fitted or stretch cover made for 30 inches will be loose on one. Send us the length, depth and height and we'll order for your table.",
+      },
+      {
+        heading: "Open back or full cover?",
+        body: "An open back covers the top, the front and both ends. The back stays open, so you can sit down, reach your boxes and keep a cooler under there.\n\nA full cover hangs to the floor on all four sides. Pick it when the table sits out in the room and people can see the back.",
+      },
+      {
+        heading: "Where the logo goes",
+        body: "Put it on the front, and keep it high. The lower half disappears once people stand close to the table.\n\nYour name should be readable from across the aisle. A phone number or a web address can go under it, but leave the list of services for [the banner](/trade-show-displays) or [a flyer](/flyers-and-brochures).\n\nThe whole cloth can be printed in your color, or we can print the logo on a solid one. A dark cloth hides coffee better than a white one.",
+      },
+    ],
+    send: [
+      "6 ft, 8 ft or high-top, and how many tables",
+      "Table depth and height, if you can measure it",
+      "Your logo and the color you want the cloth",
+      "The day you need it in hand, and where it ships",
+    ],
+    faqs: [
+      {
+        q: "How much does a custom table cover cost?",
+        a: "It depends on the table size, the style and how much of the cloth is printed. Send us the table size and your logo and we'll send a price.",
+      },
+      {
+        q: "What size tablecloth fits a 6 ft table?",
+        a: "About 132 x 90 inches to reach the floor on all four sides. That's for a table 72 x 30 inches on top and 30 inches high.",
+      },
+      {
+        q: "What size tablecloth fits an 8 ft table?",
+        a: "About 156 x 90 inches to reach the floor on all four sides. That's for a table 96 x 30 inches on top and 30 inches high.",
+      },
+      {
+        q: "Can you sit behind a table with a cover on it?",
+        a: "Yes, with an open back. It covers the top, the front and both ends, and leaves the back clear for your legs and your boxes.",
+      },
+      {
+        q: "Can you wash a printed table cover?",
+        a: "Most printed polyester covers can be washed cold on gentle and dried on low. Steam out the wrinkles. Check the care label on yours first.",
+      },
+      {
+        q: "Does a table cover have to be flame retardant?",
+        a: "Some convention centers and schools ask for it. Check your exhibitor kit, and tell us before you order so we can pick the right fabric.",
+      },
+    ],
+    also: "Outdoors? Match it to [a printed tent](/event-tents). Need something to set on it? See [business cards](/business-cards-printing) and [promotional products](/promotional-products).",
+    related: ["trade-show-displays", "event-tents", "banners-and-flags", "promotional-products"],
+    industries: ["food-and-beverage", "real-estate", "dental"],
   },
   {
     slug: "canvas-and-wall-art",
@@ -782,7 +902,7 @@ export const SIGN_PAGES: ProductPage[] = [
     group: "signs",
     navLabel: "Custom event tents",
     blurb: "10 x 10 pop-up canopy tents printed with your logo for festivals, games and shows.",
-    metaTitle: "Custom Event Tents and Table Covers With Your Logo",
+    metaTitle: "Custom 10 x 10 Event Tents, Printed With Your Logo",
     metaDescription: "Custom 10 x 10 pop-up tents printed with your logo for festivals, markets, games and outdoor shows. Frame, canopy, carry bag and table covers too.",
     h1: "Event tents for festivals, games and shows",
     lede: "One order for the whole booth: the tent, the table cover, the flag and the banner, all in your colors.",
@@ -803,6 +923,7 @@ export const SIGN_PAGES: ProductPage[] = [
         name: "Table covers",
         detail: "A printed cover for the front of the booth, so your name shows at eye level too.",
         art: "cover",
+        href: "/custom-table-covers",
       },
       {
         name: "Replacement canopy",

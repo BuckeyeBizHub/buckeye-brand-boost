@@ -66,7 +66,7 @@ export const CATALOG: CatalogGroup[] = [
     id: "banners",
     label: "Banners, tents and displays",
     note: "For a fence, a curb, a field or a booth.",
-    slugs: ["banners-and-flags", "event-tents", "trade-show-displays"],
+    slugs: ["banners-and-flags", "event-tents", "custom-table-covers", "trade-show-displays"],
   },
   {
     id: "signs",
