@@ -87,7 +87,7 @@ function Head({ page, layout, crumbs }: { page: ProductPage; layout: ProductLayo
           </div>
         </section>
         {page.art ? (
-          <TryName art={page.art} className="[&_.tn_svg]:h-[88vw] [&_.tn_svg]:md:h-[min(46vw,640px)]" />
+          <TryName art={page.art} className={cn("[&_.tn_svg]:md:h-[min(46vw,820px)]", page.art === "banner" ? "[&_.tn_svg]:h-[62vw]" : "[&_.tn_svg]:h-[80vw]")} />
         ) : (
           <Photo img={page.hero} sizes="100vw" eager className="aspect-[4/3] md:aspect-[21/9] md:max-h-[620px]" />
         )}

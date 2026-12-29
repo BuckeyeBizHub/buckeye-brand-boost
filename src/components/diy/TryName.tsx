@@ -7,10 +7,10 @@ import { useTypedName } from "./useTypedName";
 /** Photo, full view, and the closer crop phones get. */
 const PICTURE: Record<ArtId, { src: string; w: number; h: number; view: string; phone: string; alt: string }> = {
   truck: { src: "a1", w: 1700, h: 730, view: "0 0 1402 730", phone: "360 130 700 560", alt: "A white work truck with your business name and phone number on the door" },
-  door: { src: "glass", w: 1700, h: 730, view: "250 40 1200 690", phone: "530 60 640 640", alt: "A shop door with your business name, hours and phone number on the glass" },
+  door: { src: "glass", w: 1700, h: 730, view: "250 40 1200 690", phone: "370 40 960 690", alt: "A shop door with your business name, hours and phone number on the glass" },
   banner: { src: "banner", w: 1700, h: 730, view: "150 0 1400 730", phone: "340 40 1020 650", alt: "A banner on a chain-link fence with your business name and phone number" },
   tent: { src: "tent", w: 1700, h: 730, view: "150 0 1400 730", phone: "430 20 840 690", alt: "An event tent, back wall and table cover with your business name" },
-  "yard-sign": { src: "yard", w: 1700, h: 730, view: "150 0 1400 730", phone: "480 40 740 640", alt: "A yard sign on a lawn with your business name and phone number" },
+  "yard-sign": { src: "yard", w: 1700, h: 730, view: "150 0 1400 730", phone: "360 40 980 650", alt: "A yard sign on a lawn with your business name and phone number" },
   print: { src: "card", w: 1700, h: 730, view: "150 0 1400 730", phone: "470 90 760 560", alt: "A stack of business cards with your business name and phone number" },
   form: { src: "form", w: 1200, h: 800, view: "0 0 1200 800", phone: "180 60 760 640", alt: "A three-part work order pad with your business name at the top" },
   shirt: { src: "shirt", w: 1700, h: 730, view: "150 0 1400 730", phone: "500 0 700 640", alt: "A black work shirt with your business name on the chest" },
