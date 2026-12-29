@@ -40,6 +40,14 @@ describe("the vehicle picked on the home page", () => {
     const sent = parseQuote({ ...good, product: "truck", source: "home-boat" });
     expect(sent.ok && sent.request.need).toBe("Boat decals");
   });
+  it("counts the trailer, boat and golf cart pages as a pick", () => {
+    for (const [slug, need] of [["trailer-decals", "Trailer decals"], ["boat-lettering", "Boat decals"], ["golf-cart-decals", "Golf cart or ATV decals"]]) {
+      const source = new URL(quoteHrefFor(slug), "https://x.test").searchParams.get("source")!;
+      expect(describeSource(source)).toBe(need);
+      const sent = parseQuote({ ...good, product: "truck", source });
+      expect(sent.ok && [sent.request.need, sent.request.source]).toEqual([need, `page-${slug}`]);
+    }
+  });
   it("ignores a made-up vehicle, or one left over from another product", () => {
     for (const bad of ["home-spaceship", "home-constructor", "home-", "boat"]) expect(vehicleFrom(bad)).toBeNull();
     const other = parseQuote({ ...good, source: "home-boat" });

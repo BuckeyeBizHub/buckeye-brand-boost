@@ -259,14 +259,14 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "Do you make DOT number decals?",
-        a: "Yes. DOT and MC number lettering for trucks and trailers is on our truck lettering page, along with door lettering for your company name and phone.",
+        a: "Yes. DOT and MC numbers are on our [truck lettering](/vehicle-lettering) page, along with door lettering for your company name and phone.",
       },
       {
         q: "Do you design stickers?",
         a: "Yes. Send your logo and an idea of the shape. You'll see and approve a proof before anything prints.",
       },
     ],
-    also: "For names on doors, see [truck lettering](/vehicle-lettering). For stickers on a roll that go on equipment you service, see [labels](/custom-labels).",
+    also: "For names on doors, see [truck lettering](/vehicle-lettering). For a hull, see [boat lettering and numbers](/boat-lettering). For stickers on a roll that go on equipment you service, see [labels](/custom-labels).",
     related: ["custom-labels", "vehicle-lettering", "window-graphics", "wall-and-floor-graphics"],
     industries: ["construction", "roofing", "fleet-and-logistics", "food-and-beverage"],
   },
@@ -324,6 +324,7 @@ export const LABEL_PAGES: ProductPage[] = [
           src: "/photos/diy/trailer-name.jpg",
           alt: "A white enclosed trailer with a large North Fork Plumbing logo and phone number on the side",
         },
+        href: "/trailer-decals",
       },
       {
         name: "Boats",
@@ -332,6 +333,7 @@ export const LABEL_PAGES: ProductPage[] = [
           src: "/photos/diy/boat-name.jpg",
           alt: "A white boat on a trailer with registration numbers and the North Fork Plumbing logo on the hull",
         },
+        href: "/boat-lettering",
       },
       {
         name: "Golf carts and ATVs",
@@ -340,6 +342,7 @@ export const LABEL_PAGES: ProductPage[] = [
           src: "/photos/diy/cart-name.jpg",
           alt: "A white golf cart with the North Fork Plumbing logo on the cargo box",
         },
+        href: "/golf-cart-decals",
       },
       {
         name: "Back glass",
@@ -408,7 +411,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "Can you letter a trailer or box truck?",
-        a: "Yes. Trailers and box trucks have big flat panels, which makes them a great spot for your name and phone in large letters. Send the panel size and a photo and we'll lay it out.",
+        a: "Yes. Trailers and box trucks have big flat panels, which makes them a great spot for your name and phone in large letters. Start with [trailer decals](/trailer-decals), or send the panel size and a photo.",
       },
       {
         q: "What size do DOT numbers need to be?",

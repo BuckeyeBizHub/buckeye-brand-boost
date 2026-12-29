@@ -15,6 +15,18 @@ The site update is live (2026-12-29, PRs #58, #59 and #60).
 
 ## Outputs
 
+- 2026-12-29 (vehicle pages): branch claude/vehicle-pages. NOT published: waits for
+  PUBLISH.
+  - New pages: /trailer-decals, /boat-lettering, /golf-cart-decals (ATVs are a
+    section on it). Home tiles, the home list, truck lettering, fleet, lawn care
+    and construction link to them. Copy lives in src/content/products/rides.ts.
+  - Their "Get a price" links count as picking the vehicle in the quote form.
+  - Boat number rules come from 33 CFR 173.27 and Ohio 1501:47-1-07, both linked.
+  - US searches a month (Semrush): boat registration numbers 3,600, boat decals
+    2,900, boat lettering 1,900, golf cart decals 1,000, trailer decals 720, ATV
+    decals 210. No prices on the pages yet.
+  - Next: car magnets (size chart, a real magnet photo) and window decals (how to
+    measure, store hours, frosted logos). Then custom table covers.
 - 2026-12-29 (ships anywhere): PR #60. Published on David's word. Live check:
   100 pages load, the shipping line is on 56 pages.
   - "We're in Columbus, Ohio, and we ship anywhere in the US" on every product
