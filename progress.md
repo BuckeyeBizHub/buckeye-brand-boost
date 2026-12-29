@@ -11,12 +11,12 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 and #59).
+The site update is live (2026-12-29, PRs #58, #59 and #60).
 
 ## Outputs
 
-- 2026-12-29 (ships anywhere): branch claude/ship-us. NOT published: waits for
-  PUBLISH.
+- 2026-12-29 (ships anywhere): PR #60. Published on David's word. Live check:
+  100 pages load, the shipping line is on 56 pages.
   - "We're in Columbus, Ohio, and we ship anywhere in the US" on every product
     and industry page. Install pages add "We only install around Columbus."
     Both lines are in src/content/area.ts.
