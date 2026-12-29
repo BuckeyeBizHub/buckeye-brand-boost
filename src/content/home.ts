@@ -7,7 +7,7 @@
 import { from, PHOTO } from "./diy-kits";
 import type { ArtId } from "@/components/diy/name-art";
 import { PRICES, type PriceKey } from "./prices";
-import type { QuoteProduct } from "./quote";
+import type { QuoteProduct, Vehicle } from "./quote";
 
 const DIY = (name: string) => `/photos/diy/${name}.webp`;
 const each = (key: PriceKey) => `from $${PRICES[key].from} each`;
@@ -115,7 +115,7 @@ export const CHOICES: Choice[] = [
     viewWidth: 1402,
     title: "Save money. You can do this.",
     steps: ["Clean the spot and tape the decal up.", "Peel off the backing and press it down.", "If there's transfer tape on top, peel it off last."],
-    save: { you: from("kit-truck-doors"), us: from("door-lettering"), note: "One truck, both doors." },
+    save: { you: from("kit-truck-doors"), us: from("door-lettering"), note: "One truck, both doors, logo included." },
     promise: RECUT,
     button: { label: `Truck door kits ${from("kit-truck-doors")}`, href: KITS_PAGE },
     photo: {
@@ -256,12 +256,13 @@ export const PROMISES: [string, string][] = [
 
 // ---------------------------------------------------------------- everything, with prices
 
-export const PRINT_LIST: { href: string; name: string; note: string }[] = [
+/** `ask` sets the quote form below the list, so nobody has to say it twice. */
+export const PRINT_LIST: { href: string; name: string; note: string; ask?: { product: QuoteProduct; vehicle?: Vehicle } }[] = [
   { href: KITS_PAGE, name: "Truck and van decals", note: `kits ${from("kit-truck-doors")}` },
   { href: "/fleet-decals", name: "Fleet decal sets", note: `5 trucks ${from("kit-fleet-5")}` },
-  { href: ASK, name: "Trailers", note: GET },
-  { href: ASK, name: "Boat names and numbers", note: GET },
-  { href: ASK, name: "Golf carts and ATVs", note: GET },
+  { href: ASK, name: "Trailers", note: GET, ask: { product: "truck", vehicle: "trailer" } },
+  { href: ASK, name: "Boat names and numbers", note: GET, ask: { product: "truck", vehicle: "boat" } },
+  { href: ASK, name: "Golf carts and ATVs", note: GET, ask: { product: "truck", vehicle: "cart-or-atv" } },
   { href: "/event-tents", name: "Tents, flags and backdrops", note: GET },
   { href: "/banners-and-flags", name: "Banners", note: `3 x 6 ft ${from("vinyl-banner")}` },
   { href: "/yard-signs-and-signage", name: "Yard signs", note: `10 ${from("yard-signs")}` },
@@ -272,13 +273,13 @@ export const PRINT_LIST: { href: string; name: string; note: string }[] = [
   { href: "/decals-and-stickers", name: "Decals and stickers", note: `100 ${from("vinyl-decals")}` },
   { href: "/custom-labels", name: "Labels on a roll", note: `1,000 ${from("roll-labels")}` },
   { href: "/car-magnets", name: "Car magnets", note: pair("car-magnets") },
-  { href: ASK, name: "Logo design", note: GET },
+  { href: ASK, name: "Logo design", note: GET, ask: { product: "other" } },
   { href: "/window-graphics", name: "Window lettering", note: `kits ${from("kit-shop-door")}` },
   { href: "/services", name: "Everything else", note: "see the list" },
 ];
 
 export const SEND_STEPS: { name: string; text: string; img: string; alt: string }[] = [
-  { name: "Send it.", text: "A logo, an old form, a photo of the door. Even a napkin.", img: DIY("napkin"), alt: "A logo idea and phone number sketched in pen on a paper napkin" },
+  { name: "Send it.", text: "A logo, an old form, a photo of the door. Even a napkin. Logo design is priced separately.", img: DIY("napkin"), alt: "A logo idea and phone number sketched in pen on a paper napkin" },
   { name: "Approve the proof.", text: "We lay it out. You tell us what to fix.", img: DIY("proof"), alt: "A proof sheet showing the North Fork Plumbing logo on a truck door with its size and colors" },
   { name: "It ships to you.", text: "Ready to hang, hand out or put on.", img: PHOTO("t1"), alt: "A finished truck door kit: two decals, the tools and the step cards" },
 ];

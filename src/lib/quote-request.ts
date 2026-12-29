@@ -1,4 +1,4 @@
-import { quoteProduct, isQuoteProduct } from "@/content/quote";
+import { quoteProduct, isQuoteProduct, VEHICLES, vehicleFrom } from "@/content/quote";
 
 /** What David gets for each request. Plain names, so the email reads straight. */
 export interface QuoteRequest {
@@ -50,6 +50,7 @@ export function parseQuote(body: unknown, now = new Date()): Parsed {
   if (file && !isOurUpload(file.url)) return { ok: false, error: "Nothing was sent. The file didn't come through. Try it again." };
   const source = str(b.source, 200);
   const page = str(b.page, 80);
+  const vehicle = b.product === "truck" ? vehicleFrom(source) : null;
 
   return {
     ok: true,
@@ -57,7 +58,7 @@ export function parseQuote(body: unknown, now = new Date()): Parsed {
       name,
       email,
       phone,
-      need: quoteProduct(b.product).label,
+      need: vehicle ? `${VEHICLES[vehicle].name} decals` : quoteProduct(b.product).label,
       size: str(b.size, 200),
       note: str(b.note, 3000),
       reorder: b.reorder === true ? "Yes" : "No",

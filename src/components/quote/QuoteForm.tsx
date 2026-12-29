@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { FILE_ACCEPT, MAX_FILE_MB, QUOTE_PRODUCTS, isQuoteProduct, quoteProduct, type QuoteProduct } from "@/content/quote";
+import { FILE_ACCEPT, MAX_FILE_MB, QUOTE_PRODUCTS, isQuoteProduct, quoteProduct, VEHICLES, vehicleFrom, vehicleSource, type QuoteProduct, type Vehicle } from "@/content/quote";
 import { describeSource, WRAP_REPLY } from "@/content/diy-kits";
 import { trackQuoteLead } from "@/lib/tracking";
 import { useProductPick } from "./ProductPick";
@@ -17,6 +17,7 @@ export default function QuoteForm() {
   const home = useProductPick();
   const [own, setOwn] = useState<QuoteProduct | "">("");
   const [picked, setPicked] = useState<string | null>(null);
+  const [linked, setLinked] = useState<Vehicle | null>(null);
   const [state, setState] = useState<State>({ kind: "idle" });
   const [hasFile, setHasFile] = useState(false);
   const fileBox = useRef<HTMLInputElement>(null);
@@ -25,6 +26,9 @@ export default function QuoteForm() {
 
   const product = home?.product ?? own;
   const setProduct = home?.setProduct ?? setOwn;
+  // The vehicle counts only while the request is about vehicle decals.
+  const vehicle = home ? home.vehicle : product === "truck" ? linked : null;
+  const note = vehicle ? `${VEHICLES[vehicle].name} decals` : linked ? null : picked;
 
   // /contact?product=banner&source=... picks the product before they type.
   useEffect(() => {
@@ -34,6 +38,7 @@ export default function QuoteForm() {
     if (isQuoteProduct(p)) setOwn(p);
     source.current = q.get("source");
     setPicked(describeSource(source.current));
+    setLinked(vehicleFrom(source.current));
   }, [home]);
 
   const say = (s: State) => {
@@ -77,7 +82,7 @@ export default function QuoteForm() {
           reach: text("reach"),
           reorder: data.get("re") === "on",
           company_site: text("company_site"),
-          source: source.current ?? undefined,
+          source: vehicle ? vehicleSource(vehicle) : linked ? undefined : (source.current ?? undefined),
           page: window.location.pathname,
           file: sent,
         }),
@@ -111,9 +116,9 @@ export default function QuoteForm() {
 
   return (
     <form id="qf" onSubmit={submit}>
-      {picked && (
+      {note && (
         <p className="pkd">
-          <b>{picked}</b>
+          <b>{note}</b>
           <span>This goes with your request.</span>
         </p>
       )}
@@ -134,7 +139,7 @@ export default function QuoteForm() {
       </label>
       <label>
         Size and how many
-        <input name="size" type="text" maxLength={200} placeholder={quoteProduct(product || "other").sizeHint} />
+        <input name="size" type="text" maxLength={200} placeholder={vehicle ? VEHICLES[vehicle].sizeHint : quoteProduct(product || "other").sizeHint} />
       </label>
       <label>
         A photo or file <i>if you have one</i>

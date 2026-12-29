@@ -117,7 +117,7 @@ export const PRICES: Record<PriceKey, StartingPrice> = {
   },
   "door-lettering": {
     item: "Truck or van door lettering",
-    spec: "Both doors, name and phone, cut vinyl, installed",
+    spec: "Both doors, name, phone and logo, cut vinyl, installed",
     from: 249,
     quantity: 1,
     installed: true,

@@ -80,6 +80,10 @@ Words and claims (David, Dec 29, 2026):
 - Don't use "DIY" in titles, menus or headings.
 - Installs are metro Columbus only. Never name Delaware, Newark, Mount Vernon or
   anywhere farther out as an install area.
+- "We check every proof", never "David checks every proof".
+- Installed truck doors (from $249) include the logo, same as the kits.
+- No number of years for how long decals last until David names the film the
+  kits use and we have its maker's data sheet.
 - Show the Google stars, never a review count. The rating lives in
   `src/content/reviews.ts`; check it once a month and never round up.
 

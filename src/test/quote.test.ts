@@ -1,9 +1,10 @@
 // @vitest-environment node
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { INDUSTRIES, PRODUCTS } from "@/content/catalog";
-import { CHOICES } from "@/content/home";
-import { describePage, isProductPage, isQuoteProduct, quoteHref, quoteHrefFor } from "@/content/quote";
+import { CHOICES, RIDES } from "@/content/home";
+import { describePage, isProductPage, isQuoteProduct, quoteHref, quoteHrefFor, VEHICLES, vehicleFrom, vehicleSource, type Vehicle } from "@/content/quote";
 import { describeSource } from "@/content/diy-kits";
+import { METRO } from "@/lib/schema";
 import { isOurUpload, parseQuote } from "@/lib/quote-request";
 import { SITE_ROUTES } from "@/lib/site-routes";
 import { POST } from "@/app/api/quote/route";
@@ -28,6 +29,26 @@ describe("quote links", () => {
     const hrefs = CHOICES.flatMap((c) => [c.button?.href, ...c.others.map((o) => o.href)]).filter(Boolean) as string[];
     expect(hrefs.filter((h) => h !== "#quote" && !SITE_ROUTES.includes(h.split("#")[0]))).toEqual([]);
   });
+});
+
+describe("the vehicle picked on the home page", () => {
+  it("goes through the link, the note and the request", () => {
+    for (const r of RIDES) expect(VEHICLES[r.id].name).toBe(r.name);
+    for (const v of Object.keys(VEHICLES) as Vehicle[]) expect(vehicleFrom(vehicleSource(v))).toBe(v);
+    expect(quoteHref("truck", vehicleSource("boat"))).toBe("/contact?product=truck&source=home-boat");
+    expect(describeSource("home-boat")).toBe("Boat decals");
+    const sent = parseQuote({ ...good, product: "truck", source: "home-boat" });
+    expect(sent.ok && sent.request.need).toBe("Boat decals");
+  });
+  it("ignores a made-up vehicle, or one left over from another product", () => {
+    for (const bad of ["home-spaceship", "home-constructor", "home-", "boat"]) expect(vehicleFrom(bad)).toBeNull();
+    const other = parseQuote({ ...good, source: "home-boat" });
+    expect(other.ok && other.request.need).toBe("Banners or flags");
+  });
+});
+
+it("names only metro Columbus as our area", () => {
+  expect(METRO.filter((t) => ["Delaware", "Newark", "Mount Vernon"].includes(t))).toEqual([]);
 });
 
 describe("quote request", () => {

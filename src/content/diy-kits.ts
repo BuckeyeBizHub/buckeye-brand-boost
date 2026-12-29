@@ -7,7 +7,7 @@
 // East Main Bakery are made up. Never describe them as customers or real jobs.
 
 import { PRICES, type PriceKey } from "./prices";
-import { describePage, quoteHref, type QuoteProduct } from "./quote";
+import { describePage, VEHICLES, vehicleFrom, quoteHref, type QuoteProduct } from "./quote";
 
 /** "from $99" for a price key. */
 export const from = (key: PriceKey) => `from $${PRICES[key].from.toLocaleString("en-US")}`;
@@ -273,6 +273,7 @@ export const KIT_FAQS: { q: string; a: string }[] = [
   { q: "How much is shipping?", a: "It depends on the size and where it's going. You see it on your price before you order." },
   { q: "What colors are there?", a: "Tell us the color or send your logo. You'll see it on your own door in the proof before anything is cut." },
   { q: "Who checks the spelling and the numbers?", a: "You do, on the proof. Read the name, phone and USDOT number out loud before you say yes. We cut what you approve." },
+  { q: "How long do the decals last?", a: "It depends on the vinyl, the color, the sun and how the truck gets washed. Wash by hand, keep the pressure washer off the edges, and they'll last longer." },
   { q: "Can the decals come off later?", a: "Yes. On factory paint, vinyl usually comes off with heat and a little patience. Repainted panels are less predictable, so ask us first." },
   { q: "Will a kit work on a trailer, a boat or a golf cart?", a: "Usually, if the spot is flat, smooth and clean. Send a photo and we'll tell you." },
 ];
@@ -303,6 +304,8 @@ const KIT_WORDS: Record<KitPick, string> = {
  */
 export function describeSource(source: string | null): string | null {
   if (!source) return null;
+  const vehicle = vehicleFrom(source);
+  if (vehicle) return `${VEHICLES[vehicle].name} decals`;
   const page = describePage(source);
   if (page) return page;
   const kit = source.match(/^diy-([a-z-]+)-(?:home|kits|wraps|fleet)$/);

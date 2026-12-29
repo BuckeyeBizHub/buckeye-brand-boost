@@ -10,6 +10,7 @@ import BackToTop from "@/components/BackToTop";
 import MobileCTABar from "@/components/MobileCTABar";
 import MetaPixel from "@/components/MetaPixel";
 import { META_DOMAIN_VERIFICATION } from "@/lib/tracking";
+import { METRO } from "@/lib/schema";
 import { SITE_URL } from "@/lib/structured-data";
 import "@/index.css";
 
@@ -57,9 +58,7 @@ const localBusiness = {
   },
   image: `${SITE_URL}/assets/product-collage-hero.jpg`,
   logo: `${SITE_URL}/assets/buckeye-logo.png`,
-  areaServed: ["Columbus", "Dublin", "Westerville", "Gahanna", "Hilliard", "Grove City", "Delaware", "Newark", "Mount Vernon"].map(
-    (name) => ({ "@type": "City", name }),
-  ),
+  areaServed: METRO.map((name) => ({ "@type": "City", name })),
   sameAs: [
     "https://www.facebook.com/BuckeyeBizHub",
   ],

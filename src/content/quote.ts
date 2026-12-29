@@ -19,6 +19,25 @@ export const QUOTE_PRODUCTS: { id: QuoteProduct; label: string; sizeHint: string
 export const isQuoteProduct = (v: unknown): v is QuoteProduct => QUOTE_PRODUCTS.some((p) => p.id === v);
 export const quoteProduct = (id: QuoteProduct) => QUOTE_PRODUCTS.find((p) => p.id === id)!;
 
+/** What the decals go on, when somebody picked a vehicle on the home page. */
+export const VEHICLES = {
+  truck: { name: "Truck", sizeHint: "Both doors on an F-150, 2 trucks" },
+  van: { name: "Van", sizeHint: "Both sides of a cargo van" },
+  trailer: { name: "Trailer", sizeHint: "Both sides, 16 ft trailer" },
+  cart: { name: "Golf cart", sizeHint: "Numbers for 12 carts" },
+  atv: { name: "ATV", sizeHint: "Both sides, 2 ATVs" },
+  "cart-or-atv": { name: "Golf cart or ATV", sizeHint: "Numbers for 12 carts" },
+  boat: { name: "Boat", sizeHint: "Numbers for both sides" },
+} as const;
+export type Vehicle = keyof typeof VEHICLES;
+
+/** The vehicle rides along in "source", which both quote forms save with the request. */
+export const vehicleSource = (v: Vehicle) => `home-${v}`;
+export function vehicleFrom(source: string | null | undefined): Vehicle | null {
+  const v = source?.match(/^home-([a-z-]+)$/)?.[1];
+  return v && Object.hasOwn(VEHICLES, v) ? (v as Vehicle) : null;
+}
+
 /** Which choice each product page opens the form with. A test checks that every product page is here. */
 const SLUGS: Partial<Record<QuoteProduct, string>> = {
   truck: "vehicle-lettering car-magnets fleet-decals",

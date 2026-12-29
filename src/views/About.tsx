@@ -145,8 +145,8 @@ export default function About() {
         <div className="grid gap-x-16 gap-y-5 border-y-[3px] border-ink py-9 md:grid-cols-[1fr_1.4fr]">
           <h2 className={H2}>Who does the work</h2>
           <p className="text-[1.25rem] leading-relaxed text-body">
-            David runs the day to day and checks your proof. He has help on the business side, and we use print partners we
-            trust to make the work.
+            David runs the day to day, and we check every proof. He has help on the business side, and we use print partners
+            we trust to make the work.
           </p>
         </div>
       </Band>

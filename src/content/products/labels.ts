@@ -303,7 +303,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         name: "Installed for you",
-        detail: "Don't want to do it? We put both doors on around Columbus and bring the tools.",
+        detail: "Don't want to do it? We put your name, phone and logo on both doors around Columbus, and we bring the tools.",
         image: {
           src: "/photos/diy/s5.jpg",
           alt: "A red squeegee pressing a decal flat on a white truck door",

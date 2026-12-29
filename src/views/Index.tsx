@@ -8,6 +8,7 @@ import { GoogleRating } from "@/components/site/GoogleRating";
 import NamePicker from "@/components/diy/NamePicker";
 import QuoteForm from "@/components/quote/QuoteForm";
 import { ProductPickProvider } from "@/components/quote/ProductPick";
+import AskLink from "@/components/quote/AskLink";
 import QuoteLink from "@/components/quote/QuoteLink";
 
 /** Home page. Words, prices and pictures come from src/content/home.ts. */
@@ -68,7 +69,7 @@ export default function Index() {
             <ul className="pr">
               {PRINT_LIST.map((x) => (
                 <li key={x.name}>
-                  {x.href.startsWith("#") ? <a href={x.href}>{x.name}</a> : <Link href={x.href}>{x.name}</Link>}
+                  {x.href.startsWith("#") ? <AskLink href={x.href} ask={x.ask}>{x.name}</AskLink> : <Link href={x.href}>{x.name}</Link>}
                   <span>{x.note}</span>
                 </li>
               ))}
@@ -93,8 +94,8 @@ export default function Index() {
           <div className="w qg">
             <div>
               <p className="dq">
-                David Stein checks every proof. He&apos;s run a brewery, a diner and a product company, so he&apos;s paid for
-                plenty of signs and shirts himself.
+                We check every proof. David Stein has run a brewery, a diner and a product company, so he&apos;s paid for plenty
+                of signs and shirts himself.
               </p>
               <p className="l">He knows what late or cheap costs you.</p>
               <div className="bs">
