@@ -11,12 +11,12 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #63).
+The site update is live (2026-12-29, PRs #58 to #64).
 
 ## Outputs
 
-- 2026-12-29 (header menus): draft PR, branch claude/header-menus. Not published.
-  Waiting on David's PUBLISH.
+- 2026-12-29 (header menus): PR #64. Published on David's word. Live check: all
+  105 pages have the menu, all 59 menu links load, menus work at five widths.
   - David's header-update.patch, applied as is on top of PR #63. Menus: Decals,
     Signs, Printing, Shirts, then Prices and About (under More on narrow screens).
   - Links come from catalog.ts, so window perf and window clings are in it already.
