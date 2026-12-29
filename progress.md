@@ -11,19 +11,19 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-In review: branch claude/site-update, waits for PUBLISH.
+The site update is live (2026-12-29, PR #58).
 
 ## Outputs
 
-- 2026-12-29 (site update): David's site-update.patch on branch
-  claude/site-update. NOT published: waits for PUBLISH.
+- 2026-12-29 (site update): David's site-update.patch, PR #58.
+  Published on his word. Live check: 100 pages load, forwards and /review work.
   - Home: six vehicles to pick from (truck, van, trailer, golf cart, ATV, boat),
     "You put it on" next to "We put it on" prices, pictures for the three steps,
     a Google stars badge with no review count.
   - /fleet-wraps moved to /fleet-decals (301). /vehicle-branding goes to
     /vehicle-lettering. Two old wrap posts are gone and forward to the fleet post.
   - /review opens Google's review box and /reviews opens the listing (302s). The
-    printed review card's QR code points to /review, so publish before printing.
+    printed review card's QR code points to /review, which works on the live site.
   - "Transfer tape", no "DIY" in titles or menus, installs are metro Columbus.
   - Merged by hand: content/blog-queue.md, because PR #57 landed first. Its new
     post now links to /fleet-decals.
