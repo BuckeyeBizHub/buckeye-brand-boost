@@ -384,3 +384,5 @@ himself" card, the phone card is dark ink, the duplicate clock card is gone,
 and the "how ordering works" band sits under the form. Draft PR, nothing
 live until PUBLISH. Open: the Fillout form inside the page still wears
 Fillout's blue default button; restyling it is a separate call.
+
+- 2026-12-29: Draft PR, custom wallpaper section on /wall-and-floor-graphics with the Founders Food Hall entry photo (David's photo, cropped 4:3 so the faint corner mark is out). Not a -real file: the job was done through Tridico with an outside printer, not by BBH alone. Open: photo permission, whether to name Founders, Tridico credit.

@@ -766,6 +766,14 @@ export const LABEL_PAGES: ProductPage[] = [
     },
     sections: [
       {
+        heading: "Custom wallpaper from an old photo",
+        body: "The entry wall at Founders Food Hall in Mount Vernon is printed wallpaper: an old photo of Main Street, Mt. Vernon, run across the whole wall in sepia. The food hall's letters are mounted right on top of the print.\n\nWe can supply custom printed wallpaper for a lobby, a dining room or a hallway. An old photo of your town or your building works well. Send the largest scan you can get and the wall measurements, and we'll tell you how big the photo can print before you order anything.",
+        image: {
+          src: "/assets/founders-food-hall-wall.jpg",
+          alt: "Sepia wallpaper of an old Main Street scene in Mount Vernon, Ohio, with black Founders Food Hall letters on it, in a food hall entry",
+        },
+      },
+      {
         heading: "Floor decals that hold up to foot traffic",
         body: "Floor graphics need a laminate with an anti-slip texture. A plain sticker on a floor is a slip hazard, and it wears through fast. Floor-rated material is made to be walked on, mopped and walked on again.\n\nThey work well on sealed concrete, tile, vinyl plank and finished wood. Carpet and rough outdoor surfaces need different material, so tell us what the floor is.\n\nUse them to point the way to the front desk, mark lines at the counter, show stand-here spots, put a logo at the entrance or call out a sale in a store aisle. Removable floor decals fit events and short promotions. We'll match the material to how long it needs to last and how hard the floor gets cleaned.",
       },
