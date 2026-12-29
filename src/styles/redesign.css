@@ -188,7 +188,7 @@
 .x .tl7:not(.on):hover b{background:#fff;color:var(--k)}}
 .x .hpn{padding:72px 0 84px}
 .x .dg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:60px;align-items:center}
-.x .dg>img,.x .lv{display:block;width:100%;height:430px}
+.x .dg>img,.x .lv{display:block;width:100%;height:min(430px,31.6vw)}
 .x .hpn h2{font-size:52px}
 .x .hpn ol{list-style:none;padding:0;margin-top:22px;counter-reset:n}
 .x .hpn ol li{counter-increment:n;display:grid;grid-template-columns:38px 1fr;font-size:20px;padding:6px 0}
@@ -324,7 +324,7 @@
 .x #qm:focus{outline:none}
 .x .sec>.w>.kt:first-child{margin-top:0}
 .x.bare{background:none}
-.x.bare #qf{padding:0}
+.x.bare #qf{padding:0;background:none}
 .x #qf .off{justify-self:start;margin-top:-10px;background:none;border:0;padding:6px 0;font:700 16px/1.3 var(--font-body);color:var(--r);text-decoration:underline;cursor:pointer}
 /* The door section on the kits page, and the try-your-name picture used on product pages. */
 .x .dr{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 64px;align-items:center}

@@ -165,9 +165,9 @@ export default function About() {
 
       <Band>
         <h2 className={cn(H2, "mb-9")}>Three ways to work with David</h2>
-        <ul className="border-b-[3px] border-ink">
+        <ul>
           {serviceCards.map((c) => (
-            <li key={c.title} className="grid gap-x-12 gap-y-2 border-t-[3px] border-ink py-6 md:grid-cols-[1fr_1.5fr_auto] md:items-baseline">
+            <li key={c.title} className="grid gap-x-12 gap-y-2 border-t-[3px] border-ink py-6 md:grid-cols-[1fr_1.5fr_12rem] md:items-baseline">
               <h3 className="text-[1.55rem]">{c.title}</h3>
               <p className="text-body">{c.body}</p>
               <Link href={c.href} className="font-semibold underline decoration-brand decoration-2 underline-offset-4 hover:text-brand">

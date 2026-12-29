@@ -60,13 +60,13 @@ export default function Contact() {
       <section className={cn(WRAP, "pb-14 md:pb-20")}>
         <div className="grid gap-x-16 gap-y-9 border-t-[3px] border-ink pt-9 md:grid-cols-[1fr_1.4fr]">
           <img
-            src="/assets/david-stein-hero.jpg"
-            srcSet="/assets/david-stein-hero-800w.jpg 800w"
+            src="/assets/david-stein-portrait.jpg"
+            srcSet="/assets/david-stein-portrait-800w.jpg 800w"
             sizes="(min-width: 768px) 40vw, 100vw"
-            alt="David Stein behind the bar at a brewery, with a stack of branded glasses"
+            alt="David Stein"
             loading="lazy"
             decoding="async"
-            className="aspect-[4/3] w-full object-cover object-[50%_20%]"
+            className="aspect-[4/3] w-full object-cover object-[50%_12%]"
           />
           <div>
             <h2 className="text-[clamp(1.95rem,3.9vw,3.1rem)]">I answer these myself.</h2>

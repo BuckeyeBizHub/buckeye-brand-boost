@@ -274,7 +274,7 @@ export const LABEL_PAGES: ProductPage[] = [
     slug: "vehicle-lettering",
     group: "labels",
     navLabel: "Truck and van lettering",
-    blurb: "Door kits you put on yourself, DOT numbers,.",
+    blurb: "Door kits you put on yourself, USDOT numbers, and lettering installed around Columbus.",
     metaTitle: "Truck Lettering and USDOT Decal Kits in Columbus, Ohio",
     metaDescription: "Truck door lettering kits from $99, with the tools and a card for every step. USDOT numbers from $27. Or have both doors installed around Columbus from $249.",
     h1: "Truck and van lettering in Columbus you put on yourself",

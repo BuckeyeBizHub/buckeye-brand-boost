@@ -112,9 +112,15 @@ export default function Pricing() {
                       <Link href={p.href} className="text-[1.2rem] font-bold leading-tight no-underline hover:text-brand">
                         {p.name}
                       </Link>
-                      <Link href={quoteHrefFor(s)} className="whitespace-nowrap font-bold text-brand underline underline-offset-4">
-                        Get a price
-                      </Link>
+                      {p.prices?.length ? (
+                        <span className="whitespace-nowrap font-bold text-brand">
+                          from <span className="font-display text-[1.75rem] leading-none">{formatPrice(PRICES[p.prices[0]])}</span>
+                        </span>
+                      ) : (
+                        <Link href={quoteHrefFor(s)} className="whitespace-nowrap font-bold text-brand underline underline-offset-4">
+                          Get a price
+                        </Link>
+                      )}
                     </li>
                   );
                 })}
