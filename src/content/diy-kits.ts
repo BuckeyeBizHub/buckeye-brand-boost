@@ -331,11 +331,11 @@ export const KIT_FAQS: { q: string; a: string }[] = [
   { q: "Who checks the spelling and the numbers?", a: "You do, on the proof. Read the name, phone and USDOT number out loud before you say yes. We cut what you approve." },
   { q: "How long do the decals last?", a: "It depends on the vinyl, the color, the sun and how the truck gets washed. Wash by hand, keep the pressure washer off the edges, and they'll last longer." },
   { q: "Can the decals come off later?", a: "Yes. On factory paint, vinyl usually comes off with heat and a little patience. Repainted panels are less predictable, so ask us first." },
-  { q: "Will a kit work on a trailer, a boat or a golf cart?", a: "Usually, if the spot is flat, smooth and clean. Send a photo and we'll tell you." },
+  { q: "Will a kit work on a trailer, a boat or a golf cart?", a: "Usually, if the spot is flat, smooth and clean. We have a page for each one: [trailer decals](/trailer-decals), [boat lettering and numbers](/boat-lettering) and [golf cart decals](/golf-cart-decals). Send a photo and we'll tell you." },
 ];
 
 export const KIT_NEXT: { href: string; name: string; text: string; price: string }[] = [
-  { href: "/vehicle-lettering", name: "Truck and van lettering", text: "USDOT numbers, trailers, back glass, or have it installed.", price: from("kit-usdot") },
+  { href: "/vehicle-lettering", name: "Truck and van lettering", text: "USDOT numbers, trailers, back glass, or have it installed.", price: from("door-basic") },
   { href: "/fleet-decals", name: "Fleet decal sets", text: "Same layout on every truck, one numbered bag each.", price: `5 trucks ${from("kit-fleet-5")}` },
   { href: "/car-magnets", name: "Car magnets", text: "For a personal or leased car. Steel doors only.", price: `pair ${from("car-magnets")}` },
   { href: "/window-graphics", name: "Door and window lettering", text: "Name, phone, hours and frosted vinyl.", price: from("kit-shop-door") },

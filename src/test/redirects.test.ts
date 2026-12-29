@@ -37,6 +37,18 @@ describe("old apparel URLs", () => {
   });
 });
 
+describe("dead addresses people still land on", () => {
+  it.each([
+    ["/contact-us", "/contact"],
+    ["/pages/contact", "/contact"],
+    ["/pages/contact-us", "/contact"],
+    ["/products", "/services"],
+  ])("%s 301s to %s, a live page", (source, destination) => {
+    expect(redirects.find((r) => r.source === source && !r.has)).toMatchObject({ destination, statusCode: 301 });
+    expect(SITE_ROUTES).toContain(destination);
+  });
+});
+
 it("/fleet-wraps 301s to the fleet decals page", () => {
   expect(redirects.find((r) => r.source === "/fleet-wraps")).toMatchObject({ destination: "/fleet-decals", statusCode: 301 });
   expect(SITE_ROUTES).toContain("/fleet-decals");

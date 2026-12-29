@@ -1,7 +1,7 @@
 import Link from "next/link";
 import "@/styles/redesign.css";
 import { ASK_ME_FIRST, DOOR_LEVELS, GOOD_FOR_A_KIT, KITS, KIT_FAQS, KIT_NEXT, KIT_PRICE_NOTE, STEPS, kitHref } from "@/content/diy-kits";
-import { JsonLd } from "@/components/site/ui";
+import { JsonLd, WithLinks } from "@/components/site/ui";
 import { breadcrumbLd, faqLd, serviceLd } from "@/lib/schema";
 import { responsive, SIZES } from "@/lib/responsive-image";
 import { GoogleRating } from "@/components/site/GoogleRating";
@@ -217,7 +217,7 @@ export default function DiyDecalKits() {
             {KIT_FAQS.map((f) => (
               <div key={f.q}>
                 <h3>{f.q}</h3>
-                <p>{f.a}</p>
+                <p><WithLinks text={f.a} /></p>
               </div>
             ))}
             <p>
