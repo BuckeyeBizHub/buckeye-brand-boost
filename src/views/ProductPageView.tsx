@@ -164,7 +164,11 @@ function Children({ page }: { page: ProductPage }) {
             {g.slugs.map(catalogItem).map((c) => (
               <li key={c.href}>
                 <Link href={c.href} className="group block no-underline">
-                  <Photo img={c.img} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" className="aspect-[3/2]" />
+                  {c.art ? (
+                    <TryName art={c.art} input={false} className="relative aspect-[3/2] [&_.tn]:h-full [&_svg]:absolute [&_svg]:inset-0" />
+                  ) : (
+                    <Photo img={c.img} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" className="aspect-[3/2]" />
+                  )}
                   <h3 className="mt-4 text-[1.5rem] underline decoration-brand decoration-[3px] underline-offset-[6px] group-hover:text-brand">{c.name}</h3>
                   <p className="mt-2.5 text-body">{c.text}</p>
                   {c.prices?.[0] && <p className="mt-1 font-bold text-brand">from {formatPrice(PRICES[c.prices[0]])}</p>}

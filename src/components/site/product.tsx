@@ -33,6 +33,7 @@ export function Photo({ img, sizes, className, eager }: { img: Img; sizes: strin
       fetchPriority={eager ? "high" : undefined}
       decoding="async"
       className={cn("block w-full bg-cream object-cover", className)}
+      style={img.pos ? { objectPosition: img.pos } : undefined}
     />
   );
 }
@@ -117,8 +118,10 @@ export function OptionLines({ options }: { options: ProductOption[] }) {
 
 /** Two or three across, photo on top. For garments, booths and tickets. */
 export function OptionGrid({ options, cols = 3 }: { options: ProductOption[]; cols?: 2 | 3 }) {
-  const withPhoto = options.filter((o) => o.image || o.art);
-  const plain = options.filter((o) => !o.image && !o.art);
+  const photos = options.filter((o) => o.image || o.art);
+  // One photo alone leaves a hole in the grid, so it goes in as a line with the rest.
+  const withPhoto = photos.length > 1 ? photos : [];
+  const plain = withPhoto.length ? options.filter((o) => !o.image && !o.art) : options;
   return (
     <>
       {withPhoto.length > 0 && (

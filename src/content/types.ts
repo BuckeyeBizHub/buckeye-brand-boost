@@ -8,6 +8,8 @@ export interface Img {
   src: string;
   /** Describe what's in the picture. Never claim it's a past job. */
   alt: string;
+  /** Where to keep the picture centered when it's cropped, e.g. "80% 50%". */
+  pos?: string;
 }
 
 export interface Faq {

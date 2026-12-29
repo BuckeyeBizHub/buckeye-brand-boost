@@ -311,6 +311,7 @@
 .x .pr a{text-decoration:underline;text-decoration-color:var(--r);text-decoration-thickness:2px;text-underline-offset:4px}
 .x .kt dd a{color:var(--r)}
 .x .fq a{color:var(--r);font-weight:700}
+.x .mat.sec .fq a{color:#fff}
 .x .me .l,.x .two .l{margin-top:20px}
 .x #qf .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .x #qf .pkd{background:var(--g);padding:13px 15px}

@@ -336,6 +336,7 @@ export const SIGN_PAGES: ProductPage[] = [
     hero: {
       src: "/assets/construction-hero.jpg",
       alt: "Orange Road Work Ahead sign with workers in safety vests and a dump truck on a dirt road behind it",
+      pos: "82% 50%",
     },
     prices: ["aluminum-sign", "yard-signs"],
     optionsTitle: "Pick the spot",

@@ -441,14 +441,15 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       "Window lettering, frosted glass, patient forms, cards and referral folders for Columbus clinics, chiropractors, PT offices and specialists. Quote in 24 hours.",
     h1: "Window lettering, patient forms and referral folders for Columbus clinics",
     lede: "For clinics, chiropractors, physical therapists, vets and specialists. Start with the glass, then fix the paper.",
-    look: "office",
+    look: "wide",
     hero: { src: "/assets/industry-medical.jpg", alt: "Four people in business clothes and scrubs around a laptop" },
     first: [
       {
         name: "Suite, hours and phone on the glass",
         text: "So nobody walks past the door twice. Frosted bands for exam rooms too.",
         href: "/window-graphics",
-        image: { src: "/assets/decal-opt-qr.jpg", alt: "QR code sticker on a glass door beside store hours lettering" },
+        art: "door",
+        sample: "Suite 204",
         price: "kit-shop-door",
       },
       {
@@ -460,8 +461,8 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         price: "business-cards",
       },
       {
-        name: "Folders and pads for referring doctors",
-        text: "Your card in the slit, your sheet in the pocket, your pad on their desk.",
+        name: "Cards and folders for referring doctors",
+        text: "Your card in the slit, your sheet in the pocket. Matching pads for their desk.",
         href: "/presentation-folders",
         image: { src: "/assets/business-cards-letterhead-stack.jpg", alt: "Stacks of white business cards printed with a red Ohio-shaped Buckeye Biz Hub logo" },
       },

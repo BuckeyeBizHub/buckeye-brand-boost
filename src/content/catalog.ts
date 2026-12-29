@@ -140,10 +140,11 @@ export function catalogItem(slug: string) {
       text: "Decals with the tools, a practice piece and a card for every step.",
       img: { src: "/photos/diy/t1.jpg", alt: "A truck door decal kit laid out on a green cutting mat" },
       prices: ["kit-truck-doors"] as ProductPage["prices"],
+      art: undefined as ProductPage["art"],
     };
   }
   const p = productMap.get(slug)!;
-  return { href: `/${p.slug}`, name: p.navLabel, text: p.blurb, img: p.hero, prices: p.prices };
+  return { href: `/${p.slug}`, name: p.navLabel, text: p.blurb, img: p.hero, prices: p.prices, art: p.art };
 }
 
 export function productsInGroup(group: ProductGroup): ProductPage[] {
