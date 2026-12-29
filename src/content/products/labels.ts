@@ -283,7 +283,7 @@ export const LABEL_PAGES: ProductPage[] = [
     art: "truck",
     hero: {
       src: "/photos/diy/s6.jpg",
-      alt: "A hand pulling the clear tape back off red lettering on a white truck door",
+      alt: "A hand pulling the clear tape off the North Fork Plumbing logo on a white truck door",
     },
     prices: ["kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-fleet-5", "door-lettering"],
     optionsTitle: "Pick what you need",
@@ -293,7 +293,7 @@ export const LABEL_PAGES: ProductPage[] = [
         detail: "Company name, phone and logo for both doors, in one color of outdoor cut vinyl. You put it on.",
         image: {
           src: "/photos/diy/truck.jpg",
-          alt: "A white work truck with red lettering on the door",
+          alt: "A white work truck with the North Fork Plumbing logo and phone number on the door",
         },
         href: "/diy-decal-kits",
       },
@@ -338,7 +338,7 @@ export const LABEL_PAGES: ProductPage[] = [
         detail: "Same layout on every one, a numbered bag for each.",
         image: {
           src: "/photos/diy/fleet.jpg",
-          alt: "Five matching white vans numbered 07 to 11 against a red wall",
+          alt: "Five white vans numbered 07 to 11, each with the North Fork Plumbing logo, against a red wall",
         },
         href: "/fleet-wraps",
       },

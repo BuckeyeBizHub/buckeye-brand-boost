@@ -20,7 +20,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
         name: "Your name on the truck",
         text: "It sits in the driveway all day. A door kit goes on in your lot, and the tools are in the box.",
         href: "/vehicle-lettering",
-        image: { src: "/photos/diy/truck.jpg", alt: "A white work truck with red lettering on the door" },
+        image: { src: "/photos/diy/truck.jpg", alt: "A white work truck with the North Fork Plumbing logo and phone number on the door" },
         price: "kit-truck-doors",
       },
       {
@@ -196,13 +196,13 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     h1: "Fleet decals, delivery tickets and dock signs in Columbus",
     lede: "Truck 14 should look like truck 3. We keep the layout on file, so the newest one matches the oldest one.",
     look: "wide",
-    hero: { src: "/photos/diy/fleet.jpg", alt: "Five matching white vans numbered 07 to 11 against a red wall" },
+    hero: { src: "/photos/diy/fleet.jpg", alt: "Five white vans numbered 07 to 11, each with the North Fork Plumbing logo, against a red wall" },
     first: [
       {
         name: "Decal sets, one bag per truck",
         text: "Both doors, USDOT and the unit number, bagged and marked. Your crew does a truck when it's parked.",
         href: "/fleet-wraps",
-        image: { src: "/photos/diy/fleet.jpg", alt: "Five matching white vans numbered 07 to 11 against a red wall" },
+        image: { src: "/photos/diy/fleet.jpg", alt: "Five white vans numbered 07 to 11, each with the North Fork Plumbing logo, against a red wall" },
         price: "kit-fleet-5",
       },
       {

@@ -57,11 +57,11 @@ is unavailable, read `PRODUCT.md` and `DESIGN.md` directly and carry on.
 ## Copy
 
 **Say "we".** The business is "we", "us" and "our" on every page, button,
-form message, title, description, picture description and blog post. "I", "me"
-and "my" are allowed only in David's own story on /about, on
-/business-consulting, and on the sticker on his photo ("My name's on it too.").
-The phone bar keeps "Call David". Word questions without "my": "Do you design
-business cards?" `scripts/check-site-copy.mjs` and `scripts/check-blog-post.mjs`
+form message, title, description, picture description and blog post. No "I",
+"me" or "my". On /about and /business-consulting David is "David" and "he", and
+the business is "we" or "our team". The sticker on his photo says "Our name's on
+it too." The privacy policy and SMS terms keep their own wording. The phone bar
+keeps "Call David". Word questions without "my": "Do you design business cards?" `scripts/check-site-copy.mjs` and `scripts/check-blog-post.mjs`
 fail on the rest. Never write "you deal with one person". Say "One team from the
 proof to the delivery." Don't name anyone but David, invent staff or a
 headcount, or say we own presses or do all the printing ourselves.

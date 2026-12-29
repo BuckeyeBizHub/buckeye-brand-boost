@@ -68,5 +68,5 @@ export const ENDINGS: Record<string, Ending> = {
   // More from David
   "website-design": { title: "Send us the site you have now.", body: "Tell us what you wish it did. If a full rebuild is more than you need, we'll say so." },
   "local-seo": { title: "What do you want to show up for?", body: "Give us your business name, your town and the search you care about. We'll look at where you stand before we talk price." },
-  "business-consulting": { title: "Tell me what's stuck.", body: "One call. If I'm not the right person for it, I'll tell you that too." },
+  "business-consulting": { title: "Tell us what's stuck.", body: "One call. If we're not the right fit, we'll tell you that too." },
 };

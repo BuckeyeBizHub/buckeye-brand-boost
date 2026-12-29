@@ -335,7 +335,7 @@ export const GEAR_PAGES: ProductPage[] = [
         detail: "The new name on both doors. Your crew puts it on when the truck is parked.",
         image: {
           src: "/photos/diy/truck.jpg",
-          alt: "A white work truck with red lettering on the door",
+          alt: "A white work truck with the North Fork Plumbing logo and phone number on the door",
         },
         href: "/diy-decal-kits",
       },

@@ -42,8 +42,8 @@ export const BANNED = [
   [/\baccording to (a )?(recent )?(study|survey|research|report)\b/i, "claim needs a named, linked source"],
 ];
 
-// The business is "we" (David, Dec 29, 2026). "I", "me" and "my" belong only
-// to David's own story: see check-site-copy.mjs for the few places allowed.
+// The business is "we" and David is "David" (Dec 29, 2026). No "I", "me" or
+// "my" anywhere but the legal pages.
 // Class names, file names and code like "x.me" or "my-4" don't count.
 export const FIRST_PERSON = /(?<![\w$.\-/#’'])(?:I|I['’](?:ll|m|ve|d)|[Mm]e|[Mm]y|[Mm]ine|[Mm]yself)(?![\w\-(=:’'])/;
 

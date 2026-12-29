@@ -47,15 +47,17 @@ Archivo is only for the lettering on the product pictures (typed names).
 
 - Never load a picture from a supplier's or distributor's website. Garment
   styles are a plain ruled list (name, brand and style number, colors).
-- No blank banners. When a photo shows an empty banner, tent or sign, draw the
-  made-up North Fork Plumbing artwork on it with `TryName` (`mesh`, `standup`
-  and `standups` in `src/components/diy/name-art.ts` handle banners seen from an
-  angle).
+- No blank banners. Banner photos carry the made-up North Fork Plumbing artwork.
+- The sample logo is drawn from the typed name: `name-art.ts` lays it out and
+  `trade-marks.ts` picks the picture for the trade (initials when none fits).
+  Truck and shop door decals stay one color, because that's the kit price.
+  "Just a sample look. We'll use your logo." goes under every name box.
 
 ## Voice
 
-"We", "us" and "our" everywhere. "I" only in David's story on /about, on
-/business-consulting and on the sticker on his photo. Full rule in `CLAUDE.md`.
+"We", "us" and "our" everywhere. No "I". On /about and /business-consulting
+write about David as "David". His photo sticker says "Our name's on it too."
+Full rule in `CLAUDE.md`.
 Buttons say "Get a price". The phone bar says "Call David" and "Get a price".
 
 ## Page patterns

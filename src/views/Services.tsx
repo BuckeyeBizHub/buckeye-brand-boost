@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/site/ui";
 // The picture for each group. The rest of the group is a plain list, so the
 // whole page can be read in one pass.
 const PICTURE: Record<string, { src: string; alt: string }> = {
-  trucks: { src: "/photos/diy/truck.jpg", alt: "A white work truck with red lettering on the door" },
+  trucks: { src: "/photos/diy/truck.jpg", alt: "A white work truck with the North Fork Plumbing logo and phone number on the door" },
   doors: { src: "/photos/diy/sd.jpg", alt: "White store hours going on a bakery door by hand" },
   banners: { src: "/assets/tents-table-throws-bar-rails.jpg", alt: "Outdoor event booth with black and red Buckeye Biz Hub tents, a printed table throw and retractable banners" },
   signs: { src: "/assets/industry-realestate.jpg", alt: "Blue Open House sign with a white arrow in front of a house" },

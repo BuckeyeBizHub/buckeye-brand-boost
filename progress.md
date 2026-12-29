@@ -16,16 +16,20 @@ In review: branch claude/we-voice (below), waiting for PUBLISH.
 - 2026-12-29 (morning): "we" across the site, branch claude/we-voice, draft PR.
   NOT published: waits for PUBLISH.
   - "We" on every page, form message, title, description, picture description
-    and post. The exceptions and the fixed wording are in CLAUDE.md. New checks:
+    and post. The rule and the fixed wording are in CLAUDE.md. New checks:
     FIRST_PERSON in scripts/house-style.mjs, used by check-site-copy.mjs and
     check-blog-post.mjs.
-  - /about: "Who does the work" section, story in "I", BeerTubes sales figures
-    off (still on /business-consulting).
+  - /about and /business-consulting write about David as "David". /about has the
+    "Who does the work" section and no BeerTubes figures (they stay on
+    /business-consulting). Sticker: "Our name's on it too."
+  - New sample logo from David's zip: trade-marks.ts, name-art.ts, the kits
+    slider and 12 photos with the North Fork Plumbing logo. "Just a sample look.
+    We'll use your logo." is under every name box.
   - Free replacement means one decal, once per kit. Free design now reads
     "Layout and setup", with logo design priced separately.
   - custom-banners post: price table replaced, turnaround times out.
   - Mesh and retractable banners on /banners-and-flags, /event-tents and
-    /trade-show-displays carry the North Fork Plumbing artwork.
+    /trade-show-displays use David's photos with the artwork on them.
   - Garment pages no longer load the distributor's pictures.
   - Waiting on David: whether we may use the distributor's photos; the
     drinkware post's "Up to 20% off" and the carbonless post's praise with no

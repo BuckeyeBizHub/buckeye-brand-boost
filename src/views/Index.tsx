@@ -33,7 +33,7 @@ export default function Index() {
             <img src="/photos/david-sticker.webp" width={720} height={860} alt="David Stein of Buckeye Biz Hub" fetchPriority="high" />
             <figcaption>
               <b>David Stein</b>
-              <span>My name&apos;s on it too.</span>
+              <span>Our name&apos;s on it too.</span>
             </figcaption>
           </figure>
         </div>

@@ -124,7 +124,7 @@ export const KITS: KitCard[] = [
     pick: "truck-door",
     name: "Truck doors",
     img: PHOTO("truck"),
-    alt: "A white truck with red lettering on the door",
+    alt: "A white truck with the North Fork Plumbing logo on the door",
     blurb: "Name, phone and logo in one color, both doors.",
     kit: [
       ["20 x 10 in, each door", from("kit-truck-doors")],
@@ -153,7 +153,7 @@ export const KITS: KitCard[] = [
     pick: "fleet",
     name: "Fleet",
     img: PHOTO("fleet"),
-    alt: "Five matching white vans numbered 07 to 11",
+    alt: "Five matching white vans numbered 07 to 11, each with the North Fork Plumbing logo",
     blurb: "Both doors, USDOT and unit numbers, one color.",
     kit: [
       ["5 trucks", from("kit-fleet-5")],

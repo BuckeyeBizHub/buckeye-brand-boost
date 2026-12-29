@@ -38,22 +38,17 @@ const OPEN_ANSWERS = [];
 // words may come back in page copy.
 const NO_WRAP_SHOPPING = /five installers|negotiat|shop it (for you|out)|shop the installers|bid(s|ding)? (on (it|your|the)|out)|job sheet/i;
 
-// The business is "we" (David, Dec 29, 2026). "I", "me" and "my" are allowed
-// only here: David's story on /about, the business consulting page, and the
-// sticker on his photo. The legal pages keep their own wording. Questions on
-// the site are worded without "my" too: "Do you design business cards?"
-const I_FILES = ["src/views/About.tsx", "src/views/PrivacyPolicy.tsx", "src/views/SmsTerms.tsx"];
-const I_LINES = ["My name's on it too."];
-const I_PARTS = {
-  "src/content/products/more.ts": /slug: "business-consulting"[\s\S]*/,
-  "src/content/endings.ts": /^ *"business-consulting":.*$/m,
-};
+// The business is "we" (David, Dec 29, 2026), and David is "David", on every
+// page. Only the legal pages keep their own wording. Questions on the site are
+// worded without "my" too: "Do you design business cards?"
+const I_FILES = ["src/views/PrivacyPolicy.tsx", "src/views/SmsTerms.tsx"];
 
 // Wording David replaced on Dec 29, 2026.
 const REPLACED = [
   [/design and setup are free/i, 'say "Layout and setup are free on your first order. Logo design is priced separately."'],
   [/\b(deal|work) with one person\b|\bone person (to deal|to call|for|from|seeing|start|handles|does|runs)\b/i, 'say "One team from the proof to the delivery."'],
   [/\bGet (a|my|your) (free )?quote\b(?! within)/, 'buttons say "Get a price"'],
+  [/\bmy name\W{1,6}s on it/i, 'the sticker says "Our name\'s on it too."'],
   [/one (free )?(recut|replacement)|(cut|replacement).{0,20} another one free/i, 'say "We cut that one decal again free, once per kit."'],
 ];
 
@@ -73,9 +68,7 @@ for (const file of files) {
   const rel = path.relative(ROOT, file).split(path.sep).join("/");
   const source = stripComments(fs.readFileSync(file, "utf8"));
   const lines = source.split("\n");
-  // The same lines with David's own words blanked out, for the "we" rule.
-  const own = I_PARTS[rel] ? source.replace(I_PARTS[rel], (m) => m.replace(/[^\n]/g, " ")) : source;
-  const weLines = I_FILES.includes(rel) || rel.startsWith("src/components/ui/") ? [] : own.split("\n");
+  const weLines = I_FILES.includes(rel) || rel.startsWith("src/components/ui/") ? [] : lines;
   lines.forEach((line, i) => {
     const where = `${path.relative(ROOT, file)}:${i + 1}`;
     for (const [pattern, note] of OPEN_ANSWERS) {
@@ -89,7 +82,7 @@ for (const file of files) {
     const prose = line.replace(/&apos;|&#39;|&rsquo;/g, "'");
     if (NO_WRAP_SHOPPING.test(prose)) problems.push("wrap shopping: wraps are price only");
     const we = (weLines[i] ?? "").replace(/&apos;|&#39;|&rsquo;/g, "'").replace(/className="[^"]*"/g, "").replace(/\\n/g, " ");
-    if (FIRST_PERSON.test(we) && !I_LINES.some((l) => we.includes(l))) problems.push('"I", "me" or "my": the business is "we"');
+    if (FIRST_PERSON.test(we)) problems.push('"I", "me" or "my": the business is "we"');
     for (const [pattern, reason] of REPLACED) if (pattern.test(prose)) problems.push(reason);
     for (const [pattern, reason] of BANNED) if (pattern.test(prose)) problems.push(reason);
     if (!problems.length) return;

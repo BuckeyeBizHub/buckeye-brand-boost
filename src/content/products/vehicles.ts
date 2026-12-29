@@ -14,7 +14,7 @@ export const VEHICLE_PAGES: ProductPage[] = [
     lede: "Send photos of the vehicle and what you want on it. We'll send back a price. Most work trucks don't need one, though.",
     hero: {
       src: "/photos/diy/fleet.jpg",
-      alt: "Five matching white vans numbered 07 to 11 against a red wall",
+      alt: "Five white vans numbered 07 to 11, each with the North Fork Plumbing logo, against a red wall",
     },
     options: [],
     sections: [],
@@ -34,7 +34,7 @@ export const VEHICLE_PAGES: ProductPage[] = [
     layout: "decal",
     hero: {
       src: "/photos/diy/fleet.jpg",
-      alt: "Five matching white vans numbered 07 to 11 against a red wall",
+      alt: "Five white vans numbered 07 to 11, each with the North Fork Plumbing logo, against a red wall",
     },
     wide: true,
     prices: ["kit-fleet-5", "kit-truck-doors", "kit-usdot"],
@@ -65,7 +65,7 @@ export const VEHICLE_PAGES: ProductPage[] = [
         detail: "Vans, pickups and box trucks each get their own layout, and you approve a proof for each kind.",
         image: {
           src: "/photos/diy/truck.jpg",
-          alt: "A white work truck with red lettering on the door",
+          alt: "A white work truck with the North Fork Plumbing logo and phone number on the door",
         },
       },
     ],

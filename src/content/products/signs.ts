@@ -479,7 +479,10 @@ export const SIGN_PAGES: ProductPage[] = [
       {
         name: "On a windy fence: mesh",
         detail: "Tiny holes let the wind through, so it doesn't pull on the grommets.",
-        art: "mesh",
+        image: {
+          src: "/assets/banner-mesh-product.jpg",
+          alt: "A mesh banner with the North Fork Plumbing logo and phone number, tied to a chain-link fence beside a ball field",
+        },
       },
       {
         name: "At the curb: feather flags",
@@ -492,7 +495,10 @@ export const SIGN_PAGES: ProductPage[] = [
       {
         name: "Inside on the floor: retractable",
         detail: "33 x 81 with the stand. It rolls into its own base.",
-        art: "standup",
+        image: {
+          src: "/assets/banner-retractable.jpg",
+          alt: "A retractable banner for North Fork Plumbing standing in an exhibit hall",
+        },
         href: "/trade-show-displays",
       },
       {
@@ -573,7 +579,10 @@ export const SIGN_PAGES: ProductPage[] = [
       {
         name: "Retractable banner stands",
         detail: "33 x 81 roll-up banners one person can set up. The print rolls back into the base for the trip home.",
-        art: "standups",
+        image: {
+          src: "/photos/1774656440646-dk0ofu2vvh.jpeg",
+          alt: "Two retractable banners for North Fork Plumbing in a glass lobby",
+        },
       },
       {
         name: "Table throws and runners",
@@ -814,7 +823,10 @@ export const SIGN_PAGES: ProductPage[] = [
       {
         name: "Retractable banner",
         detail: "A 33 x 81 banner inside the tent with your offer on it.",
-        art: "standups",
+        image: {
+          src: "/photos/1774656440646-dk0ofu2vvh.jpeg",
+          alt: "Two retractable banners for North Fork Plumbing in a glass lobby",
+        },
         href: "/trade-show-displays",
       },
     ],
