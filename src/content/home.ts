@@ -144,6 +144,8 @@ export const CHOICES: Choice[] = [
     others: [
       { href: ASK, name: "Have it installed", text: "One shop door, around Columbus. We bring the tools.", price: from("window-lettering") },
       { href: KITS_PAGE, name: "Only the hours changed?", text: "One decal, letters already lined up. Use the tools you have.", price: from("kit-new-hours") },
+      { href: "/window-perf", name: "Cover the whole window?", text: "A full-color picture outside. You still see out. Storefronts and truck back glass.", price: GET },
+      { href: "/window-clings", name: "Sale this weekend?", text: "Window clings. No glue, and you can use them again.", price: GET },
     ],
   },
   {
@@ -275,6 +277,8 @@ export const PRINT_LIST: { href: string; name: string; note: string; ask?: { pro
   { href: "/car-magnets", name: "Car magnets", note: pair("car-magnets") },
   { href: ASK, name: "Logo design", note: GET, ask: { product: "other" } },
   { href: "/window-graphics", name: "Window lettering", note: `kits ${from("kit-shop-door")}` },
+  { href: "/window-perf", name: "Window perf", note: GET },
+  { href: "/window-clings", name: "Window clings", note: GET },
   { href: "/services", name: "Everything else", note: "see the list" },
 ];
 

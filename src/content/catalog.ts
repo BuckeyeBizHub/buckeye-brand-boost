@@ -6,6 +6,7 @@ import { SIGN_PAGES } from "./products/signs";
 import { PRINT_PAGES } from "./products/print";
 import { VEHICLE_PAGES } from "./products/vehicles";
 import { RIDE_PAGES } from "./products/rides";
+import { WINDOW_PAGES } from "./products/windows";
 import { APPAREL_PAGES } from "./products/apparel";
 import { GEAR_PAGES } from "./products/gear";
 import { MORE_PAGES } from "./products/more";
@@ -14,6 +15,7 @@ import { INDUSTRY_PAGES } from "./industries";
 export const PRODUCTS: ProductPage[] = [
   ...LABEL_PAGES,
   ...RIDE_PAGES,
+  ...WINDOW_PAGES,
   ...SIGN_PAGES,
   ...PRINT_PAGES,
   ...VEHICLE_PAGES,
@@ -57,8 +59,8 @@ export const CATALOG: CatalogGroup[] = [
   {
     id: "doors",
     label: "Door and window decals",
-    note: "Your name, phone and hours on the glass. Walls and floors too.",
-    slugs: ["window-graphics", "wall-and-floor-graphics"],
+    note: "Name, phone and hours on the glass, see-through film and sale clings. Walls and floors too.",
+    slugs: ["window-graphics", "window-perf", "window-clings", "wall-and-floor-graphics"],
   },
   {
     id: "banners",

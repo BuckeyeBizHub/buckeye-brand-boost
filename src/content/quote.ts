@@ -45,7 +45,7 @@ export function vehicleFrom(source: string | null | undefined): Vehicle | null {
 /** Which choice each product page opens the form with. A test checks that every product page is here. */
 const SLUGS: Partial<Record<QuoteProduct, string>> = {
   truck: "vehicle-lettering car-magnets fleet-decals trailer-decals boat-lettering golf-cart-decals",
-  door: "window-graphics",
+  door: "window-graphics window-perf window-clings",
   tent: "event-tents trade-show-displays",
   banner: "banners-and-flags",
   label: "custom-labels decals-and-stickers hang-tags",

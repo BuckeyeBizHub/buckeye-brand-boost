@@ -7,4 +7,4 @@ export const INSTALLS = "We only install around Columbus.";
 export const NOT_SHIPPED = ["website-design", "local-seo", "business-consulting", "vehicle-wraps"];
 
 /** Pages that offer to put it on for you. They get the install line too. */
-export const INSTALLED_TOO = ["vehicle-lettering", "window-graphics", "fleet-decals", "wall-and-floor-graphics"];
+export const INSTALLED_TOO = ["vehicle-lettering", "window-graphics", "window-perf", "fleet-decals", "wall-and-floor-graphics"];

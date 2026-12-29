@@ -346,11 +346,12 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         name: "Back glass",
-        detail: "Your website or phone across the rear window, or see-through film.",
+        detail: "Letters across the rear window, or a full-color picture you can still see out of.",
         image: {
-          src: "/assets/vehicle-wrap-window.jpg",
-          alt: "White lettering on the two rear windows of a gray van",
+          src: "/photos/diy/perf-truck.jpg",
+          alt: "A pickup's back window covered with a navy North Fork Plumbing graphic and phone number",
         },
+        href: "/window-perf",
       },
       {
         name: "Several trucks",
@@ -437,8 +438,8 @@ export const LABEL_PAGES: ProductPage[] = [
     lede: "They only stick to flat steel. Try a fridge magnet on the door before you order. If it holds, a pair starts at $35.",
     layout: "decal",
     hero: {
-      src: "/assets/vehicle-decal-closeup.jpg",
-      alt: "Red Ohio-shaped Buckeye Biz Hub logo with a black name bar on the white side of a vehicle",
+      src: "/photos/diy/car-magnet-navy.jpg",
+      alt: "A navy magnet with rounded corners, the North Fork Plumbing logo and a phone number on a white car door",
     },
     prices: ["car-magnets", "door-lettering"],
     optionsTitle: "Pick a shape and a spot",
@@ -446,6 +447,10 @@ export const LABEL_PAGES: ProductPage[] = [
       {
         name: "Car door magnets",
         detail: "The standard. One for each front door with your logo, name and phone.",
+        image: {
+          src: "/photos/diy/car-magnet.jpg",
+          alt: "A hand setting a white North Fork Plumbing magnet on the door of a gray car",
+        },
       },
       {
         name: "Custom shape magnets",
@@ -461,7 +466,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         name: "Real estate agent magnets",
-        detail: "Brokerage logo, agent name and phone. Easy to move when you switch cars.",
+        detail: "Brokerage logo, your name and phone. On for showings, off for dinner.",
       },
       {
         name: "Temporary promo magnets",
@@ -478,19 +483,28 @@ export const LABEL_PAGES: ProductPage[] = [
       where: "Flat steel doors and tailgates. They won't hold on aluminum, fiberglass or plastic.",
     },
     choose: {
-      title: "Car magnets or vehicle lettering?",
-      body: "Magnets make sense when the car is yours, the business is part-time, or you share the vehicle with family. They go on in seconds and come off just as fast. A pair of 12 x 18 magnets starts at $35.\n\nLettering makes sense when the truck works every day. Cut vinyl looks cleaner, stays put on the highway and can't be pulled off the door by someone walking by. Door lettering on both doors starts at $249 installed.\n\nPlenty of people start with magnets, prove the business, then move to lettering on a dedicated work truck. That's a smart order to do it in, and we can set up both from the same design.",
+      title: "What size car magnet fits your door?",
+      body: "Measure the flat part of the door first, between the body lines. Your magnet has to fit inside that. Sizes are height x width in inches.",
       rows: [
-        ["Your own car, part-time business", "Magnets"],
-        ["A leased car you hand back", "Magnets, or lettering that comes off with heat"],
-        ["A truck that works every day", "[Lettering](/vehicle-lettering)"],
-        ["An aluminum door", "Lettering. A magnet won't stick"],
+        ["A small car, or a door with a lot of creases", "12 x 18. Logo and phone number"],
+        ["A sedan or SUV with a longer flat spot", "12 x 24. Room for your name, what you do and a phone number"],
+        ["A pickup or van with a big flat door", "18 x 24. You can read it from farther back"],
+        ["A flat spot smaller than 12 x 18", "Cut to the shape of your logo"],
+        ["An aluminum door", "[Lettering](/vehicle-lettering). A magnet won't stick"],
       ],
     },
     sections: [
       {
         heading: "Will a magnet stick to your car?",
-        body: "Magnets need flat steel. They won't hold on aluminum, fiberglass or plastic panels, and some newer trucks use aluminum body panels. Test the door with a fridge magnet before you order.\n\nThe magnet also needs full contact. Body lines, ribs, deep curves and trim leave gaps, and a gap lets wind get under the edge at highway speed. Measure the flattest area of the door and send us a photo. We'll pick a size that fits inside it.\n\nCommon sizes are 12 x 18, 12 x 24 and 18 x 24. Bigger reads better from a distance, but only if the door has the flat space for it.",
+        body: "Magnets need flat steel. They won't hold on aluminum, fiberglass or plastic panels, and some newer trucks use aluminum body panels. Test the door with a fridge magnet before you order.\n\nThe magnet also needs full contact. Body lines, ribs, deep curves and trim leave gaps, and a gap lets wind get under the edge at highway speed. Measure the flattest area of the door and send us a photo. We'll pick a size that fits inside it.",
+      },
+      {
+        heading: "Car magnets or vehicle lettering?",
+        body: "Get magnets if the car is yours, the business is part-time, or you share the car with family. They go on in seconds and come off just as fast.\n\nGet lettering if the truck works every day. Cut vinyl looks cleaner, stays put on the highway and can't be pulled off the door by someone walking by. [Truck door kits](/diy-decal-kits) start at $99, and lettering on both doors starts at $249 installed around Columbus.\n\nPlenty of people start with magnets and letter a work truck later. We can set up both from the same design.",
+      },
+      {
+        heading: "Real estate, home care and side jobs",
+        body: "If you're an agent, ask your broker how the brokerage name has to show before you send us the art. Then keep your own name and number big enough to read from the curb.\n\nIf your staff drive their own cars to a customer's house, a magnet tells the neighbors who's in the driveway. Order a pair for each driver and collect them when someone leaves.\n\nIf you drive for an app, put your own business on the magnet. We can't print another company's logo without their OK.",
       },
       {
         heading: "How to take care of car magnets",
@@ -510,7 +524,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "What size car magnet is right?",
-        a: "Measure the flattest part of your door and go a little smaller than that. 12 x 18 is a common size for car doors. 12 x 24 and 18 x 24 suit bigger doors and trucks.",
+        a: "Measure the flattest part of your door and go a little smaller than that. 12 x 18 suits most cars. 12 x 24 and 18 x 24 suit bigger doors and trucks.",
       },
       {
         q: "Will car magnets damage the paint?",
@@ -526,17 +540,17 @@ export const LABEL_PAGES: ProductPage[] = [
       },
     ],
     also: "Ready for something that stays on? [Truck door kits](/diy-decal-kits) start at $99. For magnets that go on a fridge, see [magnets and calendars](/magnets-and-calendars).",
-    related: ["vehicle-lettering", "decals-and-stickers", "vehicle-wraps", "yard-signs-and-signage"],
+    related: ["vehicle-lettering", "window-perf", "decals-and-stickers", "yard-signs-and-signage"],
     industries: ["real-estate", "lawn-care-landscaping", "construction"],
   },
   {
     slug: "window-graphics",
     group: "labels",
     navLabel: "Door and window lettering",
-    blurb: "Shop door kits you put on yourself, hours decals, frosted vinyl and perf film.",
+    blurb: "Shop door kits you put on yourself, store hours, logos and frosted vinyl.",
     metaTitle: "Window Decals for Business and Shop Doors, Columbus Ohio",
     metaDescription: "Shop door decal kits from $99 and new store hours from $55, shipped anywhere in the US. Or have one door installed around Columbus, Ohio from $149.",
-    h1: "Door and window lettering, ready to stick on",
+    h1: "Window decals for business doors and storefronts",
     lede: "Your name, logo, phone and hours, spaced on transfer tape. Glass is the easiest place to do it yourself, and the scraper is in the box.",
     layout: "decal",
     art: "door",
@@ -579,14 +593,20 @@ export const LABEL_PAGES: ProductPage[] = [
           src: "/assets/decal-window-clings.jpg",
           alt: "A hand smoothing a round Shop Local window cling onto a storefront window",
         },
+        href: "/window-clings",
       },
       {
         name: "Frosted vinyl",
         detail: "The look of etched glass. Good for logos on doors and privacy bands on office glass.",
       },
       {
-        name: "See-through window film",
+        name: "Window perf",
         detail: "A full-color picture outside. From inside you can still see out.",
+        image: {
+          src: "/photos/diy/perf-store.jpg",
+          alt: "A bakery's front window covered with a photo of bread loaves and the words East Main Bakery",
+        },
+        href: "/window-perf",
       },
       {
         name: "Installed for you",
@@ -603,13 +623,13 @@ export const LABEL_PAGES: ProductPage[] = [
       where: "Flat, clean glass on a shop door or window. Most lettering goes on the inside, reversed so it reads right from the street.",
     },
     choose: {
-      title: "Frosted vinyl, window clings or perforated film?",
-      body: "Frosted vinyl gives glass an etched look for much less than real etching. Use it for a logo on a glass door, or a privacy band across an office or exam room window so people can't see straight in. Light still comes through.\n\nWindow clings hold on with static, not glue. They come off clean and can go back up next season, which makes them the right call for sales, holidays and promos you'll swap out.\n\nPerforated window film is printed on the outside and full of tiny holes. From outside you see the graphic. From inside you can still see out. It's the go-to for full-window graphics on storefronts and van back glass. It works best when it's brighter outside than inside, and it's harder to see through when the glass is wet.",
+      title: "Which kind of window decal do you need?",
       rows: [
-        ["Your name and hours, for years", "Cut vinyl letters"],
-        ["A sale or a holiday", "Window clings"],
+        ["Your name, phone and hours", "Cut vinyl letters"],
+        ["A logo with several colors", "A printed decal, cut to the shape of the logo"],
+        ["A sale or a holiday", "[Window clings](/window-clings)"],
         ["Privacy on an office or exam room", "Frosted vinyl"],
-        ["A picture over the whole window", "See-through film"],
+        ["A picture over the whole window", "[Window perf](/window-perf)"],
       ],
     },
     sections: [
@@ -618,8 +638,20 @@ export const LABEL_PAGES: ProductPage[] = [
         body: "Start with what someone needs from the sidewalk or the parking lot: your name, what you do, your hours and how to reach you. A window crowded with copy gets ignored.\n\nPut the name and logo at eye level or above, where it reads from the street. Hours go near the handle, where people look when they're deciding whether to pull. A phone number belongs where someone can read it after closing time.",
       },
       {
+        heading: "How to measure the glass",
+        body: "Measure the glass you can see, side to side and top to bottom, in inches. Stop at the frame. Do it in two places, because old doors aren't always square.\n\nThen measure what's in the way: the push bar, the handle, the mail slot, the sticker from the alarm company. Tell us how far each one is from the top.\n\nTake one photo from the sidewalk, straight on, with the door closed. Hold the tape measure up in a second one. We'll lay your lettering out on that photo so you can see the size before anything is cut.",
+      },
+      {
+        heading: "Store hours people can read",
+        body: "Group the days that match. \"Mon to Fri 8 to 5\" is quicker to read than five lines. Put the closed day on there too, so nobody has to guess.\n\nKeep the hours apart from the logo and phone, on their own sheet. When they change you replace that one piece, from $55, and leave the rest of the door alone.\n\nWhite letters show up best on most glass, because the room behind it looks dark from outside. Holiday hours change every year, so put those on a [window cling](/window-clings).",
+      },
+      {
+        heading: "Frosted logos and privacy bands",
+        body: "Frosted vinyl looks like etched glass and costs much less. It comes off later, too.\n\nThere are two ways to do a logo. Cut the logo out of frosted vinyl and put it on clear glass, or frost the whole panel and leave the logo clear. The first is simpler. The second gives you privacy and a logo in one piece.\n\nFor an office or an exam room, a band across the middle of the glass blocks the view at sitting and standing height, and light still comes in over the top. Sit in the chair, then stand up, and mark both heights with tape before you measure.",
+      },
+      {
         heading: "Inside or outside the glass?",
-        body: "Most storefront lettering goes on the inside of the glass, reversed so it reads right from the street. It's out of the weather, out of reach of scrapers and squeegees, and it lasts longer for it.\n\nSome jobs belong outside. Tinted or reflective glass can hide graphics applied on the inside, and perforated film usually goes on the outside so the print shows. We'll look at your glass and tell you which side makes sense.\n\nOn vehicles, perf goes on the back glass and rear side windows. We keep it off the windshield and front door windows, because state law limits what can go there. It's worth knowing before you design the back of the van.",
+        body: "Most storefront lettering goes on the inside of the glass, reversed so it reads right from the street. It's out of the weather, out of reach of scrapers and squeegees, and it lasts longer for it.\n\nSome jobs belong outside. Tinted or reflective glass can hide graphics applied on the inside, and [window perf](/window-perf) goes on the outside so the print shows. We'll look at your glass and tell you which side makes sense.",
       },
     ],
     send: [
@@ -642,20 +674,16 @@ export const LABEL_PAGES: ProductPage[] = [
         a: "Yes. Cut vinyl comes off glass with a razor scraper and a little heat. Window clings peel right off and can be reused.",
       },
       {
-        q: "Can you see out of perforated window film?",
-        a: "Yes. From inside, the holes let you see out while people outside see the graphic. It works best in daylight, when it's brighter outside than inside. Rain on the glass makes it harder to see through.",
-      },
-      {
         q: "Will window lettering survive window cleaning?",
         a: "Lettering on the inside stays out of the way of most cleaning. Outside vinyl handles normal washing. Keep razor blades and scrapers off the edges either way.",
       },
       {
-        q: "Can a perforated graphic go on the back window?",
-        a: "Yes, on the rear glass and rear side windows of vans, SUVs and trucks. We keep it off the windshield and front side windows because state law limits what can go there.",
+        q: "Do window decals go inside or outside?",
+        a: "Inside for most shop doors. The letters are cut in reverse so they read right from the street. Dark or mirrored glass is the exception, because letters behind it don't show.",
       },
     ],
     also: "Lettering a truck as well? See [truck and van lettering](/vehicle-lettering). For a painted wall or a floor, see [wall and floor graphics](/wall-and-floor-graphics).",
-    related: ["wall-and-floor-graphics", "yard-signs-and-signage", "decals-and-stickers", "banners-and-flags"],
+    related: ["window-clings", "window-perf", "wall-and-floor-graphics", "a-frame-signs"],
     industries: ["food-and-beverage", "dental", "medical-specialty", "real-estate"],
   },
   {

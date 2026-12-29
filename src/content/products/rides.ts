@@ -50,6 +50,11 @@ export const RIDE_PAGES: ProductPage[] = [
       {
         name: "Back doors",
         detail: "The driver behind you is stuck there at every light. Phone number first, then your website.",
+        image: {
+          src: "/photos/diy/trailer-panel.jpg",
+          alt: "A white trailer with a navy North Fork Plumbing decal on the side and the phone number on a back door",
+          pos: "85% 45%",
+        },
       },
       {
         name: "Trailer numbers",
@@ -153,6 +158,10 @@ export const RIDE_PAGES: ProductPage[] = [
       {
         name: "A boat name",
         detail: "Across the back, in any style you like. Script, block or your own drawing. Add the home port under it if you want.",
+        image: {
+          src: "/photos/diy/boat-transom.jpg",
+          alt: "The name Second Wind in navy script with a red outline across the back of a white pontoon boat at a dock",
+        },
       },
       {
         name: "Your business on the side",
@@ -254,6 +263,11 @@ export const RIDE_PAGES: ProductPage[] = [
       {
         name: "Cart numbers",
         detail: "Every cart numbered front and back, so the shop knows which one is still out. Tell us where to start and stop, and which numbers to skip.",
+        image: {
+          src: "/photos/diy/cart-row.jpg",
+          alt: "Four white golf carts in a row with round green number decals, 14 through 17, on the front",
+          pos: "80% 45%",
+        },
       },
       {
         name: "Course and campground logos",
@@ -262,6 +276,10 @@ export const RIDE_PAGES: ProductPage[] = [
       {
         name: "Outing and event sponsors",
         detail: "One sponsor per cart or one on all of them. Ask for removable vinyl, and they come off after the event.",
+        image: {
+          src: "/photos/diy/cart-sponsor.jpg",
+          alt: "The front of golf cart 14 with a decal under the number that reads Hole sponsor: East Main Bakery",
+        },
       },
       {
         name: "Your business cart",

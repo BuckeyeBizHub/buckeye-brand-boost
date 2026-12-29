@@ -18,6 +18,8 @@ export const ENDINGS: Record<string, Ending> = {
   "golf-cart-decals": { title: "How many carts, and what goes on them?", body: "Numbers, a logo or a sponsor. Send the count and a photo of one cart, and we'll send back a price." },
   "car-magnets": { title: "Check the door with a fridge magnet first.", body: "If it sticks, send us your logo and the door size. If it falls off, the panel is probably aluminum and lettering is the better buy." },
   "window-graphics": { title: "Send us a photo of the glass.", body: "Include the width and height, and your hours if you want them on the door. We'll show you the layout on your own window." },
+  "window-perf": { title: "Is it a truck or a storefront?", body: "Send a straight-on photo of the glass with the width and height. We'll lay your ad out on it so you can see it before we print." },
+  "window-clings": { title: "What's the next sale?", body: "Tell us what it should say, the size and the day it goes up. Doing four a year? Send all four." },
   "wall-and-floor-graphics": { title: "Got a wall or a floor in mind?", body: "Send a photo, the measurements and what the surface is made of. Smooth paint, brick and sealed concrete each need a different film." },
 
   // Signs, banners and displays

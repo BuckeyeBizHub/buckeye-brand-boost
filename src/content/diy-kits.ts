@@ -282,7 +282,7 @@ export const KIT_NEXT: { href: string; name: string; text: string; price: string
   { href: "/vehicle-lettering", name: "Truck and van lettering", text: "USDOT numbers, trailers, back glass, or have it installed.", price: from("kit-usdot") },
   { href: "/fleet-decals", name: "Fleet decal sets", text: "Same layout on every truck, one numbered bag each.", price: `5 trucks ${from("kit-fleet-5")}` },
   { href: "/car-magnets", name: "Car magnets", text: "For a personal or leased car. Steel doors only.", price: `pair ${from("car-magnets")}` },
-  { href: "/window-graphics", name: "Door and window lettering", text: "Hours, frosted vinyl and see-through film.", price: from("kit-shop-door") },
+  { href: "/window-graphics", name: "Door and window lettering", text: "Name, phone, hours and frosted vinyl.", price: from("kit-shop-door") },
 ];
 
 // ---------------------------------------------------------------- the note above the quote form

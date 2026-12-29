@@ -15,6 +15,23 @@ The site update is live (2026-12-29, PRs #58 to #61).
 
 ## Outputs
 
+- 2026-12-29 (windows and magnets): draft PR, branch claude/window-and-magnet-pages.
+  Not published. Waiting on David's PUBLISH.
+  - New pages: /window-perf (truck back glass and storefronts) and /window-clings
+    (sales, restaurants, holidays). Copy lives in src/content/products/windows.ts.
+    Restaurants and shops are sections and links, not their own pages: too few
+    searches (restaurant window decals 90 a month).
+  - /car-magnets: a magnet photo, a size chart, a section for agents and staff cars.
+  - /window-graphics: "Window decals for business" in the main heading, plus how to
+    measure, store hours and frosted logos.
+  - 12 staged pictures (11 made in Higgsfield, one is a crop), about 8 credits.
+  - Ohio back glass rule: 4501-41-03, linked. Mirrors on both sides are needed when
+    the back glass lets less than half the light through.
+  - US searches a month (Semrush): window clings 9,900, car window decals 5,400,
+    custom window clings 1,600, perforated window vinyl 1,300, window perf 590.
+  - Waiting on David: prices for perf, clings, trailers, boats and golf carts. The
+    decals are made by whichever shop fits the job, so no film is named and there
+    is still no number of years on the site.
 - 2026-12-29 (vehicle pages): PR #61. Published on David's word. Waiting on David:
   starting prices, and whether the shops do removable vinyl and single carts.
   - New pages: /trailer-decals, /boat-lettering, /golf-cart-decals (ATVs are a
@@ -25,8 +42,7 @@ The site update is live (2026-12-29, PRs #58 to #61).
   - US searches a month (Semrush): boat registration numbers 3,600, boat decals
     2,900, boat lettering 1,900, golf cart decals 1,000, trailer decals 720, ATV
     decals 210. No prices on the pages yet.
-  - Next: car magnets (size chart, a real magnet photo) and window decals (how to
-    measure, store hours, frosted logos). Then custom table covers.
+  - After car magnets and window decals: custom table covers.
 - 2026-12-29 (ships anywhere): PR #60. Published on David's word. Live check:
   100 pages load, the shipping line is on 56 pages.
   - "We're in Columbus, Ohio, and we ship anywhere in the US" on every product
