@@ -462,7 +462,6 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
     ],
     styles: T_SHIRT_STYLES,
-    stylesImage: { src: "/assets/apparel-tshirts-performance.jpg", alt: "Row of T-shirts on a rack in blue, green, yellow, orange, red and white, the front one with a white Tigers print" },
     how: {
       title: "Order for the crew",
       steps: [
@@ -553,7 +552,6 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
     ],
     styles: POLO_STYLES,
-    stylesImage: { src: "/assets/custom-apparel-polos-hoodies.jpg", alt: "Two polos, a T-shirt and a hoodie with the Buckeye Biz Hub logo" },
     how: {
       title: "Outfit the team",
       steps: [

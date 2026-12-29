@@ -13,14 +13,15 @@ The "we" pass and the new sample logo are live too (2026-12-29, PR #54).
 
 ## Outputs
 
-- 2026-12-29 (after PR #54): David's answers, branch claude/print-times. NOT
-  published: waits for PUBLISH.
+- 2026-12-29 (shirt photos): branch claude/shirt-photos. NOT published: waits for
+  PUBLISH. 33 garment photos saved in public/photos/garments/ and back on
+  /custom-t-shirts, /custom-polos, /custom-jackets, /custom-hats and the hoodies
+  page. Nothing loads from the distributor's site.
+- 2026-12-29 (after PR #54): David's answers, PR #55. Published on his word.
   - Print times now read "3 to 10 days, depending on the design and the card
     stock" on /faq, /business-printing, /business-cards-printing and two posts.
   - Carbonless post: student praise, "positive reviews" and "case studies" with
     no source are gone. Drinkware post: "Up to 20% off" stays, David OK'd it.
-  - Distributor garment photos are allowed. Next: save our own copies in
-    public/ and put them back on the five garment pages (separate PR).
 - 2026-12-29 (morning): "we" across the site and the new sample logo, PR #54.
   Published on David's word. Live check: 101 pages load, new photos showing,
   analytics and pixel present, contact page still on Fillout.
