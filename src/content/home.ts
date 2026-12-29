@@ -115,7 +115,7 @@ export const CHOICES: Choice[] = [
     viewWidth: 1402,
     title: "Save money. You can do this.",
     steps: ["Clean the spot and tape the decal up.", "Peel off the backing and press it down.", "If there's transfer tape on top, peel it off last."],
-    save: { you: from("kit-truck-doors"), us: from("door-lettering"), note: "One truck, both doors." },
+    save: { you: from("kit-truck-doors"), us: from("door-lettering"), note: "One truck, both doors, logo included." },
     promise: RECUT,
     button: { label: `Truck door kits ${from("kit-truck-doors")}`, href: KITS_PAGE },
     photo: {

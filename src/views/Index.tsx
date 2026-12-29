@@ -94,8 +94,8 @@ export default function Index() {
           <div className="w qg">
             <div>
               <p className="dq">
-                David Stein checks every proof. He&apos;s run a brewery, a diner and a product company, so he&apos;s paid for
-                plenty of signs and shirts himself.
+                We check every proof. David Stein has run a brewery, a diner and a product company, so he&apos;s paid for plenty
+                of signs and shirts himself.
               </p>
               <p className="l">He knows what late or cheap costs you.</p>
               <div className="bs">

@@ -273,6 +273,7 @@ export const KIT_FAQS: { q: string; a: string }[] = [
   { q: "How much is shipping?", a: "It depends on the size and where it's going. You see it on your price before you order." },
   { q: "What colors are there?", a: "Tell us the color or send your logo. You'll see it on your own door in the proof before anything is cut." },
   { q: "Who checks the spelling and the numbers?", a: "You do, on the proof. Read the name, phone and USDOT number out loud before you say yes. We cut what you approve." },
+  { q: "How long do the decals last?", a: "It depends on the vinyl, the color, the sun and how the truck gets washed. Wash by hand, keep the pressure washer off the edges, and they'll last longer." },
   { q: "Can the decals come off later?", a: "Yes. On factory paint, vinyl usually comes off with heat and a little patience. Repainted panels are less predictable, so ask us first." },
   { q: "Will a kit work on a trailer, a boat or a golf cart?", a: "Usually, if the spot is flat, smooth and clean. Send a photo and we'll tell you." },
 ];
