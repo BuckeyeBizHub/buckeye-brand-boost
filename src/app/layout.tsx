@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Archivo, Commissioner } from "next/font/google";
 import Providers from "./providers";
 import Navbar from "@/components/Navbar";
+import { MENU, MORE } from "@/content/menu";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 import GA4PageTracker from "@/components/GA4PageTracker";
@@ -84,7 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <ScrollToTop />
           <GA4PageTracker />
           <MetaPixel />
-          <Navbar />
+          <Navbar menu={MENU} more={MORE} />
           <main id="main-content">{children}</main>
           <Footer />
           <BackToTop />
