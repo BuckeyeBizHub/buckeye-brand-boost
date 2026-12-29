@@ -5,9 +5,10 @@ each section, dates as YYYY-MM-DD.
 
 ## Current task
 
-Every page rebuilt (2026-12-29), branch claude/all-pages, draft PR. NOT
-published: waits for David to type PUBLISH. It includes everything on
-claude/name-on-it (PR #52), so publishing this one covers both.
+Every page rebuilt and published on David's word (2026-12-29, PR #53; it
+included PR #52). Live check: 101 pages load, analytics and pixel present.
+Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
+Vercel and a redeploy. Until then the live site uses Fillout.
 
 ## Outputs
 
@@ -36,7 +37,7 @@ claude/name-on-it (PR #52), so publishing this one covers both.
     called "Restaurants and food shops"; consulting and promo questions left
     /faq; the brewery photo of David on /contact swapped for his headshot (it
     shows another company's logo); the label machine answer rides in the notes.
-  - Waiting on David: PUBLISH; a test send of the new quote form; the promise
+  - Waiting on David: a test send of the new quote form; the promise
     wording ("I redo it free", one free recut per kit); his title (co-founder is
     on /about and /business-consulting); BeerTubes sales figures on /about and
     /business-consulting; garment photos on five shirt pages load from the
