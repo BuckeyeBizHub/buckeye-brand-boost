@@ -11,9 +11,10 @@ declare global {
 }
 
 /**
- * Fires a GA4 `page_view` event on every SPA route change.
- * The base gtag snippet in index.html sets `send_page_view: false`
- * so we control page views from here (avoids double-counting).
+ * Sends a GA4 `page_view` for the first page and every route change.
+ * The gtag snippet in src/app/layout.tsx sets `send_page_view: false`
+ * so we control page views from here (avoids double-counting). It must run
+ * before React, or the first page of the visit is lost.
  */
 const GA4PageTracker = () => {
   const { pathname, search } = useLocation();
