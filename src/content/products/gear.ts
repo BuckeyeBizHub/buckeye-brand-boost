@@ -74,7 +74,7 @@ export const GEAR_PAGES: ProductPage[] = [
         body: "Home shows, job fairs, chamber events, school fundraisers and 5Ks all run on giveaways. Plan for the crowd: plenty of low-cost pieces for the table, plus a few better items for the people who stop and talk to you.\n\nMost promo items are made to order, and some take longer than others. Tell us the date up front.",
       },
       {
-        heading: "One person to deal with",
+        heading: "One team from the proof to the delivery",
         body: "You tell us the occasion, the quantity and the budget. We come back with a few options and a price within 24 hours, then a proof of your logo on the item. Nothing gets made until you approve it. Layout and setup are free on your first order. Logo design is priced separately.\n\nMinimums vary by item, and we'll tell you each one up front.",
       },
     ],

@@ -52,7 +52,7 @@ const I_PARTS = {
 // Wording David replaced on Dec 29, 2026.
 const REPLACED = [
   [/design and setup are free/i, 'say "Layout and setup are free on your first order. Logo design is priced separately."'],
-  [/\b(deal|work) with one person\b|\bone person (for|from|seeing|start|handles|does|runs)\b/i, 'say "One team from the proof to the delivery."'],
+  [/\b(deal|work) with one person\b|\bone person (to deal|to call|for|from|seeing|start|handles|does|runs)\b/i, 'say "One team from the proof to the delivery."'],
   [/\bGet (a|my|your) (free )?quote\b(?! within)/, 'buttons say "Get a price"'],
   [/one (free )?(recut|replacement)|(cut|replacement).{0,20} another one free/i, 'say "We cut that one decal again free, once per kit."'],
 ];
