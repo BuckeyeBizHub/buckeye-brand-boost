@@ -9,12 +9,21 @@ Every page rebuilt and published on David's word (2026-12-29, PR #53; it
 included PR #52). Live check: 101 pages load, analytics and pixel present.
 Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
-In review: branch claude/we-voice (below), waiting for PUBLISH.
+The "we" pass and the new sample logo are live too (2026-12-29, PR #54).
 
 ## Outputs
 
-- 2026-12-29 (morning): "we" across the site, branch claude/we-voice, draft PR.
-  NOT published: waits for PUBLISH.
+- 2026-12-29 (after PR #54): David's answers, branch claude/print-times. NOT
+  published: waits for PUBLISH.
+  - Print times now read "3 to 10 days, depending on the design and the card
+    stock" on /faq, /business-printing, /business-cards-printing and two posts.
+  - Carbonless post: student praise, "positive reviews" and "case studies" with
+    no source are gone. Drinkware post: "Up to 20% off" stays, David OK'd it.
+  - Distributor garment photos are allowed. Next: save our own copies in
+    public/ and put them back on the five garment pages (separate PR).
+- 2026-12-29 (morning): "we" across the site and the new sample logo, PR #54.
+  Published on David's word. Live check: 101 pages load, new photos showing,
+  analytics and pixel present, contact page still on Fillout.
   - "We" on every page, form message, title, description, picture description
     and post. The rule and the fixed wording are in CLAUDE.md. New checks:
     FIRST_PERSON in scripts/house-style.mjs, used by check-site-copy.mjs and
@@ -31,9 +40,7 @@ In review: branch claude/we-voice (below), waiting for PUBLISH.
   - Mesh and retractable banners on /banners-and-flags, /event-tents and
     /trade-show-displays use David's photos with the artwork on them.
   - Garment pages no longer load the distributor's pictures.
-  - Waiting on David: whether we may use the distributor's photos; the
-    drinkware post's "Up to 20% off" and the carbonless post's praise with no
-    source; a test send of the new quote form.
+  - Waiting on David: a test send of the new quote form.
 - 2026-12-29 (overnight): every page rebuilt from David's fourth design file.
   This beats all older notes below about wraps.
   - The offer: do-it-yourself decals lead, then printing. Wraps are price only:

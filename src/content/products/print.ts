@@ -100,7 +100,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         q: "How fast does printing take?",
-        a: "It depends on the product, the paper and the finish. Your quote comes back within 24 hours, and we'll give you a date with it.",
+        a: "Most printing gets to you in 3 to 10 days, depending on the design and the card stock. We'll give you the date when you order. In a time crunch? Tell us up front. We'll help you choose based on your date, the style and the quality you want.",
       },
     ],
     also: "Signs and banners are on their own page: [banners and flags](/banners-and-flags). Labels and stickers start at [service stickers](/custom-labels).",
@@ -218,8 +218,8 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "Gloss makes photos and bright colors pop. Matte looks cleaner and is easier to write on. If you ever jot notes on the back of your cards, pick matte.",
       },
       {
-        q: "What's the smallest business card order?",
-        a: "Tell us the quantity you need and we'll price it. Reorders get cheaper per piece once your file is set up.",
+        q: "How long do business cards take?",
+        a: "3 to 10 days, depending on your design and the card stock. We'll give you the date when you order. In a time crunch? Tell us up front, and we'll point you to a stock and finish that fit your date.",
       },
       {
         q: "Do you print business cards for a whole office?",
