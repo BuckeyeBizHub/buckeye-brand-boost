@@ -3,7 +3,7 @@
 // (Dec 28, 2026). Numbers are positions on the photo: x, y, width, height.
 // Drawing only: nothing typed is saved or sent. The phone number is made up.
 
-export type ArtId = "truck" | "door" | "banner" | "tent" | "yard-sign" | "print" | "shirt" | "label" | "cover" | "press" | "yardHand" | "form";
+export type ArtId = "truck" | "door" | "banner" | "tent" | "yard-sign" | "print" | "shirt" | "label" | "cover" | "press" | "yardHand" | "form" | "mesh" | "standup" | "standups";
 
 const NS = "http://www.w3.org/2000/svg";
 const RED = "#c4122e";
@@ -106,6 +106,67 @@ function yardSign(g: G, n: string, x: number, y: number, w: number, h: number) {
   text(g, PHONE, c, y + h * 0.905, w * 0.88, h * 0.2, YELLOW, { weight: 900 });
 }
 
+type Pt = [number, number];
+
+/**
+ * A flat piece of artwork, w by h, laid on a banner seen from the side: give the
+ * banner's corners on the photo (top left, top right, bottom right, bottom left).
+ * Letters go on one at a time, so they shrink toward the far edge like real ones.
+ */
+function onto(w: number, h: number, [[x0, y0], [x1, y1], [x2, y2], [x3, y3]]: [Pt, Pt, Pt, Pt]) {
+  const dx1 = x1 - x2, dx2 = x3 - x2, dy1 = y1 - y2, dy2 = y3 - y2;
+  const sx = x0 - x1 + x2 - x3, sy = y0 - y1 + y2 - y3;
+  const det = dx1 * dy2 - dx2 * dy1;
+  const p = (sx * dy2 - dx2 * sy) / det, q = (dx1 * sy - sx * dy1) / det;
+  const at = (x: number, y: number): Pt => {
+    const u = x / w, v = y / h, d = p * u + q * v + 1;
+    return [((x1 - x0 + p * x1) * u + (x3 - x0 + q * x3) * v + x0) / d, ((y1 - y0 + p * y1) * u + (y3 - y0 + q * y3) * v + y0) / d];
+  };
+  const shape = (g: G, points: Pt[], fill: string) => el(g, "path", { d: `M${points.map(([x, y]) => at(x, y).map((n) => n.toFixed(1)).join(" ")).join("L")}z`, fill });
+  /** Moves flat text onto the banner, letter by letter. */
+  const lay = (g: G, flat: SVGGraphicsElement) => {
+    const t = flat as SVGTextElement;
+    const words = t.textContent ?? "";
+    const size = Number(t.getAttribute("font-size"));
+    const mid = Number(t.getAttribute("y")) - size * 0.35;
+    for (let i = 0; i < words.length; i++) {
+      if (words[i] === " ") continue;
+      const x = (t.getStartPositionOfChar(i).x + t.getEndPositionOfChar(i).x) / 2;
+      const [cx, cy] = at(x, mid), [ax, ay] = at(x + 1, mid), [bx, by] = at(x, mid + 1);
+      const c = t.cloneNode() as SVGTextElement;
+      c.textContent = words[i];
+      c.setAttribute("x", "0");
+      c.setAttribute("y", String(size * 0.35));
+      c.setAttribute("text-anchor", "middle");
+      c.style.letterSpacing = "0";
+      c.setAttribute("transform", `matrix(${[ax - cx, ay - cy, bx - cx, by - cy, cx, cy].map((n) => n.toFixed(4)).join(" ")})`);
+      g.append(c);
+    }
+    t.remove();
+  };
+  return {
+    rect: (g: G, x: number, y: number, rw: number, rh: number, fill: string) => shape(g, [[x, y], [x + rw, y], [x + rw, y + rh], [x, y + rh]], fill),
+    text: (g: G, ...a: [string, number, number, number, number, string, TextOpts?]) => lay(g, text(g, ...a)),
+    name: (g: G, ...a: [string, number, number, number, number, string, (TextOpts & { one?: boolean; max?: number })?]) => {
+      const before = new Set(g.children);
+      nameIn(g, ...a);
+      for (const e of [...g.children]) if (!before.has(e)) lay(g, e as SVGGraphicsElement);
+    },
+  };
+}
+
+/** Stand-up banner artwork, 33 x 81. The bottom stays plain: a table usually blocks it. */
+function standUp(g: G, n: string, tag: string, corners: [Pt, Pt, Pt, Pt], flip = false) {
+  const b = onto(330, 810, corners);
+  b.rect(g, 0, 0, 330, 810, flip ? RED : INK);
+  b.rect(g, 0, 0, 330, 262, flip ? INK : RED);
+  b.rect(g, 0, 262, 330, 9, YELLOW);
+  b.text(g, initials(n), 165, 188, 230, 160, WHITE, { weight: 900, stretch: 92 });
+  b.name(g, n, 165, 366, 286, 130, WHITE, { stretch: 92, max: 62 });
+  b.text(g, PHONE, 165, 500, 286, 46, flip ? WHITE : YELLOW, { weight: 900 });
+  b.text(g, tag, 165, 552, 250, 30, WHITE, { weight: 600 });
+}
+
 const DRAW: Record<ArtId, (g: G, n: string, tag: string) => void> = {
   truck(g, n) {
     nameIn(g, n, 701, 424, 405, 60, "#b8102b", { one: true, stretch: 112, max: 52 });
@@ -151,6 +212,25 @@ const DRAW: Record<ArtId, (g: G, n: string, tag: string) => void> = {
   },
   "yard-sign": (g, n) => yardSign(g, n, 577, 110, 547, 413),
   yardHand: (g, n) => yardSign(g, n, 362, 42, 482, 352),
+  mesh(g, n, tag) {
+    // The banner sags between its corners, so the color is cut to the real edge.
+    const clip = el(g, "clipPath", { id: "mesh-edge" });
+    el(clip, "path", { d: "M184 114Q560 232 1004 265L1006 608Q600 732 186 768z" });
+    const on = el(g, "g", { "clip-path": "url(#mesh-edge)" });
+    const b = onto(1200, 600, [[184, 118], [1004, 268], [1006, 606], [186, 764]]);
+    b.rect(on, -20, -60, 1240, 720, INK);
+    b.rect(on, -20, 420, 1240, 260, RED);
+    b.text(on, tag, 600, 142, 900, 66, YELLOW, { weight: 700 });
+    b.name(on, n, 600, 292, 1060, 180, WHITE, { one: true, max: 150 });
+    b.text(on, PHONE, 600, 545, 900, 112, WHITE, { weight: 900, stretch: 108 });
+  },
+  standup(g, n, tag) {
+    standUp(g, n, tag, [[607, 249], [782, 168], [786, 834], [594, 816]]);
+  },
+  standups(g, n, tag) {
+    standUp(g, n, tag, [[441, 207], [727, 172], [727, 921], [441, 903]]);
+    standUp(g, n, tag, [[841, 181], [1137, 106], [1134, 966], [841, 911]], true);
+  },
   print(g, n) {
     const x = 534, y = 177, w = 632, h = 370, l = x + w * 0.385;
     box(g, x, y, w * 0.32, h, RED);

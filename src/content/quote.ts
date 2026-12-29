@@ -13,7 +13,7 @@ export const QUOTE_PRODUCTS: { id: QuoteProduct; label: string; sizeHint: string
   { id: "shirt", label: "Shirts or hats", sizeHint: "24 tees, mixed sizes" },
   { id: "label", label: "Labels or stickers", sizeHint: "2 x 2 inch, 1,000 labels" },
   { id: "wrap", label: "Full wrap, price only", sizeHint: "2024 cargo van, full wrap" },
-  { id: "other", label: "Something else", sizeHint: "Tell me the size and how many" },
+  { id: "other", label: "Something else", sizeHint: "Tell us the size and how many" },
 ];
 
 export const isQuoteProduct = (v: unknown): v is QuoteProduct => QUOTE_PRODUCTS.some((p) => p.id === v);

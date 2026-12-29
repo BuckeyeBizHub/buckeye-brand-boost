@@ -9,9 +9,27 @@ Every page rebuilt and published on David's word (2026-12-29, PR #53; it
 included PR #52). Live check: 101 pages load, analytics and pixel present.
 Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
+In review: branch claude/we-voice (below), waiting for PUBLISH.
 
 ## Outputs
 
+- 2026-12-29 (morning): "we" across the site, branch claude/we-voice, draft PR.
+  NOT published: waits for PUBLISH.
+  - "We" on every page, form message, title, description, picture description
+    and post. The exceptions and the fixed wording are in CLAUDE.md. New checks:
+    FIRST_PERSON in scripts/house-style.mjs, used by check-site-copy.mjs and
+    check-blog-post.mjs.
+  - /about: "Who does the work" section, story in "I", BeerTubes sales figures
+    off (still on /business-consulting).
+  - Free replacement means one decal, once per kit. Free design now reads
+    "Layout and setup", with logo design priced separately.
+  - custom-banners post: price table replaced, turnaround times out.
+  - Mesh and retractable banners on /banners-and-flags, /event-tents and
+    /trade-show-displays carry the North Fork Plumbing artwork.
+  - Garment pages no longer load the distributor's pictures.
+  - Waiting on David: whether we may use the distributor's photos; the
+    drinkware post's "Up to 20% off" and the carbonless post's praise with no
+    source; a test send of the new quote form.
 - 2026-12-29 (overnight): every page rebuilt from David's fourth design file.
   This beats all older notes below about wraps.
   - The offer: do-it-yourself decals lead, then printing. Wraps are price only:
@@ -37,12 +55,8 @@ Vercel and a redeploy. Until then the live site uses Fillout.
     called "Restaurants and food shops"; consulting and promo questions left
     /faq; the brewery photo of David on /contact swapped for his headshot (it
     shows another company's logo); the label machine answer rides in the notes.
-  - Waiting on David: a test send of the new quote form; the promise
-    wording ("I redo it free", one free recut per kit); his title (co-founder is
-    on /about and /business-consulting); BeerTubes sales figures on /about and
-    /business-consulting; garment photos on five shirt pages load from the
-    distributor's own website; the banner post's price table that isn't in
-    prices.ts.
+  - Waiting on David: a test send of the new quote form. He settled the rest
+    the same morning (see above).
 - 2026-12-28 (evening): "Your name on it" rebuild from David's third design
   file, branch claude/name-on-it, draft PR #52. Now part of claude/all-pages.
   Home, /diy-decal-kits and /vehicle-wraps rebuilt. Commissioner on every page.

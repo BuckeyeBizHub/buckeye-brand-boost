@@ -38,11 +38,11 @@ export function parseQuote(body: unknown, now = new Date()): Parsed {
 
   const name = str(b.name, 120).replace(/[\r\n]+/g, " ");
   const reach = str(b.reach, 160).replace(/[\r\n]+/g, " ");
-  if (!name) return { ok: false, error: "Nothing was sent. I need your name." };
+  if (!name) return { ok: false, error: "Nothing was sent. We need your name." };
   const email = EMAIL.test(reach) ? reach : "";
   const phone = !email && reach.replace(/\D/g, "").length >= 7 ? reach : "";
   if (!email && !phone) {
-    return { ok: false, error: "Nothing was sent. Check your phone number or email so I can get back to you." };
+    return { ok: false, error: "Nothing was sent. Check your phone number or email so we can get back to you." };
   }
   if (!isQuoteProduct(b.product)) return { ok: false, error: "Nothing was sent. Pick what you need from the list." };
 

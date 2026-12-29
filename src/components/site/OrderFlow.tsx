@@ -1,7 +1,7 @@
 // "How ordering works": quote, proof, print, deliver. Shown only on /services
 // and /contact.
 const STEPS = [
-  { title: "Quote", text: "Tell me the job. You get an exact price within 24 hours." },
+  { title: "Quote", text: "Tell us the job. You get an exact price within 24 hours." },
   { title: "Proof", text: "You approve the proof before anything prints. Changes? You get a new proof." },
   { title: "Print", text: "Made exactly to the proof you approved." },
   { title: "Deliver", text: "Shipped to you, ready to hang, hand out or put on. Installing decals is available around Columbus." },

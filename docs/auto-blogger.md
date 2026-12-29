@@ -53,7 +53,13 @@ edited or pulled.
 ## Writing rules
 
 - Audience: owners and office managers of small businesses in Columbus and
-  Central Ohio. Plain, practical, first person plural ("we") is fine.
+  Central Ohio. Plain and practical.
+- The business is "we", "us" and "our", never "I", "me" or "my". The check
+  fails a post that slips. Only a question a reader would ask ("What size
+  should I order?") may use "I". Don't write "you deal with one person" or name
+  staff. Don't say we own presses or do all the printing ourselves.
+- When a post mentions free design, use these words: "Layout and setup are free
+  on your first order. Logo design is priced separately."
 - Answer the question in the title in the first two paragraphs. Then use
   three to six `<h2>` sections, short paragraphs, and lists where they help.
   800 to 1,600 words.

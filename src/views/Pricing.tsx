@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: "Is design included?",
-    a: "First order? Design and setup are free. Send your logo and what you want on it. If you already have a print-ready file, even better.",
+    a: "Layout and setup are free on your first order. Logo design is priced separately. Send your logo and what you want on it. If you already have a print-ready file, even better.",
   },
   {
     q: "Do prices include installation?",
@@ -78,8 +78,8 @@ export default function Pricing() {
         <Crumbs items={[{ name: "Home", href: "/" }, { name: "Pricing" }]} />
         <h1 className="text-[clamp(2.4rem,5.4vw,4.6rem)]">What things cost to start</h1>
         <p className="mt-6 max-w-[58ch] text-[1.2rem] leading-relaxed text-body">
-          Real starting numbers, so you know before you call. Your exact price comes back within 24 hours. First order?
-          Design and setup are free.
+          Real starting numbers, so you know before you call. Your exact price comes back within 24 hours. Layout and
+          setup are free on your first order. Logo design is priced separately.
         </p>
       </section>
 
@@ -131,7 +131,7 @@ export default function Pricing() {
         <p className="border-t-[3px] border-ink pt-6 text-body">
           Full vehicle wraps aren&apos;t on this list.{" "}
           <Link href={quoteHref("wrap", "page-vehicle-wraps")} className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4">
-            Send photos and I&apos;ll price yours.
+            Send photos and we&apos;ll price yours.
           </Link>
         </p>
       </div>
@@ -142,7 +142,7 @@ export default function Pricing() {
         </div>
       </section>
 
-      <CtaBand title="Not on the list?" body="Tell me the size and how many. I'll price it within 24 hours." />
+      <CtaBand title="Not on the list?" body="Tell us the size and how many. We'll price it within 24 hours." />
     </>
   );
 }

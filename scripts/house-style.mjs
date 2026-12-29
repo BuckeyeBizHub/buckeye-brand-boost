@@ -42,6 +42,11 @@ export const BANNED = [
   [/\baccording to (a )?(recent )?(study|survey|research|report)\b/i, "claim needs a named, linked source"],
 ];
 
+// The business is "we" (David, Dec 29, 2026). "I", "me" and "my" belong only
+// to David's own story: see check-site-copy.mjs for the few places allowed.
+// Class names, file names and code like "x.me" or "my-4" don't count.
+export const FIRST_PERSON = /(?<![\w$.\-/#’'])(?:I|I['’](?:ll|m|ve|d)|[Mm]e|[Mm]y|[Mm]ine|[Mm]yself)(?![\w\-(=:’'])/;
+
 // Numbers a post may use without a link: anything already stated on the site
 // (prices, sizes and specs in src/content), our phone, address and ZIP.
 // Code comments don't count: a note like "target 25 to 40% margin" in

@@ -60,7 +60,7 @@ export default function Blog({ posts, categories }: BlogProps) {
         </div>
       </section>
 
-      <CtaBand title="Ready to put it to work?" body="Send me the size and how many. I'll have a price back within 24 hours." />
+      <CtaBand title="Ready to put it to work?" body="Send us the size and how many. We'll have a price back within 24 hours." />
     </>
   );
 }

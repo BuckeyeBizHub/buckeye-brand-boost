@@ -134,7 +134,7 @@ export default function BlogBrowser({ posts: allPosts, categories }: BlogBrowser
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <ButtonLink href="/contact">Get a price</ButtonLink>
             <ButtonLink href="/services" variant="outline">
-              See what I make
+              See what we make
             </ButtonLink>
           </div>
         </div>

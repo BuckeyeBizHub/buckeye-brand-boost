@@ -7,11 +7,11 @@ export const VEHICLE_PAGES: ProductPage[] = [
     slug: "vehicle-wraps",
     group: "vehicles",
     navLabel: "Full wraps",
-    blurb: "Send photos and I'll price it.",
+    blurb: "Send photos and we'll price it.",
     metaTitle: "Get a Full Van or Truck Wrap Priced in Columbus, Ohio",
-    metaDescription: "Need a full wrap on a work van or truck around Columbus? Send photos and I'll send back a price. Most work trucks do fine with a door decal kit from $99.",
-    h1: "Need a full wrap? I'll price it.",
-    lede: "Send photos of the vehicle and what you want on it. I'll send back a price. Most work trucks don't need one, though.",
+    metaDescription: "Need a full wrap on a work van or truck around Columbus? Send photos and we'll send back a price. Most work trucks do fine with a door decal kit from $99.",
+    h1: "Need a full wrap? We'll price it.",
+    lede: "Send photos of the vehicle and what you want on it. We'll send back a price. Most work trucks don't need one, though.",
     hero: {
       src: "/photos/diy/fleet.jpg",
       alt: "Five matching white vans numbered 07 to 11 against a red wall",
@@ -73,10 +73,10 @@ export const VEHICLE_PAGES: ProductPage[] = [
       title: "Start with one truck",
       steps: [
         ["Do one", "Put the first set on one truck. The practice decal comes first."],
-        ["Look at it", "Step back across the lot. If something needs to move, tell me before you do the rest."],
+        ["Look at it", "Step back across the lot. If something needs to move, tell us before you do the rest."],
         ["Do the others", "Take them one at a time as they're parked. There are two squeegees, so two people can work."],
       ],
-      where: "Flat doors on factory paint. Send me a photo of each kind of truck you run and I'll tell you which ones your crew can do.",
+      where: "Flat doors on factory paint. Send us a photo of each kind of truck you run and we'll tell you which ones your crew can do.",
     },
     choose: {
       title: "Which trucks can your crew do?",
@@ -90,7 +90,7 @@ export const VEHICLE_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Keep the next truck matching",
-        body: "I keep your art, colors and sizes on file. When you buy another van, send me the make and the unit number. It gets the same layout, so truck nine matches truck one.",
+        body: "We keep your art, colors and sizes on file. When you buy another van, send us the make and the unit number. It gets the same layout, so truck nine matches truck one.",
       },
       {
         heading: "Why matching trucks matter",
@@ -106,11 +106,11 @@ export const VEHICLE_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much does it cost to letter a fleet?",
-        a: "A set for 5 trucks starts at $645, with both doors, USDOT and unit numbers in one color. You put it on. For more trucks, send me the count and I'll price it.",
+        a: "A set for 5 trucks starts at $645, with both doors, USDOT and unit numbers in one color. You put it on. For more trucks, send us the count and we'll price it.",
       },
       {
-        q: "Do I have to order for every truck at once?",
-        a: "No. Order one, put it on, and make sure you like it. I keep the file, so the rest match.",
+        q: "Do you have to order for every truck at once?",
+        a: "No. Order one, put it on, and make sure you like it. We keep the file, so the rest match.",
       },
       {
         q: "Can you match vans, pickups and box trucks?",
@@ -118,14 +118,14 @@ export const VEHICLE_PAGES: ProductPage[] = [
       },
       {
         q: "Can you put them on for us?",
-        a: "Around Columbus, ask me. Tell me how many trucks and where they're parked.",
+        a: "Around Columbus, ask us. Tell us how many trucks and where they're parked.",
       },
       {
         q: "What if one gets messed up?",
-        a: "I cut you one replacement free. Tell me the unit number and which side.",
+        a: "We cut that one decal again free, once per kit. Tell us the unit number and which side.",
       },
     ],
-    also: "One truck to letter? See [truck door lettering](/vehicle-lettering). Shirts to match are on the [custom apparel](/custom-apparel) page. Need a full wrap? [Send photos and I'll price it](/vehicle-wraps).",
+    also: "One truck to letter? See [truck door lettering](/vehicle-lettering). Shirts to match are on the [custom apparel](/custom-apparel) page. Need a full wrap? [Send photos and we'll price it](/vehicle-wraps).",
     related: ["vehicle-lettering", "car-magnets", "custom-apparel", "vehicle-wraps"],
     industries: ["fleet-and-logistics", "roofing", "construction", "lawn-care-landscaping"],
   },

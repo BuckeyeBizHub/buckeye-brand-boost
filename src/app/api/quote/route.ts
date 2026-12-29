@@ -4,7 +4,7 @@ import { parseQuote } from "@/lib/quote-request";
 // is set in Vercel and never in this repo. It answers "ok" only when that
 // address says it got the request, so the visitor never sees a false thank-you.
 
-const CALL = "Call (614) 561-3358 or email david@buckeyebizhub.com and I'll take it from there.";
+const CALL = "Call (614) 561-3358 or email david@buckeyebizhub.com and we'll take it from there.";
 const MAX_BODY = 20_000;
 const reply = (status: number, error?: string) => Response.json(error ? { error } : { ok: true }, { status });
 

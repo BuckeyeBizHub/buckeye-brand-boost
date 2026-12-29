@@ -25,7 +25,7 @@ export default function Index() {
               ))}
             </h1>
             <p className="l">
-              Truck decals, door lettering, banners, tents, signs, cards, shirts and labels. You approve a proof before I make
+              Truck decals, door lettering, banners, tents, signs, cards, shirts and labels. You approve a proof before we make
               a thing. A lot of it you can put on yourself.
             </p>
           </div>
@@ -58,7 +58,7 @@ export default function Index() {
         <section className="sec">
           <div className="w">
             <div className="hl">
-              <h2>Everything I put names on</h2>
+              <h2>Everything we put names on</h2>
               <p className="l">Start with one truck or one box of cards. Add the rest when it works.</p>
             </div>
             <ul className="pr">
@@ -75,7 +75,7 @@ export default function Index() {
         <section className="sec me" id="quote">
           <div className="w qg">
             <div>
-              <h2>Send me what you have.</h2>
+              <h2>Send us what you have.</h2>
               <ol>
                 {SEND_STEPS.map(([b, text]) => (
                   <li key={b}>
@@ -84,8 +84,8 @@ export default function Index() {
                 ))}
               </ol>
               <p className="l">
-                I&apos;m David Stein. I&apos;ve bought a lot of printing and branding with my own money. I know what it
-                costs you when it shows up late or looks cheap.
+                David Stein runs the day to day. He&apos;s bought a lot of printing and branding with his own money, so he knows
+                what it costs you when it shows up late or looks cheap.
               </p>
               <div className="bs">
                 <a className="bt k" href={PHONE_HREF}>

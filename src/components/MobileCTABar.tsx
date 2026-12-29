@@ -26,7 +26,7 @@ export default function MobileCTABar() {
           href={href}
           className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-brand text-sm font-semibold text-white"
         >
-          Get a quote
+          Get a price
         </Link>
       </div>
     </div>

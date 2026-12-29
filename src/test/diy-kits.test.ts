@@ -26,9 +26,9 @@ describe("kit picker", () => {
     }
   });
   it("sends curves on a fleet, or outside Columbus, to a photo first", () => {
-    for (const l of LOC) expect(diy.pickAnswer("fleet", "curve", l).title).toBe("Send me a photo first.");
-    expect(diy.pickAnswer("door", "curve", "away").title).toBe("Send me a photo first.");
-    expect(diy.pickAnswer("door", "curve", "cbus").title).toBe("Let me install this one.");
+    for (const l of LOC) expect(diy.pickAnswer("fleet", "curve", l).title).toBe("Send us a photo first.");
+    expect(diy.pickAnswer("door", "curve", "away").title).toBe("Send us a photo first.");
+    expect(diy.pickAnswer("door", "curve", "cbus").title).toBe("Let us install this one.");
   });
 });
 
@@ -40,7 +40,7 @@ describe("wraps are price only", () => {
     expect(Object.keys(PRICES).filter((k) => k.includes("wrap"))).toEqual([]);
   });
   it("keeps the answers on the wraps page to what David said", () => {
-    expect(diy.WRAP_ANSWERS[0].a).toBe("No. A wrap shop does that work, and you set the dates with them. I give you the price.");
+    expect(diy.WRAP_ANSWERS[0].a).toBe("No. A wrap shop does that work, and you set the dates with them. We give you the price.");
   });
 });
 
@@ -71,7 +71,7 @@ describe("photos, prices and endings", () => {
   });
   it("shows the approved prices", () => {
     expect(diy.KITS.flatMap((k) => k.kit.map((r) => r[1]))).toEqual([
-      "from $99", "from $125", "from $27", "from $99", "from $139", "from $55", "from $645", "Ask me",
+      "from $99", "from $125", "from $27", "from $99", "from $139", "from $55", "from $645", "Ask us",
     ]);
     expect(PRICES["door-lettering"].from).toBe(249);
     expect(PRICES["window-lettering"].from).toBe(149);

@@ -46,11 +46,11 @@ export const MORE_PAGES: ProductPage[] = [
       },
       {
         heading: "Your website and your print should look like the same company",
-        body: "Your trucks, your signs, your business cards and your website all tell people who you are. When they don't match, it looks like two different businesses. When they do, you look established.\n\nBecause I handle print, signs and vehicle graphics too, your website gets built from the same logo, colors and fonts. A landing page can match the postcard you just mailed or the QR code on your yard sign, so people who scan it land somewhere that makes sense.\n\nThat's the upside of one person seeing the whole picture. Nothing gets lost between the web person and the print shop, and you have one number to call when something needs to change.",
+        body: "Your trucks, your signs, your business cards and your website all tell people who you are. When they don't match, it looks like two different businesses. When they do, you look established.\n\nBecause we handle print, signs and vehicle graphics too, your website gets built from the same logo, colors and fonts. A landing page can match the postcard you just mailed or the QR code on your yard sign, so people who scan it land somewhere that makes sense.\n\nThat's the upside of one team seeing the whole picture. Nothing gets lost between the web person and the print shop, and you have one number to call when something needs to change.",
       },
       {
         heading: "How a website project works",
-        body: "It starts with a conversation about your business, your customers and what you want the site to do. I look at what you have now and what the people you compete with around Columbus are doing.\n\nThen comes the plan: which pages you need, what goes on each one and what you want visitors to do. You see the design before it's built, and you review the whole site before it goes live.\n\nYou'll have a quote within 24 hours of that first talk, with what's included spelled out. If you already have a domain and hosting, I'll work with what you have.",
+        body: "It starts with a conversation about your business, your customers and what you want the site to do. We look at what you have now and what the people you compete with around Columbus are doing.\n\nThen comes the plan: which pages you need, what goes on each one and what you want visitors to do. You see the design before it's built, and you review the whole site before it goes live.\n\nYou'll have a quote within 24 hours of that first talk, with what's included spelled out. If you already have a domain and hosting, we'll work with what you have.",
       },
     ],
     uses: [
@@ -71,16 +71,16 @@ export const MORE_PAGES: ProductPage[] = [
         a: "It depends on the size of the site and how fast the content comes together. Your quote comes with a timeline. The biggest delay is usually waiting on photos and text, so getting those ready early helps.",
       },
       {
-        q: "Will my website work on phones?",
+        q: "Will the website work on phones?",
         a: "Yes. Every site gets built and checked on phones first, then on tablets and desktops.",
       },
       {
-        q: "Can I update the website myself?",
-        a: "Usually, yes. I'll set it up so you can change text, photos and hours without calling anyone. If you'd rather not touch it, send me the changes.",
+        q: "Can owners update the website themselves?",
+        a: "Usually, yes. We'll set it up so you can change text, photos and hours without calling anyone. If you'd rather not touch it, send us the changes.",
       },
       {
         q: "Do you redesign existing websites?",
-        a: "Yes. If your site is slow, dated or hard to use on a phone, I'll rebuild it and keep what's working, like your domain and the pages that already bring in traffic.",
+        a: "Yes. If your site is slow, dated or hard to use on a phone, we'll rebuild it and keep what's working, like your domain and the pages that already bring in traffic.",
       },
       {
         q: "Does a new website help with Google?",
@@ -134,7 +134,7 @@ export const MORE_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "How Google decides who shows up in the map",
-        body: "When someone searches for a roofer near me or a dentist in Westerville, Google shows a map with a few businesses at the top. Google says local results come down to three things: relevance, distance and prominence.\n\nRelevance is how well your profile and website match the search. Distance is how close you are to the person searching. Prominence is how well known you are: your reviews, your listings, links to your site and what's said about you online.\n\nYou can't move your address. You can make your profile complete, make your website clear about what you do and where, and keep reviews coming in. That's where the work goes.",
+        body: "When someone searches for a roofer near us or a dentist in Westerville, Google shows a map with a few businesses at the top. Google says local results come down to three things: relevance, distance and prominence.\n\nRelevance is how well your profile and website match the search. Distance is how close you are to the person searching. Prominence is how well known you are: your reviews, your listings, links to your site and what's said about you online.\n\nYou can't move your address. You can make your profile complete, make your website clear about what you do and where, and keep reviews coming in. That's where the work goes.",
       },
       {
         heading: "Start with your Google Business Profile",
@@ -142,7 +142,7 @@ export const MORE_PAGES: ProductPage[] = [
       },
       {
         heading: "What local SEO can and can't promise",
-        body: "Nobody honest can guarantee you the top spot. Google changes how it ranks results, and your competitors are working on it too. Anyone who promises page one by a certain date is guessing.\n\nWhat steady work does is stack the odds in your favor. A complete profile, a steady flow of reviews, a website with a page for each service and area, and clean listings all help. Results build over time.\n\nI work with Columbus and Central Ohio businesses that want to be found close to home: Dublin, Westerville, Gahanna, Hilliard, Grove City and beyond. You'll get a plain-language look at where you stand and what I'd fix first.",
+        body: "Nobody honest can guarantee you the top spot. Google changes how it ranks results, and your competitors are working on it too. Anyone who promises page one by a certain date is guessing.\n\nWhat steady work does is stack the odds in your favor. A complete profile, a steady flow of reviews, a website with a page for each service and area, and clean listings all help. Results build over time.\n\nWe work with Columbus and Central Ohio businesses that want to be found close to home: Dublin, Westerville, Gahanna, Hilliard, Grove City and beyond. You'll get a plain-language look at where you stand and what we'd fix first.",
       },
     ],
     uses: [
@@ -164,19 +164,19 @@ export const MORE_PAGES: ProductPage[] = [
       },
       {
         q: "Can you guarantee first page rankings?",
-        a: "No. Nobody can honestly guarantee rankings, because Google decides. What I can promise is steady work on the things that matter for local search and a straight answer about what's working.",
+        a: "No. Nobody can honestly guarantee rankings, because Google decides. What we can promise is steady work on the things that matter for local search and a straight answer about what's working.",
       },
       {
         q: "How important are Google reviews?",
         a: "Very. Reviews affect whether people call you, and they're part of how Google judges prominence. A steady flow of recent reviews does more than a burst of them from three years ago.",
       },
       {
-        q: "Do I need a website for local SEO?",
+        q: "Does local SEO need a website?",
         a: "You can show up in the map with only a Google Business Profile, but a good website helps. It tells Google more about your services and service area, and it gives customers a place to land.",
       },
       {
         q: "How much does local SEO cost?",
-        a: "It depends on how competitive your trade is in your area and how much needs fixing. A one-time profile cleanup costs a lot less than ongoing work. Tell me your business and your area and you'll have a quote within 24 hours.",
+        a: "It depends on how competitive your trade is in your area and how much needs fixing. A one-time profile cleanup costs a lot less than ongoing work. Tell us your business and your area and you'll have a quote within 24 hours.",
       },
     ],
     related: ["website-design", "business-consulting", "full-rebrand-kits"],

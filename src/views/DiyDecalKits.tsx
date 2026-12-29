@@ -16,8 +16,8 @@ export default function DiyDecalKits() {
           <h1>Truck and shop door decals you put on yourself</h1>
           <div>
             <p className="l">
-              Mess one up and I&apos;ll cut you another one free. Send a photo of the door, and I&apos;ll lay your name out on
-              it first.
+              Mess one up putting it on? We cut that one decal again free, once per kit. Send a photo of the door, and we&apos;ll
+              lay your name out on it first.
             </p>
             <div className="bs">
               <Link className="bt" href={kitHref("photo", "kits")}>
@@ -76,12 +76,12 @@ export default function DiyDecalKits() {
               scraper is in the box.
             </p>
             <p className="l">
-              I can put your name, phone, hours and a QR code on the glass. If only the hours changed, order just the
+              We can put your name, phone, hours and a QR code on the glass. If only the hours changed, order just the
               hours.
             </p>
             <div className="bs">
               <Link className="bt" href={kitHref("shop-door", "kits")}>
-                Price my door
+                Get a price
               </Link>
               <Link className="bt o" href="/window-graphics">
                 More for doors and windows
@@ -132,7 +132,7 @@ export default function DiyDecalKits() {
             </ul>
           </div>
           <div>
-            <h2>Ask me first</h2>
+            <h2>Ask us first</h2>
             <ul>
               {ASK_ME_FIRST.map((x) => (
                 <li key={x}>{x}</li>

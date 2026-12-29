@@ -15,7 +15,7 @@ export default function Industries() {
         <h1 className="text-[clamp(2.4rem,5.4vw,4.6rem)]">What does your kind of business order first?</h1>
         <p className="mt-6 max-w-[56ch] text-[1.2rem] leading-relaxed text-body">
           A roofer starts with truck doors and yard signs. A dental office starts with the front door and appointment
-          cards. Pick yours and see the first three things I&apos;d make.
+          cards. Pick yours and see the first three things we&apos;d make.
         </p>
       </section>
       <div className={cn(WRAP, "pb-14 md:pb-20")}>
@@ -32,10 +32,10 @@ export default function Industries() {
         </ul>
         <p className="mt-9 max-w-[64ch] text-[1.1rem]">
           Don&apos;t see yours? The <Link href="/services" className="font-semibold underline decoration-brand decoration-2 underline-offset-4">full list</Link> has
-          everything I make, whatever you do for a living.
+          everything we make, whatever you do for a living.
         </p>
       </div>
-      <CtaBand title="Tell me what you do." body="I'll tell you what I'd make first, and what I'd skip." />
+      <CtaBand title="Tell us what you do." body="We'll tell you what we'd make first, and what we'd skip." />
     </>
   );
 }

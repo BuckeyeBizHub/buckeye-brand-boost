@@ -32,7 +32,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         name: "Estimates and contracts",
-        text: "Write it up at the kitchen table, get a signature, leave a copy. Send me the form you use now.",
+        text: "Write it up at the kitchen table, get a signature, leave a copy. Send us the form you use now.",
         href: "/carbonless-forms",
         image: { src: "/photos/roofing-carbonless-form.jpg", alt: "Three-part carbonless form in white, yellow and pink sheets fanned out" },
       },
@@ -49,7 +49,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     sections: [
       {
         heading: "Get your signs before storm season",
-        body: "When hail or high wind comes through Central Ohio, every roofer in town wants signs and door hangers the same week. Order a stack before the season starts and you're knocking doors while others wait on print.\n\nKeep your files set up with me, so a reorder is one phone call. Want a storm version with a different offer? I'll make a second design and keep both on file.\n\nKnow the rules where you knock. Some communities want a permit for door-to-door sales or limit yard signs.",
+        body: "When hail or high wind comes through Central Ohio, every roofer in town wants signs and door hangers the same week. Order a stack before the season starts and you're knocking doors while others wait on print.\n\nKeep your files set up with us, so a reorder is one phone call. Want a storm version with a different offer? We'll make a second design and keep both on file.\n\nKnow the rules where you knock. Some communities want a permit for door-to-door sales or limit yard signs.",
       },
       {
         heading: "What to put on a roofing sign",
@@ -60,10 +60,10 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     faqs: [
       { q: "What should a roofing door hanger say?", a: "Your company name, what you do, one clear offer like a free inspection, and a phone number that's easy to read. A line like \"We're working on your neighbor's roof this week\" gives them a reason to keep it." },
       { q: "Do door hangers or postcards work better for roofers?", a: "They do different jobs. Door hangers go on the houses your crew can walk to. Postcards reach whole streets by mail, including ones you'd never knock. Plenty of roofers use both." },
-      { q: "Can you print estimate and contract forms?", a: "Yes. Send me your current form, or what it needs to say. I'll set it up with your logo. Tell me how many copies each form needs and I'll match the parts." },
-      { q: "Can you design my yard sign and door hanger?", a: "Yes. First order? Design and setup are free. Send your logo, phone number and the offer you want to lead with, and you'll approve a proof before anything prints." },
+      { q: "Can you print estimate and contract forms?", a: "Yes. Send us your current form, or what it needs to say. We'll set it up with your logo. Tell us how many copies each form needs and we'll match the parts." },
+      { q: "Do you design yard signs and door hangers?", a: "Yes. Layout and setup are free on your first order. Logo design is priced separately. Send your logo, phone number and the offer you want to lead with, and you'll approve a proof before anything prints." },
     ],
-    ending: { title: "How many crews, how many trucks?", body: "Tell me that and I'll price the doors, a stack of signs and your forms together." },
+    ending: { title: "How many crews, how many trucks?", body: "Tell us that and we'll price the doors, a stack of signs and your forms together." },
   },
   {
     slug: "construction",
@@ -110,21 +110,21 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     sections: [
       {
         heading: "What signs go on a construction site?",
-        body: "Start with one that says who's building it, with a phone number big enough to read from a passing car.\n\nOn chain-link, mesh banners are the usual pick because wind passes through instead of tearing at the grommets. For a sign that stays up the whole job, a rigid one holds up better. Some sites also need arrows for deliveries and parking.\n\nCheck with the owner or the GC before anything goes on the fence. Send me the length and a photo, and I'll size it.",
+        body: "Start with one that says who's building it, with a phone number big enough to read from a passing car.\n\nOn chain-link, mesh banners are the usual pick because wind passes through instead of tearing at the grommets. For a sign that stays up the whole job, a rigid one holds up better. Some sites also need arrows for deliveries and parking.\n\nCheck with the owner or the GC before anything goes on the fence. Send us the length and a photo, and we'll size it.",
       },
       {
         heading: "Equipment gets lettered too",
-        body: "Unit numbers on machines, trailers and tool cribs tell you what's where. I print those as outdoor vinyl with a laminate, along with the warning labels for the shop.\n\nYou decide what a safety label says and where it goes. I make sure it prints clean and holds up outside.",
+        body: "Unit numbers on machines, trailers and tool cribs tell you what's where. We print those as outdoor vinyl with a laminate, along with the warning labels for the shop.\n\nYou decide what a safety label says and where it goes. We make sure it prints clean and holds up outside.",
       },
     ],
     prices: ["kit-truck-doors", "kit-usdot", "vinyl-banner", "vinyl-decals"],
     faqs: [
-      { q: "Do you letter trucks with USDOT numbers?", a: "Yes. Send your legal business name and numbers exactly as they appear on your registration. Whether you need a USDOT number is a question for FMCSA. Once you have it, I handle the layout." },
-      { q: "How much does a job site banner cost?", a: "A 3 x 6 ft vinyl banner, hemmed with grommets, starts at $39. Bigger banners and mesh change the price. Send the size of the fence and I'll price it within 24 hours." },
-      { q: "Can you design our stickers and banners?", a: "Yes. First order? Design and setup are free. Send your logo and what you need on it, and you'll approve a proof before anything prints." },
+      { q: "Do you letter trucks with USDOT numbers?", a: "Yes. Send your legal business name and numbers exactly as they appear on your registration. Whether you need a USDOT number is a question for FMCSA. Once you have it, we handle the layout." },
+      { q: "How much does a job site banner cost?", a: "A 3 x 6 ft vinyl banner, hemmed with grommets, starts at $39. Bigger banners and mesh change the price. Send the size of the fence and we'll price it within 24 hours." },
+      { q: "Can you design our stickers and banners?", a: "Yes. Layout and setup are free on your first order. Logo design is priced separately. Send your logo and what you need on it, and you'll approve a proof before anything prints." },
       { q: "Can we try one truck first?", a: "Yes. One truck and a few shirts is a good way to check the look before you outfit the whole crew." },
     ],
-    ending: { title: "What's the next job, and when do you break ground?", body: "Send me the address, the start date and a photo of the fence. I'll tell you what I'd put up." },
+    ending: { title: "What's the next job, and when do you break ground?", body: "Send us the address, the start date and a photo of the fence. We'll tell you what we'd put up." },
   },
   {
     slug: "lawn-care-landscaping",
@@ -180,11 +180,11 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     prices: ["kit-truck-doors", "yard-signs", "door-hangers", "screen-printed-tees"],
     faqs: [
       { q: "When should a lawn care company hand out door hangers?", a: "Before people decide. Late winter for spring signups, late summer for fall cleanup and early fall for snow removal. Hang them around the yards you already service." },
-      { q: "Can you letter a landscaping trailer?", a: "Yes. Send a photo and the panel size and I'll lay it out on your own trailer." },
+      { q: "Can you letter a landscaping trailer?", a: "Yes. Send a photo and the panel size and we'll lay it out on your own trailer." },
       { q: "Do you make decals for mowers and equipment?", a: "Yes. Outdoor vinyl with your logo or unit numbers. 100 decals at 3 x 3, cut to shape, start at $85." },
-      { q: "Can you design our door hanger?", a: "Yes. First order? Design and setup are free. Send your logo, your services and one offer, and you'll approve a proof before anything prints." },
+      { q: "Can you design our door hanger?", a: "Yes. Layout and setup are free on your first order. Logo design is priced separately. Send your logo, your services and one offer, and you'll approve a proof before anything prints." },
     ],
-    ending: { title: "When does your season start?", body: "Tell me how many trucks and how many yards. We'll have it on the shelf before the grass wakes up." },
+    ending: { title: "When does your season start?", body: "Tell us how many trucks and how many yards. We'll have it on the shelf before the grass wakes up." },
   },
   {
     slug: "fleet-and-logistics",
@@ -194,7 +194,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     metaDescription:
       "Fleet decal sets, USDOT and unit numbers, delivery tickets and dock signs for Columbus fleets. Sets for 5 trucks from $645, one numbered bag per truck.",
     h1: "Fleet decals, delivery tickets and dock signs in Columbus",
-    lede: "Truck 14 should look like truck 3. I keep the layout on file, so the newest one matches the oldest one.",
+    lede: "Truck 14 should look like truck 3. We keep the layout on file, so the newest one matches the oldest one.",
     look: "wide",
     hero: { src: "/photos/diy/fleet.jpg", alt: "Five matching white vans numbered 07 to 11 against a red wall" },
     first: [
@@ -229,7 +229,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     sections: [
       {
         heading: "Keep the fleet matching as it grows",
-        body: "Fleets rarely buy every vehicle at once. You add a van this year and two trucks the next. The risk is that each one gets lettered a little differently.\n\nThe fix is one file with the layout, colors, sizes and placement for each kind of truck. When a new one shows up, send me the make and the unit number. If your phone number changes, it changes on all of them.",
+        body: "Fleets rarely buy every vehicle at once. You add a van this year and two trucks the next. The risk is that each one gets lettered a little differently.\n\nThe fix is one file with the layout, colors, sizes and placement for each kind of truck. When a new one shows up, send us the make and the unit number. If your phone number changes, it changes on all of them.",
       },
       {
         heading: "USDOT numbers and the back door",
@@ -239,11 +239,11 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     prices: ["kit-fleet-5", "kit-usdot", "door-lettering", "embroidered-polos"],
     faqs: [
       { q: "Can our trucks be done a few at a time?", a: "Yes. Start with one, look it over, then do the rest as they're parked. Every truck has its own bag, so nothing gets mixed up." },
-      { q: "How do you keep every truck matching?", a: "I keep a file for each kind of vehicle: layout, colors, sizes and placement. New trucks get the same file." },
+      { q: "How do you keep every truck matching?", a: "We keep a file for each kind of vehicle: layout, colors, sizes and placement. New trucks get the same file." },
       { q: "Do you make driver uniforms?", a: "Yes. Embroidered polos start at $29 each, 12 or more. Tees, jackets and hats too." },
-      { q: "Can you design our fleet graphics?", a: "Yes. First order? Design and setup are free. Send photos of each vehicle type and your logo, and you'll approve a proof for each one before anything prints." },
+      { q: "Can you design our fleet graphics?", a: "Yes. Layout and setup are free on your first order. Logo design is priced separately. Send photos of each vehicle type and your logo, and you'll approve a proof for each one before anything prints." },
     ],
-    ending: { title: "Send me the truck list.", body: "Unit number, year, make and body style. A spreadsheet is fine. I'll price the whole set and tell you which ones need a photo." },
+    ending: { title: "Send us the truck list.", body: "Unit number, year, make and body style. A spreadsheet is fine. We'll price the whole set and tell you which ones need a photo." },
   },
   {
     slug: "auto-dealers",
@@ -292,21 +292,21 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     sections: [
       {
         heading: "Before you flag the whole frontage",
-        body: "Check the local sign code first. Some Central Ohio cities limit banners and flags by size or by how many days they can stay up.\n\nKeep one set that works all year, then swap a banner for each sale. Feather flags go in the grass on a stake or on a base on pavement, so tell me which you have.",
+        body: "Check the local sign code first. Some Central Ohio cities limit banners and flags by size or by how many days they can stay up.\n\nKeep one set that works all year, then swap a banner for each sale. Feather flags go in the grass on a stake or on a base on pavement, so tell us which you have.",
       },
       {
         heading: "Working inside brand standards",
-        body: "Franchise stores have rules on logos, colors and type. Send me the guide and I'll design inside it.\n\nIndependent lot? Then your phone number and your name do the work. Put the same two things on the banner, the door and the key tag.",
+        body: "Franchise stores have rules on logos, colors and type. Send us the guide and we'll design inside it.\n\nIndependent lot? Then your phone number and your name do the work. Put the same two things on the banner, the door and the key tag.",
       },
     ],
     prices: ["vinyl-banner", "retractable-banner", "kit-shop-door", "embroidered-polos"],
     faqs: [
       { q: "Do you make feather flags for car lots?", a: "Yes. They come in several sizes, with ground stakes or bases for pavement. Short words and big letters read best from the road." },
-      { q: "Can you work within our manufacturer's brand standards?", a: "Yes. Send the brand guide or the rules from your manufacturer and I'll design inside them. You'll approve a proof before anything prints." },
+      { q: "Can you work within our manufacturer's brand standards?", a: "Yes. Send the brand guide or the rules from your manufacturer and we'll design inside them. You'll approve a proof before anything prints." },
       { q: "What promotional products work for car dealers?", a: "Things people use in the car: keychains, ice scrapers, phone mounts and tire gauges. Put your name and service number on it." },
-      { q: "Can you design our banners and mailers?", a: "Yes. First order? Design and setup are free. Tell me the offer and the dates, and you'll see a proof first." },
+      { q: "Can you design our banners and mailers?", a: "Yes. Layout and setup are free on your first order. Logo design is priced separately. Tell us the offer and the dates, and you'll see a proof first." },
     ],
-    ending: { title: "What's the next sale, and what's on the curb now?", body: "Send me a photo of the frontage from the road. I'll tell you what I'd put where." },
+    ending: { title: "What's the next sale, and what's on the curb now?", body: "Send us a photo of the frontage from the road. We'll tell you what we'd put where." },
   },
   {
     slug: "real-estate",
@@ -358,17 +358,17 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         heading: "Switching brokerages?",
-        body: "Tell me before the date. I'll list everything with the old logo on it, set up the new versions, and have cards and signs ready for the first showing.\n\nFor teams, I keep each agent's file, so every card and sign matches the team look.",
+        body: "Tell us before the date. We'll list everything with the old logo on it, set up the new versions, and have cards and signs ready for the first showing.\n\nFor teams, we keep each agent's file, so every card and sign matches the team look.",
       },
     ],
     prices: ["yard-signs", "business-cards", "postcards", "car-magnets"],
     faqs: [
       { q: "What size should an open house sign be?", a: "18 x 24 is the most common. It's big enough to read from a car and small enough to fit in a trunk." },
-      { q: "Can you print just listed and just sold postcards?", a: "Yes. 500 postcards at 4 x 6, full color on both sides, start at $55. I set up a template, so each new mailing only needs a new photo and address." },
+      { q: "Can you print just listed and just sold postcards?", a: "Yes. 500 postcards at 4 x 6, full color on both sides, start at $55. We set up a template, so each new mailing only needs a new photo and address." },
       { q: "Do car magnets work for real estate agents?", a: "Yes, if your car has flat steel doors. Test it with a fridge magnet first, since some panels are aluminum." },
-      { q: "Can you design my signs and cards?", a: "Yes. First order? Design and setup are free. Send your headshot, your logo and any brand rules your brokerage has, and you'll approve a proof before anything prints." },
+      { q: "Do you design agent signs and cards?", a: "Yes. Layout and setup are free on your first order. Logo design is priced separately. Send your headshot, your logo and any brand rules your brokerage has, and you'll approve a proof before anything prints." },
     ],
-    ending: { title: "When's the open house?", body: "Tell me the date and how many turns there are from the main road. That's how many signs you need." },
+    ending: { title: "When's the open house?", body: "Tell us the date and how many turns there are from the main road. That's how many signs you need." },
   },
   {
     slug: "dental",
@@ -384,7 +384,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     first: [
       {
         name: "Name and hours on the door",
-        text: "Put it on yourself after the last patient, or have me install it.",
+        text: "Put it on yourself after the last patient, or have us install it.",
         href: "/window-graphics",
         art: "door",
         sample: "Dental Office",
@@ -416,21 +416,21 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     sections: [
       {
         heading: "Why nothing matches",
-        body: "Most practices have the right list. The trouble is that each piece was ordered at a different time from a different place, so the logo and the color drift.\n\nSend me one of everything. I'll set it all up from one file, and the next reorder is one email from the front desk.",
+        body: "Most practices have the right list. The trouble is that each piece was ordered at a different time from a different place, so the logo and the color drift.\n\nSend us one of everything. We'll set it all up from one file, and the next reorder is one email from the front desk.",
       },
       {
         heading: "Staying close to the offices that refer",
-        body: "Referrals keep a lot of practices busy, especially specialists. A clean pad on their desk and a handwritten thank-you do more than a brochure.\n\nPick two or three times a year, like the holidays or a big referral month. I keep the artwork, so each round after the first is quick.",
+        body: "Referrals keep a lot of practices busy, especially specialists. A clean pad on their desk and a handwritten thank-you do more than a brochure.\n\nPick two or three times a year, like the holidays or a big referral month. We keep the artwork, so each round after the first is quick.",
       },
     ],
     prices: ["kit-shop-door", "window-lettering", "business-cards", "embroidered-polos"],
     faqs: [
-      { q: "Can you print appointment cards and recall postcards?", a: "Yes. Tell me how your front desk fills them out and I'll leave the right space to write." },
+      { q: "Can you print appointment cards and recall postcards?", a: "Yes. Tell us how your front desk fills them out and we'll leave the right space to write." },
       { q: "Can frosted vinyl go on our interior office glass?", a: "Yes. It can be a full band, your logo or a simple pattern. Light still comes through." },
-      { q: "Can you help with a practice name change?", a: "Yes. I'll list everything with your name on it: the door, cards, letterhead, apparel and forms. Then it all changes together." },
-      { q: "Can you design our cards and signs?", a: "Yes. First order? Design and setup are free. Send your logo and the pieces you use now, and you'll approve a proof before anything prints." },
+      { q: "Can you help with a practice name change?", a: "Yes. We'll list everything with your name on it: the door, cards, letterhead, apparel and forms. Then it all changes together." },
+      { q: "Can you design our cards and signs?", a: "Yes. Layout and setup are free on your first order. Logo design is priced separately. Send your logo and the pieces you use now, and you'll approve a proof before anything prints." },
     ],
-    ending: { title: "Mail me one of everything.", body: "Or take a photo of the front desk drawer. I'll send back a price to make it all match." },
+    ending: { title: "Mail us one of everything.", body: "Or take a photo of the front desk drawer. We'll send back a price to make it all match." },
   },
   {
     slug: "medical-specialty",
@@ -469,7 +469,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     ],
     restTitle: "Used up every week",
     rest: [
-      ["Intake and consent forms", "Send the current version. You own the content, I clean up the page.", "/carbonless-forms"],
+      ["Intake and consent forms", "Send the current version. You own the content. We clean up the page.", "/carbonless-forms"],
       ["Take-home sheets", "Care instructions people can read.", "/flyers-and-brochures"],
       ["Rack cards by service", "One card for each thing you treat.", "/rack-cards"],
       ["Arrows on the floor", "To check-in, imaging or the lab.", "/wall-and-floor-graphics"],
@@ -479,21 +479,21 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     sections: [
       {
         heading: "Three versions of the same logo",
-        body: "Forms get used fast and reordered in a hurry from wherever is quickest. That's how a practice ends up with three versions of its logo.\n\nI set every piece up from the same files and keep them. If you have more than one location, each office can order on its own and still match.",
+        body: "Forms get used fast and reordered in a hurry from wherever is quickest. That's how a practice ends up with three versions of its logo.\n\nWe set every piece up from the same files and keep them. If you have more than one location, each office can order on its own and still match.",
       },
       {
         heading: "Leased space and sign rules",
-        body: "In a medical building, ask the landlord what's allowed on the door and the hallway before you order. Tell me the rules and I'll work inside them.\n\nRemovable vinyl is the safer pick on walls you don't own.",
+        body: "In a medical building, ask the landlord what's allowed on the door and the hallway before you order. Tell us the rules and we'll work inside them.\n\nRemovable vinyl is the safer pick on walls you don't own.",
       },
     ],
     prices: ["kit-shop-door", "window-lettering", "business-cards", "retractable-banner"],
     faqs: [
-      { q: "Can you print our intake forms and patient handouts?", a: "Yes. Send the current version and I'll set it up clean and readable. You're responsible for the content." },
+      { q: "Can you print our intake forms and patient handouts?", a: "Yes. Send the current version and we'll set it up clean and readable. You're responsible for the content." },
       { q: "What is frosted window film used for in a medical office?", a: "Privacy. It goes on exam room and office glass so people can't see straight in, while light still comes through. It can carry your logo too." },
-      { q: "Do you work with practices that have more than one location?", a: "Yes. I keep the files, so every location gets the same cards, signs and apparel." },
-      { q: "Can you design our printed materials?", a: "Yes. First order? Design and setup are free. Send your logo and what you use now, and you'll see and approve a proof before anything prints." },
+      { q: "Do you work with practices that have more than one location?", a: "Yes. We keep the files, so every location gets the same cards, signs and apparel." },
+      { q: "Can you design our printed materials?", a: "Yes. Layout and setup are free on your first order. Logo design is priced separately. Send your logo and what you use now, and you'll see and approve a proof before anything prints." },
     ],
-    ending: { title: "Which form do you run out of first?", body: "Send me a scan of it and a photo of your front door. We'll start with those two." },
+    ending: { title: "Which form do you run out of first?", body: "Send us a scan of it and a photo of your front door. We'll start with those two." },
   },
   {
     slug: "food-and-beverage",
@@ -503,7 +503,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     metaDescription:
       "Hours on the door, menus, banners, coasters and staff shirts for Columbus restaurants, bakeries, bars and food trucks. New door hours decal from $55.",
     h1: "Door hours, menus and banners for Columbus restaurants",
-    lede: "I ran a brewery and restaurants before this, so I know how often the hours and the menu change.",
+    lede: "David ran a brewery and restaurants before this, so we know how often the hours and the menu change.",
     look: "split",
     hero: { src: "/photos/diy/sd.jpg", alt: "White store hours going on a bakery door by hand" },
     first: [
@@ -537,7 +537,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       ["Staff shirts", "Tees for the kitchen, a few extra to sell.", "/custom-t-shirts"],
       ["Gift cards", "By the register before Thanksgiving.", "/plastic-cards"],
       ["Takeout door hangers", "For the homes around your kitchen.", "/door-hangers"],
-      ["Labels", "If you jar it, bag it or bottle it, I print those too.", "/custom-labels"],
+      ["Labels", "If you jar it, bag it or bottle it, we print those too.", "/custom-labels"],
     ],
     sections: [
       {
@@ -546,16 +546,16 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         heading: "Food trucks",
-        body: "Keep the name huge and the food obvious. Put the menu or a QR code near the window, where the line forms.\n\nDecals cover a lot of trucks: the name, the menu side and the service door. Send me photos of every side and I'll tell you what I'd letter.",
+        body: "Keep the name huge and the food obvious. Put the menu or a QR code near the window, where the line forms.\n\nDecals cover a lot of trucks: the name, the menu side and the service door. Send us photos of every side and we'll tell you what we'd letter.",
       },
     ],
     prices: ["kit-new-hours", "kit-shop-door", "vinyl-banner", "screen-printed-tees"],
     faqs: [
-      { q: "Can I change the hours without redoing the whole door?", a: "Yes. New hours start at $55. The letters come lined up on one sheet, and a hair dryer helps the old ones come off." },
-      { q: "Can you put a QR code on the door and the menu?", a: "Yes. I scan the code on the proof before it goes to print. Use one you can point somewhere else later." },
+      { q: "Can the hours change without redoing the whole door?", a: "Yes. New hours start at $55. The letters come lined up on one sheet, and a hair dryer helps the old ones come off." },
+      { q: "Can you put a QR code on the door and the menu?", a: "Yes. We scan the code on the proof before it goes to print. Use one you can point somewhere else later." },
       { q: "Will labels hold up in a cooler?", a: "Yes, with film like BOPP. Paper smears when it gets wet." },
-      { q: "Can you design our labels and menus?", a: "Yes. First order? Design and setup are free. Send your logo and what needs to go on it, and you'll approve a proof before anything prints." },
+      { q: "Can you design our labels and menus?", a: "Yes. Layout and setup are free on your first order. Logo design is priced separately. Send your logo and what needs to go on it, and you'll approve a proof before anything prints." },
     ],
-    ending: { title: "What changed this month?", body: "Hours, prices or the special. Send me a photo of the door and the menu and I'll price just the part that's wrong." },
+    ending: { title: "What changed this month?", body: "Hours, prices or the special. Send us a photo of the door and the menu and we'll price just the part that's wrong." },
   },
 ];

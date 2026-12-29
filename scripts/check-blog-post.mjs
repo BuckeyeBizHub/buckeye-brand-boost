@@ -9,7 +9,7 @@
 // merges it, so it never goes live.
 import fs from "node:fs";
 import path from "node:path";
-import { BANNED, siteFactNumbers, unsourcedNumbers } from "./house-style.mjs";
+import { BANNED, FIRST_PERSON, siteFactNumbers, unsourcedNumbers } from "./house-style.mjs";
 
 const ROOT = process.cwd();
 const BLOG_DIR = path.join(ROOT, "content", "blog");
@@ -76,6 +76,13 @@ function check(file, strict) {
     } else if (!routes.has(p)) {
       errors.push(`broken internal link: ${href}`);
     }
+  }
+
+  // The business is "we" in every post. Questions a reader asks ("What size
+  // should I order?") and words inside curly quotes are fine.
+  const said = [post.title, post.excerpt, post.featuredAlt, content].join(" | ").replace(/<\/?(?:p|li|h\d|td|th|div|figure|figcaption|blockquote|br)\b[^>]*>/g, " | ").replace(/<[^>]*>/g, "").replace(/“[^”]*”/g, "");
+  for (const s of said.split(/(?<=[.!?])|\|/)) {
+    if (!s.trim().endsWith("?") && FIRST_PERSON.test(s)) errors.push(`say "we", not "I", "me" or "my": "${s.trim().slice(0, 80)}"`);
   }
 
   if (!strict) return errors;

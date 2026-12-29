@@ -56,6 +56,27 @@ is unavailable, read `PRODUCT.md` and `DESIGN.md` directly and carry on.
 
 ## Copy
 
+**Say "we".** The business is "we", "us" and "our" on every page, button,
+form message, title, description, picture description and blog post. "I", "me"
+and "my" are allowed only in David's own story on /about, on
+/business-consulting, and on the sticker on his photo ("My name's on it too.").
+The phone bar keeps "Call David". Word questions without "my": "Do you design
+business cards?" `scripts/check-site-copy.mjs` and `scripts/check-blog-post.mjs`
+fail on the rest. Never write "you deal with one person". Say "One team from the
+proof to the delivery." Don't name anyone but David, invent staff or a
+headcount, or say we own presses or do all the printing ourselves.
+
+Fixed wording, word for word:
+- "If it doesn't match the proof you approved, we redo it free."
+- "Mess one up putting it on? We cut that one decal again free, once per kit."
+  One decal, not the set.
+- "Layout and setup are free on your first order. Logo design is priced
+  separately."
+- Buttons say "Get a price".
+
+No pictures loaded or copied from a distributor's website unless David
+confirms we're allowed to.
+
 Public copy follows David's writing rules: sound like David, short
 sentences, active voice, you/your, real numbers or none, no em dashes, no
 "not just X but Y", no fake warmth. The banned list is

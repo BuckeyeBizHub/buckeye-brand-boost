@@ -10,7 +10,6 @@ import { ButtonLink, JsonLd, PHONE_DISPLAY, PHONE_HREF } from "@/components/site
 const stats = [
   { value: "20+", label: "Years running Central Ohio businesses" },
   { value: "3", label: "Companies built or run before this one" },
-  { value: "$79K to $4.5M", label: "BeerTubes sales, year one to peak" },
   { value: "100+", label: "Employees at SBC Hospitality Group" },
 ];
 
@@ -18,22 +17,22 @@ const timeline = [
   {
     years: "2001 to 2006",
     title: "Clintonville Automotive Repair Service",
-    body: "Service manager at his family's independent repair shop, a third-generation business. That's where he learned the basics: take care of the customer, keep the schedule moving, and run a trades business in Central Ohio.",
+    body: "I was service manager at my family's independent repair shop, a third-generation business. That's where I learned the basics: take care of the customer, keep the schedule moving, and run a trades business in Central Ohio.",
   },
   {
     years: "2005 to 2017",
     title: "BeerTubes",
-    body: "Co-founder, president and a named inventor on its patents. He grew sales from $79K in year one to $4.5M. Customers included Anheuser-Busch InBev, MillerCoors, Constellation Brands and more than 100 distributors. He sold the company in 2017.",
+    body: "I was co-founder, president and a named inventor on its patents. I grew the sales. Customers included Anheuser-Busch InBev, MillerCoors, Constellation Brands and more than 100 distributors. I sold the company in 2017.",
   },
   {
     years: "2017 to 2023",
     title: "SBC Hospitality Group",
-    body: "Founder and president. Stein Brewing Co. in Mount Vernon, a Newark brewery and The Joint diner, plus a Dave's Cosmic Subs franchise he co-owned. More than 100 employees.",
+    body: "I was founder and president. Stein Brewing Co. in Mount Vernon, a Newark brewery and The Joint diner, plus a Dave's Cosmic Subs franchise I co-owned. More than 100 employees.",
   },
   {
     years: "Today",
     title: "Buckeye Biz Hub",
-    body: "Co-founder, and the person who runs it day to day. He lines up your decals, printing, signs and shirts through trusted print partners, and you deal with him start to finish.",
+    body: "I'm co-founder, and I run it day to day. We line up your decals, printing, signs and shirts through print partners we trust. One team from the proof to the delivery.",
   },
 ];
 
@@ -46,13 +45,13 @@ const serviceCards = [
   },
   {
     title: "Truck and door decals",
-    body: "Kits you put on yourself, starting at $99 for both truck doors, with the tools and a card for every step. If you'd rather not, he installs door decals around Columbus from $249.",
+    body: "Kits you put on yourself, starting at $99 for both truck doors, with the tools and a card for every step. If you'd rather not, we install them around Columbus from $249.",
     linkText: "See the kits",
     href: "/diy-decal-kits",
   },
   {
     title: "Marketing and business advisor",
-    body: "Advice from someone who built a company and sold it. David's advisory work covers Central Ohio businesses in moving, roofing, health and wellness, and legal services. Operator strategy, no agency fluff.",
+    body: "Advice from someone who built a company and sold it. My advisory work covers Central Ohio businesses in moving, roofing, health and wellness, and legal services. Operator strategy, no agency fluff.",
     linkText: "Learn about consulting",
     href: "/business-consulting",
   },
@@ -95,9 +94,9 @@ export default function About() {
           </figure>
           <div>
             <p className="text-[1.25rem] leading-relaxed text-body">
-              David Stein co-founded Buckeye Biz Hub and runs it day to day. He has managed a family repair shop,
-              co-founded a patented product company and built a hospitality group. He&apos;s lived the problems
-              you&apos;re dealing with, and that&apos;s what he brings to Central Ohio owners.
+              I&apos;m David Stein. I co-founded Buckeye Biz Hub and run it day to day. I&apos;ve managed a family repair
+              shop, co-founded a patented product company and built a hospitality group. I&apos;ve lived the problems
+              you&apos;re dealing with, and that&apos;s what I bring to Central Ohio owners.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="/contact">Get a price</ButtonLink>
@@ -120,8 +119,8 @@ export default function About() {
       <Band tone="ink">
         <h2 className={cn(H2, "max-w-4xl")}>Three companies. Three industries. 20+ years of operating.</h2>
         <p className="mt-5 max-w-[60ch] text-[1.1rem]">
-          Most marketing consultants have never run a business. They&apos;ve worked at agencies and taken courses. David
-          has helped run three.
+          Most marketing consultants have never run a business. They&apos;ve worked at agencies and taken courses. I&apos;ve
+          helped run three.
         </p>
         <ol className="mt-10">
           {timeline.map((t) => (
@@ -132,7 +131,7 @@ export default function About() {
             </li>
           ))}
         </ol>
-        <p className="border-t-[3px] border-white pt-5 text-white/85">He holds a psychology degree from The Ohio State University.</p>
+        <p className="border-t-[3px] border-white pt-5 text-white/85">I have a psychology degree from The Ohio State University.</p>
       </Band>
 
       <Band>
@@ -146,13 +145,23 @@ export default function About() {
         </figure>
       </Band>
 
+      <Band>
+        <div className="grid gap-x-16 gap-y-5 border-y-[3px] border-ink py-9 md:grid-cols-[1fr_1.4fr]">
+          <h2 className={H2}>Who does the work</h2>
+          <p className="text-[1.25rem] leading-relaxed text-body">
+            David runs the day to day and checks your proof. He has help on the business side, and we use print partners we
+            trust to make the work.
+          </p>
+        </div>
+      </Band>
+
       <Band tone="grey">
         <div className="grid gap-x-16 gap-y-7 md:grid-cols-[1fr_1.4fr]">
           <h2 className={H2}>Why this matters for your business</h2>
           <div className="space-y-4 text-[1.1rem] leading-relaxed text-body">
             <p>
               Most consultants who tell you to spend on branding have never made Friday payroll with their own money.
-              David has. He&apos;s also been up at 3 AM wondering if next month&apos;s revenue will land.
+              I have. I&apos;ve also been up at 3 AM wondering if next month&apos;s revenue will land.
             </p>
             <p>
               That changes the advice. Sometimes the answer is spend less, on the one thing that moves your business.
@@ -164,7 +173,7 @@ export default function About() {
       </Band>
 
       <Band>
-        <h2 className={cn(H2, "mb-9")}>Three ways to work with David</h2>
+        <h2 className={cn(H2, "mb-9")}>Three ways to work with us</h2>
         <ul>
           {serviceCards.map((c) => (
             <li key={c.title} className="grid gap-x-12 gap-y-2 border-t-[3px] border-ink py-6 md:grid-cols-[1fr_1.5fr_12rem] md:items-baseline">
@@ -180,7 +189,7 @@ export default function About() {
 
       <Band rule>
         <div className="grid gap-x-16 gap-y-7 md:grid-cols-[1fr_1.4fr]">
-          <h2 className={H2}>Who David works with best</h2>
+          <h2 className={H2}>Who we work with best</h2>
           <ul className="border-b border-ink/40">
             {bestFit.map((x) => (
               <li key={x} className="border-t border-ink/40 py-4 text-[1.08rem] text-body">

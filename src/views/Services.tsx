@@ -27,7 +27,7 @@ export default function Services() {
       <JsonLd data={breadcrumbLd([{ name: "Home", path: "/" }, { name: "Printing", path: "/services" }])} />
       <section className={cn(WRAP, "pb-9 pt-7 md:pb-12 md:pt-10")}>
         <Crumbs items={[{ name: "Home", href: "/" }, { name: "Printing" }]} />
-        <h1 className="text-[clamp(2.4rem,5.4vw,4.6rem)]">Everything I print for Columbus businesses</h1>
+        <h1 className="text-[clamp(2.4rem,5.4vw,4.6rem)]">Everything we print for Columbus businesses</h1>
         <p className="mt-6 max-w-[56ch] text-[1.2rem] leading-relaxed text-body">
           Truck decals to table covers. Pick what you need, or call and describe it. One person handles all of it.
         </p>
@@ -66,7 +66,7 @@ export default function Services() {
         <p className="border-t-[3px] border-ink pt-6 text-body">
           Need a full wrap on a van or a truck?{" "}
           <Link href="/vehicle-wraps" className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4">
-            Send photos and I&apos;ll price it.
+            Send photos and we&apos;ll price it.
           </Link>
         </p>
       </div>

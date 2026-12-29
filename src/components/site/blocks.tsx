@@ -39,8 +39,8 @@ export function HowItWorks({ title = "How ordering works" }: { title?: string })
 
 /** Closing call to action. */
 export function CtaBand({
-  title = "Tell me what you need.",
-  body = "I'll have a price back to you within 24 hours. You approve a proof before anything prints.",
+  title = "Tell us what you need.",
+  body = "We'll have a price back to you within 24 hours. You approve a proof before anything prints.",
   href = "/contact",
 }: {
   title?: string;
