@@ -8,8 +8,8 @@ const PAGES: [string, string, string][] = [
   ["Truck and door kits", "/diy-decal-kits", "Decals you put on yourself, with the tools."],
   ["Banners and signs", "/banners-and-flags", "Fences, curbs, booths and yards."],
   ["Business cards", "/business-cards-printing", "500 from $29."],
-  ["Get a price", "/contact", "Send a photo and I'll price it within 24 hours."],
-  ["Everything I print", "/services", "The full list, with starting prices."],
+  ["Get a price", "/contact", "Send a photo and we'll price it within 24 hours."],
+  ["Everything we print", "/services", "The full list, with starting prices."],
 ];
 
 export default function NotFound() {

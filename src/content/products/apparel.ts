@@ -12,7 +12,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     metaTitle: "Custom Apparel with Your Logo for Columbus, Ohio Crews",
     metaDescription: "Custom apparel for Columbus businesses, schools and teams: screen printing, embroidery and DTF on tees, polos, jackets, hats and hoodies. Tees from $14 each.",
     h1: "Custom shirts, hats and jackets for Columbus crews",
-    lede: "Tell me who's wearing it. A crew on a roof and a front desk need different shirts, and I'll tell you how to put the logo on each.",
+    lede: "Tell us who's wearing it. A crew on a roof and a front desk need different shirts, and we'll tell you how to put the logo on each.",
     layout: "hub",
     hero: {
       src: "/assets/custom-apparel-polos-hoodies.jpg",
@@ -51,13 +51,13 @@ export const APPAREL_PAGES: ProductPage[] = [
       title: "One list for the whole crew",
       steps: [
         ["Write down who needs what", "Name, size, and what they do all day."],
-        ["I match the shirt and the logo", "And send a proof of your logo on each piece."],
-        ["Someone new starts", "Text me a size. Theirs matches."],
+        ["We match the shirt and the logo", "And send a proof of your logo on each piece."],
+        ["Someone new starts", "Text us a size. Theirs matches."],
       ],
     },
     choose: {
       title: "Screen printing, embroidery or DTF: which one fits?",
-      body: "Screen printing pushes ink through a screen, one screen per color. It costs the least per shirt on bigger runs and handles a bold design on a tee or hoodie. It's the pick for crew shirts, events and giveaways.\n\nEmbroidery stitches your logo into the fabric with thread. It looks sharp on polos, hats and jackets and holds up to years of washing. It's the pick for anything your team wears in front of customers.\n\nDTF prints your design on a film, then heat-presses it onto the garment. Full color, fine detail and no setup per color, so it works for small runs, photos and a different name on every shirt. Not sure which one you need? Send me your logo and the items, and I'll tell you which method fits each piece.",
+      body: "Screen printing pushes ink through a screen, one screen per color. It costs the least per shirt on bigger runs and handles a bold design on a tee or hoodie. It's the pick for crew shirts, events and giveaways.\n\nEmbroidery stitches your logo into the fabric with thread. It looks sharp on polos, hats and jackets and holds up to years of washing. It's the pick for anything your team wears in front of customers.\n\nDTF prints your design on a film, then heat-presses it onto the garment. Full color, fine detail and no setup per color, so it works for small runs, photos and a different name on every shirt. Not sure which one you need? Send us your logo and the items, and we'll tell you which method fits each piece.",
       rows: [
         ["24 or more tees, one design", "[Screen printing](/screen-printing)"],
         ["Polos, hats and jackets", "[Embroidery](/embroidery)"],
@@ -67,8 +67,8 @@ export const APPAREL_PAGES: ProductPage[] = [
     },
     sections: [
       {
-        heading: "One person for the whole uniform",
-        body: "Most businesses mix methods. Embroidered polos and hats for the people customers see. Screen printed tees for the field. A company hoodie and jacket for winter. Every piece carries the same logo and colors.\n\nYou send one list of who needs what. I put the quote together, source the garments, line up the decoration with trusted partners and get it to you. You deal with one person from start to finish.\n\nWhen you hire someone, reorder a few pieces. Your logo is already set up, so they look like the rest of the crew on day one.",
+        heading: "One team for the whole uniform",
+        body: "Most businesses mix methods. Embroidered polos and hats for the people customers see. Screen printed tees for the field. A company hoodie and jacket for winter. Every piece carries the same logo and colors.\n\nYou send one list of who needs what. We put the quote together, source the garments, line up the decoration with trusted partners and get it to you. One team from the proof to the delivery.\n\nWhen you hire someone, reorder a few pieces. Your logo is already set up, so they look like the rest of the crew on day one.",
       },
     ],
     send: [
@@ -80,14 +80,14 @@ export const APPAREL_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "What's the minimum order for custom apparel?",
-        a: "It depends on the method and the garment. Small runs are fine, and DTF works well for very small orders. Ask and I'll tell you the minimum for your item before you commit.",
+        a: "It depends on the method and the garment. Small runs are fine, and DTF works well for very small orders. Ask and we'll tell you the minimum for your item before you commit.",
       },
       {
-        q: "Can I mix garments and methods in one order?",
-        a: "Yes. Embroidered polos for the office, screen printed tees for the crew and hats for everyone can go in one order. Send me a list of who needs what.",
+        q: "Can one order mix garments and methods?",
+        a: "Yes. Embroidered polos for the office, screen printed tees for the crew and hats for everyone can go in one order. Send us a list of who needs what.",
       },
       {
-        q: "Can I mix sizes?",
+        q: "Can one order mix sizes?",
         a: "Yes. Send a size breakdown with your order. For a school or a big team, a team store lets everyone order their own size.",
       },
       {
@@ -165,7 +165,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Getting the most out of a screen printed shirt",
-        body: "Fewer colors cost less. If your logo has six colors, a one or two color version often looks just as good on a shirt and saves money on every order.\n\nShirt color matters too. A light design on a dark shirt needs a white base layer under the ink, which adds a step. I'll flag that on your proof so there are no surprises.\n\nPut your phone number or website on crew shirts. A shirt on a job site is a small billboard, and people should be able to find you from it.",
+        body: "Fewer colors cost less. If your logo has six colors, a one or two color version often looks just as good on a shirt and saves money on every order.\n\nShirt color matters too. A light design on a dark shirt needs a white base layer under the ink, which adds a step. We'll flag that on your proof so there are no surprises.\n\nPut your phone number or website on crew shirts. A shirt on a job site is a small billboard, and people should be able to find you from it.",
         image: {
           src: "/assets/gallery/construction-team-apparel.jpg",
           alt: "Five workers in hard hats and orange hi-vis vests standing together in a warehouse",
@@ -177,7 +177,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         heading: "Ordering screen printing in Columbus",
-        body: "There's no walk-in shop. Send me your design, the shirt you want, the colors and a size breakdown. I send back a price and a proof, and nothing prints until you approve it.\n\nYour screens and art stay set up, so reorders are easy.",
+        body: "There's no walk-in shop. Send us your design, the shirt you want, the colors and a size breakdown. We send back a price and a proof, and nothing prints until you approve it.\n\nYour screens and art stay set up, so reorders are easy.",
       },
     ],
     send: ["Your art", "How many shirts and what sizes", "Shirt color", "Front, back or both"],
@@ -188,7 +188,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         q: "What's the minimum for screen printing?",
-        a: "Screen printing has a minimum because of the setup for each color. Ask and I'll tell you the minimum for your job. For very small runs, DTF is often the better fit.",
+        a: "Screen printing has a minimum because of the setup for each color. Ask and we'll tell you the minimum for your job. For very small runs, DTF is often the better fit.",
       },
       {
         q: "Does the number of colors change the price?",
@@ -264,7 +264,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     how: {
       title: "Getting your logo ready",
       steps: [
-        ["Send the logo", "I check it for small letters and thin lines that fill in with thread."],
+        ["Send the logo", "We check it for small letters and thin lines that fill in with thread."],
         ["Look at the proof", "If it needs a simpler version for a hat, you see it first."],
         ["It stays on file", "New hire? Their polo matches the rest."],
       ],
@@ -282,7 +282,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "What custom embroidery costs in Columbus",
-        body: "Embroidered polos start at $29 each with a left chest logo, 12 minimum. That price includes the polo. Hats, jackets, quarter-zips and work shirts get quoted by the piece, because the cost of the garment varies so much.\n\nFour things move the price: the garment you pick, how many you order, how big and detailed the logo is, and how many spots get stitched. A bigger logo takes more stitches and more time on the machine. A second logo on the sleeve or a name on each shirt adds to it.\n\nThe easiest way to keep the cost down is to put one logo on the left chest and order the whole team at once. First order? Design and setup are free. Send me the items, sizes and your logo, and you'll have a free quote within 24 hours.",
+        body: "Embroidered polos start at $29 each with a left chest logo, 12 minimum. That price includes the polo. Hats, jackets, quarter-zips and work shirts get quoted by the piece, because the cost of the garment varies so much.\n\nFour things move the price: the garment you pick, how many you order, how big and detailed the logo is, and how many spots get stitched. A bigger logo takes more stitches and more time on the machine. A second logo on the sleeve or a name on each shirt adds to it.\n\nThe easiest way to keep the cost down is to put one logo on the left chest and order the whole team at once. Layout and setup are free on your first order. Logo design is priced separately. Send us the items, sizes and your logo, and you'll have a free quote within 24 hours.",
       },
       {
         heading: "What to embroider, and where the logo goes",
@@ -294,11 +294,11 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         heading: "Getting your logo ready to stitch",
-        body: "Before anything gets stitched, your logo is set up for embroidery. The machine follows a stitch file, not a picture, so the logo gets rebuilt for thread.\n\nTiny text and thin lines don't always stitch clean, especially on a hat. I'll flag anything that needs a simpler version and show you a proof. You approve it before the first garment gets sewn.\n\nOnce your logo is set up, reorders are easy. New hire? Order a few more polos and they match the rest of the crew.",
+        body: "Before anything gets stitched, your logo is set up for embroidery. The machine follows a stitch file, not a picture, so the logo gets rebuilt for thread.\n\nTiny text and thin lines don't always stitch clean, especially on a hat. We'll flag anything that needs a simpler version and show you a proof. You approve it before the first garment gets sewn.\n\nOnce your logo is set up, reorders are easy. New hire? Order a few more polos and they match the rest of the crew.",
       },
       {
-        heading: "Embroidery near me in Columbus",
-        body: "There's no walk-in shop. The whole job runs by phone and email, and it ships to you. Send your logo and tell me the items, sizes and colors, and I'll send a quote and a proof.\n\nThe stitching is done in Central Ohio, and you deal with one person from start to finish. I serve Columbus, Dublin, Westerville, Hilliard, Grove City and the rest of Central Ohio.",
+        heading: "Embroidery near us in Columbus",
+        body: "There's no walk-in shop. The whole job runs by phone and email, and it ships to you. Send your logo and tell us the items, sizes and colors, and we'll send a quote and a proof.\n\nThe stitching is done in Central Ohio. One team from the proof to the delivery. We serve Columbus, Dublin, Westerville, Hilliard, Grove City and the rest of Central Ohio.",
       },
     ],
     send: ["Your logo", "What it's going on", "Sizes, men's and women's", "Names, if you want them"],
@@ -309,15 +309,15 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         q: "What's the minimum order for embroidery?",
-        a: "Embroidered polos have a 12 piece minimum. For hats, jackets and other items, ask and I'll tell you the minimum before you commit. You can mix sizes in one order.",
+        a: "Embroidered polos have a 12 piece minimum. For hats, jackets and other items, ask and we'll tell you the minimum before you commit. You can mix sizes in one order.",
       },
       {
-        q: "Can you embroider my logo on hats?",
+        q: "Do you embroider logos on hats?",
         a: "Yes. Caps, trucker hats and beanies, stitched directly or with a sewn-on patch. A very detailed logo sometimes needs a simpler version to fit a hat, and you see a proof first.",
       },
       {
-        q: "Is there a setup fee for my logo?",
-        a: "Design and setup are free on your first order. Your logo stays set up after that, so reorders match.",
+        q: "Is there a setup fee for a logo?",
+        a: "Layout and setup are free on your first order. Logo design is priced separately. Your logo stays set up after that, so reorders match.",
       },
       {
         q: "Is embroidery better than screen printing?",
@@ -412,7 +412,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         q: "How much does DTF printing cost?",
-        a: "It depends on the garment, the print size and the quantity. Send me the design and the list of shirts and I'll put a quote together.",
+        a: "It depends on the garment, the print size and the quantity. Send us the design and the list of shirts and we'll put a quote together.",
       },
     ],
     also: "Outfitting a whole team? Everyone can order their own from a [team store](/team-stores).",
@@ -462,17 +462,18 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
     ],
     styles: T_SHIRT_STYLES,
+    stylesImage: { src: "/assets/apparel-tshirts-performance.jpg", alt: "Row of T-shirts on a rack in blue, green, yellow, orange, red and white, the front one with a white Tigers print" },
     how: {
       title: "Order for the crew",
       steps: [
         ["Count heads", "Then add a few. New hires show up the week after you order."],
-        ["Pick the shirt", "Tell me the work and I'll suggest two or three."],
+        ["Pick the shirt", "Tell us the work and we'll suggest two or three."],
         ["Approve the proof", "Logo size, shirt color and the phone number on the back."],
       ],
     },
     choose: {
       title: "Which shirt fits the work?",
-      body: "Start with how the shirt gets worn. A crew working outside all summer needs something different from a giveaway at a festival.\n\nEveryday cotton tees cost the least and work for events and giveaways. Soft blends feel better and get worn more often, so your logo gets seen more. Heavyweight work tees hold up to job sites and a lot of washing. Performance tees keep crews cooler on hot days.\n\nTell me the job and the budget, and I'll suggest two or three shirts that fit.",
+      body: "Start with how the shirt gets worn. A crew working outside all summer needs something different from a giveaway at a festival.\n\nEveryday cotton tees cost the least and work for events and giveaways. Soft blends feel better and get worn more often, so your logo gets seen more. Heavyweight work tees hold up to job sites and a lot of washing. Performance tees keep crews cooler on hot days.\n\nTell us the job and the budget, and we'll suggest two or three shirts that fit.",
       rows: [
         ["Roofs, concrete and framing", "Heavyweight, with a pocket"],
         ["Near traffic", "Hi-vis"],
@@ -483,7 +484,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "What goes on the back",
-        body: "Put your phone number or website across the shoulders. Neighbors watching your crew work can find you without looking you up.\n\nA light design on a dark shirt needs a layer of white under it. I'll show you on the proof.",
+        body: "Put your phone number or website across the shoulders. Neighbors watching your crew work can find you without looking you up.\n\nA light design on a dark shirt needs a layer of white under it. We'll show you on the proof.",
       },
     ],
     send: ["Sizes and how many", "Shirt color", "Your logo", "What goes on the back"],
@@ -497,8 +498,8 @@ export const APPAREL_PAGES: ProductPage[] = [
         a: "Screen printing costs less per shirt on bigger runs of one design. DTF works better for small runs, full color art and different names on each shirt.",
       },
       {
-        q: "Can I order different sizes and colors?",
-        a: "Yes. Send a size breakdown. Mixing shirt colors is possible too, and I'll tell you if a design needs adjusting for a darker shirt.",
+        q: "Can one order have different sizes and colors?",
+        a: "Yes. Send a size breakdown. Mixing shirt colors is possible too, and we'll tell you if a design needs adjusting for a darker shirt.",
       },
       {
         q: "Do you have work tees with pockets?",
@@ -552,6 +553,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
     ],
     styles: POLO_STYLES,
+    stylesImage: { src: "/assets/custom-apparel-polos-hoodies.jpg", alt: "Two polos, a T-shirt and a hoodie with the Buckeye Biz Hub logo" },
     how: {
       title: "Outfit the team",
       steps: [
@@ -562,7 +564,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Which polo fits your team",
-      body: "Techs who work in attics, basements and crawl spaces need a snag-resistant polo. It survives the job and still looks neat at the customer's door.\n\nCrews outside in summer do better in a moisture-wicking polo. Office and front desk staff usually like a soft cotton pique.\n\nMost polos come in men's and women's cuts and a wide run of sizes, so the whole team can match. Tell me who wears them and I'll suggest a few that fit.",
+      body: "Techs who work in attics, basements and crawl spaces need a snag-resistant polo. It survives the job and still looks neat at the customer's door.\n\nCrews outside in summer do better in a moisture-wicking polo. Office and front desk staff usually like a soft cotton pique.\n\nMost polos come in men's and women's cuts and a wide run of sizes, so the whole team can match. Tell us who wears them and we'll suggest a few that fit.",
       rows: [
         ["Attics, basements and crawl spaces", "Snag-resistant"],
         ["Outside in summer", "Moisture-wicking"],
@@ -579,7 +581,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     send: ["How many people, field and office", "Men's and women's sizes", "Your logo", "Names, if you want them"],
     faqs: [
       {
-        q: "Can I get matching men's and women's polos?",
+        q: "Do polos come in matching men's and women's cuts?",
         a: "Yes. Most popular polos come in men's and women's cuts in the same colors.",
       },
       {
@@ -658,14 +660,14 @@ export const APPAREL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Embroidered or printed?",
-        body: "Most jackets get an [embroidered logo](/embroidery) on the chest. It looks sharp and holds up season after season.\n\nFor a big design or your company name across the back, a print works better. Some jackets have fabrics that are hard to print, so I'll tell you which decoration fits each style and show you a proof first.",
+        body: "Most jackets get an [embroidered logo](/embroidery) on the chest. It looks sharp and holds up season after season.\n\nFor a big design or your company name across the back, a print works better. Some jackets have fabrics that are hard to print, so we'll tell you which decoration fits each style and show you a proof first.",
       },
     ],
     send: ["The work, and the weather", "Sizes", "Your logo", "Chest, back or both"],
     faqs: [
       {
         q: "Can you embroider on any jacket?",
-        a: "Most jackets, yes. Some waterproof and puffy fabrics need special handling, so I'll confirm what works for the style you pick.",
+        a: "Most jackets, yes. Some waterproof and puffy fabrics need special handling, so we'll confirm what works for the style you pick.",
       },
       {
         q: "Can you put a large logo on the back?",
@@ -673,10 +675,10 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         q: "How much do custom jackets cost?",
-        a: "It depends on the jacket, the decoration and the quantity. Send me the style and the sizes and I'll put a quote together.",
+        a: "It depends on the jacket, the decoration and the quantity. Send us the style and the sizes and we'll put a quote together.",
       },
       {
-        q: "When should I order jackets for winter?",
+        q: "When's the time to order winter jackets?",
         a: "Early. Jackets take longer to source in popular sizes once the cold hits. Order in the fall so they're ready when you need them.",
       },
     ],
@@ -729,7 +731,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     how: {
       title: "Make the logo fit a hat",
       steps: [
-        ["Send it", "I look at the small type first. The front of a cap is small and curved."],
+        ["Send it", "We look at the small type first. The front of a cap is small and curved."],
         ["Simplify if you have to", "Sometimes the initials or the icon work better than the whole name."],
         ["Pick stitch or patch", "You see a proof on the hat you chose."],
       ],
@@ -747,13 +749,13 @@ export const APPAREL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Caps for summer, beanies for winter",
-        body: "Hats are the item people keep. A good cap gets worn for years, on the job and off it.\n\nIn summer, crews like trucker hats and performance caps that breathe. In winter, a knit beanie with your logo keeps the crew warm and branded. Many businesses order both and hand them out by season.\n\nStructured caps hold their shape and show a front logo best. Unstructured caps look more relaxed. Tell me who wears them and I'll suggest a few styles.",
+        body: "Hats are the item people keep. A good cap gets worn for years, on the job and off it.\n\nIn summer, crews like trucker hats and performance caps that breathe. In winter, a knit beanie with your logo keeps the crew warm and branded. Many businesses order both and hand them out by season.\n\nStructured caps hold their shape and show a front logo best. Unstructured caps look more relaxed. Tell us who wears them and we'll suggest a few styles.",
       },
     ],
     send: ["Your logo", "The style of hat", "Hat colors", "How many"],
     faqs: [
       {
-        q: "Can you embroider my logo on a hat?",
+        q: "Can a hat be embroidered with a detailed logo?",
         a: "Yes. A very detailed logo sometimes needs a simpler version to fit a curved hat front, and you approve a proof first.",
       },
       {
@@ -766,7 +768,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         q: "How much do custom hats cost?",
-        a: "It depends on the hat, the decoration and the quantity. Send me your logo and the style and I'll put a quote together.",
+        a: "It depends on the hat, the decoration and the quantity. Send us your logo and the style and we'll put a quote together.",
       },
     ],
     also: "Hats go out with [T-shirts](/custom-t-shirts) in one order all the time.",
@@ -781,7 +783,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     metaTitle: "Custom Hoodies, Crewnecks and Quarter-Zips, Columbus",
     metaDescription: "Custom hoodies, crewnecks and quarter-zip pullovers in Columbus, Ohio, screen printed, embroidered or DTF printed. For crews, teams, schools and staff.",
     h1: "Custom hoodies for Columbus crews, teams and staff",
-    lede: "For the crew or to sell? Crews need tough. Merch needs soft. Tell me which.",
+    lede: "For the crew or to sell? Crews need tough. Merch needs soft. Tell us which.",
     layout: "wear",
     hero: {
       src: "/assets/printing-hoodies.jpg",
@@ -836,7 +838,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Printed or embroidered?",
-        body: "For a big design or a school logo across the front or back, screen printing or DTF is the pick. For a small chest logo on a quarter-zip or a crewneck, [embroidery](/embroidery) looks better.\n\nMany orders use both: a stitched chest logo on the front and a printed design on the back. Send me what you have in mind and you'll see a proof first.",
+        body: "For a big design or a school logo across the front or back, screen printing or DTF is the pick. For a small chest logo on a quarter-zip or a crewneck, [embroidery](/embroidery) looks better.\n\nMany orders use both: a stitched chest logo on the front and a printed design on the back. Send us what you have in mind and you'll see a proof first.",
       },
     ],
     send: ["Sizes and how many", "Front, back or both", "Your logo or art", "Crew, team or merch"],
@@ -851,7 +853,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       },
       {
         q: "How much do custom hoodies cost?",
-        a: "It depends on the hoodie, the decoration, the print locations and the quantity. Send me the style and sizes and I'll put a quote together.",
+        a: "It depends on the hoodie, the decoration, the print locations and the quantity. Send us the style and sizes and we'll put a quote together.",
       },
       {
         q: "Can students and parents order their own sizes?",
@@ -910,7 +912,7 @@ export const APPAREL_PAGES: ProductPage[] = [
     how: {
       title: "How a store runs",
       steps: [
-        ["Tell me what to sell", "The items, the colors and the designs."],
+        ["Tell us what to sell", "The items, the colors and the designs."],
         ["It opens for a set window", "Usually around a season. Families order and pay online."],
         ["It closes, then it's made", "All in one batch, so there's no box of leftover sizes."],
       ],
@@ -919,7 +921,7 @@ export const APPAREL_PAGES: ProductPage[] = [
       title: "Is a store worth it?",
       rows: [
         ["A whole league or school", "Yes"],
-        ["Ten kids on one team", "Send me one list instead"],
+        ["Ten kids on one team", "Send us one list instead"],
         ["You want to raise money", "Yes. Ask how that gets set up"],
         ["New hires all year", "A company store"],
       ],
@@ -927,15 +929,15 @@ export const APPAREL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "How a team store works",
-        body: "You tell me what to sell: the items, the colors and the designs. The store gets built with your logo and opens for a set window, usually around a season or an event.\n\nParents, players or staff shop online, pick their sizes and pay when they order. Nobody collects cash or chases sizes. When the store closes, the orders get made in one batch.\n\nYou don't buy extra stock up front or end up with a box of the wrong sizes.",
+        body: "You tell us what to sell: the items, the colors and the designs. The store gets built with your logo and opens for a set window, usually around a season or an event.\n\nParents, players or staff shop online, pick their sizes and pay when they order. Nobody collects cash or chases sizes. When the store closes, the orders get made in one batch.\n\nYou don't buy extra stock up front or end up with a box of the wrong sizes.",
       },
       {
         heading: "Company stores for growing teams",
-        body: "A company store gives your staff one place to order uniforms and company gear. New hires order their own sizes. Managers stop keeping spreadsheets.\n\nYou pick the approved items and colors so everything stays on brand. Tell me how your team orders today and I'll show you how a store would work for you.",
+        body: "A company store gives your staff one place to order uniforms and company gear. New hires order their own sizes. Managers stop keeping spreadsheets.\n\nYou pick the approved items and colors so everything stays on brand. Tell us how your team orders today and we'll show you how a store would work for you.",
       },
       {
         heading: "More than shirts",
-        body: "Spirit stores can carry more than apparel. Car decals, window stickers, magnets, yard signs and banners sell well next to the hoodies.\n\nI already make those items for Central Ohio businesses, so they match the apparel with the same logo and colors.",
+        body: "Spirit stores can carry more than apparel. Car decals, window stickers, magnets, yard signs and banners sell well next to the hoodies.\n\nWe already make those items for Central Ohio businesses, so they match the apparel with the same logo and colors.",
       },
     ],
     send: [
@@ -947,11 +949,11 @@ export const APPAREL_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "Does a team store cost the school anything?",
-        a: "Tell me your goals and I'll walk you through the options and any costs before anything gets built.",
+        a: "Tell us your goals and we'll walk you through the options and any costs before anything gets built.",
       },
       {
         q: "Can a team store raise money?",
-        a: "Yes. Many booster clubs and schools use a spirit store as a fundraiser. Ask and I'll explain how it can be set up.",
+        a: "Yes. Many booster clubs and schools use a spirit store as a fundraiser. Ask and we'll explain how it can be set up.",
       },
       {
         q: "How do people get their orders?",

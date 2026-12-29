@@ -156,7 +156,7 @@ export default function IndustryPageView({ page }: { page: IndustryPage }) {
       )}
 
       <Band>
-        <Questions title={`What ${page.navLabel.toLowerCase()} ask me`} faqs={page.faqs} />
+        <Questions title={`What ${page.navLabel.toLowerCase()} ask us`} faqs={page.faqs} />
       </Band>
 
       <section className={office ? "bg-cream" : "bg-ink text-white"}>

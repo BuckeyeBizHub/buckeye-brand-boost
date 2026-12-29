@@ -51,21 +51,21 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         name: "Food and drinks",
-        detail: "Yes, I print those too. Send your ingredient list and I lay it out.",
+        detail: "Yes, we print those too. Send your ingredient list and we lay it out.",
       },
     ],
     how: {
       title: "How to put one on",
       steps: [
         ["Wipe the spot clean", "Dust and oil are why labels fall off."],
-        ["Peel one off the roll", "I set the roll up so they come off easy by hand."],
+        ["Peel one off the roll", "We set the roll up so they come off easy by hand."],
         ["Press it down", "Rub from the middle to the edges."],
       ],
-      where: "Smooth metal, plastic, glass and cardboard. Tell me if it's hot, wet or rough and I'll pick the film.",
+      where: "Smooth metal, plastic, glass and cardboard. Tell us if it's hot, wet or rough and we'll pick the film.",
     },
     choose: {
       title: "Paper or film?",
-      body: "The wrong material is the most common label mistake I see.\n\nPaper costs the least and works for dry goods and shipping boxes. It smears when it gets wet. White film, called BOPP, costs a little more and survives water and wet hands. Clear film disappears on glass. Silver film looks like metal.",
+      body: "The wrong material is the most common label mistake we see.\n\nPaper costs the least and works for dry goods and shipping boxes. It smears when it gets wet. White film, called BOPP, costs a little more and survives water and wet hands. Clear film disappears on glass. Silver film looks like metal.",
       rows: [
         ["It could get wet or dirty", "White film with a clear coat"],
         ["It stays dry and gets thrown out", "Paper"],
@@ -96,15 +96,15 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "What's the smallest label order you'll do?",
-        a: "Tell me the quantity you need and I'll price it. A short first run is a smart way to test a new label before you buy thousands.",
+        a: "Tell us the quantity you need and we'll price it. A short first run is a smart way to test a new label before you buy thousands.",
       },
       {
-        q: "Can I write on the sticker?",
-        a: "Yes. Tell me which lines you want to write on, like the date and the tech, and I'll use a finish that takes a pen.",
+        q: "Can you write on the sticker?",
+        a: "Yes. Tell us which lines you want to write on, like the date and the tech, and we'll use a finish that takes a pen.",
       },
       {
         q: "Will it hold up on a water heater?",
-        a: "White film with a clear coat can get wet. If the spot runs hot, tell me and I'll pick the film for it.",
+        a: "White film with a clear coat can get wet. If the spot runs hot, tell us and we'll pick the film for it.",
       },
       {
         q: "Can you design the label?",
@@ -112,7 +112,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "How long do labels take?",
-        a: "Your quote comes back within 24 hours. Production time depends on the material and quantity, and I'll give you a date with the quote.",
+        a: "Your quote comes back within 24 hours. Production time depends on the material and quantity, and we'll give you a date with the quote.",
       },
     ],
     also: "Need them cut to shape for hard hats or trucks? See [decals and stickers](/decals-and-stickers). For boxes and mailers, see [packaging](/packaging).",
@@ -127,7 +127,7 @@ export const LABEL_PAGES: ProductPage[] = [
     metaTitle: "Custom Decals and Vinyl Stickers in Columbus, Ohio",
     metaDescription: "Custom vinyl decals, die-cut stickers, hard hat stickers and safety labels for Columbus businesses. 100 vinyl decals from $85. Free quote in 24 hours.",
     h1: "Decals and stickers in Columbus for gear, glass and giveaways",
-    lede: "Tell me where it's going to live. I match the vinyl to the spot, cut it to shape and send you a proof.",
+    lede: "Tell us where it's going to live. We match the vinyl to the spot, cut it to shape and send you a proof.",
     layout: "label",
     hero: {
       src: "/assets/decal-opt-equipment.jpg",
@@ -208,7 +208,7 @@ export const LABEL_PAGES: ProductPage[] = [
         ["Start at one edge", "Peel back a little of the paper, stick that edge down and work across."],
         ["Press it out", "Push from the middle to the sides, then rub the edges down."],
       ],
-      where: "Painted metal, glass, hard plastic and hard hats. Rough, dusty or greasy surfaces need a different vinyl, so tell me.",
+      where: "Painted metal, glass, hard plastic and hard hats. Rough, dusty or greasy surfaces need a different vinyl, so tell us.",
     },
     choose: {
       title: "Vinyl and laminate: picking the right material",
@@ -223,15 +223,15 @@ export const LABEL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Hard hat stickers and safety labels for job sites",
-        body: "Crews go through hard hat stickers fast. A logo sticker on every hat tells the site who's who. Role stickers like First Aid and CPR Trained or Safety Officer help people find the right person in a hurry. Reflective vinyl shows up when headlights or a flashlight hit it.\n\nFor shop walls and machines, I print caution, warning and notice labels in the standard OSHA-style layout: a colored header, a symbol and a short instruction. Send me the wording you need, or tell me the hazard and I'll lay it out.\n\nOne honest note: you're responsible for what the label says and where it goes. My job is making sure it prints clean, reads from a distance and holds up where you put it.",
+        body: "Crews go through hard hat stickers fast. A logo sticker on every hat tells the site who's who. Role stickers like First Aid and CPR Trained or Safety Officer help people find the right person in a hurry. Reflective vinyl shows up when headlights or a flashlight hit it.\n\nFor shop walls and machines, we print caution, warning and notice labels in the standard OSHA-style layout: a colored header, a symbol and a short instruction. Send us the wording you need, or tell us the hazard and we'll lay it out.\n\nYou're responsible for what the label says and where it goes. Our job is making sure it prints clean, reads from a distance and holds up where you put it.",
       },
       {
         heading: "What's the difference between a decal and a sticker?",
-        body: "Most people use the words the same way, and that's fine. In the print world, a sticker is usually printed on paper or thin vinyl and made to hand out, stick on a laptop or seal a bag. A decal is usually heavier outdoor vinyl made to go on a truck, a window, a machine or a sign, and stay there.\n\nWhat matters more is where it's going. A sticker that lives in a desk drawer can be cheap paper. A decal on a dump truck tailgate needs outdoor vinyl and a laminate to stand up to sun, road salt and the pressure washer.\n\nTell me the surface and the conditions. I'll match the material, adhesive and finish before anything prints, and you'll see a proof first.",
+        body: "Most people use the words the same way, and that's fine. In the print world, a sticker is usually printed on paper or thin vinyl and made to hand out, stick on a laptop or seal a bag. A decal is usually heavier outdoor vinyl made to go on a truck, a window, a machine or a sign, and stay there.\n\nWhat matters more is where it's going. A sticker that lives in a desk drawer can be cheap paper. A decal on a dump truck tailgate needs outdoor vinyl and a laminate to stand up to sun, road salt and the pressure washer.\n\nTell us the surface and the conditions. We'll match the material, adhesive and finish before anything prints, and you'll see a proof first.",
       },
       {
         heading: "QR code stickers people actually scan",
-        body: "A QR sticker on your front door, your invoice or the back of a job sign is a cheap way to get reviews, payments and booked calls. A roofer can put one on a yard sign so a neighbor scans straight to the quote form.\n\nA few things make them work. Use a QR service that lets you change where the code points later, so you don't have to reprint when your page moves. Print it big enough to scan from where people will actually stand. And put a reason to scan next to it. \"Scan for a free estimate\" beats a bare code every time.\n\nI scan the code on the proof before it goes to print.",
+        body: "A QR sticker on your front door, your invoice or the back of a job sign is a cheap way to get reviews, payments and booked calls. A roofer can put one on a yard sign so a neighbor scans straight to the quote form.\n\nA few things make them work. Use a QR service that lets you change where the code points later, so you don't have to reprint when your page moves. Print it big enough to scan from where people will actually stand. And put a reason to scan next to it. \"Scan for a free estimate\" beats a bare code every time.\n\nWe scan the code on the proof before it goes to print.",
       },
     ],
     send: [
@@ -247,7 +247,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "How long do outdoor vinyl decals last?",
-        a: "It depends on the vinyl, the laminate and how much sun and washing it sees. Outdoor vinyl with a laminate lasts far longer than an unlaminated sticker. Tell me where it's going and I'll match the material to the job.",
+        a: "It depends on the vinyl, the laminate and how much sun and washing it sees. Outdoor vinyl with a laminate lasts far longer than an unlaminated sticker. Tell us where it's going and we'll match the material to the job.",
       },
       {
         q: "Are vinyl stickers waterproof?",
@@ -255,14 +255,14 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "Can you make reflective hard hat stickers?",
-        a: "Yes. Reflective vinyl lights up when headlights or a flashlight hit it. Send your logo or the role names you need and I'll send a proof.",
+        a: "Yes. Reflective vinyl lights up when headlights or a flashlight hit it. Send your logo or the role names you need and we'll send a proof.",
       },
       {
         q: "Do you make DOT number decals?",
-        a: "Yes. DOT and MC number lettering for trucks and trailers is on my truck lettering page, along with door lettering for your company name and phone.",
+        a: "Yes. DOT and MC number lettering for trucks and trailers is on our truck lettering page, along with door lettering for your company name and phone.",
       },
       {
-        q: "Can you design my sticker?",
+        q: "Do you design stickers?",
         a: "Yes. Send your logo and an idea of the shape. You'll see and approve a proof before anything prints.",
       },
     ],
@@ -278,12 +278,12 @@ export const LABEL_PAGES: ProductPage[] = [
     metaTitle: "Truck Lettering and USDOT Decal Kits in Columbus, Ohio",
     metaDescription: "Truck door lettering kits from $99, with the tools and a card for every step. USDOT numbers from $27. Or have both doors installed around Columbus from $249.",
     h1: "Truck and van lettering in Columbus you put on yourself",
-    lede: "Your name, number and logo for both doors, already spaced on clear tape. The tools come in the box. Mess one up and I cut you another one free.",
+    lede: "Your name, number and logo for both doors, already spaced on clear tape. The tools come in the box. Mess one up putting it on? We cut that one decal again free, once per kit.",
     layout: "decal",
     art: "truck",
     hero: {
       src: "/photos/diy/s6.jpg",
-      alt: "A hand pulling the clear tape back off red lettering on a white truck door",
+      alt: "A hand pulling the clear tape off the North Fork Plumbing logo on a white truck door",
     },
     prices: ["kit-truck-doors", "kit-truck-doors-large", "kit-usdot", "kit-fleet-5", "door-lettering"],
     optionsTitle: "Pick what you need",
@@ -293,7 +293,7 @@ export const LABEL_PAGES: ProductPage[] = [
         detail: "Company name, phone and logo for both doors, in one color of outdoor cut vinyl. You put it on.",
         image: {
           src: "/photos/diy/truck.jpg",
-          alt: "A white work truck with red lettering on the door",
+          alt: "A white work truck with the North Fork Plumbing logo and phone number on the door",
         },
         href: "/diy-decal-kits",
       },
@@ -303,7 +303,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         name: "Installed for you",
-        detail: "Don't want to do it? I put both doors on around Columbus and bring the tools.",
+        detail: "Don't want to do it? We put both doors on around Columbus and bring the tools.",
         image: {
           src: "/photos/diy/s5.jpg",
           alt: "A red squeegee pressing a decal flat on a white truck door",
@@ -338,7 +338,7 @@ export const LABEL_PAGES: ProductPage[] = [
         detail: "Same layout on every one, a numbered bag for each.",
         image: {
           src: "/photos/diy/fleet.jpg",
-          alt: "Five matching white vans numbered 07 to 11 against a red wall",
+          alt: "Five white vans numbered 07 to 11, each with the North Fork Plumbing logo, against a red wall",
         },
         href: "/fleet-wraps",
       },
@@ -352,23 +352,23 @@ export const LABEL_PAGES: ProductPage[] = [
       title: "Kit, installed or magnets?",
       rows: [
         ["Flat doors and a second pair of hands", "Do it yourself with a kit"],
-        ["Rivets, ribs or deep curves", "Send a photo and I'll tell you"],
-        ["You'd rather not touch it", "Have me install it around Columbus"],
+        ["Rivets, ribs or deep curves", "Send a photo and we'll tell you"],
+        ["You'd rather not touch it", "Have us install it around Columbus"],
         ["It's your own car, and you want it off on weekends", "[Car magnets](/car-magnets)"],
       ],
     },
     sections: [
       {
         heading: "How much does truck lettering cost in Columbus?",
-        body: "A kit you put on yourself starts at $99 for both doors at 20 x 10 inches, or $125 at 24 x 14. Add USDOT numbers on both sides from $27. A kit for 5 trucks starts at $645. [See what comes in the box](/diy-decal-kits).\n\nHave me install it and both doors start at $249, around Columbus.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. A full-color printed logo costs more than cut letters.",
+        body: "A kit you put on yourself starts at $99 for both doors at 20 x 10 inches, or $125 at 24 x 14. Add USDOT numbers on both sides from $27. A kit for 5 trucks starts at $645. [See what comes in the box](/diy-decal-kits).\n\nHave us install it and both doors start at $249, around Columbus.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. A full-color printed logo costs more than cut letters.",
       },
       {
         heading: "DOT number decals: what goes on the truck",
-        body: "If your truck needs a USDOT number, federal rules say it goes on both sides of the vehicle, in a color that contrasts with the paint, readable from 50 feet in daylight. The marking also needs your legal business name or the trade name on file. Add your MC number if you have one.\n\nWhether you need a DOT number is a question for FMCSA, not me. Once you have it, I'll lay out the lettering so it's the right size, spaced cleanly and easy to read. Send me your exact name and numbers as they appear on your registration.\n\nCut vinyl is the usual choice here. White on a dark truck, black on a white one. I check the contrast on the proof before anything gets cut.",
+        body: "If your truck needs a USDOT number, federal rules say it goes on both sides of the vehicle, in a color that contrasts with the paint, readable from 50 feet in daylight. The marking also needs your legal business name or the trade name on file. Add your MC number if you have one.\n\nWhether you need a DOT number is a question for FMCSA, not us. Once you have it, we'll lay out the lettering so it's the right size, spaced cleanly and easy to read. Send us your exact name and numbers as they appear on your registration.\n\nCut vinyl is the usual choice here. White on a dark truck, black on a white one. We check the contrast on the proof before anything gets cut.",
       },
       {
         heading: "Letter one truck now, match the fleet later",
-        body: "A lot of small companies letter one truck and add from there. I keep the layout, colors and sizes on file, so truck two matches truck one and the reorder is quick.\n\nIf you run a small fleet in Central Ohio, ask about a decal kit: the same name, phone, logo and unit number on every vehicle. It's easier to budget, and your crews are easy to spot when they're out on jobs.\n\nOn leased vehicles, cut vinyl on factory paint usually comes off with heat when the lease ends. Check your lease terms first, and tell me the truck is leased so I can plan for it. Repainted panels can be less predictable, so mention any body work too.",
+        body: "A lot of small companies letter one truck and add from there. We keep the layout, colors and sizes on file, so truck two matches truck one and the reorder is quick.\n\nIf you run a small fleet in Central Ohio, ask about a decal kit: the same name, phone, logo and unit number on every vehicle. It's easier to budget, and your crews are easy to spot when they're out on jobs.\n\nOn leased vehicles, cut vinyl on factory paint usually comes off with heat when the lease ends. Check your lease terms first, and tell us the truck is leased so we can plan for it. Repainted panels can be less predictable, so mention any body work too.",
       },
     ],
     send: [
@@ -380,7 +380,7 @@ export const LABEL_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "Can vehicle lettering be removed?",
-        a: "Yes. Vinyl on factory paint usually comes off with heat and a little patience. Repainted panels and older paint are less predictable, so tell me about the truck's history before we start.",
+        a: "Yes. Vinyl on factory paint usually comes off with heat and a little patience. Repainted panels and older paint are less predictable, so tell us about the truck's history before we start.",
       },
       {
         q: "How long does vehicle lettering last?",
@@ -388,19 +388,19 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "Is lettering cheaper than a full wrap?",
-        a: "Yes, by a lot. A name and number on the doors is all most work trucks need. If you still want a wrap, send me photos and I'll price it.",
+        a: "Yes, by a lot. A name and number on the doors is all most work trucks need. If you still want a wrap, send us photos and we'll price it.",
       },
       {
         q: "Can you letter a trailer or box truck?",
-        a: "Yes. Trailers and box trucks have big flat panels, which makes them a great spot for your name and phone in large letters. Send the panel size and a photo and I'll lay it out.",
+        a: "Yes. Trailers and box trucks have big flat panels, which makes them a great spot for your name and phone in large letters. Send the panel size and a photo and we'll lay it out.",
       },
       {
         q: "What size do DOT numbers need to be?",
-        a: "Federal rules require the USDOT number to be readable from 50 feet in daylight, on both sides of the truck, in a contrasting color. Bigger is safer. I'll size the lettering to your door and check it on the proof.",
+        a: "Federal rules require the USDOT number to be readable from 50 feet in daylight, on both sides of the truck, in a contrasting color. Bigger is safer. We'll size the lettering to your door and check it on the proof.",
       },
       {
-        q: "Can I order just the USDOT numbers?",
-        a: "Yes. Send me the number and your legal name as they appear on your registration. I'll match the color to your paint so it stands out.",
+        q: "Do you sell just the USDOT numbers?",
+        a: "Yes. Send us the number and your legal name as they appear on your registration. We'll match the color to your paint so it stands out.",
       },
     ],
     also: "Got shop glass to letter too? See [door and window kits](/window-graphics). For equipment and hard hats, see [decals and stickers](/decals-and-stickers).",
@@ -460,7 +460,7 @@ export const LABEL_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Car magnets or vehicle lettering?",
-      body: "Magnets make sense when the car is yours, the business is part-time, or you share the vehicle with family. They go on in seconds and come off just as fast. A pair of 12 x 18 magnets starts at $35.\n\nLettering makes sense when the truck works every day. Cut vinyl looks cleaner, stays put on the highway and can't be pulled off the door by someone walking by. Door lettering on both doors starts at $249 installed.\n\nPlenty of people start with magnets, prove the business, then move to lettering on a dedicated work truck. That's a smart order to do it in, and I can set up both from the same design.",
+      body: "Magnets make sense when the car is yours, the business is part-time, or you share the vehicle with family. They go on in seconds and come off just as fast. A pair of 12 x 18 magnets starts at $35.\n\nLettering makes sense when the truck works every day. Cut vinyl looks cleaner, stays put on the highway and can't be pulled off the door by someone walking by. Door lettering on both doors starts at $249 installed.\n\nPlenty of people start with magnets, prove the business, then move to lettering on a dedicated work truck. That's a smart order to do it in, and we can set up both from the same design.",
       rows: [
         ["Your own car, part-time business", "Magnets"],
         ["A leased car you hand back", "Magnets, or lettering that comes off with heat"],
@@ -470,8 +470,8 @@ export const LABEL_PAGES: ProductPage[] = [
     },
     sections: [
       {
-        heading: "Will a magnet stick to my car?",
-        body: "Magnets need flat steel. They won't hold on aluminum, fiberglass or plastic panels, and some newer trucks use aluminum body panels. Test the door with a fridge magnet before you order.\n\nThe magnet also needs full contact. Body lines, ribs, deep curves and trim leave gaps, and a gap lets wind get under the edge at highway speed. Measure the flattest area of the door and send me a photo. I'll pick a size that fits inside it.\n\nCommon sizes are 12 x 18, 12 x 24 and 18 x 24. Bigger reads better from a distance, but only if the door has the flat space for it.",
+        heading: "Will a magnet stick to our car?",
+        body: "Magnets need flat steel. They won't hold on aluminum, fiberglass or plastic panels, and some newer trucks use aluminum body panels. Test the door with a fridge magnet before you order.\n\nThe magnet also needs full contact. Body lines, ribs, deep curves and trim leave gaps, and a gap lets wind get under the edge at highway speed. Measure the flattest area of the door and send us a photo. We'll pick a size that fits inside it.\n\nCommon sizes are 12 x 18, 12 x 24 and 18 x 24. Bigger reads better from a distance, but only if the door has the flat space for it.",
       },
       {
         heading: "How to take care of car magnets",
@@ -490,15 +490,15 @@ export const LABEL_PAGES: ProductPage[] = [
         a: "A pair of 12 x 18 car magnets, 30 mil with rounded corners, starts at $35. Bigger sizes, custom shapes and larger quantities change the price. Reorders cost less per piece.",
       },
       {
-        q: "What size car magnet should I get?",
+        q: "What size car magnet is right?",
         a: "Measure the flattest part of your door and go a little smaller than that. 12 x 18 is a common size for car doors. 12 x 24 and 18 x 24 suit bigger doors and trucks.",
       },
       {
-        q: "Will car magnets damage my paint?",
+        q: "Will car magnets damage the paint?",
         a: "Not if you take care of them. Remove them weekly, clean under them and let everything dry. Problems come from magnets left on for months with dirt and water trapped underneath.",
       },
       {
-        q: "Can I go through a car wash with magnets on?",
+        q: "Can magnets go through a car wash?",
         a: "Take them off first. Brushes and pressure washers can catch an edge and pull the magnet off or bend it.",
       },
       {
@@ -571,7 +571,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         name: "Installed for you",
-        detail: "One door or a whole storefront, around Columbus. I bring the tools.",
+        detail: "One door or a whole storefront, around Columbus. We bring the tools.",
       },
     ],
     how: {
@@ -600,7 +600,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         heading: "Inside or outside the glass?",
-        body: "Most storefront lettering goes on the inside of the glass, reversed so it reads right from the street. It's out of the weather, out of reach of scrapers and squeegees, and it lasts longer for it.\n\nSome jobs belong outside. Tinted or reflective glass can hide graphics applied on the inside, and perforated film usually goes on the outside so the print shows. I'll look at your glass and tell you which side makes sense.\n\nOn vehicles, perf goes on the back glass and rear side windows. I keep it off the windshield and front door windows, because state law limits what can go there. That applies to work vans all over Central Ohio, so it's worth knowing before you design the back of the van.",
+        body: "Most storefront lettering goes on the inside of the glass, reversed so it reads right from the street. It's out of the weather, out of reach of scrapers and squeegees, and it lasts longer for it.\n\nSome jobs belong outside. Tinted or reflective glass can hide graphics applied on the inside, and perforated film usually goes on the outside so the print shows. We'll look at your glass and tell you which side makes sense.\n\nOn vehicles, perf goes on the back glass and rear side windows. We keep it off the windshield and front door windows, because state law limits what can go there. That applies to work vans all over Central Ohio, so it's worth knowing before you design the back of the van.",
       },
     ],
     send: [
@@ -612,10 +612,10 @@ export const LABEL_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much does storefront window lettering cost?",
-        a: "A shop door kit you put on yourself starts at $99. Installed around Columbus, one door or window starts at $149. More windows, bigger graphics, frosted vinyl and printed full-color pieces add to the price. Send a photo of your storefront and I'll quote it within 24 hours.",
+        a: "A shop door kit you put on yourself starts at $99. Installed around Columbus, one door or window starts at $149. More windows, bigger graphics, frosted vinyl and printed full-color pieces add to the price. Send a photo of your storefront and we'll quote it within 24 hours.",
       },
       {
-        q: "What happens when my hours change?",
+        q: "What happens when the hours change?",
         a: "Order a new hours decal, from $55. The letters come already lined up on one sheet, and you use the tools from your first kit.",
       },
       {
@@ -631,8 +631,8 @@ export const LABEL_PAGES: ProductPage[] = [
         a: "Lettering on the inside stays out of the way of most cleaning. Outside vinyl handles normal washing. Keep razor blades and scrapers off the edges either way.",
       },
       {
-        q: "Can I put a perforated graphic on my back window?",
-        a: "Yes, on the rear glass and rear side windows of vans, SUVs and trucks. I keep it off the windshield and front side windows because state law limits what can go there.",
+        q: "Can a perforated graphic go on the back window?",
+        a: "Yes, on the rear glass and rear side windows of vans, SUVs and trucks. We keep it off the windshield and front side windows because state law limits what can go there.",
       },
     ],
     also: "Lettering a truck as well? See [truck and van lettering](/vehicle-lettering). For a painted wall or a floor, see [wall and floor graphics](/wall-and-floor-graphics).",
@@ -647,7 +647,7 @@ export const LABEL_PAGES: ProductPage[] = [
     metaTitle: "Wall and Floor Graphics for Business in Columbus, Ohio",
     metaDescription: "Wall murals, office logo walls, wall decals and floor graphics for Columbus businesses. Removable or permanent vinyl, matched to your surface. Free quote.",
     h1: "Wall and floor graphics for Columbus shops and offices",
-    lede: "Lettering on a smooth painted wall you can do yourself. Brick, block, floors and full murals, send me a photo first.",
+    lede: "Lettering on a smooth painted wall you can do yourself. Brick, block, floors and full murals, send us a photo first.",
     layout: "decal",
     hero: {
       src: "/assets/printing-murals.jpg",
@@ -693,13 +693,13 @@ export const LABEL_PAGES: ProductPage[] = [
       steps: [
         ["Do it yourself", "Smooth painted drywall, a door or a counter front. Lettering and small logos."],
         ["Send a photo first", "Brick, block, orange peel, fresh paint and any floor."],
-        ["Have it put up", "Full murals and big logo walls. I line up the install, and you deal with me."],
+        ["Have it put up", "Full murals and big logo walls. We line up the install."],
       ],
-      note: "Paint has to cure before vinyl goes on. Tell me when the wall was painted.",
+      note: "Paint has to cure before vinyl goes on. Tell us when the wall was painted.",
     },
     choose: {
       title: "Removable or permanent wall vinyl?",
-      body: "Removable vinyl uses a lower-tack adhesive. It's made to come off without pulling paint, which makes it the right call for leased space, seasonal graphics and anything you'll change in a year or two. Permanent vinyl grips harder. It's built to stay, and it can take paint with it when it comes off. Use it for a logo wall you plan to keep.\n\nThe wall matters as much as the vinyl. Smooth painted drywall is easy. Textured walls, block and brick need a film made to conform into the texture, or the graphic will lift. Fresh paint needs time to cure before vinyl goes on, so tell me when the wall was painted.\n\nSend a photo of the wall up close and one from across the room. That tells me most of what I need.",
+      body: "Removable vinyl uses a lower-tack adhesive. It's made to come off without pulling paint, which makes it the right call for leased space, seasonal graphics and anything you'll change in a year or two. Permanent vinyl grips harder. It's built to stay, and it can take paint with it when it comes off. Use it for a logo wall you plan to keep.\n\nThe wall matters as much as the vinyl. Smooth painted drywall is easy. Textured walls, block and brick need a film made to conform into the texture, or the graphic will lift. Fresh paint needs time to cure before vinyl goes on, so tell us when the wall was painted.\n\nSend a photo of the wall up close and one from across the room. That tells us most of what we need.",
       rows: [
         ["Leased space", "Removable"],
         ["A logo you'll keep for years", "Permanent"],
@@ -710,11 +710,11 @@ export const LABEL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Floor decals that hold up to foot traffic",
-        body: "Floor graphics need a laminate with an anti-slip texture. A plain sticker on a floor is a slip hazard, and it wears through fast. Floor-rated material is made to be walked on, mopped and walked on again.\n\nThey work well on sealed concrete, tile, vinyl plank and finished wood. Carpet and rough outdoor surfaces need different material, so tell me what the floor is.\n\nUse them to point the way to the front desk, mark lines at the counter, show stand-here spots, put a logo at the entrance or call out a sale in a store aisle. Removable floor decals fit events and short promotions. I'll match the material to how long it needs to last and how hard the floor gets cleaned.",
+        body: "Floor graphics need a laminate with an anti-slip texture. A plain sticker on a floor is a slip hazard, and it wears through fast. Floor-rated material is made to be walked on, mopped and walked on again.\n\nThey work well on sealed concrete, tile, vinyl plank and finished wood. Carpet and rough outdoor surfaces need different material, so tell us what the floor is.\n\nUse them to point the way to the front desk, mark lines at the counter, show stand-here spots, put a logo at the entrance or call out a sale in a store aisle. Removable floor decals fit events and short promotions. We'll match the material to how long it needs to last and how hard the floor gets cleaned.",
       },
       {
         heading: "Planning a logo wall or mural for your office",
-        body: "Start with the wall people see first: behind the front desk, in the waiting room or across from the entrance. Send me the wall measurements and a few photos, including outlets, switches, thermostats and door frames. Those are what trip up a layout.\n\nA cut vinyl logo looks like it was painted on and suits most front desks. A printed mural covers the whole wall with photos, color or a big scene, and works for gyms, break rooms and kids' areas.\n\nYou'll see a mockup on a photo of your wall before anything prints. Trusted installers put it up, and I'll give you a date with the quote. I work with offices and shops across Columbus and Central Ohio, and you deal with me start to finish.",
+        body: "Start with the wall people see first: behind the front desk, in the waiting room or across from the entrance. Send us the wall measurements and a few photos, including outlets, switches, thermostats and door frames. Those are what trip up a layout.\n\nA cut vinyl logo looks like it was painted on and suits most front desks. A printed mural covers the whole wall with photos, color or a big scene, and works for gyms, break rooms and kids' areas.\n\nYou'll see a mockup on a photo of your wall before anything prints. Trusted installers put it up, and we'll give you a date with the quote. We work with offices and shops across Columbus and Central Ohio. One team from the proof to the delivery.",
       },
     ],
     send: [
@@ -725,8 +725,8 @@ export const LABEL_PAGES: ProductPage[] = [
     ],
     faqs: [
       {
-        q: "Will wall decals damage my paint?",
-        a: "Removable vinyl is made to come off without pulling paint on a properly cured wall. Permanent vinyl can take paint with it. Tell me if you're in leased space and I'll use removable.",
+        q: "Will wall decals damage the paint?",
+        a: "Removable vinyl is made to come off without pulling paint on a properly cured wall. Permanent vinyl can take paint with it. Tell us if you're in leased space and we'll use removable.",
       },
       {
         q: "Can vinyl go on a textured wall?",
@@ -738,15 +738,15 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "How long do floor decals last?",
-        a: "It depends on foot traffic, cleaning and whether they're inside or outside. A decal at a busy entrance wears faster than one in a side hallway. Tell me how long you need it to last and I'll match the material.",
+        a: "It depends on foot traffic, cleaning and whether they're inside or outside. A decal at a busy entrance wears faster than one in a side hallway. Tell us how long you need it to last and we'll match the material.",
       },
       {
         q: "How much does a wall mural cost?",
-        a: "It depends on the size of the wall, the material and the install. A cut vinyl logo costs less than a full printed mural. Send the measurements and a photo and I'll quote it within 24 hours.",
+        a: "It depends on the size of the wall, the material and the install. A cut vinyl logo costs less than a full printed mural. Send the measurements and a photo and we'll quote it within 24 hours.",
       },
       {
         q: "Do you install wall graphics?",
-        a: "Yes. Trusted installers put them up, and I handle the whole job so you deal with one person start to finish.",
+        a: "Yes. Trusted installers put them up, and we handle the rest. One team from the proof to the delivery.",
       },
     ],
     also: "For glass, see [door and window lettering](/window-graphics). For something you hang on the wall, see [canvas and wall art](/canvas-and-wall-art).",

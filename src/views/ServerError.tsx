@@ -8,7 +8,7 @@ export default function ServerError() {
       <Container className="py-16 md:py-24">
         <h1 className="max-w-3xl text-[clamp(2.5rem,5.6vw,4.5rem)]">Something went wrong.</h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-body">
-          Something broke on my end. Try again in a minute. Still not working? Call or email.
+          Something broke on our end. Try again in a minute. Still not working? Call or email.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <button

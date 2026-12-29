@@ -5,7 +5,7 @@ import { CHOICES, type Choice } from "@/content/home";
 import { useProductPick } from "@/components/quote/ProductPick";
 import { responsive } from "@/lib/responsive-image";
 import NameArt from "./NameArt";
-import { NAME_MAX, PLACEHOLDER_NAME } from "./name-art";
+import { NAME_MAX, PLACEHOLDER_NAME, SAMPLE_NOTE } from "./name-art";
 import { useTypedName } from "./useTypedName";
 
 const PHONE = "(max-width: 900px)";
@@ -101,6 +101,7 @@ export default function NamePicker() {
                 setName(e.target.value);
               }}
             />
+            <small className="sn">{SAMPLE_NOTE}</small>
           </label>
         </div>
       </section>

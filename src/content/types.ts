@@ -25,7 +25,6 @@ export interface GarmentStyle {
   name: string;
   /** A few popular color names. */
   colors: string[];
-  image?: Img;
 }
 
 /** How the page is put together. Pages of different types must not look like each other. */
@@ -74,6 +73,8 @@ export interface ProductPage {
   options: ProductOption[];
   /** Garment pages only: popular styles, shown without prices. */
   styles?: GarmentStyle[];
+  /** One of our own photos beside the style list. */
+  stylesImage?: Img;
   /** Three real steps, and where it works. `six` shows the six photo steps from the kits page. */
   how?: { title: string; steps?: [string, string][]; six?: boolean; where?: string; note?: string };
   /** The material, size or fold question people get wrong: [when, pick this]. */

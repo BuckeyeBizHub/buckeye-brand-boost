@@ -8,9 +8,9 @@ export const PRINT_PAGES: ProductPage[] = [
     navLabel: "Business printing",
     blurb: "Cards, forms, flyers, mailers and everything else on paper.",
     metaTitle: "Business Printing and Easy Reorders in Columbus, Ohio",
-    metaDescription: "Business cards, work orders, postcards, flyers and door hangers in Columbus, Ohio. 500 cards from $29. I keep your files, so reorders are easy.",
+    metaDescription: "Business cards, work orders, postcards, flyers and door hangers in Columbus, Ohio. 500 cards from $29. We keep your files, so reorders are easy.",
     h1: "Business printing in Columbus, with reorders made easy",
-    lede: "Send me what you're running low on, even a photo of it. I keep the file, so next time you just tell me how many.",
+    lede: "Send us what you're running low on, even a photo of it. We keep the file, so next time you just tell us how many.",
     layout: "hub",
     hero: {
       src: "/assets/business-cards-letterhead-stack.jpg",
@@ -50,14 +50,14 @@ export const PRINT_PAGES: ProductPage[] = [
     how: {
       title: "How a reorder works",
       steps: [
-        ["Tell me what's low", "A text or an email is enough. A photo of the last one helps."],
-        ["Check the details", "New phone number? New hire? I change it and send you a proof."],
+        ["Tell us what's low", "A text or an email is enough. A photo of the last one helps."],
+        ["Check the details", "New phone number? New hire? We change it and send you a proof."],
         ["It ships to you", "Same paper, same colors, same layout as last time."],
       ],
     },
     choose: {
       title: "Which paper and finish should you pick?",
-      body: "Print paper comes in two families. Text weight is thinner and folds easily, so it's used for flyers, brochures and catalog pages. Cover stock and cardstock are stiffer, so they're used for business cards, postcards, door hangers and folders. Cardstock is usually listed in points (14pt, 16pt). Text paper is listed in pounds (80lb, 100lb).\n\nGloss makes photos and bright colors pop. Matte cuts the glare and reads easier when there's a lot of text. Uncoated paper is the one to pick if people need to write on it, like appointment cards or forms.\n\nFinishes are the extras: foil, spot UV, soft-touch and rounded corners. They cost more, so I'll tell you where they're worth it and where they aren't.",
+      body: "Print paper comes in two families. Text weight is thinner and folds easily, so it's used for flyers, brochures and catalog pages. Cover stock and cardstock are stiffer, so they're used for business cards, postcards, door hangers and folders. Cardstock is usually listed in points (14pt, 16pt). Text paper is listed in pounds (80lb, 100lb).\n\nGloss makes photos and bright colors pop. Matte cuts the glare and reads easier when there's a lot of text. Uncoated paper is the one to pick if people need to write on it, like appointment cards or forms.\n\nFinishes are the extras: foil, spot UV, soft-touch and rounded corners. They cost more, so we'll tell you where they're worth it and where they aren't.",
       rows: [
         ["Someone has to write on it", "Uncoated or matte"],
         ["It's mostly photos", "Gloss"],
@@ -68,7 +68,7 @@ export const PRINT_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Order pieces together",
-        body: "Cards, forms, envelopes and folders printed as a set share the same colors and logo. Ordered one at a time from four places, nothing quite matches.\n\nThere's no walk-in shop. I'm in Central Ohio, we do it by phone and email, and it ships to you.",
+        body: "Cards, forms, envelopes and folders printed as a set share the same colors and logo. Ordered one at a time from four places, nothing quite matches.\n\nThere's no walk-in shop. We're in Central Ohio, we do it by phone and email, and it ships to you.",
       },
     ],
     send: [
@@ -83,24 +83,24 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "500 business cards start at $29. 500 postcards at 4 x 6 start at $55, and 500 flyers at 8.5 x 11 start at $119. Paper, size, finish and quantity change the price, and every quote comes back within 24 hours.",
       },
       {
-        q: "Do you have a print shop I can walk into?",
-        a: "No. I'm home-based in Central Ohio. We handle it by phone and email, and the job ships to you. You deal with one person from quote to delivery.",
+        q: "Do you have a walk-in print shop?",
+        a: "No. We're home-based in Central Ohio. We handle it by phone and email, and the job ships to you. One team from the proof to the delivery.",
       },
       {
-        q: "Will I see a proof before it prints?",
-        a: "Yes. You see and approve a proof before anything prints. I check it for low-resolution logos, colors that will shift and text too close to the trim.",
+        q: "Do you send a proof before it prints?",
+        a: "Yes. You see and approve a proof before anything prints. We check it for low-resolution logos, colors that will shift and text too close to the trim.",
       },
       {
-        q: "What file should I send for printing?",
-        a: "A print-ready PDF with bleed is best. If you don't have one, send your logo and your text and I'll build the file. Photos pulled from a website are usually too small to print well.",
+        q: "What file is best for printing?",
+        a: "A print-ready PDF with bleed is best. If you don't have one, send your logo and your text and we'll build the file. Photos pulled from a website are usually too small to print well.",
       },
       {
-        q: "Can you design it for me?",
-        a: "Yes. Send your logo and what you want it to say, and I'll lay it out. First order? Design and setup are free.",
+        q: "Do you do the design too?",
+        a: "Yes. Send your logo and what you want it to say, and we'll lay it out. Layout and setup are free on your first order. Logo design is priced separately.",
       },
       {
-        q: "How fast can I get my printing?",
-        a: "It depends on the product, the paper and the finish. Your quote comes back within 24 hours, and I'll give you a date with it.",
+        q: "How fast does printing take?",
+        a: "It depends on the product, the paper and the finish. Your quote comes back within 24 hours, and we'll give you a date with it.",
       },
     ],
     also: "Signs and banners are on their own page: [banners and flags](/banners-and-flags). Labels and stickers start at [service stickers](/custom-labels).",
@@ -115,7 +115,7 @@ export const PRINT_PAGES: ProductPage[] = [
     metaTitle: "Business Card Printing in Columbus, Ohio, 500 From $29",
     metaDescription: "Business card printing in Columbus, Ohio. Standard, premium, foil, thick and rounded-corner cards. 500 cards from $29. Proof first. Free quote in 24 hours.",
     h1: "Business cards in Columbus, 500 from $29",
-    lede: "Name, what you do, and a phone number people can read without glasses. I lay it out and you approve it first.",
+    lede: "Name, what you do, and a phone number people can read without glasses. We lay it out and you approve it first.",
     layout: "paper",
     art: "print",
     hero: {
@@ -171,7 +171,7 @@ export const PRINT_PAGES: ProductPage[] = [
       steps: [
         ["Send one list", "Name, title, phone and email for each person."],
         ["Approve one layout", "Every card comes off the same design."],
-        ["New hire?", "Text me the name. Their card matches everybody else's."],
+        ["New hire?", "Text us the name. Their card matches everybody else's."],
       ],
     },
     choose: {
@@ -187,7 +187,7 @@ export const PRINT_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Local business card printing, done right the first time",
-        body: "A business card has one job: help someone find you later. That means your name, what you do, and a phone number big enough to read without glasses. Most bad cards have too much on them.\n\nUse the back. It's a good spot for your services, a QR code, a review link or an appointment line. The front stays clean and easy to read.\n\nBefore anything prints, you'll see and approve a proof. I check it for a fuzzy logo, text too close to the edge and colors that will print darker than they look on screen. Those are the problems that cause reprints.",
+        body: "A business card has one job: help someone find you later. That means your name, what you do, and a phone number big enough to read without glasses. Most bad cards have too much on them.\n\nUse the back. It's a good spot for your services, a QR code, a review link or an appointment line. The front stays clean and easy to read.\n\nBefore anything prints, you'll see and approve a proof. We check it for a fuzzy logo, text too close to the edge and colors that will print darker than they look on screen. Those are the problems that cause reprints.",
       },
       {
         heading: "Specialty finishes: foil, spot UV, soft touch and painted edges",
@@ -195,7 +195,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Ordering business cards for a whole team",
-        body: "Teams need cards that match. I set up one layout and change the name, title, phone and email for each person, so every card looks like it came from the same company.\n\nYour file stays on file. When you hire someone, send me their details and their cards print from the same layout. Reorders get cheaper per piece, and there's no setup to redo.\n\nIf you also need letterhead, envelopes or presentation folders, order them with the cards. Printing them as a set keeps your colors consistent across every piece.",
+        body: "Teams need cards that match. We set up one layout and change the name, title, phone and email for each person, so every card looks like it came from the same company.\n\nYour file stays on file. When you hire someone, send us their details and their cards print from the same layout. Reorders get cheaper per piece, and there's no setup to redo.\n\nIf you also need letterhead, envelopes or presentation folders, order them with the cards. Printing them as a set keeps your colors consistent across every piece.",
       },
     ],
     send: [
@@ -214,20 +214,20 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "14pt is the standard and works for most people. Go thicker if the card is part of your pitch and you want it to feel premium.",
       },
       {
-        q: "Should my business card be gloss or matte?",
+        q: "Should a business card be gloss or matte?",
         a: "Gloss makes photos and bright colors pop. Matte looks cleaner and is easier to write on. If you ever jot notes on the back of your cards, pick matte.",
       },
       {
         q: "What's the smallest business card order?",
-        a: "Tell me the quantity you need and I'll price it. Reorders get cheaper per piece once your file is set up.",
+        a: "Tell us the quantity you need and we'll price it. Reorders get cheaper per piece once your file is set up.",
       },
       {
         q: "Do you print business cards for a whole office?",
         a: "Yes. One layout, with each person's name and contact info swapped in. New hires get cards that match everyone else's.",
       },
       {
-        q: "Can you design my business card?",
-        a: "Yes. Send your logo and your info, and you'll get a proof to approve before anything prints. First order? Design and setup are free.",
+        q: "Do you design business cards?",
+        a: "Yes. Send your logo and your info, and you'll get a proof to approve before anything prints. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Matching [letterhead and envelopes](/letterhead-and-envelopes) print from the same file. For a card that sticks to the fridge, see [magnets](/magnets-and-calendars).",
@@ -295,7 +295,7 @@ export const PRINT_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Direct mail postcards: your list or every door?",
-      body: "There are two ways to mail a postcard. The first is to mail it to a list: your past customers, your patients, or a list you buy for a certain area. Each card has a name and address on it, so it goes exactly where you want.\n\nThe second is Every Door Direct Mail, or EDDM. You pick USPS carrier routes, and every address on those routes gets a card. No list to buy and no addresses to print. It's built for reaching whole neighborhoods, and I cover it in detail on the EDDM page.\n\nFor direct mail marketing in Columbus, a lot of businesses do both: EDDM to reach new neighborhoods, and list mail to stay in front of people who already know them. USPS sets the postage rates, and I'll keep your card within its rules.",
+      body: "There are two ways to mail a postcard. The first is to mail it to a list: your past customers, your patients, or a list you buy for a certain area. Each card has a name and address on it, so it goes exactly where you want.\n\nThe second is Every Door Direct Mail, or EDDM. You pick USPS carrier routes, and every address on those routes gets a card. No list to buy and no addresses to print. It's built for reaching whole neighborhoods, and we cover it in detail on the EDDM page.\n\nFor direct mail marketing in Columbus, a lot of businesses do both: EDDM to reach new neighborhoods, and list mail to stay in front of people who already know them. USPS sets the postage rates, and we'll keep your card within its rules.",
       rows: [
         ["People who already know you", "Your own list"],
         ["A whole neighborhood", "[Every door on the route](/eddm-postcards)"],
@@ -310,7 +310,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Picking a postcard size and paper",
-        body: "4 x 6 is the cheapest to print and works well for reminders, thank-you cards and leave-behinds. 500 start at $55. Bigger cards, like 6 x 9, cost more but are harder to miss in a stack of mail. Postage changes with size, so tell me how you plan to mail before you design something huge.\n\nFor paper, 14pt gloss is the usual choice. It's stiff enough to survive the mail and makes photos look good. Pick matte or uncoated if anyone needs to write on the card, like an appointment time or a handwritten thank-you.\n\nRounded corners and custom shapes are available when you want the card to feel a little different.",
+        body: "4 x 6 is the cheapest to print and works well for reminders, thank-you cards and leave-behinds. 500 start at $55. Bigger cards, like 6 x 9, cost more but are harder to miss in a stack of mail. Postage changes with size, so tell us how you plan to mail before you design something huge.\n\nFor paper, 14pt gloss is the usual choice. It's stiff enough to survive the mail and makes photos look good. Pick matte or uncoated if anyone needs to write on the card, like an appointment time or a handwritten thank-you.\n\nRounded corners and custom shapes are available when you want the card to feel a little different.",
       },
     ],
     send: [
@@ -329,20 +329,20 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "4 x 6 is the cheapest to print and mail. Bigger cards stand out more in the mailbox. If the card has to compete with a lot of other mail, go bigger.",
       },
       {
-        q: "Can you mail the postcards for me?",
-        a: "Yes. I can coordinate mailing to your list through my print partners, or set you up with Every Door Direct Mail if you want to reach whole neighborhoods. Or I'll print them and you mail them yourself.",
+        q: "Do you mail the postcards too?",
+        a: "Yes. We can coordinate mailing to your list through our print partners, or set you up with Every Door Direct Mail if you want to reach whole neighborhoods. Or we'll print them and you mail them yourself.",
       },
       {
         q: "What's the difference between direct mail and EDDM?",
         a: "Direct mail goes to a list of names and addresses. EDDM goes to every address on the carrier routes you pick, with no list needed. Lists are more targeted. EDDM covers whole neighborhoods.",
       },
       {
-        q: "How many times should I mail the same area?",
+        q: "How many times should you mail the same area?",
         a: "More than once. People who need you today might not be the ones who saw your first card. Mailing the same homes a few times usually beats one big drop.",
       },
       {
-        q: "Can you design my postcard?",
-        a: "Yes. Tell me the offer and the audience, and I'll lay it out with a proof for you to approve. First order? Design and setup are free.",
+        q: "Do you design postcards?",
+        a: "Yes. Tell us the offer and the audience, and we'll lay it out with a proof for you to approve. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "If you'd rather walk it to the door, see [door hangers](/door-hangers).",
@@ -355,7 +355,7 @@ export const PRINT_PAGES: ProductPage[] = [
     navLabel: "EDDM postcards",
     blurb: "Every Door Direct Mail: pick carrier routes and reach every home, no list needed.",
     metaTitle: "EDDM Postcards and Route Mailing in Columbus, Ohio",
-    metaDescription: "EDDM postcards for Columbus, Ohio. Pick USPS carrier routes and reach every door with no mailing list. I help you pick routes and walk you through the drop-off.",
+    metaDescription: "EDDM postcards for Columbus, Ohio. Pick USPS carrier routes and reach every door with no mailing list. We help you pick routes and walk you through drop-off.",
     h1: "Mail every house on the route with EDDM in Columbus",
     lede: "You pick the USPS carrier routes. Every address on them gets your card. No mailing list to buy.",
     layout: "mailer",
@@ -383,7 +383,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         name: "Carrier route planning",
-        detail: "I'll help you pick routes around your shop, your service area or your best customers.",
+        detail: "We'll help you pick routes around your shop, your service area or your best customers.",
       },
       {
         name: "Oversized EDDM postcards",
@@ -393,9 +393,9 @@ export const PRINT_PAGES: ProductPage[] = [
     how: {
       title: "From your list of streets to the mailbox",
       steps: [
-        ["Pick the routes", "Give me your address and where your best customers live. I'll help you sort the routes."],
+        ["Pick the routes", "Give us your address and where your best customers live. We'll help you sort the routes."],
         ["Approve the card", "One headline, one offer, one big phone number."],
-        ["Drop them off", "They come printed, trimmed and bundled the way the post office wants. I walk you through the rest."],
+        ["Drop them off", "They come printed, trimmed and bundled the way the post office wants. We walk you through the rest."],
       ],
     },
     choose: {
@@ -411,11 +411,11 @@ export const PRINT_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "How Every Door Direct Mail works",
-        body: "EDDM is a USPS program. Every mail route has a carrier, and the carrier visits every address on it. With EDDM, you pick the routes and the carrier delivers your postcard to every home on them. You don't need anyone's name or address.\n\nThe post office has an online map that shows each route, how many homes are on it, and general info about the area, like age and household income ranges. You can usually choose homes only or include businesses too.\n\nEDDM pieces have their own rules for size and postage. USPS sets the postage rate and size rules, and I'll keep your piece within them. I get the cards printed, trimmed and bundled the way the post office wants them, and I'll walk you through the drop-off.",
+        body: "EDDM is a USPS program. Every mail route has a carrier, and the carrier visits every address on it. With EDDM, you pick the routes and the carrier delivers your postcard to every home on them. You don't need anyone's name or address.\n\nThe post office has an online map that shows each route, how many homes are on it, and general info about the area, like age and household income ranges. You can usually choose homes only or include businesses too.\n\nEDDM pieces have their own rules for size and postage. USPS sets the postage rate and size rules, and we'll keep your piece within them. We get the cards printed, trimmed and bundled the way the post office wants them, and we'll walk you through the drop-off.",
       },
       {
         heading: "Picking carrier routes in Columbus and Central Ohio",
-        body: "Start with where your customers already are. A roofer might pick the routes around last month's jobs. A pizza shop might pick every route within its delivery area. A dentist might pick the neighborhoods closest to the office.\n\nRoutes follow ZIP codes, but they don't line up with subdivision names or city limits. A route in Hilliard or Westerville can cover a few streets or a big chunk of a neighborhood. Look at the map before you decide, and skip routes that are mostly businesses if you sell to homeowners.\n\nIf you're not sure where to start, send me your address, your service area and who your best customers are. I'll help you sort the routes before anything prints.",
+        body: "Start with where your customers already are. A roofer might pick the routes around last month's jobs. A pizza shop might pick every route within its delivery area. A dentist might pick the neighborhoods closest to the office.\n\nRoutes follow ZIP codes, but they don't line up with subdivision names or city limits. A route in Hilliard or Westerville can cover a few streets or a big chunk of a neighborhood. Look at the map before you decide, and skip routes that are mostly businesses if you sell to homeowners.\n\nIf you're not sure where to start, send us your address, your service area and who your best customers are. We'll help you sort the routes before anything prints.",
       },
     ],
     send: ["ZIP codes or streets", "The offer", "About how many homes", "When you want it to land"],
@@ -426,23 +426,23 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         q: "How much does EDDM printing cost?",
-        a: "Standard 4 x 6 postcards start at $55 for 500, but EDDM pieces have to be larger than that, so they cost more to print. Postage is separate and set by USPS. Tell me how many homes you want to reach and I'll quote it within 24 hours.",
+        a: "Standard 4 x 6 postcards start at $55 for 500, but EDDM pieces have to be larger than that, so they cost more to print. Postage is separate and set by USPS. Tell us how many homes you want to reach and we'll quote it within 24 hours.",
       },
       {
-        q: "Can I pick specific neighborhoods?",
+        q: "Can you pick specific neighborhoods?",
         a: "You pick by carrier route. Routes cover groups of streets inside a ZIP code, so they won't match a subdivision exactly. The USPS map shows where each route runs.",
       },
       {
         q: "What size are EDDM postcards?",
-        a: "EDDM pieces have to be bigger than a regular postcard. USPS sets the postage rate and size rules, and I'll keep your piece within them.",
+        a: "EDDM pieces have to be bigger than a regular postcard. USPS sets the postage rate and size rules, and we'll keep your piece within them.",
       },
       {
         q: "Who takes the postcards to the post office?",
-        a: "I get them printed, trimmed and bundled the way the post office wants them. Then I'll walk you through the drop-off so it goes smoothly.",
+        a: "We get them printed, trimmed and bundled the way the post office wants them. Then we'll walk you through the drop-off so it goes smoothly.",
       },
       {
-        q: "Can you design my EDDM postcard?",
-        a: "Yes. A big headline, one offer and your phone number in plain sight. First order? Design and setup are free.",
+        q: "Do you design EDDM postcards?",
+        a: "Yes. A big headline, one offer and your phone number in plain sight. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Put [yard signs](/yard-signs-and-signage) in the same neighborhoods and people see your name twice.",
@@ -510,7 +510,7 @@ export const PRINT_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Tri-fold or bi-fold: picking a brochure fold",
-      body: "A tri-fold is a letter-size sheet folded into three panels. It fits in a standard envelope and a brochure rack, and it walks people through your content in order: cover, the inside spread, then the back panel with your contact info. It's the safe pick for most businesses.\n\nA bi-fold is folded once in the middle. It gives you bigger panels, which works well for photos, a service menu or a price list.\n\nZ-folds and gate-folds are for when you want a bigger reveal. If you're not sure, tell me what goes inside and I'll suggest a fold before you write a word.",
+      body: "A tri-fold is a letter-size sheet folded into three panels. It fits in a standard envelope and a brochure rack, and it walks people through your content in order: cover, the inside spread, then the back panel with your contact info. It's the safe pick for most businesses.\n\nA bi-fold is folded once in the middle. It gives you bigger panels, which works well for photos, a service menu or a price list.\n\nZ-folds and gate-folds are for when you want a bigger reveal. If you're not sure, tell us what goes inside and we'll suggest a fold before you write a word.",
       rows: [
         ["One event, one offer", "A flyer"],
         ["One product, for a buyer", "A sell sheet"],
@@ -525,7 +525,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Paper that matches how it gets used",
-        body: "Flyers handed out at events are usually on 100lb gloss text. It's sturdy enough to hold without flopping and makes color look sharp. Lighter paper costs less and works for big runs that get tossed fast.\n\nBrochures fold better on text weight paper. Rack cards and sell sheets that sit on a counter for weeks do better on heavier cover stock.\n\nPick matte when there's a lot of reading, or when someone might write on it. Pick gloss when photos sell the product. I work with businesses all over Columbus and Central Ohio, and the right paper is part of every quote.",
+        body: "Flyers handed out at events are usually on 100lb gloss text. It's sturdy enough to hold without flopping and makes color look sharp. Lighter paper costs less and works for big runs that get tossed fast.\n\nBrochures fold better on text weight paper. Rack cards and sell sheets that sit on a counter for weeks do better on heavier cover stock.\n\nPick matte when there's a lot of reading, or when someone might write on it. Pick gloss when photos sell the product. We work with businesses all over Columbus and Central Ohio, and the right paper is part of every quote.",
       },
     ],
     send: ["Your words, even rough", "Photos and logo", "How people will get it", "About how many"],
@@ -547,8 +547,8 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "A one-page piece that sums up one product or service for a buyer. It covers what it is, why it's better and how to order. Sales reps leave it behind after a meeting.",
       },
       {
-        q: "Can you design my flyer or brochure?",
-        a: "Yes. Send your logo, your photos and what you want it to say, and I'll lay it out with a proof for you to approve. First order? Design and setup are free.",
+        q: "Do you design flyers and brochures?",
+        a: "Yes. Send your logo, your photos and what you want it to say, and we'll lay it out with a proof for you to approve. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Leaving a packet behind? See [presentation folders](/presentation-folders). Thicker books are on [catalogs and booklets](/catalogs-and-booklets).",
@@ -630,7 +630,7 @@ export const PRINT_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Rack card or brochure?",
-      body: "A rack card is one flat card printed on both sides. There's no folding, so it's quick to print and quick to read.\n\nA tri-fold brochure gives you six panels for photos, a full service list and answers to common questions. Folded, it fits the same racks.\n\nStart with a rack card when the message is short. Move to a brochure when people need the whole story before they call. My flyers and brochures page covers the folds.",
+      body: "A rack card is one flat card printed on both sides. There's no folding, so it's quick to print and quick to read.\n\nA tri-fold brochure gives you six panels for photos, a full service list and answers to common questions. Folded, it fits the same racks.\n\nStart with a rack card when the message is short. Move to a brochure when people need the whole story before they call. Our flyers and brochures page covers the folds.",
       rows: [
         ["One service or one offer", "A rack card"],
         ["The full story", "[A tri-fold](/flyers-and-brochures)"],
@@ -649,7 +649,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "What to put on each side",
-        body: "In a rack, people only see the top of the card. Put your name and a short headline in the top third, big enough to read from a step away.\n\nUse the back for the details: services, hours, a map, an offer or a QR code that opens your booking page. A code or offer that only appears on the card tells you whether the cards are working.\n\nSend your logo and what each card needs to say. I'll lay them out, and you approve a proof before anything prints.",
+        body: "In a rack, people only see the top of the card. Put your name and a short headline in the top third, big enough to read from a step away.\n\nUse the back for the details: services, hours, a map, an offer or a QR code that opens your booking page. A code or offer that only appears on the card tells you whether the cards are working.\n\nSend your logo and what each card needs to say. We'll lay them out, and you approve a proof before anything prints.",
         image: {
           src: "/assets/rack-cards-front-back.jpg",
           alt: "Front and back of a printed rack card side by side, with a headline on the front and a map and QR code on the back",
@@ -664,15 +664,15 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         q: "How much do rack cards cost?",
-        a: "It depends on the quantity, the paper and the finish. Tell me how many you need and I'll quote it within 24 hours. Reorders cost less once your file is set up.",
+        a: "It depends on the quantity, the paper and the finish. Tell us how many you need and we'll quote it within 24 hours. Reorders cost less once your file is set up.",
       },
       {
         q: "What paper is best for rack cards?",
         a: "Heavy cover stock, so the card stands up in a rack and doesn't flop in someone's hand. Gloss makes photos pop. Matte is easier to write on.",
       },
       {
-        q: "Can you design my rack cards?",
-        a: "Yes. Send your logo, photos and what you want each card to say, and you'll get a proof to approve. First order? Design and setup are free.",
+        q: "Do you design rack cards?",
+        a: "Yes. Send your logo, photos and what you want each card to say, and you'll get a proof to approve. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "For tables, see [menus and table tents](/menus-and-table-tents).",
@@ -769,12 +769,12 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "Yes. A perforated card at the bottom can be a coupon, an appointment card or a mini business card. People keep the card after the hanger is gone.",
       },
       {
-        q: "Can I put door hangers in mailboxes?",
+        q: "Can door hangers go in mailboxes?",
         a: "No. Federal law reserves the mailbox for postage-paid mail. Hang them on the front door knob or handle instead.",
       },
       {
-        q: "Can you design my door hanger?",
-        a: "Yes. Send your logo, your offer and your phone number, and I'll lay it out with a proof to approve. First order? Design and setup are free.",
+        q: "Do you design door hangers?",
+        a: "Yes. Send your logo, your offer and your phone number, and we'll lay it out with a proof to approve. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Put a [yard sign](/yard-signs-and-signage) at the job the same morning.",
@@ -830,8 +830,8 @@ export const PRINT_PAGES: ProductPage[] = [
     how: {
       title: "Match what you have",
       steps: [
-        ["Send me the old letterhead", "A scan or a photo is fine."],
-        ["Tell me your printer", "I pick a paper that feeds through it clean."],
+        ["Send us the old letterhead", "A scan or a photo is fine."],
+        ["Tell us your printer", "We pick a paper that feeds through it clean."],
         ["Approve the set", "Letterhead, envelope and card, side by side."],
       ],
     },
@@ -846,12 +846,12 @@ export const PRINT_PAGES: ProductPage[] = [
     },
     sections: [
       {
-        heading: "Will printed letterhead work in my office printer?",
-        body: "Yes, when the paper is right. Most letterhead is printed in color ahead of time, then your letters print on top in your office laser or inkjet printer. The logo and footer are already there, and you type the letter as usual.\n\nTell me what printer you use. I'll pick a paper that feeds through it cleanly and leave enough margin for your printer to work around the design.\n\nKeep the design simple. Logo at the top, contact info at the top or bottom, and plenty of white space. A letter that's hard to read because of the letterhead defeats the purpose.",
+        heading: "Will printed letterhead work in our office printer?",
+        body: "Yes, when the paper is right. Most letterhead is printed in color ahead of time, then your letters print on top in your office laser or inkjet printer. The logo and footer are already there, and you type the letter as usual.\n\nTell us what printer you use. We'll pick a paper that feeds through it cleanly and leave enough margin for your printer to work around the design.\n\nKeep the design simple. Logo at the top, contact info at the top or bottom, and plenty of white space. A letter that's hard to read because of the letterhead defeats the purpose.",
       },
       {
         heading: "Order your stationery as a set",
-        body: "Letterhead, envelopes, cards and notepads should look like they came from the same company. Ordered at different times from different places, the colors drift and the logo changes size.\n\nOrder them together and I set up every piece from one design. It all stays on file for next time.",
+        body: "Letterhead, envelopes, cards and notepads should look like they came from the same company. Ordered at different times from different places, the colors drift and the logo changes size.\n\nOrder them together and we set up every piece from one design. It all stays on file for next time.",
       },
     ],
     send: [
@@ -863,19 +863,19 @@ export const PRINT_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much does letterhead cost?",
-        a: "It depends on the paper, the quantity and how many colors print. Matching business cards start at $29 for 500. Send me what you need and I'll quote the whole set within 24 hours.",
+        a: "It depends on the paper, the quantity and how many colors print. Matching business cards start at $29 for 500. Send us what you need and we'll quote the whole set within 24 hours.",
       },
       {
         q: "What paper is best for letterhead?",
-        a: "A smooth, bright white paper that runs well through office printers is the right call for most businesses. Law and financial offices sometimes prefer a heavier or textured paper. I'll match it to your printer.",
+        a: "A smooth, bright white paper that runs well through office printers is the right call for most businesses. Law and financial offices sometimes prefer a heavier or textured paper. We'll match it to your printer.",
       },
       {
-        q: "Can I get custom notepads with my logo?",
+        q: "Do you print custom notepads with a logo?",
         a: "Yes. Logo notepads come in memo and letter sizes with a backing board. They're handy at the front desk and make good client gifts.",
       },
       {
-        q: "Can you design my letterhead and envelopes?",
-        a: "Yes. I'll build them from your logo and your business card so the whole set matches. First order? Design and setup are free.",
+        q: "Do you design letterhead and envelopes?",
+        a: "Yes. We'll build them from your logo and your business card so the whole set matches. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "For the packet you hand over at a meeting, see [presentation folders](/presentation-folders).",
@@ -933,7 +933,7 @@ export const PRINT_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Sizes, paper and envelopes",
-      body: "The common folded sizes are 5 x 7, 5.5 x 8.5 and 4.25 x 5.5. The 5 x 7 is the classic holiday card size. Runs start at 25 cards, so a short list of key customers is fine.\n\nMost people pick a glossy outside with an uncoated, writable inside. Photos look sharp on the front, and you can sign the inside with any pen. For something richer, go with raised foil, kraft or pearl paper.\n\nCards come scored and flat, so they fold clean. White envelopes come with them if you want. Printed envelopes with your return address are on my letterhead and envelopes page.",
+      body: "The common folded sizes are 5 x 7, 5.5 x 8.5 and 4.25 x 5.5. The 5 x 7 is the classic holiday card size. Runs start at 25 cards, so a short list of key customers is fine.\n\nMost people pick a glossy outside with an uncoated, writable inside. Photos look sharp on the front, and you can sign the inside with any pen. For something richer, go with raised foil, kraft or pearl paper.\n\nCards come scored and flat, so they fold clean. White envelopes come with them if you want. Printed envelopes with your return address are on our letterhead and envelopes page.",
       rows: [
         ["You sign them by hand", "Glossy outside, uncoated inside"],
         ["The classic size", "5 x 7 folded"],
@@ -948,7 +948,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "What to put on a business holiday card",
-        body: "Keep it simple. A clean front, your logo small on the back, and a short message inside. Leave room for a signature and a line or two in your own hand.\n\nSkip the sales pitch. A holiday card that turns into an ad feels cheap. Save the offer for a postcard.\n\nSend me your logo and the message you want. I'll lay it out, and you approve a proof before anything prints. Order early so you have time to sign and mail them before the holidays.",
+        body: "Keep it simple. A clean front, your logo small on the back, and a short message inside. Leave room for a signature and a line or two in your own hand.\n\nSkip the sales pitch. A holiday card that turns into an ad feels cheap. Save the offer for a postcard.\n\nSend us your logo and the message you want. We'll lay it out, and you approve a proof before anything prints. Order early so you have time to sign and mail them before the holidays.",
       },
     ],
     send: ["How many people are on the list", "The occasion", "Your logo or a photo", "With envelopes or without"],
@@ -958,24 +958,24 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "5 x 7 folded is the most common. 5.5 x 8.5 and 4.25 x 5.5 folded are the other standard sizes, and each one has an envelope that fits.",
       },
       {
-        q: "How many holiday cards do I have to order?",
+        q: "What's the smallest holiday card order?",
         a: "Runs start at 25 cards. Most businesses order enough for their customer and vendor list plus a few extra for the front desk.",
       },
       {
         q: "Do the cards come with envelopes?",
-        a: "Yes, plain white envelopes are available in the matching size. If you want your return address printed on them, I can print envelopes too.",
+        a: "Yes, plain white envelopes are available in the matching size. If you want your return address printed on them, we can print envelopes too.",
       },
       {
-        q: "Can I write inside the cards?",
+        q: "Can you write inside the cards?",
         a: "Yes. Pick a writable card. The outside is glossy and the inside is uncoated, so any pen works and nothing smears.",
       },
       {
         q: "How much do custom holiday cards cost?",
-        a: "It depends on the size, the paper and how many you need. Tell me the count and I'll quote it within 24 hours.",
+        a: "It depends on the size, the paper and how many you need. Tell us the count and we'll quote it within 24 hours.",
       },
       {
-        q: "Can you design my holiday cards?",
-        a: "Yes. Send your logo and the message you want, and you'll get a proof to approve. First order? Design and setup are free.",
+        q: "Do you design holiday cards?",
+        a: "Yes. Send your logo and the message you want, and you'll get a proof to approve. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Sending a gift with it? See [promotional products](/promotional-products).",
@@ -990,7 +990,7 @@ export const PRINT_PAGES: ProductPage[] = [
     metaTitle: "Plastic Gift Cards and Loyalty Cards, Columbus, Ohio",
     metaDescription: "Custom plastic gift cards, loyalty cards and membership cards in Columbus, Ohio. White, frosted or clear plastic that won't tear or soak through. Free quote.",
     h1: "Plastic gift cards and loyalty cards for Columbus shops",
-    lede: "Printed plastic that lives in a wallet. Tell me what the card has to do, and what system reads it.",
+    lede: "Printed plastic that lives in a wallet. Tell us what the card has to do, and what system reads it.",
     layout: "paper",
     hero: {
       src: "/assets/plastic-gift-cards-counter.jpg",
@@ -1030,7 +1030,7 @@ export const PRINT_PAGES: ProductPage[] = [
     how: {
       title: "Before you order",
       steps: [
-        ["Check your register", "Ask if it needs a stripe or a barcode. Mine are printed plastic."],
+        ["Check your register", "Ask if it needs a stripe or a barcode. Ours are printed plastic."],
         ["Pick the values", "Or leave a line to write one in."],
         ["Put them by the register", "And a sign by the door before the holidays."],
       ],
@@ -1048,11 +1048,11 @@ export const PRINT_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Gift cards bring the money in before the visit",
-        body: "A gift card is a sale today and a new customer later. Someone buys it for a friend, and the friend walks in for the first time with the bill already paid.\n\nThe holidays are the big season. Have cards at the register by Thanksgiving, put a sign by the door, and tell your regulars they're for sale.\n\nPlastic looks like a real gift. A paper certificate in an envelope works too, and it costs less. I print both.",
+        body: "A gift card is a sale today and a new customer later. Someone buys it for a friend, and the friend walks in for the first time with the bill already paid.\n\nThe holidays are the big season. Have cards at the register by Thanksgiving, put a sign by the door, and tell your regulars they're for sale.\n\nPlastic looks like a real gift. A paper certificate in an envelope works too, and it costs less. We print both.",
       },
       {
         heading: "Tracking what you sold",
-        body: "Paper gift certificates can be numbered in order. Write the number in a log when you sell one and cross it off when it comes back. That's the simplest way to know what's still out there.\n\nIf your register system needs a magnetic stripe or a barcode on the card, tell me which system you use before we print. The cards I print are printed plastic, and some systems need more than that.\n\nSend your logo and the values you sell. I'll lay out the card, and you approve a proof before anything prints.",
+        body: "Paper gift certificates can be numbered in order. Write the number in a log when you sell one and cross it off when it comes back. That's the simplest way to know what's still out there.\n\nIf your register system needs a magnetic stripe or a barcode on the card, tell us which system you use before we print. The cards we print are printed plastic, and some systems need more than that.\n\nSend your logo and the values you sell. We'll lay out the card, and you approve a proof before anything prints.",
       },
     ],
     send: [
@@ -1068,23 +1068,23 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         q: "Do your plastic cards have a magnetic stripe?",
-        a: "No, they're printed plastic. If your register needs a stripe or a barcode, tell me the system you use and I'll check what it takes.",
+        a: "No, they're printed plastic. If your register needs a stripe or a barcode, tell us the system you use and we'll check what it takes.",
       },
       {
         q: "Plastic cards or paper gift certificates?",
         a: "Plastic looks like a real gift card and lasts in a wallet. Paper certificates cost less and can be numbered in order for tracking. Plenty of businesses do both.",
       },
       {
-        q: "How many plastic cards do I have to order?",
+        q: "What's the smallest plastic card order?",
         a: "Runs start at 100 cards. Reorders cost less once your file is set up.",
       },
       {
         q: "How much do plastic gift cards cost?",
-        a: "It depends on the quantity, the plastic and whether you print one or both sides. Tell me how many you need and I'll send a quote.",
+        a: "It depends on the quantity, the plastic and whether you print one or both sides. Tell us how many you need and we'll send a quote.",
       },
       {
-        q: "Can you design my gift cards?",
-        a: "Yes. Send your logo and the values you sell, and you'll get a proof to approve. First order? Design and setup are free.",
+        q: "Do you design gift cards?",
+        a: "Yes. Send your logo and the values you sell, and you'll get a proof to approve. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "A sign on the counter helps them sell. See [counter cards](/rack-cards).",
@@ -1099,7 +1099,7 @@ export const PRINT_PAGES: ProductPage[] = [
     metaTitle: "Raffle Tickets and Event Tickets in Columbus, Ohio",
     metaDescription: "Custom raffle tickets, event tickets and drink tickets in Columbus, Ohio. Full color, numbered in order, with perforated tear-off stubs. Free quote.",
     h1: "Raffle tickets and event tickets, numbered in Columbus",
-    lede: "Numbered in order, with a stub that tears off clean. Tell me the date and what number to start on.",
+    lede: "Numbered in order, with a stub that tears off clean. Tell us the date and what number to start on.",
     layout: "paper",
     hero: {
       src: "/assets/raffle-tickets-numbered-stubs.jpg",
@@ -1183,16 +1183,16 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "Yes. Put sponsors on the front or the back. It's a simple way to give the people who paid for the event something back.",
       },
       {
-        q: "How many tickets do I need to order?",
-        a: "Order what you expect to sell plus a few extra. Tell me your count and I'll quote it.",
+        q: "How many tickets should you order?",
+        a: "Order what you expect to sell plus a few extra. Tell us your count and we'll quote it.",
       },
       {
         q: "How much do raffle tickets cost?",
-        a: "It depends on the size, the quantity and the numbering. Tell me how many you need and I'll send a quote.",
+        a: "It depends on the size, the quantity and the numbering. Tell us how many you need and we'll send a quote.",
       },
       {
         q: "Can you design the tickets?",
-        a: "Yes. Send your event details and logo, and you'll get a proof to approve. First order? Design and setup are free.",
+        a: "Yes. Send your event details and logo, and you'll get a proof to approve. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Get the word out with [posters](/poster-printing) and [yard signs](/yard-signs-and-signage).",
@@ -1207,7 +1207,7 @@ export const PRINT_PAGES: ProductPage[] = [
     metaTitle: "Work Orders and Carbonless Forms in Columbus, Ohio",
     metaDescription: "Custom carbonless (NCR) form printing in Columbus, Ohio. 2, 3 and 4 part invoices, estimates and work orders, numbered in order, in sets or books. Free quote.",
     h1: "Work orders and carbonless forms, printed for Columbus trades",
-    lede: "Send me a photo of the work order you use now. I rebuild it with your logo and send you a proof.",
+    lede: "Send us a photo of the work order you use now. We rebuild it with your logo and send you a proof.",
     layout: "paper",
     art: "form",
     hero: {
@@ -1244,9 +1244,9 @@ export const PRINT_PAGES: ProductPage[] = [
     how: {
       title: "From an old form to a new one",
       steps: [
-        ["Take a picture", "Coffee stains are fine. I just need to read it."],
+        ["Take a picture", "Coffee stains are fine. We just need to read it."],
         ["Mark it up", "Cross out what nobody fills in. Add the line you always write by hand."],
-        ["Approve the proof", "Then I print it, numbered in order if you want."],
+        ["Approve the proof", "Then we print it, numbered in order if you want."],
       ],
     },
     choose: {
@@ -1269,7 +1269,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Your forms are part of your brand",
-        body: "The customer keeps the form. It's often the last thing they see from you, and it's what they pull out when a neighbor asks who did the work.\n\nPut your logo, phone number and website on it. Match the colors on your truck and your business cards. A clean, printed form looks like a company. A generic one from the office store looks like a guy.\n\nSend me the form you use now, even a photo of it. I'll rebuild it with your logo, and you approve a proof before anything prints.",
+        body: "The customer keeps the form. It's often the last thing they see from you, and it's what they pull out when a neighbor asks who did the work.\n\nPut your logo, phone number and website on it. Match the colors on your truck and your business cards. A clean, printed form looks like a company. A generic one from the office store looks like a guy.\n\nSend us the form you use now, even a photo of it. We'll rebuild it with your logo, and you approve a proof before anything prints.",
       },
     ],
     send: [
@@ -1288,7 +1288,7 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "Yes. Each set gets its own number, printed in order, on every part.",
       },
       {
-        q: "Can I get them in books?",
+        q: "Do they come in books?",
         a: "Yes. Loose sets, glued pads or bound books with a wrap-around cover.",
       },
       {
@@ -1297,11 +1297,11 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         q: "How much do carbonless forms cost?",
-        a: "It depends on the size, the number of parts, the quantity and the binding. Tell me what you use now and I'll send a quote.",
+        a: "It depends on the size, the number of parts, the quantity and the binding. Tell us what you use now and we'll send a quote.",
       },
       {
-        q: "Can you redo the form I already use?",
-        a: "Yes. Send me a copy or a photo and I'll rebuild it with your logo. First order? Design and setup are free.",
+        q: "Can you redo a form we already use?",
+        a: "Yes. Send us a copy or a photo and we'll rebuild it with your logo. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Need cards for the crew too? See [business cards](/business-cards-printing). For a sticker on every unit you service, see [service stickers](/custom-labels).",
@@ -1377,7 +1377,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Match the folder to everything inside it",
-        body: "A folder works best when it matches the pages inside. Use the same logo, colors and fonts as your letterhead, business cards and brochures, and the whole package looks like one company put it together.\n\nPrint the inside pockets too. It's a good spot for a short list of services, your website or a few words about how you work.\n\nI handle folders, cards, letterhead and inserts together for businesses in Columbus and Central Ohio, so everything matches and reorders are easy. You'll see a proof of the folder flat and folded before anything prints.",
+        body: "A folder works best when it matches the pages inside. Use the same logo, colors and fonts as your letterhead, business cards and brochures, and the whole package looks like one company put it together.\n\nPrint the inside pockets too. It's a good spot for a short list of services, your website or a few words about how you work.\n\nWe handle folders, cards, letterhead and inserts together for businesses in Columbus and Central Ohio, so everything matches and reorders are easy. You'll see a proof of the folder flat and folded before anything prints.",
       },
     ],
     send: ["What goes inside", "How thick the packet gets", "Your logo", "How many meetings you do in a year"],
@@ -1387,7 +1387,7 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "9 x 12 inches. It holds letter-size paper with a little room around the edges. Legal size and other sizes are available.",
       },
       {
-        q: "Can I add a business card slit?",
+        q: "Can the folder have a business card slit?",
         a: "Yes. A slit can go on one or both pockets. It's one of the most useful add-ons on a folder.",
       },
       {
@@ -1396,15 +1396,15 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         q: "What's the smallest folder order?",
-        a: "Tell me the quantity and I'll price it. The price per folder drops as the quantity goes up.",
+        a: "Tell us the quantity and we'll price it. The price per folder drops as the quantity goes up.",
       },
       {
         q: "How much do presentation folders cost?",
-        a: "It depends on the quantity, the paper, the finish and add-ons like foil or business card slits. Send me what you need and I'll quote it within 24 hours. Reorders cost less per folder.",
+        a: "It depends on the quantity, the paper, the finish and add-ons like foil or business card slits. Send us what you need and we'll quote it within 24 hours. Reorders cost less per folder.",
       },
       {
-        q: "Can you design my presentation folder?",
-        a: "Yes. I'll lay it out from your logo and colors and show you a proof before anything prints. First order? Design and setup are free.",
+        q: "Do you design presentation folders?",
+        a: "Yes. We'll lay it out from your logo and colors and show you a proof before anything prints. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Fill it with [sell sheets](/flyers-and-brochures) and [business cards](/business-cards-printing) that match.",
@@ -1419,7 +1419,7 @@ export const PRINT_PAGES: ProductPage[] = [
     metaTitle: "Catalog, Booklet and Manual Printing in Columbus, Ohio",
     metaDescription: "Catalog and booklet printing in Columbus, Ohio. Stapled booklets, glued catalogs and wire-bound manuals, with a proof you approve. Free quote in 24 hours.",
     h1: "Catalogs and booklets, printed for Columbus businesses",
-    lede: "Tell me about how many pages. That decides whether it's stapled, glued or wired.",
+    lede: "Tell us about how many pages. That decides whether it's stapled, glued or wired.",
     layout: "paper",
     hero: {
       src: "/assets/catalogs-hero.jpg",
@@ -1481,18 +1481,18 @@ export const PRINT_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Plan a catalog that's easy to update",
-        body: "Prices change more often than products. Put pricing on a separate sheet or insert instead of on every page. When prices go up, you reprint one sheet instead of the whole catalog.\n\nOrganize it the way your customers shop: by category, by job or by season. Put a table of contents up front and a way to order on the back cover.\n\nSend me your product list, your photos and any specs. If your photos came off a website or a phone, I'll tell you which ones will print well and which ones won't before we lay out the pages.",
+        body: "Prices change more often than products. Put pricing on a separate sheet or insert instead of on every page. When prices go up, you reprint one sheet instead of the whole catalog.\n\nOrganize it the way your customers shop: by category, by job or by season. Put a table of contents up front and a way to order on the back cover.\n\nSend us your product list, your photos and any specs. If your photos came off a website or a phone, we'll tell you which ones will print well and which ones won't before we lay out the pages.",
       },
       {
         heading: "Short runs and reorders",
-        body: "A short run is a smart way to test a new catalog, print programs for a one-day event or put a handful of manuals in the trucks.\n\nBigger runs cost less per book. If you know you'll hand out a lot of them over the year, ordering more at once usually saves money. If your catalog changes often, smaller and more frequent runs keep you from throwing out old books.\n\nI work with manufacturers, retailers, contractors and nonprofits around Columbus and Central Ohio. Tell me the page count, the size and how many you need, and I'll quote a few quantities so you can compare.",
+        body: "A short run is a smart way to test a new catalog, print programs for a one-day event or put a handful of manuals in the trucks.\n\nBigger runs cost less per book. If you know you'll hand out a lot of them over the year, ordering more at once usually saves money. If your catalog changes often, smaller and more frequent runs keep you from throwing out old books.\n\nWe work with manufacturers, retailers, contractors and nonprofits around Columbus and Central Ohio. Tell us the page count, the size and how many you need, and we'll quote a few quantities so you can compare.",
       },
     ],
     send: ["A rough page count", "The trim size", "How many copies", "Photos and product list"],
     faqs: [
       {
         q: "How much does catalog printing cost?",
-        a: "It depends on the page count, the size, the paper, the binding and the quantity. Send me those details and I'll quote it within 24 hours. The price per book drops as the quantity goes up.",
+        a: "It depends on the page count, the size, the paper, the binding and the quantity. Send us those details and we'll quote it within 24 hours. The price per book drops as the quantity goes up.",
       },
       {
         q: "What paper is best for a catalog?",
@@ -1504,11 +1504,11 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         q: "Can you print a small number of booklets?",
-        a: "Yes. Small runs are fine. Tell me how many you need and I'll quote it.",
+        a: "Yes. Small runs are fine. Tell us how many you need and we'll quote it.",
       },
       {
-        q: "Can you design my catalog?",
-        a: "Yes. Send your products, photos and text, and I'll lay out the pages with a proof for you to approve. First order? Design and setup are free.",
+        q: "Do you design catalogs?",
+        a: "Yes. Send your products, photos and text, and we'll lay out the pages with a proof for you to approve. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Only a page or two? Look at [brochures](/flyers-and-brochures).",
@@ -1599,28 +1599,28 @@ export const PRINT_PAGES: ProductPage[] = [
     send: ["The menu you use now", "What changes and how often", "Photos and logo", "How many tables"],
     faqs: [
       {
-        q: "Can you add a QR code to my menu?",
-        a: "Yes. A QR code can open your online ordering, your digital menu or your review page. I scan the code on the proof before it prints.",
+        q: "Can you add a QR code to a menu?",
+        a: "Yes. A QR code can open your online ordering, your digital menu or your review page. We scan the code on the proof before it prints.",
       },
       {
         q: "Should restaurant menus be laminated?",
         a: "If guests handle them every day, yes. Lamination makes menus wipeable and keeps them looking clean longer. Paper menus make more sense for takeout and events.",
       },
       {
-        q: "What size table tent should I get?",
+        q: "What size table tent is right?",
         a: "Pick a size that fits your tables without blocking plates or conversation. Small tents suit bar tops and two-tops. Taller tents work for drink lists and dessert features.",
       },
       {
-        q: "How often should I reprint my menu?",
+        q: "How often should a menu be reprinted?",
         a: "Whenever your prices or items change enough that staff start explaining corrections. Shorter runs and specials inserts make updates cheaper.",
       },
       {
         q: "How much does menu printing cost?",
-        a: "It depends on the size, the paper, lamination and the quantity. Send me your current menu and how many you need, and I'll quote it within 24 hours.",
+        a: "It depends on the size, the paper, lamination and the quantity. Send us your current menu and how many you need, and we'll quote it within 24 hours.",
       },
       {
-        q: "Can you design my menu?",
-        a: "Yes. Send your current menu or your item list, your logo and any photos, and I'll lay it out with a proof to approve. First order? Design and setup are free.",
+        q: "Do you design menus?",
+        a: "Yes. Send your current menu or your item list, your logo and any photos, and we'll lay it out with a proof to approve. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Hours on the door bring people in. See [door lettering](/window-graphics). Coasters are [here](/custom-coasters).",
@@ -1696,8 +1696,8 @@ export const PRINT_PAGES: ProductPage[] = [
       title: "Will your picture hold up?",
       steps: [
         ["Send the biggest file", "The original photo or logo."],
-        ["I check it at full size", "And tell you if it's going to look soft."],
-        ["You see the proof", "If it's too small, I tell you what to send instead."],
+        ["We check it at full size", "And tell you if it's going to look soft."],
+        ["You see the proof", "If it's too small, we tell you what to send instead."],
       ],
       where: "Inside, or behind glass. Rain ruins paper.",
     },
@@ -1714,7 +1714,7 @@ export const PRINT_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Picking a poster size",
-        body: "11 x 17, 18 x 24 and 24 x 36 are the common poster sizes, and most frames and holders are made for them. Small posters work on a counter or a bulletin board. Big ones are for windows, walls and anything people read from across the room.\n\nMeasure the spot before you order. A poster that fills the window or the frame looks planned. One that floats in the middle looks like an afterthought.\n\nAny size is fine. If your spot is odd, send me the measurements and I'll set up the file to fit.",
+        body: "11 x 17, 18 x 24 and 24 x 36 are the common poster sizes, and most frames and holders are made for them. Small posters work on a counter or a bulletin board. Big ones are for windows, walls and anything people read from across the room.\n\nMeasure the spot before you order. A poster that fills the window or the frame looks planned. One that floats in the middle looks like an afterthought.\n\nAny size is fine. If your spot is odd, send us the measurements and we'll set up the file to fit.",
         image: {
           src: "/assets/posters-size-lineup.jpg",
           alt: "Three framed posters in small, medium and large sizes hung in a row on a white wall",
@@ -1722,7 +1722,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Your file decides how it looks",
-        body: "A logo or a photo that looks fine on your phone can turn blurry at 24 x 36. Big prints need big files.\n\nSend whatever you have. I'll check it before you approve the proof and tell you if it will hold up at the size you want. If it won't, I'll tell you what to send instead, or rebuild the logo so it prints clean.\n\nYou see a proof before anything prints, so there are no surprises when the poster comes off the printer.",
+        body: "A logo or a photo that looks fine on your phone can turn blurry at 24 x 36. Big prints need big files.\n\nSend whatever you have. We'll check it before you approve the proof and tell you if it will hold up at the size you want. If it won't, we'll tell you what to send instead, or rebuild the logo so it prints clean.\n\nYou see a proof before anything prints, so there are no surprises when the poster comes off the printer.",
       },
     ],
     send: ["The size, or the size of the frame", "How many", "Where they're going up", "Your file"],
@@ -1736,12 +1736,12 @@ export const PRINT_PAGES: ProductPage[] = [
         a: "Yes. Mounted posters stay flat and stand on an easel, which works well in lobbies and at events.",
       },
       {
-        q: "Will my logo look good printed big?",
-        a: "Send the file and I'll check it before the proof. If it's too small for the size you want, I'll tell you and help fix it.",
+        q: "Will a logo look good printed big?",
+        a: "Send the file and we'll check it before the proof. If it's too small for the size you want, we'll tell you and help fix it.",
       },
       {
         q: "How much does poster printing cost?",
-        a: "It depends on the size, the paper, the quantity and whether it's mounted. Tell me what you need and I'll quote it within 24 hours.",
+        a: "It depends on the size, the paper, the quantity and whether it's mounted. Tell us what you need and we'll quote it within 24 hours.",
       },
     ],
     also: "For a photo on an office wall, see [canvas and wall art](/canvas-and-wall-art).",
@@ -1837,7 +1837,7 @@ export const PRINT_PAGES: ProductPage[] = [
       },
       {
         heading: "Schedule magnets and team sponsorships",
-        body: "Every family with a kid on the team keeps the schedule somewhere they'll see it. Print that schedule on a magnet with your name across the top, and you're on the fridge for the whole season.\n\nSchools, youth leagues and booster clubs often look for sponsors. Ask the coach or the athletic director.\n\nSend me the schedule as soon as it's final. I'll lay it out with your logo and the team colors, and you approve a proof before anything prints.",
+        body: "Every family with a kid on the team keeps the schedule somewhere they'll see it. Print that schedule on a magnet with your name across the top, and you're on the fridge for the whole season.\n\nSchools, youth leagues and booster clubs often look for sponsors. Ask the coach or the athletic director.\n\nSend us the schedule as soon as it's final. We'll lay it out with your logo and the team colors, and you approve a proof before anything prints.",
         image: {
           src: "/assets/magnets-schedule.jpg",
           alt: "Youth soccer schedule magnet with a sponsor band across the top, on a white fridge",
@@ -1855,20 +1855,20 @@ export const PRINT_PAGES: ProductPage[] = [
     send: ["Fridge, desk or wall", "How many customers get one", "Your logo and phone", "Photos, for a calendar"],
     faqs: [
       {
-        q: "Will a magnet stick to my stainless steel fridge?",
+        q: "Will a magnet stick to a stainless steel fridge?",
         a: "Not always. Some stainless steel fridges aren't magnetic. The sides of most fridges are, so try a magnet you already have before you order.",
       },
       {
-        q: "Can I mail magnets?",
+        q: "Can magnets go in the mail?",
         a: "Business card magnets are flat and thin, so they slip into an envelope with an invoice or a letter.",
       },
       {
-        q: "When should I order calendars?",
+        q: "When's the time to order calendars?",
         a: "In the fall. That leaves time for the design and the proof, and the calendars are in hand before the holidays.",
       },
       {
         q: "How much do custom magnets cost?",
-        a: "It depends on the size, the shape and the quantity. Tell me what you have in mind and I'll quote it within 24 hours.",
+        a: "It depends on the size, the shape and the quantity. Tell us what you have in mind and we'll quote it within 24 hours.",
       },
       {
         q: "Do you make car magnets too?",

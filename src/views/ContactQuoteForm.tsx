@@ -44,7 +44,7 @@ export default function ContactQuoteForm() {
         >
           <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden />
           <p className="font-semibold text-ink">
-            {wrap ? `Thanks. I got it. ${WRAP_REPLY}` : "Thanks. I got your quote request. You'll hear back within 24 hours."}
+            {wrap ? `Thanks. We got it. ${WRAP_REPLY}` : "Thanks. We got your quote request. You'll hear back within 24 hours."}
           </p>
         </div>
       )}

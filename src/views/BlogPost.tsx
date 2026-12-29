@@ -19,7 +19,7 @@ const LINKS: [string, string][] = [
   ["Yard signs", "/yard-signs-and-signage"],
   ["Business cards", "/business-cards-printing"],
   ["Shirts and hats", "/custom-apparel"],
-  ["Everything I print", "/services"],
+  ["Everything we print", "/services"],
 ];
 
 export default function BlogPost({ post, related = [] }: BlogPostProps) {

@@ -10,7 +10,6 @@ import { ButtonLink, JsonLd, PHONE_DISPLAY, PHONE_HREF } from "@/components/site
 const stats = [
   { value: "20+", label: "Years running Central Ohio businesses" },
   { value: "3", label: "Companies built or run before this one" },
-  { value: "$79K to $4.5M", label: "BeerTubes sales, year one to peak" },
   { value: "100+", label: "Employees at SBC Hospitality Group" },
 ];
 
@@ -18,22 +17,22 @@ const timeline = [
   {
     years: "2001 to 2006",
     title: "Clintonville Automotive Repair Service",
-    body: "Service manager at his family's independent repair shop, a third-generation business. That's where he learned the basics: take care of the customer, keep the schedule moving, and run a trades business in Central Ohio.",
+    body: "David was service manager at his family's independent repair shop, a third-generation business. That's where he learned the basics: take care of the customer, keep the schedule moving, and run a trades business in Central Ohio.",
   },
   {
     years: "2005 to 2017",
     title: "BeerTubes",
-    body: "Co-founder, president and a named inventor on its patents. He grew sales from $79K in year one to $4.5M. Customers included Anheuser-Busch InBev, MillerCoors, Constellation Brands and more than 100 distributors. He sold the company in 2017.",
+    body: "David was co-founder, president and a named inventor on its patents. He grew the sales. Customers included Anheuser-Busch InBev, MillerCoors, Constellation Brands and beer distributors. He sold the company in 2017.",
   },
   {
     years: "2017 to 2023",
     title: "SBC Hospitality Group",
-    body: "Founder and president. Stein Brewing Co. in Mount Vernon, a Newark brewery and The Joint diner, plus a Dave's Cosmic Subs franchise he co-owned. More than 100 employees.",
+    body: "David was founder and president. Stein Brewing Co. in Mount Vernon, a Newark brewery and The Joint diner, plus a Dave's Cosmic Subs franchise he co-owned. More than 100 employees.",
   },
   {
     years: "Today",
     title: "Buckeye Biz Hub",
-    body: "Co-founder, and the person who runs it day to day. He lines up your decals, printing, signs and shirts through trusted print partners, and you deal with him start to finish.",
+    body: "David is co-founder and runs it day to day. We line up your decals, printing, signs and shirts through print partners we trust. One team from the proof to the delivery.",
   },
 ];
 
@@ -46,7 +45,7 @@ const serviceCards = [
   },
   {
     title: "Truck and door decals",
-    body: "Kits you put on yourself, starting at $99 for both truck doors, with the tools and a card for every step. If you'd rather not, he installs door decals around Columbus from $249.",
+    body: "Kits you put on yourself, starting at $99 for both truck doors, with the tools and a card for every step. If you'd rather not, we install them around Columbus from $249.",
     linkText: "See the kits",
     href: "/diy-decal-kits",
   },
@@ -95,9 +94,9 @@ export default function About() {
           </figure>
           <div>
             <p className="text-[1.25rem] leading-relaxed text-body">
-              David Stein co-founded Buckeye Biz Hub and runs it day to day. He has managed a family repair shop,
-              co-founded a patented product company and built a hospitality group. He&apos;s lived the problems
-              you&apos;re dealing with, and that&apos;s what he brings to Central Ohio owners.
+              David Stein co-founded Buckeye Biz Hub and runs it day to day. Before that he managed a family repair shop,
+              co-founded a patented product company and built a hospitality group. He&apos;s lived the problems you&apos;re
+              dealing with, and he brings that to every owner we work with.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="/contact">Get a price</ButtonLink>
@@ -132,18 +131,25 @@ export default function About() {
             </li>
           ))}
         </ol>
-        <p className="border-t-[3px] border-white pt-5 text-white/85">He holds a psychology degree from The Ohio State University.</p>
+        <p className="border-t-[3px] border-white pt-5 text-white/85">David has a psychology degree from The Ohio State University.</p>
       </Band>
 
       <Band>
-        <figure>
-          <blockquote className="max-w-[26ch] font-display text-[clamp(1.7rem,3.9vw,3.1rem)] leading-[1.08] sm:max-w-none">
-            &ldquo;I&apos;ve spent over 20 years building businesses in Central Ohio. I&apos;ve failed, succeeded,
-            scaled, sold and started again. Most owners don&apos;t need more marketing theory. They need someone
-            who&apos;s been where they are and will tell them what works.&rdquo;
-          </blockquote>
-          <figcaption className="mt-6 font-bold">David Stein, co-founder</figcaption>
-        </figure>
+        <p className="max-w-[26ch] font-display text-[clamp(1.7rem,3.9vw,3.1rem)] leading-[1.08] sm:max-w-none">
+          David has spent over 20 years building businesses in Central Ohio. He&apos;s failed, succeeded, scaled, sold
+          and started again. Most owners don&apos;t need more marketing theory. They need someone who&apos;s been where
+          they are and will tell them what works.
+        </p>
+      </Band>
+
+      <Band>
+        <div className="grid gap-x-16 gap-y-5 border-y-[3px] border-ink py-9 md:grid-cols-[1fr_1.4fr]">
+          <h2 className={H2}>Who does the work</h2>
+          <p className="text-[1.25rem] leading-relaxed text-body">
+            David runs the day to day and checks your proof. He has help on the business side, and we use print partners we
+            trust to make the work.
+          </p>
+        </div>
       </Band>
 
       <Band tone="grey">
@@ -164,7 +170,7 @@ export default function About() {
       </Band>
 
       <Band>
-        <h2 className={cn(H2, "mb-9")}>Three ways to work with David</h2>
+        <h2 className={cn(H2, "mb-9")}>Three ways to work with us</h2>
         <ul>
           {serviceCards.map((c) => (
             <li key={c.title} className="grid gap-x-12 gap-y-2 border-t-[3px] border-ink py-6 md:grid-cols-[1fr_1.5fr_12rem] md:items-baseline">
@@ -180,7 +186,7 @@ export default function About() {
 
       <Band rule>
         <div className="grid gap-x-16 gap-y-7 md:grid-cols-[1fr_1.4fr]">
-          <h2 className={H2}>Who David works with best</h2>
+          <h2 className={H2}>Who we work with best</h2>
           <ul className="border-b border-ink/40">
             {bestFit.map((x) => (
               <li key={x} className="border-t border-ink/40 py-4 text-[1.08rem] text-body">

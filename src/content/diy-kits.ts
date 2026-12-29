@@ -124,7 +124,7 @@ export const KITS: KitCard[] = [
     pick: "truck-door",
     name: "Truck doors",
     img: PHOTO("truck"),
-    alt: "A white truck with red lettering on the door",
+    alt: "A white truck with the North Fork Plumbing logo on the door",
     blurb: "Name, phone and logo in one color, both doors.",
     kit: [
       ["20 x 10 in, each door", from("kit-truck-doors")],
@@ -153,18 +153,18 @@ export const KITS: KitCard[] = [
     pick: "fleet",
     name: "Fleet",
     img: PHOTO("fleet"),
-    alt: "Five matching white vans numbered 07 to 11",
+    alt: "Five matching white vans numbered 07 to 11, each with the North Fork Plumbing logo",
     blurb: "Both doors, USDOT and unit numbers, one color.",
     kit: [
       ["5 trucks", from("kit-fleet-5")],
-      ["More trucks", "Ask me"],
+      ["More trucks", "Ask us"],
     ],
-    installed: [["Any size fleet", "Ask me"]],
+    installed: [["Any size fleet", "Ask us"]],
   },
 ];
 
 export const KIT_PRICE_NOTE =
-  "Starting prices. Design, setup and a proof are included, and so is one free recut per kit. Shipping and sales tax are extra.";
+  "Starting prices. Layout, setup and a proof are included. Mess one up putting it on? We cut that one decal again free, once per kit. Shipping and sales tax are extra.";
 
 // ---------------------------------------------------------------- picker (kit page, #pick)
 
@@ -209,19 +209,19 @@ export interface PickAnswer {
   buttons: PickButton[];
 }
 
-const SEND_PHOTO = "Some curves are fine and some aren't. I'll tell you which you have, or move the lettering to a flat panel.";
+const SEND_PHOTO = "Some curves are fine and some aren't. We'll tell you which you have, or move the lettering to a flat panel.";
 
 /** The straight answer for each of the 12 combinations. */
 export function pickAnswer(what: PickWhat, surf: PickSurface, loc: PickPlace): PickAnswer {
   const here = loc === "cbus";
   const contact = (pick: KitPick) => kitHref(pick, "kits", what === "glass" ? "door" : "truck");
   if (surf === "curve" && (what === "fleet" || !here)) {
-    return { title: "Send me a photo first.", text: SEND_PHOTO, buttons: [{ label: "Send a photo", href: contact("photo") }] };
+    return { title: "Send us a photo first.", text: SEND_PHOTO, buttons: [{ label: "Send a photo", href: contact("photo") }] };
   }
   if (surf === "curve") {
     return {
-      title: "Let me install this one.",
-      text: "Vinyl fights you on curves and rivets. I'll put it on for you, anywhere in the Columbus area.",
+      title: "Let us install this one.",
+      text: "Vinyl fights you on curves and rivets. We'll put it on for you, anywhere in the Columbus area.",
       buttons: [{ label: "Get an install price", href: contact("install") }],
     };
   }
@@ -237,9 +237,9 @@ export function pickAnswer(what: PickWhat, surf: PickSurface, loc: PickPlace): P
   return here
     ? {
         title: "Either one works.",
-        text: `Put it on yourself from ${usd(glass ? "kit-shop-door" : "kit-truck-doors")}, or have me do it from ${usd(glass ? "window-lettering" : "door-lettering")}.`,
+        text: `Put it on yourself from ${usd(glass ? "kit-shop-door" : "kit-truck-doors")}, or have us do it from ${usd(glass ? "window-lettering" : "door-lettering")}.`,
         buttons: [
-          { label: "Get a kit price", href: contact(pick) },
+          { label: "Get a price", href: contact(pick) },
           { label: "Have it installed", href: contact("install"), outline: true },
         ],
       }
@@ -248,7 +248,7 @@ export function pickAnswer(what: PickWhat, surf: PickSurface, loc: PickPlace): P
         text: glass
           ? "Glass is the easiest place to start. Clean it well and take your time."
           : "Flat doors are made for this. Take your time and grab a second pair of hands.",
-        buttons: [{ label: "Get a kit price", href: contact(pick) }],
+        buttons: [{ label: "Get a price", href: contact(pick) }],
       };
 }
 
@@ -295,7 +295,7 @@ export function describeSource(source: string | null): string | null {
 
 /** Shown under the quote form when "Full wrap, price only" is picked. No 24-hour promise on wraps. */
 export const WRAP_REPLY =
-  "I'll look at your photos and send back a price. A wrap shop does the work, and you set the dates with them.";
+  "We'll look at your photos and send back a price. A wrap shop does the work, and you set the dates with them.";
 
 export const KIT_DOES_IT = [
   "You want your name, number and logo on the doors",
@@ -312,14 +312,14 @@ export const WRAP_MAKES_SENSE = [
 export const WRAP_ANSWERS: { q: string; a: string }[] = [
   {
     q: "Do you wrap vehicles yourself?",
-    a: "No. A wrap shop does that work, and you set the dates with them. I give you the price.",
+    a: "No. A wrap shop does that work, and you set the dates with them. We give you the price.",
   },
   {
     q: "What do you need to price it?",
-    a: "Photos of every side, the year and model, and what you want on it. Tell me if there are old graphics to take off.",
+    a: "Photos of every side, the year and model, and what you want on it. Tell us if there are old graphics to take off.",
   },
   {
-    q: "Can I start with the doors?",
+    q: "Is it OK to start with the doors?",
     a: `Yes, and most people should. A truck door kit starts at ${usd("kit-truck-doors")}.`,
   },
 ];

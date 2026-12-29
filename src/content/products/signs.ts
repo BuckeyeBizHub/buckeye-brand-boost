@@ -54,7 +54,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         name: "Hanging on a fence",
-        detail: "Ask me for grommets when you send the job.",
+        detail: "Ask us for grommets when you send the job.",
       },
     ],
     how: {
@@ -68,7 +68,7 @@ export const SIGN_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Which sign fits the job?",
-      body: "Coroplast is the corrugated plastic most yard signs are made of. It's light, waterproof and cheap enough to order by the dozen. It's built for months outside, not years. Use it for job sites, listings, events and campaigns.\n\nAluminum is the one to buy when the sign stays put. Parking spots, gates, building entrances, fences. A 12 x 18 aluminum sign starts at $35 and holds up far longer than plastic.\n\nA-frame sidewalk signs stand outside your door while you're open and come in at night. Good for storefronts, salons, cafes and anyone on a busy Central Ohio sidewalk. My aluminum signs and A-frame signs pages go deeper on both. Tell me where the sign goes and how long it needs to last, and I'll point you to the right one.",
+      body: "Coroplast is the corrugated plastic most yard signs are made of. It's light, waterproof and cheap enough to order by the dozen. It's built for months outside, not years. Use it for job sites, listings, events and campaigns.\n\nAluminum is the one to buy when the sign stays put. Parking spots, gates, building entrances, fences. A 12 x 18 aluminum sign starts at $35 and holds up far longer than plastic.\n\nA-frame sidewalk signs stand outside your door while you're open and come in at night. Good for storefronts, salons, cafes and anyone on a busy Central Ohio sidewalk. Our aluminum signs and A-frame signs pages go deeper on both. Tell us where the sign goes and how long it needs to last, and we'll point you to the right one.",
       rows: [
         ["A job, a listing or an event", "A plastic yard sign"],
         ["It stays up for years", "[An aluminum sign](/aluminum-signs)"],
@@ -79,7 +79,7 @@ export const SIGN_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "What to put on a yard sign so people can read it",
-        body: "People read a yard sign from the street, usually from a moving car. That gives you a few seconds. Most signs I see try to say too much.\n\nStick to three things: your name, what you do and a phone number or website. Make the phone number big. Use dark text on a light background or the reverse, never two colors that fight each other. Leave empty space around the words.\n\nGo double-sided if traffic comes from both directions, like a corner lot or a busy street in Westerville or Grove City. Send me your logo and what you want it to say. I'll lay it out, and you approve the proof before anything prints.",
+        body: "People read a yard sign from the street, usually from a moving car. That gives you a few seconds. Most signs we see try to say too much.\n\nStick to three things: your name, what you do and a phone number or website. Make the phone number big. Use dark text on a light background or the reverse, never two colors that fight each other. Leave empty space around the words.\n\nGo double-sided if traffic comes from both directions, like a corner lot or a busy street in Westerville or Grove City. Send us your logo and what you want it to say. We'll lay it out, and you approve the proof before anything prints.",
       },
       {
         heading: "Why contractors put a yard sign at every job",
@@ -98,19 +98,19 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         q: "How long do corrugated plastic yard signs last outside?",
-        a: "Coroplast is made for outdoor use and handles rain and snow. It's meant for months, not years, and the sun fades the print over time. If the sign stays up long term, I'd go aluminum.",
+        a: "Coroplast is made for outdoor use and handles rain and snow. It's meant for months, not years, and the sun fades the print over time. If the sign stays up long term, we'd go aluminum.",
       },
       {
         q: "Do yard signs come with stakes?",
         a: "The $95 starting price for 10 yard signs includes H-stakes. If you'd rather hang them on a fence, ask for grommets when you request the quote.",
       },
       {
-        q: "Do I see the sign before it prints?",
+        q: "Do you send a proof of the sign first?",
         a: "Yes. You get a proof to approve first. Nothing prints until you say it's right.",
       },
       {
-        q: "How fast can I get yard signs?",
-        a: "Your quote comes back within 24 hours. Production time depends on the size and quantity, and I'll give you a date with the quote.",
+        q: "How fast do yard signs take?",
+        a: "Your quote comes back within 24 hours. Production time depends on the size and quantity, and we'll give you a date with the quote.",
       },
     ],
     also: "Working one street at a time? [Door hangers](/door-hangers) pair well with a yard sign. For a job site fence, see [mesh banners](/banners-and-flags).",
@@ -125,7 +125,7 @@ export const SIGN_PAGES: ProductPage[] = [
     metaTitle: "Custom Aluminum Signs for Business in Columbus, Ohio",
     metaDescription: "Aluminum, ACM, PVC and acrylic signs for Columbus parking lots, gates, entrances and lobbies. 12 x 18 aluminum sign from $35. Free quote within 24 hours.",
     h1: "Aluminum signs in Columbus for spots that don't change",
-    lede: "Parking, gates, entrances and walls. Tell me where it hangs and I'll tell you what holds up there.",
+    lede: "Parking, gates, entrances and walls. Tell us where it hangs and we'll tell you what holds up there.",
     layout: "sign",
     hero: {
       src: "/assets/yard-sign-event-directional-real.jpg",
@@ -164,14 +164,14 @@ export const SIGN_PAGES: ProductPage[] = [
       title: "Get the mounting right",
       steps: [
         ["Measure the spot", "Write down the width, the height and how high it sits."],
-        ["Tell me what's behind it", "A post, brick, a fence and a door each mount a different way."],
-        ["I put the holes where they belong", "The proof shows them, so you can check before I make it."],
+        ["Tell us what's behind it", "A post, brick, a fence and a door each mount a different way."],
+        ["We put the holes where they belong", "The proof shows them, so you can check before we make it."],
       ],
       where: "Posts, gates, fences, brick and painted walls.",
     },
     choose: {
       title: "Aluminum, ACM, PVC or acrylic: which one fits",
-      body: "Aluminum is the workhorse. It goes outside, takes rain and snow, and holds its shape where plastic can bend or curl. A 12 x 18 aluminum sign, 3mm and printed full color, starts at $35. That covers most parking, gate and entrance signs.\n\nACM is aluminum with a plastic core. It stays flat at bigger sizes, so it's the one for a sign on the side of a building or a large panel by the door.\n\nPVC and acrylic are mostly for inside. PVC is light and plain, fine for room signs and wall signs. Acrylic looks finished and a little upscale, which is why it shows up behind reception desks. Tell me where the sign goes and I'll point you to one.",
+      body: "Aluminum is the workhorse. It goes outside, takes rain and snow, and holds its shape where plastic can bend or curl. A 12 x 18 aluminum sign, 3mm and printed full color, starts at $35. That covers most parking, gate and entrance signs.\n\nACM is aluminum with a plastic core. It stays flat at bigger sizes, so it's the one for a sign on the side of a building or a large panel by the door.\n\nPVC and acrylic are mostly for inside. PVC is light and plain, fine for room signs and wall signs. Acrylic looks finished and a little upscale, which is why it shows up behind reception desks. Tell us where the sign goes and we'll point you to one.",
       rows: [
         ["Outside, 12 x 18 or so", "Aluminum"],
         ["Outside and large", "ACM"],
@@ -182,11 +182,11 @@ export const SIGN_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Where an aluminum sign beats a yard sign",
-        body: "Coroplast yard signs are great for a job that ends: a roof, a listing, an event. They're cheap and light, and nobody minds tossing one after a season.\n\nA sign that stays put is different. The reserved spot by your front door, the gate to the yard, the dumpster enclosure, the visitor lot. Those signs sit out in Central Ohio weather year round. Aluminum holds its shape and stays readable where plastic would sag or fade first.\n\nIf you're replacing a faded or bent sign, send me a photo and the size. I'll match it or clean up the layout so it reads better than the old one.",
+        body: "Coroplast yard signs are great for a job that ends: a roof, a listing, an event. They're cheap and light, and nobody minds tossing one after a season.\n\nA sign that stays put is different. The reserved spot by your front door, the gate to the yard, the dumpster enclosure, the visitor lot. Those signs sit out in Central Ohio weather year round. Aluminum holds its shape and stays readable where plastic would sag or fade first.\n\nIf you're replacing a faded or bent sign, send us a photo and the size. We'll match it or clean up the layout so it reads better than the old one.",
       },
       {
         heading: "Get the size and the mounting right",
-        body: "Measure the spot before you order. A sign for a post needs holes in the right place. A sign for a brick wall or a fence needs a different setup than one for a door. Tell me how it mounts and I'll set up the file to match.\n\nKeep the words short. A parking sign needs a few big words. Office and lobby signs can carry a logo and a little more, since people read them up close.\n\nSend your logo and what the sign needs to say. I'll lay it out, and you approve the proof before it prints.",
+        body: "Measure the spot before you order. A sign for a post needs holes in the right place. A sign for a brick wall or a fence needs a different setup than one for a door. Tell us how it mounts and we'll set up the file to match.\n\nKeep the words short. A parking sign needs a few big words. Office and lobby signs can carry a logo and a little more, since people read them up close.\n\nSend your logo and what the sign needs to say. We'll lay it out, and you approve the proof before it prints.",
       },
     ],
     send: [
@@ -198,10 +198,10 @@ export const SIGN_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much does an aluminum sign cost?",
-        a: "A 12 x 18 aluminum sign, 3mm and printed full color, starts at $35. Bigger sizes, ACM and acrylic cost more. I'll quote your exact size within 24 hours.",
+        a: "A 12 x 18 aluminum sign, 3mm and printed full color, starts at $35. Bigger sizes, ACM and acrylic cost more. We'll quote your exact size within 24 hours.",
       },
       {
-        q: "Should I get aluminum or a coroplast sign?",
+        q: "Is aluminum or coroplast the better buy?",
         a: "Coroplast for a sign that comes down after a job, a listing or an event. Aluminum for a sign that stays up, like parking, gates and entrances.",
       },
       {
@@ -214,7 +214,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         q: "Can you make a lobby sign with our logo?",
-        a: "Yes. Acrylic or PVC with your logo, sized for the wall behind the front desk. Send the logo file and a photo of the wall, and I'll mock it up.",
+        a: "Yes. Acrylic or PVC with your logo, sized for the wall behind the front desk. Send the logo file and a photo of the wall, and we'll mock it up.",
       },
     ],
     also: "Need it for a few weeks? [Yard signs](/yard-signs-and-signage) cost less. For the glass by the door, see [window lettering](/window-graphics).",
@@ -251,7 +251,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         name: "New panels for your frame",
-        detail: "Already own a frame? Send me the panel size and I'll print new panels to fit it.",
+        detail: "Already own a frame? Send us the panel size and we'll print new panels to fit it.",
       },
       {
         name: "Real estate A-frames",
@@ -273,7 +273,7 @@ export const SIGN_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Metal, plastic or chalkboard: picking a frame",
-      body: "A metal frame with printed panels looks the sharpest and lasts the longest. When the message changes, you print new panels and keep the frame.\n\nPlastic frames are lighter and cheaper. They're easy to carry out every morning, and some fill with water or sand so they don't tip over in the wind.\n\nChalkboard A-frames suit cafes, bars and salons with specials that change daily. Your logo stays printed at the top, and you write the rest by hand. Tell me how often your message changes and I'll suggest one.",
+      body: "A metal frame with printed panels looks the sharpest and lasts the longest. When the message changes, you print new panels and keep the frame.\n\nPlastic frames are lighter and cheaper. They're easy to carry out every morning, and some fill with water or sand so they don't tip over in the wind.\n\nChalkboard A-frames suit cafes, bars and salons with specials that change daily. Your logo stays printed at the top, and you write the rest by hand. Tell us how often your message changes and we'll suggest one.",
       rows: [
         ["The message changes with the season", "Metal frame, new panels"],
         ["One person carries it out each day", "Plastic"],
@@ -288,7 +288,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         heading: "What to print on an A-frame",
-        body: "Treat it like a yard sign for people on foot. A few big words, your logo and an arrow if the door is hard to find. Skip the long list of services.\n\nUse both sides. Each side can say something different, like the special on one side and \"open\" with an arrow on the other.\n\nSend me your logo and what you want it to say. I'll lay out the panels, and you approve the proof before anything prints.",
+        body: "Treat it like a yard sign for people on foot. A few big words, your logo and an arrow if the door is hard to find. Skip the long list of services.\n\nUse both sides. Each side can say something different, like the special on one side and \"open\" with an arrow on the other.\n\nSend us your logo and what you want it to say. We'll lay out the panels, and you approve the proof before anything prints.",
       },
     ],
     send: [
@@ -300,7 +300,7 @@ export const SIGN_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much does an A-frame sign cost?",
-        a: "It depends on the frame and the panels. Metal frames cost more than plastic, and you can reuse them. Tell me which style you want and I'll quote it within 24 hours.",
+        a: "It depends on the frame and the panels. Metal frames cost more than plastic, and you can reuse them. Tell us which style you want and we'll quote it within 24 hours.",
       },
       {
         q: "Can each side say something different?",
@@ -311,11 +311,11 @@ export const SIGN_PAGES: ProductPage[] = [
         a: "A heavy frame or a plastic one with a weighted base holds up best. On a windy corner, bring it in when the weather turns.",
       },
       {
-        q: "Can you print panels for a frame I already own?",
-        a: "Yes. Measure the panel area and send me the size. I'll print panels to fit.",
+        q: "Can you print panels for a frame we already own?",
+        a: "Yes. Measure the panel area and send us the size. We'll print panels to fit.",
       },
       {
-        q: "Do I need a permit for a sidewalk sign?",
+        q: "Does a sidewalk sign need a permit?",
         a: "Some cities and business districts require one for a sign on a public sidewalk. Check with your city before you set it out.",
       },
     ],
@@ -331,7 +331,7 @@ export const SIGN_PAGES: ProductPage[] = [
     metaTitle: "Parking Signs and Job Site Safety Signs, Columbus, Ohio",
     metaDescription: "Reserved parking, tow-away, no trespassing and job site safety signs for Columbus businesses. 12 x 18 aluminum sign from $35. Free quote within 24 hours.",
     h1: "Safety and parking signs for Columbus lots, docks and job sites",
-    lede: "Stock wording people know, with your name on it. Send me the list and where each one goes.",
+    lede: "Stock wording people know, with your name on it. Send us the list and where each one goes.",
     layout: "sign",
     hero: {
       src: "/assets/construction-hero.jpg",
@@ -379,7 +379,7 @@ export const SIGN_PAGES: ProductPage[] = [
       steps: [
         ["Walk the lot", "Write down every spot that needs a sign, and take a photo of each."],
         ["Send it over", "Wording, size and how many. If you're not sure, send photos and we'll make the list together."],
-        ["Approve the set", "You see all of them side by side before I make any."],
+        ["Approve the set", "You see all of them side by side before we make any."],
       ],
       where: "Posts, walls, fences and dock doors.",
     },
@@ -395,7 +395,7 @@ export const SIGN_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Parking signs that keep your spaces open",
-        body: "The spots closest to your door should go to your customers. A clear \"Reserved for customers\" sign with your logo keeps them open. Add visitor, employee and numbered spaces as your lot needs them.\n\nMost parking signs are 12 x 18 aluminum, mounted on a post or a wall. A 12 x 18 aluminum sign starts at $35.\n\nPlanning to tow? Ohio law sets out what a private tow-away sign has to show. Get the wording from your towing company before you order, and I'll print exactly what they give you.",
+        body: "The spots closest to your door should go to your customers. A clear \"Reserved for customers\" sign with your logo keeps them open. Add visitor, employee and numbered spaces as your lot needs them.\n\nMost parking signs are 12 x 18 aluminum, mounted on a post or a wall. A 12 x 18 aluminum sign starts at $35.\n\nPlanning to tow? Ohio law sets out what a private tow-away sign has to show. Get the wording from your towing company before you order, and we'll print exactly what they give you.",
       },
       {
         heading: "Job site safety signs for contractors",
@@ -403,7 +403,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         heading: "Colors people read before the words",
-        body: "Safety signs use colors people already know. Danger is red, warning is orange and caution is yellow. People read the color first, so I keep stock safety signs in those colors and add your logo where it fits.\n\nIf a sign needs to show up in headlights, like a lot entrance or a dark loading dock, ask about reflective material when you request the quote.\n\nSend me the list of signs you need and where each one goes. I'll lay them out as a set, and you approve the proofs before anything prints.",
+        body: "Safety signs use colors people already know. Danger is red, warning is orange and caution is yellow. People read the color first, so we keep stock safety signs in those colors and add your logo where it fits.\n\nIf a sign needs to show up in headlights, like a lot entrance or a dark loading dock, ask about reflective material when you request the quote.\n\nSend us the list of signs you need and where each one goes. We'll lay them out as a set, and you approve the proofs before anything prints.",
       },
     ],
     send: [
@@ -414,12 +414,12 @@ export const SIGN_PAGES: ProductPage[] = [
     ],
     faqs: [
       {
-        q: "Can a parking sign have my logo on it?",
+        q: "Can a parking sign have a logo on it?",
         a: "Yes. Reserved for customers, visitor parking or any wording you need, with your logo and colors.",
       },
       {
         q: "What does a tow-away sign need to say?",
-        a: "Ohio law sets out what a private tow-away sign has to show. Get the wording from your towing company, and I'll print it to match.",
+        a: "Ohio law sets out what a private tow-away sign has to show. Get the wording from your towing company, and we'll print it to match.",
       },
       {
         q: "Aluminum or plastic for a safety sign?",
@@ -430,7 +430,7 @@ export const SIGN_PAGES: ProductPage[] = [
         a: "A 12 x 18 aluminum sign, 3mm and printed full color, starts at $35. That's the common size for a reserved parking sign. Bigger sizes cost more.",
       },
       {
-        q: "Can I order just one sign?",
+        q: "Do you make just one sign?",
         a: "Yes. One sign is fine.",
       },
     ],
@@ -446,7 +446,7 @@ export const SIGN_PAGES: ProductPage[] = [
     metaTitle: "Custom Banners, Mesh and Feather Flags in Columbus, Ohio",
     metaDescription: "Vinyl banners, mesh fence banners, feather flags and stand-up banners for Columbus businesses. 3 x 6 ft vinyl banner from $39. Free quote in 24 hours.",
     h1: "Banners and flags in Columbus, from the fence to the curb",
-    lede: "Tell me where it hangs. That decides the material. A 3 x 6 ft banner starts at $39, hemmed with grommets.",
+    lede: "Tell us where it hangs. That decides the material. A 3 x 6 ft banner starts at $39, hemmed with grommets.",
     layout: "hub",
     art: "banner",
     hero: {
@@ -481,7 +481,7 @@ export const SIGN_PAGES: ProductPage[] = [
         detail: "Tiny holes let the wind through, so it doesn't pull on the grommets.",
         image: {
           src: "/assets/banner-mesh-product.jpg",
-          alt: "A blank gray mesh banner tied to a chain-link fence beside a ball field",
+          alt: "A mesh banner with the North Fork Plumbing logo and phone number, tied to a chain-link fence beside a ball field",
         },
       },
       {
@@ -497,7 +497,7 @@ export const SIGN_PAGES: ProductPage[] = [
         detail: "33 x 81 with the stand. It rolls into its own base.",
         image: {
           src: "/assets/banner-retractable.jpg",
-          alt: "A blank white retractable banner standing in a dim exhibit hall",
+          alt: "A retractable banner for North Fork Plumbing standing in an exhibit hall",
         },
         href: "/trade-show-displays",
       },
@@ -513,11 +513,11 @@ export const SIGN_PAGES: ProductPage[] = [
         ["Corners first", "Zip-tie the four corners, then the middle, then the rest."],
         ["Pull it tight", "A loose banner catches wind and tears at the grommets."],
       ],
-      where: "Fences, railings, walls with hooks and stage fronts. For a high wall on a building, send me a photo.",
+      where: "Fences, railings, walls with hooks and stage fronts. For a high wall on a building, send us a photo.",
     },
     choose: {
       title: "Vinyl or mesh: which banner do you need?",
-      body: "Vinyl is the default. 13oz vinyl is waterproof, prints sharp and holds grommets well. It's right for most banners on a building, a stage, a table or a fence that's out of the wind. A 3 x 6 ft vinyl banner, hemmed with grommets, starts at $39.\n\nMesh is vinyl full of tiny holes. Wind passes through instead of pulling on the grommets, so it's the right call on chain-link fences, scaffolding and anything hung up high. Contractors run it along a job site fence. The print looks a little lighter up close, but from the street it reads the same.\n\nTell me where the banner hangs and how long it stays up. I'll match the material, the hems and the grommets to the spot.",
+      body: "Vinyl is the default. 13oz vinyl is waterproof, prints sharp and holds grommets well. It's right for most banners on a building, a stage, a table or a fence that's out of the wind. A 3 x 6 ft vinyl banner, hemmed with grommets, starts at $39.\n\nMesh is vinyl full of tiny holes. Wind passes through instead of pulling on the grommets, so it's the right call on chain-link fences, scaffolding and anything hung up high. Contractors run it along a job site fence. The print looks a little lighter up close, but from the street it reads the same.\n\nTell us where the banner hangs and how long it stays up. We'll match the material, the hems and the grommets to the spot.",
       rows: [
         ["On a wall, a stage or a table", "Vinyl"],
         ["Chain-link, scaffolding or up high", "Mesh"],
@@ -528,17 +528,17 @@ export const SIGN_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Feather flags and grand opening banners that pull people in",
-        body: "Feather flags work because they move. A banner on the wall blends in after a few days. A flag waving by the road keeps catching eyes. Car lots, tire shops, cafes and new stores use them for exactly that reason.\n\nFor a grand opening, I'd pair one big vinyl banner on the building with two or three feather flags at the curb. The banner says who you are. The flags get drivers to look.\n\nFlags go in the ground on a stake or sit on a base on pavement. Tell me which one your spot needs. And pull them inside when a storm rolls through. A hard Central Ohio wind can bend a pole.",
+        body: "Feather flags work because they move. A banner on the wall blends in after a few days. A flag waving by the road keeps catching eyes. Car lots, tire shops, cafes and new stores use them for exactly that reason.\n\nFor a grand opening, we'd pair one big vinyl banner on the building with two or three feather flags at the curb. The banner says who you are. The flags get drivers to look.\n\nFlags go in the ground on a stake or sit on a base on pavement. Tell us which one your spot needs. And pull them inside when a storm rolls through. A hard Central Ohio wind can bend a pole.",
       },
     ],
     send: ["The size, or a photo of the spot", "What it's hanging on", "What it has to say", "The date you need it up"],
     faqs: [
       {
         q: "How much does a custom vinyl banner cost?",
-        a: "A 3 x 6 ft vinyl banner on 13oz material, hemmed with grommets, starts at $39. Bigger sizes, double-sided printing and pole pockets add to the price. I'll quote your exact size within 24 hours.",
+        a: "A 3 x 6 ft vinyl banner on 13oz material, hemmed with grommets, starts at $39. Bigger sizes, double-sided printing and pole pockets add to the price. We'll quote your exact size within 24 hours.",
       },
       {
-        q: "What size banner should I get?",
+        q: "What size banner is right?",
         a: "Measure the spot where it hangs, then go as big as it fits. 3 x 6 ft is a common size for storefronts and events. On a fence or the side of a building, bigger reads better from the road.",
       },
       {
@@ -547,14 +547,14 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         q: "Do feather flags come with a pole and base?",
-        a: "I quote feather flags with the pole and the right base for your spot. Tell me if the flag goes in grass or on pavement.",
+        a: "We quote feather flags with the pole and the right base for your spot. Tell us if the flag goes in grass or on pavement.",
       },
       {
-        q: "Can you design my banner?",
-        a: "Yes. Send your logo and what it needs to say. I'll lay it out, and you approve a proof before it prints.",
+        q: "Do you design banners?",
+        a: "Yes. Send your logo and what it needs to say. We'll lay it out, and you approve a proof before it prints.",
       },
     ],
-    also: "Going to a show? I can match [a tent](/event-tents), [a booth](/trade-show-displays) and a banner in one order. For the lawn out front, see [yard signs](/yard-signs-and-signage).",
+    also: "Going to a show? We can match [a tent](/event-tents), [a booth](/trade-show-displays) and a banner in one order. For the lawn out front, see [yard signs](/yard-signs-and-signage).",
     related: ["yard-signs-and-signage", "trade-show-displays", "window-graphics", "wall-and-floor-graphics"],
     industries: ["construction", "auto-dealers", "food-and-beverage", "real-estate"],
   },
@@ -566,7 +566,7 @@ export const SIGN_PAGES: ProductPage[] = [
     metaTitle: "Trade Show Displays and Booth Graphics, Columbus, Ohio",
     metaDescription: "Retractable banners, table throws, tents and booth graphics for Ohio trade shows. Retractable banner with stand from $129. Buy it once, use it at every show.",
     h1: "Trade show displays in Columbus, ready before the doors open",
-    lede: "Tell me the show date and I'll work back from it. A retractable banner with the stand starts at $129, and you keep it for the next show.",
+    lede: "Tell us the show date and we'll work back from it. A retractable banner with the stand starts at $129, and you keep it for the next show.",
     layout: "event",
     hero: {
       src: "/assets/tents-table-throws-bar-rails.jpg",
@@ -581,7 +581,7 @@ export const SIGN_PAGES: ProductPage[] = [
         detail: "33 x 81 roll-up banners one person can set up. The print rolls back into the base for the trip home.",
         image: {
           src: "/photos/1774656440646-dk0ofu2vvh.jpeg",
-          alt: "Two blank white retractable banner stands in a glass lobby",
+          alt: "Two retractable banners for North Fork Plumbing in a glass lobby",
         },
       },
       {
@@ -614,20 +614,20 @@ export const SIGN_PAGES: ProductPage[] = [
     how: {
       title: "Work back from the show date",
       steps: [
-        ["Send me the date", "I need the day you leave, not just the day it opens. The quote comes with a production date."],
-        ["Approve the proof", "I match the colors across every piece, and you check the whole set."],
+        ["Send us the date", "We need the day you leave, not just the day it opens. The quote comes with a production date."],
+        ["Approve the proof", "We match the colors across every piece, and you check the whole set."],
         ["Set it up once at home", "Open the stand and drape the table before you load the truck."],
       ],
       note: "Check your exhibitor kit for the booth size and any height limits.",
     },
     choose: {
       title: "Trade show display rental or buy: which costs less?",
-      body: "I don't rent displays. I sell them, because for most small businesses owning one makes more sense. If you need a display for one event, buying a retractable often costs less than people expect. A 33 x 81 retractable banner, stand and print included, starts at $129.\n\nA rental still needs your graphic printed, and the hardware goes back after the show. When you buy, the stand is yours. It goes to the next show, then stands in your lobby, then shows up at the open house.\n\nRenting can make sense for a big custom booth you'll use once, like a 20-foot island exhibit. For a 10 x 10 booth at an Ohio show, I'd buy.",
+      body: "We don't rent displays. We sell them, because for most small businesses owning one makes more sense. If you need a display for one event, buying a retractable often costs less than people expect. A 33 x 81 retractable banner, stand and print included, starts at $129.\n\nA rental still needs your graphic printed, and the hardware goes back after the show. When you buy, the stand is yours. It goes to the next show, then stands in your lobby, then shows up at the open house.\n\nRenting can make sense for a big custom booth you'll use once, like a 20-foot island exhibit. For a 10 x 10 booth at an Ohio show, we'd buy.",
       rows: [
         ["One table at a job fair", "A table throw and one retractable banner"],
         ["A 10 x 10 booth", "Add a second banner or a backdrop"],
         ["Outdoors", "[A printed tent](/event-tents)"],
-        ["A big island booth, once", "Rent it. I sell displays, I don't rent them"],
+        ["A big island booth, once", "Rent it. We sell displays, we don't rent them"],
       ],
     },
     sections: [
@@ -637,7 +637,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         heading: "Ohio trade show graphics that read from the aisle",
-        body: "People walk past your booth at a steady clip, and they read it from 10 feet away or more. Small text and long lists get skipped. Your name, what you do and one reason to stop should all read from the aisle.\n\nPut the important words high on a retractable banner. The bottom third gets blocked by your table, your chair and the people standing in front of it. Save the details for handouts.\n\nOrder the pieces together and I'll match the colors across the banner, the table throw and the tent. Send me the show date when you ask for a quote. I'll give you a production date with the quote, so you know the graphics will be in hand before you load the truck.",
+        body: "People walk past your booth at a steady clip, and they read it from 10 feet away or more. Small text and long lists get skipped. Your name, what you do and one reason to stop should all read from the aisle.\n\nPut the important words high on a retractable banner. The bottom third gets blocked by your table, your chair and the people standing in front of it. Save the details for handouts.\n\nOrder the pieces together and we'll match the colors across the banner, the table throw and the tent. Send us the show date when you ask for a quote. We'll give you a production date with the quote, so you know the graphics will be in hand before you load the truck.",
       },
     ],
     send: [
@@ -656,15 +656,15 @@ export const SIGN_PAGES: ProductPage[] = [
         a: "10 x 10 feet is the most common booth size, with 10 x 20 next. Check your exhibitor kit for your exact space and any height limits before you order.",
       },
       {
-        q: "What should I put on a trade show banner?",
+        q: "What goes on a trade show banner?",
         a: "Your logo, what you do in a few words and one reason to stop. Keep the key words in the top half so they show above the table. Leave the details for handouts and conversation.",
       },
       {
         q: "Do you sell table throws for trade shows?",
-        a: "Yes. Printed table throws and runners for 6 ft and 8 ft tables, fitted or draped. Tell me your table size and I'll match it.",
+        a: "Yes. Printed table throws and runners for 6 ft and 8 ft tables, fitted or draped. Tell us your table size and we'll match it.",
       },
       {
-        q: "How far ahead should I order trade show displays?",
+        q: "How far ahead should you order trade show displays?",
         a: "Order as soon as you have the show date. Your quote comes back within 24 hours with a production date, so you'll know right away if the timing works.",
       },
     ],
@@ -679,7 +679,7 @@ export const SIGN_PAGES: ProductPage[] = [
     metaTitle: "Canvas Prints and Office Wall Art in Columbus, Ohio",
     metaDescription: "Custom canvas prints, acrylic, metal and framed wall art for Columbus offices, lobbies, waiting rooms and restaurants. Your photos or your brand. Free quote.",
     h1: "Canvas prints and wall art for Columbus offices",
-    lede: "Send me the photo and the width of the wall. I'll tell you how big it can go before it looks soft.",
+    lede: "Send us the photo and the width of the wall. We'll tell you how big it can go before it looks soft.",
     layout: "sign",
     hero: {
       src: "/assets/poster-opt-lobby.jpg",
@@ -722,7 +722,7 @@ export const SIGN_PAGES: ProductPage[] = [
       steps: [
         ["Send the biggest file you have", "The original, not a screenshot."],
         ["Measure the wall", "And whatever sits under it, like a couch or a counter."],
-        ["Check the mockup", "I show it on a photo of your wall before I print it."],
+        ["Check the mockup", "We show it on a photo of your wall before we print it."],
       ],
       where: "Lobbies, waiting rooms, offices and dining rooms.",
     },
@@ -739,7 +739,7 @@ export const SIGN_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Sizing for the wall",
-        body: "A common mistake is art that's too small for the wall. A piece over a couch, a desk or a reception counter should be about two thirds as wide as the furniture under it.\n\nSend me a photo of the wall and the width. I'll suggest a size or a set of pieces and show you a mockup before anything prints.\n\nOn canvas, gallery wrap carries the picture around the sides of the frame. Museum wrap uses a solid white or black edge instead.",
+        body: "A common mistake is art that's too small for the wall. A piece over a couch, a desk or a reception counter should be about two thirds as wide as the furniture under it.\n\nSend us a photo of the wall and the width. We'll suggest a size or a set of pieces and show you a mockup before anything prints.\n\nOn canvas, gallery wrap carries the picture around the sides of the frame. Museum wrap uses a solid white or black edge instead.",
       },
       {
         heading: "What to hang in a business",
@@ -750,11 +750,11 @@ export const SIGN_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "What sizes do canvas prints come in?",
-        a: "Rolled canvas runs from 8 x 10 up to 40 x 60, and custom sizes are available. Tell me the wall and I'll suggest a size.",
+        a: "Rolled canvas runs from 8 x 10 up to 40 x 60, and custom sizes are available. Tell us the wall and we'll suggest a size.",
       },
       {
-        q: "Can you print my own photos?",
-        a: "Yes. Send the largest file you have. I'll check that it's sharp enough for the size you want before we print.",
+        q: "Can you print customers' own photos?",
+        a: "Yes. Send the largest file you have. We'll check that it's sharp enough for the size you want before we print.",
       },
       {
         q: "What's the difference between gallery wrap and museum wrap?",
@@ -766,11 +766,11 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         q: "How much do canvas prints cost?",
-        a: "It depends on the size, the material and how many pieces. Tell me the wall and I'll send a quote.",
+        a: "It depends on the size, the material and how many pieces. Tell us the wall and we'll send a quote.",
       },
       {
         q: "Can you help pick the art?",
-        a: "Yes. Tell me the room and the feel you want, and I'll put together options to choose from. First order? Design and setup are free.",
+        a: "Yes. Tell us the room and the feel you want, and we'll put together options to choose from. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "For sale posters and event signs, see [posters](/poster-printing). For your logo on the wall itself, see [wall graphics](/wall-and-floor-graphics).",
@@ -825,7 +825,7 @@ export const SIGN_PAGES: ProductPage[] = [
         detail: "A 33 x 81 banner inside the tent with your offer on it.",
         image: {
           src: "/photos/1774656440646-dk0ofu2vvh.jpeg",
-          alt: "Two blank white retractable banner stands in a glass lobby",
+          alt: "Two retractable banners for North Fork Plumbing in a glass lobby",
         },
         href: "/trade-show-displays",
       },
@@ -859,7 +859,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         heading: "Build the whole booth",
-        body: "A tent gets people to your booth. A table throw, a feather flag and a retractable banner tell them what you do once they're there.\n\nBuy the set once and use it at every festival, market and show for years. My trade show displays page covers the rest of the booth.\n\nSend me your logo and the events you're planning. I'll put together the tent and the pieces around it, and you approve a proof before anything prints.",
+        body: "A tent gets people to your booth. A table throw, a feather flag and a retractable banner tell them what you do once they're there.\n\nBuy the set once and use it at every festival, market and show for years. Our trade show displays page covers the rest of the booth.\n\nSend us your logo and the events you're planning. We'll put together the tent and the pieces around it, and you approve a proof before anything prints.",
       },
     ],
     send: [
@@ -887,11 +887,11 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         q: "How much does a custom canopy tent cost?",
-        a: "It depends on the frame, the print and the extras. Tell me what you need and I'll send a quote.",
+        a: "It depends on the frame, the print and the extras. Tell us what you need and we'll send a quote.",
       },
       {
         q: "Can you design the tent?",
-        a: "Yes. Send your logo and I'll lay out the canopy and valances. First order? Design and setup are free.",
+        a: "Yes. Send your logo and we'll lay out the canopy and valances. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Selling shirts at the booth? See [custom T-shirts](/custom-t-shirts). For the road in, see [yard signs](/yard-signs-and-signage) with arrows.",

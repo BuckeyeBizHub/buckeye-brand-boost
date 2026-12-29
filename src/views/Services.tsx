@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/site/ui";
 // The picture for each group. The rest of the group is a plain list, so the
 // whole page can be read in one pass.
 const PICTURE: Record<string, { src: string; alt: string }> = {
-  trucks: { src: "/photos/diy/truck.jpg", alt: "A white work truck with red lettering on the door" },
+  trucks: { src: "/photos/diy/truck.jpg", alt: "A white work truck with the North Fork Plumbing logo and phone number on the door" },
   doors: { src: "/photos/diy/sd.jpg", alt: "White store hours going on a bakery door by hand" },
   banners: { src: "/assets/tents-table-throws-bar-rails.jpg", alt: "Outdoor event booth with black and red Buckeye Biz Hub tents, a printed table throw and retractable banners" },
   signs: { src: "/assets/industry-realestate.jpg", alt: "Blue Open House sign with a white arrow in front of a house" },
@@ -27,9 +27,9 @@ export default function Services() {
       <JsonLd data={breadcrumbLd([{ name: "Home", path: "/" }, { name: "Printing", path: "/services" }])} />
       <section className={cn(WRAP, "pb-9 pt-7 md:pb-12 md:pt-10")}>
         <Crumbs items={[{ name: "Home", href: "/" }, { name: "Printing" }]} />
-        <h1 className="text-[clamp(2.4rem,5.4vw,4.6rem)]">Everything I print for Columbus businesses</h1>
+        <h1 className="text-[clamp(2.4rem,5.4vw,4.6rem)]">Everything we print for Columbus businesses</h1>
         <p className="mt-6 max-w-[56ch] text-[1.2rem] leading-relaxed text-body">
-          Truck decals to table covers. Pick what you need, or call and describe it. One person handles all of it.
+          Truck decals to table covers. Pick what you need, or call and describe it. One team from the proof to the delivery.
         </p>
         <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-3 text-[1.05rem] font-semibold">
           {CATALOG.map((g) => (
@@ -66,7 +66,7 @@ export default function Services() {
         <p className="border-t-[3px] border-ink pt-6 text-body">
           Need a full wrap on a van or a truck?{" "}
           <Link href="/vehicle-wraps" className="font-semibold text-ink underline decoration-brand decoration-2 underline-offset-4">
-            Send photos and I&apos;ll price it.
+            Send photos and we&apos;ll price it.
           </Link>
         </p>
       </div>

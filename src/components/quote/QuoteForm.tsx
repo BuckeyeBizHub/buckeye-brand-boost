@@ -5,7 +5,7 @@ import { describeSource, WRAP_REPLY } from "@/content/diy-kits";
 import { trackQuoteLead } from "@/lib/tracking";
 import { useProductPick } from "./ProductPick";
 
-const CALL = "Call (614) 561-3358 or email david@buckeyebizhub.com and I'll take it from there.";
+const CALL = "Call (614) 561-3358 or email david@buckeyebizhub.com and we'll take it from there.";
 type State = { kind: "idle" | "busy" | "error" | "sent"; text?: string };
 
 /**
@@ -94,8 +94,8 @@ export default function QuoteForm() {
       kind: "sent",
       text:
         product === "wrap"
-          ? `Thanks. I got it. ${WRAP_REPLY}`
-          : "Thanks. I got it. You'll have a price back within 24 hours. Nothing prints until you approve the proof.",
+          ? `Thanks. We got it. ${WRAP_REPLY}`
+          : "Thanks. We got it. You'll have a price back within 24 hours. Nothing prints until you approve the proof.",
     });
   };
 
@@ -154,7 +154,7 @@ export default function QuoteForm() {
       )}
       {product === "label" && (
         <label className="ck1">
-          <input type="checkbox" name="machine" /> I put these on with a label machine.
+          <input type="checkbox" name="machine" /> These go on with a label machine.
         </label>
       )}
       <label>
@@ -179,10 +179,10 @@ export default function QuoteForm() {
         </label>
       </div>
       <label className="ck1">
-        <input type="checkbox" name="re" /> This is a reorder. Use my file.
+        <input type="checkbox" name="re" /> This is a reorder. Use the file you have.
       </label>
       <button className="bt" type="submit" disabled={state.kind === "busy"}>
-        {state.kind === "busy" ? "Sending..." : "Get my price"}
+        {state.kind === "busy" ? "Sending..." : "Get a price"}
       </button>
       <p id="qm" role="status" tabIndex={-1} ref={status} className={state.kind === "error" ? "bad" : undefined}>
         {state.text ??

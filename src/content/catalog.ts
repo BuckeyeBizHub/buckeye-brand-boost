@@ -49,7 +49,7 @@ export const CATALOG: CatalogGroup[] = [
   {
     id: "trucks",
     label: "Truck and fleet decals",
-    note: "Put them on yourself, or have me put them on around Columbus.",
+    note: "Put them on yourself, or have us put them on around Columbus.",
     slugs: ["diy-decal-kits", "vehicle-lettering", "fleet-wraps", "car-magnets"],
   },
   {

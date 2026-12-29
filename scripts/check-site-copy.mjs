@@ -9,7 +9,7 @@
 // Exits 1 if anything fails. No dependencies, so it runs without npm install.
 import fs from "node:fs";
 import path from "node:path";
-import { BANNED, stripComments } from "./house-style.mjs";
+import { BANNED, FIRST_PERSON, stripComments } from "./house-style.mjs";
 
 const ROOT = process.cwd();
 const DIRS = ["src/content", "src/views", "src/components", "src/app"];
@@ -38,6 +38,20 @@ const OPEN_ANSWERS = [];
 // words may come back in page copy.
 const NO_WRAP_SHOPPING = /five installers|negotiat|shop it (for you|out)|shop the installers|bid(s|ding)? (on (it|your|the)|out)|job sheet/i;
 
+// The business is "we" (David, Dec 29, 2026), and David is "David", on every
+// page. Only the legal pages keep their own wording. Questions on the site are
+// worded without "my" too: "Do you design business cards?"
+const I_FILES = ["src/views/PrivacyPolicy.tsx", "src/views/SmsTerms.tsx"];
+
+// Wording David replaced on Dec 29, 2026.
+const REPLACED = [
+  [/design and setup are free/i, 'say "Layout and setup are free on your first order. Logo design is priced separately."'],
+  [/\b(deal|work) with one person\b|\bone person (to deal|to call|for|from|seeing|start|handles|does|runs)\b/i, 'say "One team from the proof to the delivery."'],
+  [/\bGet (a|my|your) (free )?quote\b(?! within)/, 'buttons say "Get a price"'],
+  [/\bmy name\W{1,6}s on it/i, 'the sticker says "Our name\'s on it too."'],
+  [/one (free )?(recut|replacement)|(cut|replacement).{0,20} another one free/i, 'say "We cut that one decal again free, once per kit."'],
+];
+
 const files = [];
 const walk = (dir) => {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -46,12 +60,15 @@ const walk = (dir) => {
     else if (/\.tsx?$/.test(e.name) && !/\.test\.tsx?$/.test(e.name)) files.push(p);
   }
 };
-for (const d of DIRS) if (fs.existsSync(path.join(ROOT, d))) walk(path.join(ROOT, d));
+for (const d of [...DIRS, "src/lib"]) if (fs.existsSync(path.join(ROOT, d))) walk(path.join(ROOT, d));
 
 let failed = 0;
 let warned = 0;
 for (const file of files) {
-  const lines = stripComments(fs.readFileSync(file, "utf8")).split("\n");
+  const rel = path.relative(ROOT, file).split(path.sep).join("/");
+  const source = stripComments(fs.readFileSync(file, "utf8"));
+  const lines = source.split("\n");
+  const weLines = I_FILES.includes(rel) || rel.startsWith("src/components/ui/") ? [] : lines;
   lines.forEach((line, i) => {
     const where = `${path.relative(ROOT, file)}:${i + 1}`;
     for (const [pattern, note] of OPEN_ANSWERS) {
@@ -61,9 +78,12 @@ for (const file of files) {
       }
     }
     const problems = [];
-    if (/[—–]|&mdash;|&ndash;/.test(line)) problems.push("em or en dash");
+    if (!rel.startsWith("src/lib/") && /[—–]|&mdash;|&ndash;/.test(line)) problems.push("em or en dash");
     const prose = line.replace(/&apos;|&#39;|&rsquo;/g, "'");
     if (NO_WRAP_SHOPPING.test(prose)) problems.push("wrap shopping: wraps are price only");
+    const we = (weLines[i] ?? "").replace(/&apos;|&#39;|&rsquo;/g, "'").replace(/className="[^"]*"/g, "").replace(/\\n/g, " ");
+    if (FIRST_PERSON.test(we)) problems.push('"I", "me" or "my": the business is "we"');
+    for (const [pattern, reason] of REPLACED) if (pattern.test(prose)) problems.push(reason);
     for (const [pattern, reason] of BANNED) if (pattern.test(prose)) problems.push(reason);
     if (!problems.length) return;
     if (ALLOWED.some(([piece]) => line.includes(piece))) return;

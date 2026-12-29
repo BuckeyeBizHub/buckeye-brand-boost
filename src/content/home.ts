@@ -13,7 +13,7 @@ const DIY = (name: string) => `/photos/diy/${name}.webp`;
 const each = (key: PriceKey) => `from $${PRICES[key].from} each`;
 const pair = (key: PriceKey) => `pair ${from(key)}`;
 
-export const HERO_LINES = ["Your name on it,", "done right or", "I redo it free."];
+export const HERO_LINES = ["Your name on it,", "done right or", "we redo it free."];
 
 // ---------------------------------------------------------------- the eight choices
 
@@ -45,8 +45,8 @@ export interface Choice {
   others: OtherWay[];
 }
 
-const RECUT = "Mess one up? I cut you another one free.";
-const REDO = "Doesn't match the proof you approved? I redo it free.";
+const RECUT = "Mess one up putting it on? We cut that one decal again free, once per kit.";
+const REDO = "If it doesn't match the proof you approved, we redo it free.";
 const KITS_PAGE = "/diy-decal-kits";
 const GET = "get a price";
 const CLOSE_UP = { viewBox: "0 0 1200 800", width: 1200, height: 800 };
@@ -56,7 +56,7 @@ export const CHOICES: Choice[] = [
     id: "truck",
     tile: "Truck or van",
     img: DIY("a1"),
-    cy: 452,
+    cy: 425,
     viewWidth: 1402,
     title: "Put them on yourself.",
     steps: ["Clean the door and tape the decal up.", "Peel the backing and press it down.", "Pull off the clear tape."],
@@ -69,16 +69,16 @@ export const CHOICES: Choice[] = [
     },
     others: [
       { href: "/fleet-wraps", name: "Running a few trucks?", text: "Same layout on every one, with a numbered bag for each truck.", price: `5 trucks ${from("kit-fleet-5")}` },
-      { href: ASK, name: "Have it installed", text: "One truck, around Columbus. I bring the tools.", price: from("door-lettering") },
+      { href: ASK, name: "Have it installed", text: "One truck, around Columbus. We bring the tools.", price: from("door-lettering") },
       { href: "/car-magnets", name: "Leased or personal truck?", text: "Car magnets, cut to your logo if you want. Steel doors only, so try a fridge magnet first.", price: pair("car-magnets") },
-      { href: "/vehicle-wraps", name: "Want a full wrap?", text: "Send me photos. I'll price it.", price: GET },
+      { href: "/vehicle-wraps", name: "Want a full wrap?", text: "Send us photos. We'll price it.", price: GET },
     ],
   },
   {
     id: "door",
     tile: "Door or window",
     img: DIY("glass"),
-    cy: 270,
+    cy: 222,
     title: "Glass is the easiest place to start.",
     steps: ["Scrape off the old letters.", "Tape up the new ones and press them flat.", "Pull off the clear tape."],
     note: "The scraper and squeegee are in the box.",
@@ -86,7 +86,7 @@ export const CHOICES: Choice[] = [
     button: { label: `Shop door kits ${from("kit-shop-door")}`, href: KITS_PAGE },
     photo: { src: PHOTO("sd"), alt: "White store hours going on a bakery door by hand" },
     others: [
-      { href: ASK, name: "Have it installed", text: "One shop door, around Columbus. I bring the tools.", price: from("window-lettering") },
+      { href: ASK, name: "Have it installed", text: "One shop door, around Columbus. We bring the tools.", price: from("window-lettering") },
       { href: KITS_PAGE, name: "Only the hours changed?", text: "One decal, letters already lined up. Use the tools you have.", price: from("kit-new-hours") },
     ],
   },
@@ -94,7 +94,7 @@ export const CHOICES: Choice[] = [
     id: "banner",
     tile: "Banner",
     img: DIY("banner"),
-    cy: 360,
+    cy: 300,
     title: "Hang it yourself.",
     steps: ["Unroll it where you want it.", "Zip-tie the corners first, then the middle.", "Pull it tight."],
     note: "It comes hemmed, with grommets.",
@@ -105,7 +105,7 @@ export const CHOICES: Choice[] = [
       { href: "/banners-and-flags", name: "Windy fence?", text: "Mesh banners let the wind through.", price: GET },
       { href: "/banners-and-flags", name: "Want to be seen from the road?", text: "Feather flags for the curb.", price: GET },
       { href: "/trade-show-displays", name: "Need it to stand up?", text: "A retractable banner, 33 x 81, with the stand.", price: from("retractable-banner") },
-      { href: ASK, name: "Hanging it on a building?", text: "Send me a photo of the wall and the size.", price: GET },
+      { href: ASK, name: "Hanging it on a building?", text: "Send us a photo of the wall and the size.", price: GET },
     ],
   },
   {
@@ -128,7 +128,7 @@ export const CHOICES: Choice[] = [
     id: "yard-sign",
     tile: "Yard sign",
     img: DIY("yard"),
-    cy: 315,
+    cy: 290,
     title: "Push it in yourself.",
     steps: ["Slide the sign on the stake.", "Push the stake in the lawn.", "Pull it when the job's done."],
     note: "The stakes are included.",
@@ -136,7 +136,7 @@ export const CHOICES: Choice[] = [
     button: { label: `10 yard signs ${from("yard-signs")}`, href: "/yard-signs-and-signage" },
     photo: { src: DIY("yardh"), alt: "A person in work gloves pushing a yard sign into a lawn", art: "yardHand", ...CLOSE_UP },
     others: [
-      { href: ASK, name: "Hanging it on a fence?", text: "Ask me for grommets when you send the job.", price: GET },
+      { href: ASK, name: "Hanging it on a fence?", text: "Ask us for grommets when you send the job.", price: GET },
       { href: "/aluminum-signs", name: "Want it to stay up?", text: "A 12 x 18 aluminum sign.", price: from("aluminum-sign") },
     ],
   },
@@ -144,37 +144,37 @@ export const CHOICES: Choice[] = [
     id: "print",
     tile: "Cards and forms",
     img: DIY("card"),
-    cy: 362,
-    title: "Got an old work order? Send me a photo.",
-    steps: ["Take a picture of the form you use now.", "I rebuild it with your logo.", "You approve the proof, then I print it."],
+    cy: 310,
+    title: "Got an old work order? Send us a photo.",
+    steps: ["Take a picture of the form you use now.", "We rebuild it with your logo.", "You approve the proof, then we print it."],
     note: "2, 3 or 4 parts. Loose sets, pads or books, numbered if you want.",
     promise: REDO,
     button: { label: "Get a price on forms", href: ASK },
     photo: { src: DIY("form"), alt: "A hand signing a three-part work order pad on a truck tailgate", art: "form", ...CLOSE_UP },
     others: [
       { href: "/business-cards-printing", name: "Business cards", text: "Your name, number and logo.", price: `500 ${from("business-cards")}` },
-      { href: "/business-printing", name: "Flyers, postcards, door hangers", text: "If it goes on paper, I print it.", price: "see the list" },
+      { href: "/business-printing", name: "Flyers, postcards, door hangers", text: "If it goes on paper, we print it.", price: "see the list" },
     ],
   },
   {
     id: "shirt",
     tile: "Shirt",
     img: DIY("shirt"),
-    cy: 290,
+    cy: 262,
     title: "The only thing you put on is the shirt.",
     steps: [],
     promise: REDO,
     others: [
       { href: "/custom-t-shirts", name: "Printed tees", text: "24 or more.", price: each("screen-printed-tees") },
       { href: "/custom-polos", name: "Stitched polos", text: "12 or more.", price: each("embroidered-polos") },
-      { href: ASK, name: "Hoodies and hats", text: "Tell me how many and I'll price them.", price: GET },
+      { href: ASK, name: "Hoodies and hats", text: "Tell us how many and we'll price them.", price: GET },
     ],
   },
   {
     id: "label",
     tile: "Label",
     img: DIY("heater"),
-    cy: 300,
+    cy: 284,
     title: "When it breaks, your number's on it.",
     steps: ["Wipe the spot clean.", "Peel one off the roll.", "Press it down."],
     note: "White plastic film with a clear coat, so it can get wet.",
@@ -192,9 +192,9 @@ export const CHOICES: Choice[] = [
 
 /** David is confirming this wording and its limits. Don't change it without his word. */
 export const PROMISES: [string, string][] = [
-  ["Anything I make for you:", "if it doesn't match the proof you approved, I redo it free."],
-  ["DIY kits:", "mess one up putting it on, and I cut you one replacement free."],
-  ["Reorders:", "I keep your file, so the next one matches the first one."],
+  ["Anything we make for you:", "If it doesn't match the proof you approved, we redo it free."],
+  ["DIY kits:", "Mess one up putting it on? We cut that one decal again free, once per kit."],
+  ["Reorders:", "We keep your file, so the next one matches the first one."],
 ];
 
 // ---------------------------------------------------------------- everything, with prices
@@ -212,13 +212,13 @@ export const PRINT_LIST: { href: string; name: string; note: string }[] = [
   { href: "/decals-and-stickers", name: "Decals and stickers", note: `100 ${from("vinyl-decals")}` },
   { href: "/custom-labels", name: "Labels on a roll", note: `1,000 ${from("roll-labels")}` },
   { href: "/car-magnets", name: "Car magnets", note: pair("car-magnets") },
-  { href: ASK, name: "Logo and layout design", note: GET },
+  { href: ASK, name: "Logo design", note: GET },
   { href: "/window-graphics", name: "Window lettering", note: `kits ${from("kit-shop-door")}` },
   { href: "/services", name: "Everything else", note: "see the list" },
 ];
 
 export const SEND_STEPS: [string, string][] = [
   ["Send it.", "A logo, an old form, a sketch, or a photo of the door."],
-  ["Approve the proof.", "I lay it out. You tell me what to fix."],
+  ["Approve the proof.", "We lay it out. You tell us what to fix."],
   ["It ships to you.", "Ready to hang, hand out or put on."],
 ];

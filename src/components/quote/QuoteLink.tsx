@@ -10,7 +10,7 @@ export default function QuoteLink({ fallback }: { fallback: string }) {
     <div id="qf">
       <p id="qm">Price back within 24 hours. Nothing prints until you approve the proof.</p>
       <Link className="bt" href={pick ? quoteHref(pick.product) : fallback}>
-        Get my price
+        Get a price
       </Link>
     </div>
   );

@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { PLACEHOLDER_NAME as SLIDER_PLACEHOLDER } from "./name-art";
+import NameArt from "./NameArt";
+import { NAME_MAX, PLACEHOLDER_NAME as SLIDER_PLACEHOLDER, SAMPLE_NOTE } from "./name-art";
 import { useTypedName } from "./useTypedName";
 import { SLIDER_FRAMES, SLIDER_START, SLIDER_STEPS } from "@/content/diy-kits";
 
@@ -18,7 +19,6 @@ export default function TruckSlider() {
   const [label, setLabel] = useState("Drag to put it on");
   const [name, setName] = useTypedName();
   const [phone, setPhone] = useState(false);
-  const nameRef = useRef<SVGTextElement>(null);
   const timer = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
   const touched = useRef(false);
 
@@ -35,23 +35,6 @@ export default function TruckSlider() {
     mq.addEventListener("change", on);
     return () => mq.removeEventListener("change", on);
   }, []);
-
-  // Fit the name to the door, now and again once the font is in.
-  useEffect(() => {
-    let alive = true;
-    const fit = () => {
-      const n = nameRef.current;
-      if (!alive || !n) return;
-      n.setAttribute("font-size", "44");
-      const w = n.getBBox().width;
-      n.setAttribute("font-size", String(Math.min(58, (44 * 405) / (w || 1))));
-    };
-    fit();
-    document.fonts.ready.then(fit);
-    return () => {
-      alive = false;
-    };
-  }, [name]);
 
   // Play once.
   useEffect(() => {
@@ -99,12 +82,7 @@ export default function TruckSlider() {
             <image key={src} className={k === step ? "fr on" : "fr"} href={src} width="1700" height="730" />
           ))}
           <g id="art" className={step === LAST ? "on" : undefined}>
-            <text ref={nameRef} x="701" y="418" textAnchor="middle" fontSize="40">
-              {name.trim() || SLIDER_PLACEHOLDER}
-            </text>
-            <text x="701" y="463" textAnchor="middle" fontSize="44">
-              614-555-0134
-            </text>
+            <NameArt art="truck" name={name} />
           </g>
         </svg>
       </div>
@@ -115,7 +93,7 @@ export default function TruckSlider() {
             <input
               type="text"
               id="nm"
-              maxLength={26}
+              maxLength={NAME_MAX}
               autoComplete="off"
               placeholder={SLIDER_PLACEHOLDER}
               value={name}
@@ -124,6 +102,7 @@ export default function TruckSlider() {
                 go(LAST);
               }}
             />
+            <small className="sn">{SAMPLE_NOTE}</small>
           </label>
           <label>
             <span id="sl">{label}</span>

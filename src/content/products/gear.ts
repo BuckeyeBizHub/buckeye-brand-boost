@@ -8,9 +8,9 @@ export const GEAR_PAGES: ProductPage[] = [
     navLabel: "Promotional products",
     blurb: "Drinkware, pens, bags and client gifts with your logo.",
     metaTitle: "Promotional Products and Client Gifts in Columbus, Ohio",
-    metaDescription: "Promotional products for Columbus and Central Ohio businesses: tumblers, pens, bags and client gifts with your logo. Tell me the headcount and the budget.",
+    metaDescription: "Promotional products for Columbus and Central Ohio businesses: tumblers, pens, bags and client gifts with your logo. Tell us the headcount and the budget.",
     h1: "Promotional products for Columbus businesses",
-    lede: "What's the event, and who gets one? I'll send a short list instead of a 400-page catalog.",
+    lede: "What's the event, and who gets one? We'll send a short list instead of a 400-page catalog.",
     layout: "label",
     hero: {
       src: "/assets/branded-drinkware-tumblers.jpg",
@@ -67,34 +67,34 @@ export const GEAR_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "What promotional products actually get used?",
-        body: "The best promo item is one people use every week. A good tumbler gets filled every morning. A decent pen lives in a truck console for a year. A cheap gadget nobody needs goes straight in the junk drawer, and your logo goes with it.\n\nMatch the item to the person. Contractors keep koozies, hats and tape measures. Office staff keep drinkware, notebooks and phone stands. Families at a community event grab totes and water bottles.\n\nSpend more per piece on the people who send you work, and less per piece on the crowd at a home show. Tell me who it's for and what you want to spend, and I'll pull a short list that fits.",
+        body: "The best promo item is one people use every week. A good tumbler gets filled every morning. A decent pen lives in a truck console for a year. A cheap gadget nobody needs goes straight in the junk drawer, and your logo goes with it.\n\nMatch the item to the person. Contractors keep koozies, hats and tape measures. Office staff keep drinkware, notebooks and phone stands. Families at a community event grab totes and water bottles.\n\nSpend more per piece on the people who send you work, and less per piece on the crowd at a home show. Tell us who it's for and what you want to spend, and we'll pull a short list that fits.",
       },
       {
         heading: "Trade show giveaways in Central Ohio",
-        body: "Home shows, job fairs, chamber events, school fundraisers and 5Ks all run on giveaways. Plan for the crowd: plenty of low-cost pieces for the table, plus a few better items for the people who stop and talk to you.\n\nMost promo items are made to order, and some take longer than others. Tell me the date up front.",
+        body: "Home shows, job fairs, chamber events, school fundraisers and 5Ks all run on giveaways. Plan for the crowd: plenty of low-cost pieces for the table, plus a few better items for the people who stop and talk to you.\n\nMost promo items are made to order, and some take longer than others. Tell us the date up front.",
       },
       {
-        heading: "One person to deal with",
-        body: "You tell me the occasion, the quantity and the budget. I come back with a few options and a price within 24 hours, then a proof of your logo on the item. Nothing gets made until you approve it. First order? Design and setup are free.\n\nMinimums vary by item, and I'll tell you each one up front.",
+        heading: "One team from the proof to the delivery",
+        body: "You tell us the occasion, the quantity and the budget. We come back with a few options and a price within 24 hours, then a proof of your logo on the item. Nothing gets made until you approve it. Layout and setup are free on your first order. Logo design is priced separately.\n\nMinimums vary by item, and we'll tell you each one up front.",
       },
     ],
     send: ["The event and the date", "How many people", "Budget per person", "Your logo"],
     faqs: [
       {
         q: "What is the minimum order for promotional products?",
-        a: "It depends on the item. Some products start small and some need bigger runs. I'll tell you the minimum for each item before you commit.",
+        a: "It depends on the item. Some products start small and some need bigger runs. We'll tell you the minimum for each item before you commit.",
       },
       {
         q: "How much do promotional products cost?",
-        a: "It depends on the item, the quantity and how your logo goes on. Pens and small giveaways cost little per piece. Drinkware, bags and apparel cost more. Tell me your budget and I'll find items that fit it.",
+        a: "It depends on the item, the quantity and how your logo goes on. Pens and small giveaways cost little per piece. Drinkware, bags and apparel cost more. Tell us your budget and we'll find items that fit it.",
       },
       {
         q: "How long do promotional products take?",
-        a: "Most items are made to order, so timing varies by product. Your quote comes back within 24 hours with a date. If you have an event, tell me the date up front.",
+        a: "Most items are made to order, so timing varies by product. Your quote comes back within 24 hours with a date. If you have an event, tell us the date up front.",
       },
       {
-        q: "What file do you need for my logo?",
-        a: "A vector file (AI, EPS or PDF) works best. A clear, high-resolution PNG works for a lot of items. If all you have is a fuzzy JPG, send it and I'll tell you what can be done.",
+        q: "What kind of logo file do you need?",
+        a: "A vector file (AI, EPS or PDF) works best. A clear, high-resolution PNG works for a lot of items. If all you have is a fuzzy JPG, send it and we'll tell you what can be done.",
       },
     ],
     also: "Setting up a booth too? See [trade show displays](/trade-show-displays).",
@@ -109,7 +109,7 @@ export const GEAR_PAGES: ProductPage[] = [
     metaTitle: "Custom Boxes, Mailers and Packaging in Columbus, Ohio",
     metaDescription: "Custom packaging for Columbus small businesses: mailer boxes, product boxes, pouches, sleeves and printed tape. Start with a label on a plain box.",
     h1: "Custom boxes and packaging for Columbus businesses",
-    lede: "Send me what goes in the box. Start with a sticker on a plain one, and print the box when the orders pick up.",
+    lede: "Send us what goes in the box. Start with a sticker on a plain one, and print the box when the orders pick up.",
     layout: "label",
     hero: {
       src: "/assets/branded-mailer-box.jpg",
@@ -153,12 +153,12 @@ export const GEAR_PAGES: ProductPage[] = [
       steps: [
         ["Label a stock box", "See how it ships and how it sells."],
         ["Add a sleeve or tape", "Your name on every box that leaves the shop."],
-        ["Print the box", "When the numbers make sense. I'll tell you when."],
+        ["Print the box", "When the numbers make sense. We'll tell you when."],
       ],
     },
     choose: {
       title: "Which type of packaging fits your product?",
-      body: "Start with what the package has to do. Ship across the country? A corrugated mailer box. Sit on a retail shelf? A folding carton, or a pouch that stands up on its own. Hang on a hook? A hang tag or a header card.\n\nThen think about what's inside. Coffee, snacks and treats do well in resealable pouches. Candles, soap and cosmetics look good in a printed box. Baked goods in plain bags get a clean upgrade from a bag topper or a sticker seal.\n\nSend me a photo of your product, its size and how you sell it. I'll suggest two or three options at different price points so you can pick.",
+      body: "Start with what the package has to do. Ship across the country? A corrugated mailer box. Sit on a retail shelf? A folding carton, or a pouch that stands up on its own. Hang on a hook? A hang tag or a header card.\n\nThen think about what's inside. Coffee, snacks and treats do well in resealable pouches. Candles, soap and cosmetics look good in a printed box. Baked goods in plain bags get a clean upgrade from a bag topper or a sticker seal.\n\nSend us a photo of your product, its size and how you sell it. We'll suggest two or three options at different price points so you can pick.",
       rows: [
         ["It goes in the mail", "A corrugated mailer"],
         ["It sits on a shelf", "A folding carton"],
@@ -171,11 +171,11 @@ export const GEAR_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much do custom boxes cost?",
-        a: "It depends on the box style, size, material, print coverage and quantity. The price per box drops a lot as quantity goes up. Send me the size and how many you need and you'll have a number within 24 hours.",
+        a: "It depends on the box style, size, material, print coverage and quantity. The price per box drops a lot as quantity goes up. Send us the size and how many you need and you'll have a number within 24 hours.",
       },
       {
         q: "What's the minimum order for custom packaging?",
-        a: "It varies by item. I'll tell you the minimum for the box, pouch or tag you pick. If a printed box minimum is too high to start, labels on stock boxes are a good first step.",
+        a: "It varies by item. We'll tell you the minimum for the box, pouch or tag you pick. If a printed box minimum is too high to start, labels on stock boxes are a good first step.",
       },
       {
         q: "What's the difference between a mailer box and a product box?",
@@ -186,12 +186,12 @@ export const GEAR_PAGES: ProductPage[] = [
         a: "Yes. You can print the whole pouch, or put a custom label on a stock pouch. A label on a stock pouch is the low-cost way to start.",
       },
       {
-        q: "Can my packaging match my labels?",
-        a: "Yes. I handle labels and packaging together so the colors, fonts and logo line up. You approve a proof for each piece.",
+        q: "Can packaging match the labels?",
+        a: "Yes. We handle labels and packaging together so the colors, fonts and logo line up. You approve a proof for each piece.",
       },
       {
         q: "Do you help design packaging?",
-        a: "Yes. Send your logo, your product info and anything that has to be on the package, and it gets laid out for the box, pouch or tag. First order? Design and setup are free.",
+        a: "Yes. Send your logo, your product info and anything that has to be on the package, and it gets laid out for the box, pouch or tag. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "The label on it matters most. See [labels and service stickers](/custom-labels).",
@@ -273,7 +273,7 @@ export const GEAR_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Paper, strings and fasteners",
-      body: "Hang tags print on thick cardstock, so they stay flat and don't bend on the rack. Kraft looks natural and handmade. White makes colors bright. Black looks premium with white or metallic ink. If you write prices by hand, pick an uncoated paper. Pens smear on a glossy coating.\n\nThen pick how the tag attaches. String or twine for gifts and candles. A thin ribbon for something dressier. A plastic fastener or a safety pin for clothing. Tell me what the product is and I'll suggest the match.",
+      body: "Hang tags print on thick cardstock, so they stay flat and don't bend on the rack. Kraft looks natural and handmade. White makes colors bright. Black looks premium with white or metallic ink. If you write prices by hand, pick an uncoated paper. Pens smear on a glossy coating.\n\nThen pick how the tag attaches. String or twine for gifts and candles. A thin ribbon for something dressier. A plastic fastener or a safety pin for clothing. Tell us what the product is and we'll suggest the match.",
       rows: [
         ["You write the price by hand", "Uncoated paper"],
         ["Handmade look", "Kraft"],
@@ -284,7 +284,7 @@ export const GEAR_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "What goes on a hang tag",
-        body: "Keep the front simple: your logo and your name, big enough to read from a step away. That's what people see on the rack or the shelf.\n\nThe back does the work. Use it for one line about the product, care instructions, your website or a QR code, and the price if you print it. A folded tag gives you more room when you need it, like for ingredients or a short story about how it's made.\n\nSend me what you want on each side and I'll lay it out. You see a proof before anything prints.",
+        body: "Keep the front simple: your logo and your name, big enough to read from a step away. That's what people see on the rack or the shelf.\n\nThe back does the work. Use it for one line about the product, care instructions, your website or a QR code, and the price if you print it. A folded tag gives you more room when you need it, like for ingredients or a short story about how it's made.\n\nSend us what you want on each side and we'll lay it out. You see a proof before anything prints.",
         image: {
           src: "/assets/hang-tags-back-side.jpg",
           alt: "Two cream hang tags side by side, one showing a red logo on the front and one showing short text and a QR code on the back",
@@ -295,18 +295,18 @@ export const GEAR_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much do custom hang tags cost?",
-        a: "It depends on the size, paper, shape, finish and quantity. The price per tag drops as the quantity goes up. Send me what you need and you'll have a quote within 24 hours.",
+        a: "It depends on the size, paper, shape, finish and quantity. The price per tag drops as the quantity goes up. Send us what you need and you'll have a quote within 24 hours.",
       },
       {
         q: "Do the tags come with string?",
-        a: "Tell me how you want them attached: string, twine, ribbon, a safety pin or a plastic fastener. I'll include it in the quote, or you can attach your own.",
+        a: "Tell us how you want them attached: string, twine, ribbon, a safety pin or a plastic fastener. We'll include it in the quote, or you can attach your own.",
       },
       {
-        q: "Can I write prices on the tag by hand?",
+        q: "Can prices go on the tag by hand?",
         a: "Yes. Pick an uncoated paper and a pen writes on it like regular paper. Glossy coatings look great but make ink smear.",
       },
       {
-        q: "Can you design my hang tags?",
+        q: "Do you design hang tags?",
         a: "Yes. Send your logo and what you want on the front and back. You'll see and approve a proof before anything prints.",
       },
     ],
@@ -335,7 +335,7 @@ export const GEAR_PAGES: ProductPage[] = [
         detail: "The new name on both doors. Your crew puts it on when the truck is parked.",
         image: {
           src: "/photos/diy/truck.jpg",
-          alt: "A white work truck with red lettering on the door",
+          alt: "A white work truck with the North Fork Plumbing logo and phone number on the door",
         },
         href: "/diy-decal-kits",
       },
@@ -401,7 +401,7 @@ export const GEAR_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "Why do it all at once?",
-        body: "Doing it in pieces confuses people. The new logo is on the cards, the trucks still carry the old one, and customers wonder if they're dealing with the same company.\n\nOne set of files, one set of colors and one set of fonts fixes that. I keep them after launch, so the next truck and the next hire's shirt match.",
+        body: "Doing it in pieces confuses people. The new logo is on the cards, the trucks still carry the old one, and customers wonder if they're dealing with the same company.\n\nOne set of files, one set of colors and one set of fonts fixes that. We keep them after launch, so the next truck and the next hire's shirt match.",
       },
       {
         heading: "Opening a second location?",
@@ -417,19 +417,19 @@ export const GEAR_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "What is included in a rebrand kit?",
-        a: "Whatever carries your name. Most start with truck decals, business cards, yard signs, work orders and shirts. You pick the pieces, and I price them as one job.",
+        a: "Whatever carries your name. Most start with truck decals, business cards, yard signs, work orders and shirts. You pick the pieces, and we price them as one job.",
       },
       {
         q: "How long does a full rebrand take?",
         a: "It depends on how many pieces and how many vehicles. Your quote comes back within 24 hours with a date for each piece. Vehicle work gets scheduled around the days you can spare a truck.",
       },
       {
-        q: "Can I rebrand in phases?",
-        a: "Yes. Change the most visible pieces first, like signs, trucks and cards, and add the rest as the budget allows. I keep your files, so later pieces match.",
+        q: "Can a rebrand happen in phases?",
+        a: "Yes. Change the most visible pieces first, like signs, trucks and cards, and add the rest as the budget allows. We keep your files, so later pieces match.",
       },
       {
         q: "Do you help with the design?",
-        a: "Yes. Send your new logo and I'll lay it out on every piece, from the business card to the van door. You approve a proof of each one. First order? Design and setup are free.",
+        a: "Yes. Send your new logo and we'll lay it out on every piece, from the business card to the van door. You approve a proof of each one. Layout and setup are free on your first order. Logo design is priced separately.",
       },
       {
         q: "Is it cheaper to rebrand everything at once?",
@@ -507,7 +507,7 @@ export const GEAR_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "A coaster is the cheapest ad in the bar",
-        body: "A coaster sits in front of a customer for the whole drink. They read it, flip it and play with it. Some go home in a pocket.\n\nThat's why breweries and distributors print them. I ran a brewery and restaurants before this, and a coaster is one of the cheapest places a bar can put its name.\n\nPut something on the back worth reading: a happy hour, a trivia night, a QR code for the beer list or a reason to come back.",
+        body: "A coaster sits in front of a customer for the whole drink. They read it, flip it and play with it. Some go home in a pocket.\n\nThat's why breweries and distributors print them. David ran a brewery and restaurants before this, and a coaster is one of the cheapest places a bar can put its name.\n\nPut something on the back worth reading: a happy hour, a trivia night, a QR code for the beer list or a reason to come back.",
       },
       {
         heading: "Sizes and board",
@@ -515,7 +515,7 @@ export const GEAR_PAGES: ProductPage[] = [
       },
       {
         heading: "Ordering for a bar or an event",
-        body: "For a bar, order enough to keep a stack at every station and set a reorder point. Coasters walk out the door, and that's the point.\n\nFor an event, order enough for every table and the bar. Add the date and a sponsor logo if someone else is paying for them.\n\nSend me your logo and what you want on the back. I'll lay it out, and you approve a proof before anything prints.",
+        body: "For a bar, order enough to keep a stack at every station and set a reorder point. Coasters walk out the door, and that's the point.\n\nFor an event, order enough for every table and the bar. Add the date and a sponsor logo if someone else is paying for them.\n\nSend us your logo and what you want on the back. We'll lay it out, and you approve a proof before anything prints.",
       },
     ],
     send: ["Round or square", "How many", "What's on the back", "Your logo"],
@@ -538,11 +538,11 @@ export const GEAR_PAGES: ProductPage[] = [
       },
       {
         q: "How much do custom coasters cost?",
-        a: "It depends on the size, the board and the quantity. Tell me how many you need and I'll send a quote.",
+        a: "It depends on the size, the board and the quantity. Tell us how many you need and we'll send a quote.",
       },
       {
         q: "Can you design the coasters?",
-        a: "Yes. Send your logo and what you want on them, and you'll get a proof to approve. First order? Design and setup are free.",
+        a: "Yes. Send your logo and what you want on them, and you'll get a proof to approve. Layout and setup are free on your first order. Logo design is priced separately.",
       },
     ],
     also: "Match them to your [menus and table tents](/menus-and-table-tents).",

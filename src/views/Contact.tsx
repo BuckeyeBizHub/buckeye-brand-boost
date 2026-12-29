@@ -11,7 +11,7 @@ import ContactQuoteForm from "./ContactQuoteForm";
 
 const PHOTOS: [string, string][] = [
   ["Truck or shop door", "Straight on, from a few steps back."],
-  ["Old form or card", "Flat on a table. I just need to read it."],
+  ["Old form or card", "Flat on a table. We just need to read it."],
   ["Fence, wall or booth", "The whole spot, with something in it for size."],
 ];
 
@@ -30,9 +30,9 @@ export default function Contact() {
           <Crumbs items={[{ name: "Home", href: "/" }, { name: "Contact" }]} />
           <h1 className="text-[clamp(2.7rem,6.4vw,5.2rem)]">Get a price.</h1>
           <p className="mt-6 max-w-[40ch] text-[1.2rem] leading-relaxed text-body">
-            Tell me what you need. I&apos;ll have a price back to you within 24 hours, every fee up front.
+            Tell us what you need. We&apos;ll have a price back to you within 24 hours, every fee up front.
           </p>
-          <p className="mt-3 font-semibold">First order? Design and setup are free.</p>
+          <p className="mt-3 font-semibold">Layout and setup are free on your first order. Logo design is priced separately.</p>
 
           <div className="mt-8 hidden lg:block">
             <SendAPhoto />
@@ -69,7 +69,7 @@ export default function Contact() {
             className="aspect-[4/3] w-full object-cover object-[50%_12%]"
           />
           <div>
-            <h2 className="text-[clamp(1.95rem,3.9vw,3.1rem)]">I answer these myself.</h2>
+            <h2 className="text-[clamp(1.95rem,3.9vw,3.1rem)]">Talk to us.</h2>
             <dl className="mt-7 border-b-[3px] border-ink text-[1.12rem]">
               <div className="grid grid-cols-[6.5rem_1fr] border-t-[3px] border-ink py-3.5">
                 <dt>Call or text</dt>
