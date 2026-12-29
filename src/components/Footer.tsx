@@ -3,7 +3,6 @@ import { CATALOG, INDUSTRIES, catalogItem, productsInGroup } from "@/content/cat
 
 const logo = "/assets/buckeye-logo-256.png";
 
-// Kept in the footer: the main menu only has four links.
 const company = [
   { label: "Industries", href: "/industries" },
   { label: "Pricing", href: "/pricing" },

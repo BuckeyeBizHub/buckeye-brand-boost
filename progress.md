@@ -11,12 +11,21 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #61).
+The site update is live (2026-12-29, PRs #58 to #63).
 
 ## Outputs
 
-- 2026-12-29 (windows and magnets): draft PR #63, branch claude/window-and-magnet-pages.
-  Not published. Waiting on David's PUBLISH.
+- 2026-12-29 (header menus): draft PR, branch claude/header-menus. Not published.
+  Waiting on David's PUBLISH.
+  - David's header-update.patch, applied as is on top of PR #63. Menus: Decals,
+    Signs, Printing, Shirts, then Prices and About (under More on narrow screens).
+  - Links come from catalog.ts, so window perf and window clings are in it already.
+    The menu is src/content/menu.ts. priceHref in quote.ts picks the form for
+    "Get a price" in the header and the phone bar.
+  - Checked at 320, 390, 768, 1024 and 1360: click, Escape, click outside, new page,
+    keyboard only, scrolling on a small phone, and where "Get a price" goes.
+- 2026-12-29 (windows and magnets): PR #63. Published on David's word. Live check:
+  105 pages load, new prices show, Basic reaches the contact page and Fillout.
   - New pages: /window-perf (truck back glass and storefronts) and /window-clings
     (sales, restaurants, holidays). Copy lives in src/content/products/windows.ts.
     Restaurants and shops are sections and links, not their own pages: too few
@@ -37,7 +46,7 @@ The site update is live (2026-12-29, PRs #58 to #61).
   - Basic and Deluxe truck doors (David, Dec 29): Basic is a printed pair, 24 x 12,
     no tools, from $50. Deluxe is the $99 kit, renamed. No free recut on Basic.
   - Car magnets now include shipping: $49, $59 and $75 a pair (was $35 plus shipping).
-  - Waiting on David: golf carts, boat numbers, large trailer decals, and his PUBLISH. The
+  - Waiting on David: golf carts, boat numbers, large trailer decals. The
     decals are made by whichever shop fits the job, so no film is named and there
     is still no number of years on the site.
 - 2026-12-29 (analytics): PR #62, from another session. Merged to main

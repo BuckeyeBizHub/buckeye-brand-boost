@@ -88,3 +88,9 @@ export function describePage(source: string): string | null {
 /** Biggest photo or file the form takes. */
 export const MAX_FILE_MB = 25;
 export const FILE_ACCEPT = "image/*,.pdf,.ai,.eps,.svg";
+
+/** Where "Get a price" goes from any page, with the right product already picked. */
+export function priceHref(pathname: string) {
+  const slug = pathname.slice(1);
+  return pathname === "/" ? "/#quote" : isProductPage(slug) ? quoteHrefFor(slug) : "/contact";
+}

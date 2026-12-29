@@ -2,13 +2,12 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Phone } from "lucide-react";
-import { isProductPage, quoteHrefFor } from "@/content/quote";
+import { priceHref } from "@/content/quote";
 
 export default function MobileCTABar() {
   const pathname = usePathname();
   if (pathname === "/contact") return null;
-  const slug = pathname?.slice(1) ?? "";
-  const href = pathname === "/" ? "/#quote" : isProductPage(slug) ? quoteHrefFor(slug) : "/contact";
+  const href = priceHref(pathname ?? "/");
   return (
     <div
       className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-paper lg:hidden"
