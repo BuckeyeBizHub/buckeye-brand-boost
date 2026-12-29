@@ -7,7 +7,7 @@
 // East Main Bakery are made up. Never describe them as customers or real jobs.
 
 import { PRICES, type PriceKey } from "./prices";
-import { describePage, quoteHref, type QuoteProduct } from "./quote";
+import { describePage, VEHICLES, vehicleFrom, quoteHref, type QuoteProduct } from "./quote";
 
 /** "from $99" for a price key. */
 export const from = (key: PriceKey) => `from $${PRICES[key].from.toLocaleString("en-US")}`;
@@ -303,6 +303,8 @@ const KIT_WORDS: Record<KitPick, string> = {
  */
 export function describeSource(source: string | null): string | null {
   if (!source) return null;
+  const vehicle = vehicleFrom(source);
+  if (vehicle) return `${VEHICLES[vehicle].name} decals`;
   const page = describePage(source);
   if (page) return page;
   const kit = source.match(/^diy-([a-z-]+)-(?:home|kits|wraps|fleet)$/);

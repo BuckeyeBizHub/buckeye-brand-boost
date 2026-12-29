@@ -6,7 +6,10 @@ import { SITE_URL } from "@/lib/structured-data";
 
 export const BUSINESS_ID = `${SITE_URL}/#localbusiness`;
 
-const AREA = ["Columbus", "Dublin", "Westerville", "Gahanna", "Hilliard", "Grove City", "Delaware", "Newark", "Mount Vernon"].map(
+/** Metro Columbus only (David, Dec 29, 2026). The same list goes in the site-wide record in layout.tsx. */
+export const METRO = ["Columbus", "Dublin", "Westerville", "Gahanna", "Hilliard", "Grove City"];
+
+const AREA = METRO.map(
   (name) => ({ "@type": "City", name, containedInPlace: { "@type": "State", name: "Ohio" } }),
 );
 

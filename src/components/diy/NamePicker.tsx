@@ -126,6 +126,8 @@ export default function NamePicker() {
             <Details key={`${c.id}-details`} c={c} active={active} load={opened.includes(c.id)} name={name} ride={r} onRide={(id) => {
               stop();
               setRide(id);
+              form?.setProduct("truck");
+              form?.setVehicle(id);
             }} />,
           ];
         })}

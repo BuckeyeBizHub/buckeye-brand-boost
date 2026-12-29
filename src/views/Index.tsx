@@ -8,6 +8,7 @@ import { GoogleRating } from "@/components/site/GoogleRating";
 import NamePicker from "@/components/diy/NamePicker";
 import QuoteForm from "@/components/quote/QuoteForm";
 import { ProductPickProvider } from "@/components/quote/ProductPick";
+import AskLink from "@/components/quote/AskLink";
 import QuoteLink from "@/components/quote/QuoteLink";
 
 /** Home page. Words, prices and pictures come from src/content/home.ts. */
@@ -68,7 +69,7 @@ export default function Index() {
             <ul className="pr">
               {PRINT_LIST.map((x) => (
                 <li key={x.name}>
-                  {x.href.startsWith("#") ? <a href={x.href}>{x.name}</a> : <Link href={x.href}>{x.name}</Link>}
+                  {x.href.startsWith("#") ? <AskLink href={x.href} ask={x.ask}>{x.name}</AskLink> : <Link href={x.href}>{x.name}</Link>}
                   <span>{x.note}</span>
                 </li>
               ))}

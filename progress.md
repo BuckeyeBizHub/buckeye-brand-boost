@@ -15,6 +15,16 @@ The site update is live (2026-12-29, PR #58).
 
 ## Outputs
 
+- 2026-12-29 (after the site update): branch claude/carry-vehicle. NOT
+  published: waits for PUBLISH.
+  - The vehicle picked on the home page goes with the request. It rides in
+    "source" (home-boat), which Fillout and the new form both take. With the new
+    form the email's "need" reads "Boat decals". No Zapier change.
+  - The business details Google reads list metro Columbus only (METRO in
+    src/lib/schema.ts, used by layout.tsx too).
+  - "Logo design is priced separately" sits by the napkin photo.
+  - Waiting on David: does $249 installed include the logo, which vinyl the kits
+    use (then say how long decals last), who checks proofs, real job photos.
 - 2026-12-29 (site update): David's site-update.patch, PR #58.
   Published on his word. Live check: 100 pages load, forwards and /review work.
   - Home: six vehicles to pick from (truck, van, trailer, golf cart, ATV, boat),
