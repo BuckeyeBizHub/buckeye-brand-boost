@@ -276,7 +276,7 @@ export const LABEL_PAGES: ProductPage[] = [
     navLabel: "Truck and van lettering",
     blurb: "Door kits you put on yourself, USDOT numbers, and lettering installed around Columbus.",
     metaTitle: "Truck Lettering and USDOT Numbers, Door Kits From $99",
-    metaDescription: "Truck door lettering kits from $99, with the tools, shipped anywhere in the US. USDOT numbers from $27. Installed around Columbus, Ohio from $249.",
+    metaDescription: "Truck door lettering kits from $99, with the tools, shipped anywhere in the US. Add USDOT numbers to a kit from $27. Installed around Columbus from $249.",
     h1: "Truck and van lettering, as a kit or installed",
     lede: "Your name, number and logo for both doors, already spaced on transfer tape. The tools come in the box. Mess one up putting it on? We cut that one decal again free, once per kit.",
     layout: "decal",
@@ -430,7 +430,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "Do you sell just the USDOT numbers?",
-        a: "Yes. Send us the number and your legal name as they appear on your registration. We'll match the color to your paint so it stands out.",
+        a: "Yes. The $27 price is for adding them to a door kit, so numbers by themselves are priced separately. Send us the number and your legal name as they appear on your registration, and we'll match the color so it stands out.",
       },
     ],
     also: "Got shop glass to letter too? See [door and window kits](/window-graphics). For equipment and hard hats, see [decals and stickers](/decals-and-stickers).",

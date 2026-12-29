@@ -71,7 +71,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     blurb: "Truck and trailer decals, job site signs, work orders and hard hat stickers.",
     metaTitle: "Contractor Truck Decals, Job Site Signs and Work Orders",
     metaDescription:
-      "Truck and trailer decals, job site signs, work orders, hard hat stickers and workwear for contractors. Truck door kits from $99, USDOT from $27.",
+      "Truck and trailer decals, job site signs, work orders, hard hat stickers and workwear for contractors. Truck door kits from $99. Add USDOT from $27.",
     h1: "Truck decals, job site signs and work orders for contractors",
     lede: "You build it for months. Put your name on the truck, the trailer and the fence the whole time.",
     look: "trade",

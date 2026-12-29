@@ -42,6 +42,11 @@ const PERMANENT_REDIRECTS: [string, string][] = [
   ["/brochures", "/flyers-and-brochures"],
   // Old quote link from the WordPress blog.
   ["/quote", "/contact"],
+  // Dead addresses people still land on (Analytics, Dec 29, 2026).
+  ["/contact-us", "/contact"],
+  ["/pages/contact", "/contact"],
+  ["/pages/contact-us", "/contact"],
+  ["/products", "/services"],
   // Dead old printing and folder URLs, sent to the closest live page.
   ["/business-printing-columbus", "/business-printing"],
   ["/custom-printing-columbus", "/business-printing"],

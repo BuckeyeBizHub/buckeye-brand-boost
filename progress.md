@@ -11,12 +11,22 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #63).
+The site update is live (2026-12-29, PRs #58 to #64).
 
 ## Outputs
 
-- 2026-12-29 (header menus): draft PR, branch claude/header-menus. Not published.
+- 2026-12-29 (small fixes): draft PR, branch claude/small-fixes. Not published.
   Waiting on David's PUBLISH.
+  - $27 for USDOT now reads as an add-on to a door kit wherever it could be taken
+    for numbers ordered alone.
+  - Dead addresses from Analytics now 301: /contact-us, /pages/contact and
+    /pages/contact-us to /contact, /products to /services.
+  - The kit page's trailer, boat and golf cart answer links to those pages.
+  - The "Not quite what you need?" list no longer runs off a 320 px phone.
+  - Next: David's test request from a preview, then NEW_QUOTE_FORM. Then custom
+    table covers (9,900 searches a month). Needs prices for 6 ft and 8 ft.
+- 2026-12-29 (header menus): PR #64. Published on David's word. Live check: all
+  105 pages have the menu, all 59 menu links load, menus work at five widths.
   - David's header-update.patch, applied as is on top of PR #63. Menus: Decals,
     Signs, Printing, Shirts, then Prices and About (under More on narrow screens).
   - Links come from catalog.ts, so window perf and window clings are in it already.
