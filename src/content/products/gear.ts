@@ -16,6 +16,16 @@ export const GEAR_PAGES: ProductPage[] = [
       src: "/assets/branded-drinkware-tumblers.jpg",
       alt: "Black tumbler with a straw, a stainless tumbler and a white mug, each printed with the red Buckeye Biz Hub Ohio logo",
     },
+    jobs: [
+      {
+        image: { src: "/photos/jobs/bag.jpg", alt: "A white plastic handle bag printed with the black Shift Roofing and Exteriors logo" },
+        caption: "Handle bags for a roofer's trade show booth.",
+      },
+      {
+        image: { src: "/photos/jobs/bottle-balls.jpg", alt: "A hand holding a small water bottle with a Shift Roofing label over a box of silver printed stress balls" },
+        caption: "Labeled water and stress balls for the same roofer.",
+      },
+    ],
     optionsTitle: "Pick who it's for",
     options: [
       {

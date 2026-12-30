@@ -74,6 +74,8 @@ export interface ProductPage {
   options: ProductOption[];
   /** Garment pages only: popular styles, shown without prices. */
   styles?: GarmentStyle[];
+  /** Real jobs David handled. Never a staged or generated picture. The customer has to be OK with it. */
+  jobs?: { image: Img; caption: string }[];
   /** Three real steps, and where it works. `six` shows the six photo steps from the kits page. */
   how?: { title: string; steps?: [string, string][]; six?: boolean; where?: string; note?: string };
   /** The material, size or fold question people get wrong: [when, pick this]. */

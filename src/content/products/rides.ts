@@ -22,6 +22,20 @@ export const RIDE_PAGES: ProductPage[] = [
       alt: "A white enclosed trailer with a large North Fork Plumbing logo and phone number on the side",
     },
     prices: ["trailer-pair"],
+    jobs: [
+      {
+        image: { src: "/photos/jobs/trailer-taped.jpg", alt: "A black trailer in a garage with the lettering, logo and stripe decals taped in place under paper" },
+        caption: "Everything goes up with tape first, so you can step back and look.",
+      },
+      {
+        image: { src: "/photos/jobs/trailer-side.jpg", alt: "The same black trailer finished, with Jackets Football, a large M and orange and white stripes" },
+        caption: "The same side, finished.",
+      },
+      {
+        image: { src: "/photos/jobs/trailer-door-side.jpg", alt: "The other side of the black trailer, with Jackets Football and a large M to the left of a side door" },
+        caption: "The other side has a door, so the layout slides over to miss it.",
+      },
+    ],
     optionsTitle: "What kind of trailer is it?",
     options: [
       {

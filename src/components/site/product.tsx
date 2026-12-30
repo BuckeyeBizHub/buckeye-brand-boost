@@ -153,6 +153,20 @@ export function OptionGrid({ options, cols = 3 }: { options: ProductOption[]; co
   );
 }
 
+/** Real jobs, in a row with a line under each. */
+export function JobPhotos({ jobs }: { jobs: NonNullable<ProductPage["jobs"]> }) {
+  return (
+    <ul className={cn("grid gap-x-8 gap-y-10", jobs.length > 1 && "sm:grid-cols-2", jobs.length === 3 && "lg:grid-cols-3")}>
+      {jobs.map((j) => (
+        <li key={j.image.src} className={cn(jobs.length === 1 && "max-w-[860px]")}>
+          <Photo img={j.image} sizes="(min-width: 640px) 45vw, 100vw" className="aspect-[4/3]" />
+          <p className="mt-4 max-w-[46ch]">{j.caption}</p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 type How = NonNullable<ProductPage["how"]>;
 
 /** Three real steps. `look` changes with the page type. */
