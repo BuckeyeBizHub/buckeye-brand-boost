@@ -24,7 +24,8 @@ The site update is live (2026-12-29, PRs #58 to #66).
   - Needs from David: materials, fire rating sheet, samples, widths, minimum, a price
     per square foot, US shipping, and whether we hang it around Columbus. Then remove
     the line in OPEN_ANSWERS (scripts/check-site-copy.mjs).
-  - The only mural photo is 800 px wide. Better pictures need his OK.
+  - David's Founders Food Hall photo leads the page. He handled the job and said the
+    picture is OK to use. PR #67 puts an older one on the wall graphics page: close it.
   - Next pages, in his order: frosted glass and privacy film, office door signs, an
     office section on /window-graphics, front desks on the wall graphics page.
 - 2026-12-29 (table covers): PR #66. Published on David's word. Live check: 106

@@ -706,15 +706,21 @@ export const LABEL_PAGES: ProductPage[] = [
     h1: "Custom printed wallpaper and murals for your walls",
     lede: "Send us the wall size and a photo of the room. We'll show you the design on your own wall before anything prints.",
     layout: "label",
+    wide: true,
     hero: {
-      src: "/assets/printing-murals.jpg",
-      alt: "Meeting room with one wall covered in a printed mural of orange canyons and a blue sky",
+      src: "/photos/jobs/wallpaper-main-street.jpg",
+      alt: "A food hall wall covered in sepia wallpaper of an old Main Street in Mount Vernon, Ohio, with black Founders Food Hall letters on top",
+      pos: "50% 38%",
     },
     optionsTitle: "What do you want on the wall?",
     options: [
       {
         name: "One big picture",
-        detail: "A photo or an illustration across the whole wall. Your building, your city, the first truck or a scene you like.",
+        detail: "A photo or an illustration across the whole wall. The one at the top of this page is an old street photo, printed in sepia with the sign letters mounted on it.",
+        image: {
+          src: "/assets/printing-murals.jpg",
+          alt: "Meeting room with one wall covered in a printed mural of orange canyons and a blue sky",
+        },
       },
       {
         name: "A repeating pattern",
