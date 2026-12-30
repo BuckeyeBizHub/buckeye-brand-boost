@@ -11,14 +11,19 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #65).
+The site update is live (2026-12-29, PRs #58 to #70).
 
 ## Outputs
 
-- 2026-12-29 (table cover and USDOT prices): draft PR, branch claude/table-prices. Not
-  published. Waiting on David's PUBLISH.
+- 2026-12-29 (table cover and USDOT prices): PR #70. Published on David's
+  word.
   - Table covers and USDOT numbers ordered alone now have starting prices, from David's
     price sheet of Dec 29. Shipping is extra. Full-back throws and high-tops are quoted.
+- 2026-12-29 (job photos): PR #69. Published on David's word. David said all the pictures are OK to use.
+  - New "Jobs we've handled" strip on truck lettering, trailer decals, window perf,
+    window decals and promotional products. David handled all of these jobs.
+  - Files in public/photos/jobs. A plate, a temp tag and a USDOT number are cropped or
+    blurred, and the GPS data is gone.
 - 2026-12-29 (table covers): PR #66. Published on David's word. Live check: 106
   pages load, the menu link is on all of them, Fillout still on /contact.
   - New page /custom-table-covers: throws, fitted, stretch, runners, high-tops, with

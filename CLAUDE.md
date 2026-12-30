@@ -34,7 +34,9 @@ Vercel (team "Buckeye Biz Hub"), deployed by merging to `main`. Read
   customer names, results or statistics. Prices come only from
   `src/content/prices.ts` (approved by David). Photos are described as what
   they show, never as a past job unless David says which job it was. Never use
-  a photo that shows another company's name or work.
+  a photo that shows another company's name or work, except real jobs David
+  handled: those go in `public/photos/jobs` and a page's `jobs`, once the
+  customer is OK with it. Blur plates, tags and USDOT numbers, and drop the GPS data.
 - **Wraps are price only. No wrap prices on the site. No bids, no negotiating,
   no arranging installers.** Someone can send photos and get a price. A wrap
   shop does the work and the customer sets the dates with them. DIY decals
