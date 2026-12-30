@@ -573,7 +573,7 @@ export const SIGN_PAGES: ProductPage[] = [
       alt: "Outdoor event booth with black and red Buckeye Biz Hub tents, a printed table throw, a high-top table cover and retractable banners",
     },
     wide: true,
-    prices: ["retractable-banner", "vinyl-banner"],
+    prices: ["retractable-banner", "vinyl-banner", "table-throw-6"],
     optionsTitle: "What fills a 10 x 10 booth",
     options: [
       {
@@ -662,7 +662,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         q: "Do you sell table throws for trade shows?",
-        a: "Yes. Printed table throws and runners for 6 ft and 8 ft tables, fitted or draped. The [table covers](/custom-table-covers) page has the sizes.",
+        a: "Yes. Printed table throws and runners for 6 ft and 8 ft tables, fitted or draped, from $230. The [table covers](/custom-table-covers) page has the sizes.",
       },
       {
         q: "How far ahead should you order trade show displays?",
@@ -678,7 +678,7 @@ export const SIGN_PAGES: ProductPage[] = [
     navLabel: "Custom table covers",
     blurb: "Printed covers, throws and runners for 6 ft, 8 ft and high-top tables.",
     metaTitle: "Custom Table Covers and Tablecloths With Your Logo",
-    metaDescription: "Custom table covers for 6 ft and 8 ft tables, printed with your logo. Draped throws, fitted and stretch covers, runners and high-tops. Shipped across the US.",
+    metaDescription: "Custom table covers printed with your logo, from $230 for a 6 ft table and $265 for 8 ft. Draped, fitted and stretch covers, plus runners. Ships across the US.",
     h1: "Custom table covers with your logo on the front",
     lede: "A folding table looks like a folding table until you cover it. Tell us 6 ft or 8 ft and send your logo. You see a proof before we print.",
     layout: "event",
@@ -687,11 +687,12 @@ export const SIGN_PAGES: ProductPage[] = [
       src: "/assets/tents-table-throws-bar-rails.jpg",
       alt: "A black table throw printed with the red Buckeye Biz Hub logo, next to a high-top table cover and a banner",
     },
+    prices: ["table-throw-6", "table-throw-8", "table-stretch-6", "table-stretch-8", "table-fitted-6", "table-fitted-8", "table-runner"],
     optionsTitle: "Throw, fitted, stretch or runner?",
     options: [
       {
         name: "Draped table throw",
-        detail: "A printed cloth that hangs loose to the floor, with folds at the corners. It goes on fast and folds up small.",
+        detail: "A printed cloth that hangs loose to the floor, with folds at the corners. It goes on fast and folds up small. From $230 for 6 ft and $265 for 8 ft, with an open back.",
         image: {
           src: "/assets/tents-table-throws-bar-rails.jpg",
           alt: "Outdoor booth with a black table throw, a high-top table cover, tents and a banner, all with the Buckeye Biz Hub logo",
@@ -700,16 +701,16 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         name: "Fitted table cover",
-        detail: "Sewn to the shape of the table with square corners, so there's no loose cloth to trip on. Order it for the exact table you use.",
+        detail: "Sewn to the shape of the table with square corners, so there's no loose cloth to trip on. Order it for the exact table you use. From $310 for 6 ft and $345 for 8 ft.",
         art: "cover",
       },
       {
         name: "Stretch table cover",
-        detail: "Snug, stretchy fabric that hooks under the table legs and pulls smooth. It fits one table size only.",
+        detail: "Snug, stretchy fabric that hooks under the table legs and pulls smooth. It fits one table size only. From $290 for 6 ft and $325 for 8 ft.",
       },
       {
         name: "Table runner",
-        detail: "A printed strip down the middle of the table. Put it over a plain cloth you already own.",
+        detail: "A printed strip down the middle of the table. Put it over a plain cloth you already own. From $65 for 24 x 90 inches.",
       },
       {
         name: "High-top cover",
@@ -764,7 +765,7 @@ export const SIGN_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much does a custom table cover cost?",
-        a: "It depends on the table size, the style and how much of the cloth is printed. Send us the table size and your logo and we'll send a price.",
+        a: "A draped throw starts at $230 for a 6 ft table and $265 for an 8 ft table. Stretch covers start at $290 and fitted covers at $310. Shipping is extra.",
       },
       {
         q: "What size tablecloth fits a 6 ft table?",

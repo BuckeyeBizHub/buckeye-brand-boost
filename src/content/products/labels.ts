@@ -285,7 +285,7 @@ export const LABEL_PAGES: ProductPage[] = [
       src: "/photos/diy/s6.jpg",
       alt: "A hand pulling the transfer tape off the North Fork Plumbing logo on a white truck door",
     },
-    prices: ["kit-truck-doors", "door-basic", "kit-truck-doors-large", "kit-usdot", "kit-fleet-5", "door-lettering"],
+    prices: ["kit-truck-doors", "door-basic", "kit-truck-doors-large", "kit-usdot", "usdot-pair", "usdot-pair-3", "kit-fleet-5", "door-lettering"],
     optionsTitle: "Pick what you need",
     options: [
       {
@@ -308,7 +308,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         name: "USDOT and MC numbers",
-        detail: "Your number with your legal name, sized to read from 50 feet. Order it with a door kit or by itself.",
+        detail: "Your number with your legal name, sized to read from 50 feet. A pair by itself starts at $40. Added to a door kit, it starts at $27.",
       },
       {
         name: "Installed for you",
@@ -390,7 +390,7 @@ export const LABEL_PAGES: ProductPage[] = [
     sections: [
       {
         heading: "How much does truck lettering cost?",
-        body: "Basic door decals start at $50 a pair at 24 x 12 inches, printed in full color on one piece. A Deluxe kit with cut letters and the tools starts at $99 for both doors at 20 x 10 inches, or $125 at 24 x 14. Add USDOT numbers on both sides from $27. A kit for 5 trucks starts at $645. [See what comes in the box](/diy-decal-kits).\n\nHave us install it and both doors start at $249, around Columbus.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. Cut letters cost more than a printed piece because every letter is cut out and lined up on tape.",
+        body: "Basic door decals start at $50 a pair at 24 x 12 inches, printed in full color on one piece. A Deluxe kit with cut letters and the tools starts at $99 for both doors at 20 x 10 inches, or $125 at 24 x 14. Add USDOT numbers on both sides from $27, or order the pair by itself from $40. A kit for 5 trucks starts at $645. [See what comes in the box](/diy-decal-kits).\n\nHave us install it and both doors start at $249, around Columbus.\n\nThe price goes up with the amount of copy, the number of colors and the size of the panels. Cut letters cost more than a printed piece because every letter is cut out and lined up on tape.",
       },
       {
         heading: "DOT number decals: what goes on the truck",
@@ -430,7 +430,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         q: "Do you sell just the USDOT numbers?",
-        a: "Yes. The $27 price is for adding them to a door kit, so numbers by themselves are priced separately. Send us the number and your legal name as they appear on your registration, and we'll match the color so it stands out.",
+        a: "Yes. A pair in one color starts at $40 with 2 inch letters, or $65 with 3 inch letters, plus shipping. That's your legal name over the number, one for each side. A long name takes a wider decal and can cost more. Added to a door kit, the numbers start at $27.",
       },
     ],
     also: "Got shop glass to letter too? See [door and window kits](/window-graphics). For equipment and hard hats, see [decals and stickers](/decals-and-stickers).",
