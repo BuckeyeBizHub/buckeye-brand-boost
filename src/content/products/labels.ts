@@ -725,11 +725,11 @@ export const LABEL_PAGES: ProductPage[] = [
     slug: "custom-wallpaper",
     group: "labels",
     navLabel: "Custom wallpaper and murals",
-    blurb: "Your photo, pattern or logo printed as wallpaper for offices, shops and homes.",
+    blurb: "Your photo, pattern or logo printed on commercial wallpaper for offices and shops.",
     metaTitle: "Custom Printed Wallpaper and Wall Murals for Offices",
-    metaDescription: "Custom printed wallpaper and wall murals for offices, restaurants and lobbies. Send a photo, a pattern or your logo. See it on your own wall before we print.",
+    metaDescription: "Custom printed wallpaper and wall murals for offices, restaurants and lobbies. Commercial Type II, Class A fire rated. See it on your own wall before we print.",
     h1: "Custom printed wallpaper and murals for your walls",
-    lede: "Send us the wall size and a photo of the room. We'll show you the design on your own wall before anything prints.",
+    lede: "Real commercial wallpaper with your picture on it. Send the wall size and a photo of the room, and you'll see the design on your own wall before anything prints.",
     layout: "label",
     wide: true,
     hero: {
@@ -741,7 +741,7 @@ export const LABEL_PAGES: ProductPage[] = [
     options: [
       {
         name: "One big picture",
-        detail: "A photo or an illustration across the whole wall. The one at the top of this page is an old street photo, printed in sepia with the sign letters mounted on it.",
+        detail: "A photo or an illustration across the whole wall. The one at the top of this page is a job we handled: an old street photo, printed in sepia, with the sign letters mounted on it.",
         image: {
           src: "/assets/printing-murals.jpg",
           alt: "Meeting room with one wall covered in a printed mural of orange canyons and a blue sky",
@@ -764,74 +764,79 @@ export const LABEL_PAGES: ProductPage[] = [
       title: "From a photo of the room to the wall",
       steps: [
         ["Measure and send photos", "Width and height at the widest points, plus every door, window and outlet."],
-        ["See it on your wall", "We put the design on your photo. You approve the proof before we print."],
-        ["Hang it in panels", "The picture comes in strips that line up side by side."],
+        ["See it on your wall", "We put the design on your photo. Want to check the color in your own light? Ask for a printed sample before the full run."],
+        ["A pro hangs it", "It comes in panels with a map that shows which one goes where. In Central Ohio, we line up a local wallpaper hanger."],
       ],
-      note: "Order the whole wall at once. Two print runs of the same color can look different next to each other.",
+      where: "Smooth, dry, primed walls. Old wallpaper and loose paint come off first.",
     },
     choose: {
-      title: "Peel and stick, or paste?",
-      body: "Peel and stick has the adhesive on the back. It wants a smooth, clean, fully cured painted wall. Texture is what makes it lift.\n\nPaste-up wallpaper goes on with wallpaper paste, the way a paperhanger has always done it. It holds better on a wall that isn't perfect.\n\nType II is the heavier, commercial grade of wallcovering. It's made for places that get bumped and wiped down, like hotel hallways and lobbies.",
+      title: "Which surface should you pick?",
+      body: "This wallpaper goes up with paste, the way hotels and hospitals do it. It isn't the peel and stick kind.\n\nThe surface changes how the picture looks, so ask for samples and hold them up on your wall. If a color has to match your logo or a paint chip, send us the color and we'll get as close as the printer can.",
       rows: [
-        ["You're renting the space", "Peel and stick, on a smooth wall"],
-        ["A lobby, hallway or restaurant", "Type II, hung with paste"],
-        ["The wall has some texture", "Paste-up, after a photo and a sample"],
-        ["Brick or block", "[Wall graphics](/wall-and-floor-graphics) made for texture"],
+        ["A photo with a lot of detail", "Satin or fine texture"],
+        ["A pattern, or a softer look", "Linen, silk or burlap"],
+        ["Something that catches the light", "Silver, gold, black or white metallic"],
+        ["A project that rules out vinyl", "A PVC-free version"],
+        ["It only has to last a season", "[Removable wall graphics](/wall-and-floor-graphics)"],
         ["Just a logo behind the desk", "[Cut vinyl](/wall-and-floor-graphics). It costs less than a full wall"],
       ],
     },
     sections: [
       {
+        heading: "Who hangs the wallpaper?",
+        body: "In Central Ohio, we bring in a local wallpaper hanger. That's how the food hall wall at the top of this page went up.\n\nAnywhere else in the US, we design it, get it printed and ship it to you. Hire somebody who hangs wallpaper for a living, and ask to see a mural they've done. A painter who does it now and then isn't the same thing.\n\nPanels overlap a little and get cut together on the wall so the picture lines up. A good hanger puts up the first three, steps back and looks from a few angles before doing the rest. If something looks off, stop there and call us.",
+      },
+      {
         heading: "Office walls worth papering",
-        body: "Start with the wall people face when they walk in, or the one behind you on video calls. One wall is usually enough. Four busy walls make a small room feel smaller.\n\nIn a meeting room, keep the busy part of the picture above the chair backs. In a restaurant or a waiting room, think about where people sit, and what they'll look at for the next half hour.\n\nWorking on the glass and the front desk too? [Door and window lettering](/window-graphics) can carry the same colors.",
+        body: "Start with the wall people face when they walk in, or the one behind you on video calls. One wall is usually enough. Four busy walls make a small room feel smaller.\n\nIn a meeting room, keep the busy part of the picture above the chair backs. In a restaurant or a waiting room, think about where people sit, and what they'll look at for the next half hour.\n\nWorking on the glass and the doors too? [Frosted film](/frosted-window-film) can carry the same pattern.",
       },
       {
         heading: "For architects and designers",
-        body: "Send the elevation and the finish schedule, and tell us what the spec calls for: Type II, a fire rating, a width or a finish. Fire ratings for wallcovering usually come from the ASTM E84 test, and Class A is the top one.\n\nAsk for the maker's spec sheet and a printed sample before you sign off. Rating and durability belong to the material, so get them on paper for the exact one going on the wall.\n\nYour art stays yours. We'll check the file at full size and tell you if any part of it is too soft to print.",
+        body: "It's Type II commercial wallcovering, 52 to 54 inches wide, with a Class A rating under ASTM E84. We'll send the maker's spec sheet for the exact surface you pick, plus the hanging and cleaning instructions, so you have them for the submittal.\n\nSend the elevation, the finish schedule and the art as a PDF. You approve a layout first. On a big job, ask for a printed sample of the art as well, so you can sign off on scale and color.\n\nYour art stays yours. We'll check the file at full size and tell you if any part of it is too soft to print.",
       },
       {
-        heading: "Wallpaper from your own photo at home",
-        body: "A phone photo looks sharp on a phone. Across ten feet of wall it can fall apart. Send the original file, not a screenshot or one saved from social media, and we'll tell you how big it can go.\n\nKids' rooms, powder rooms and the wall behind a bed are good places to start. We can't print a pattern or a character that belongs to somebody else.",
+        heading: "Can you use your own photo?",
+        body: "Yes, if the file is big enough. A phone photo looks sharp on a phone. Across ten feet of wall it can fall apart. Send the original, not a screenshot or one saved from social media, and we'll tell you how big it can go.\n\nOld photos can work too. Scan the print as large as your scanner allows, or let us know what you have. A little grain looks right on a hundred-year-old street.\n\nWe can't print a picture, a pattern or a character that belongs to somebody else.",
       },
       {
         heading: "How to measure for a mural",
-        body: "Measure the width at the top, the middle and the bottom, then the height at both ends. Walls are rarely square, so send us the biggest number for each.\n\nMeasure the doors and windows, and how far each one sits from the corner. Don't subtract them. A mural prints as one full picture and gets trimmed around them.\n\nCommercial wallpaper often comes about 54 inches wide, so expect seams on anything bigger. We'll show you where they fall on the proof.",
+        body: "Measure the width at the top, the middle and the bottom, then the height at both ends. Walls are rarely square, so send us the biggest number for each.\n\nMeasure the doors and windows, and how far each one sits from the corner. Don't subtract them. A mural prints as one full picture and gets trimmed around them.\n\nOrder the whole wall at once. Two print runs of the same color can look different next to each other. It's made for your wall, so it can't be returned. Check the numbers twice.",
       },
     ],
     send: [
       "Wall width and height",
       "A straight-on photo, and one up close",
       "Your picture, pattern or logo file",
-      "The day it has to be up, and where it ships",
+      "The day it has to be up, and the ZIP code",
     ],
     faqs: [
       {
         q: "How much does custom wallpaper cost?",
-        a: "It goes by the square foot, and the material and the artwork change it. Send the wall size, a photo and your idea and we'll price it within 24 hours.",
+        a: "It goes by the square foot, and the surface and the artwork change it. Hanging is priced separately. Send the wall size, a photo and your idea and we'll price it within 24 hours.",
       },
       {
-        q: "Can you make wallpaper from a photo?",
-        a: "Yes, if the file is big enough for the wall. Send the original and the wall size. We'll check it before you pay for anything.",
+        q: "Is it peel and stick?",
+        a: "No. It's commercial wallpaper that goes up with paste. It takes more work to hang, and it's made for lobbies, hallways and restaurants.",
       },
       {
         q: "What is Type II wallpaper?",
-        a: "It's the commercial grade most often picked for hotels, lobbies and hallways. It's heavier than the everyday kind, and it has to pass tests for scrubbing, tearing, staining and fire.",
+        a: "It's the commercial grade most often picked for hotels, lobbies and hallways. It's heavier than the everyday kind, and it has to pass tests for scrubbing, tearing and fire.",
       },
       {
         q: "Does office wallpaper need a fire rating?",
-        a: "Often, yes. It depends on your building and your local code. Ask your landlord or the building department, and tell us before you order so we match the material to it.",
+        a: "Often, yes. It depends on your building and your local code. Ours is rated Class A. Ask your landlord or the building department what they need to see, and we'll send the paperwork.",
       },
       {
         q: "Can you hang a wall mural yourself?",
-        a: "Peel and stick on one smooth wall, yes, with a second person. For paste-up, a tall wall or a pattern that has to line up, hire a wallpaper hanger.",
+        a: "We don't recommend it. The panels have to be pasted, lined up and cut on the wall, and a mistake means printing that panel again. Hire a wallpaper hanger.",
       },
       {
-        q: "Do you hang the wallpaper too?",
-        a: "Around Columbus, ask us when you send the wall size. Anywhere else in the US, we ship it to you or to your paperhanger.",
+        q: "How do you clean printed wallpaper?",
+        a: "Mild soap and water on a soft cloth, then rinse and pat it dry. Get to ink and food stains fast. Test anything stronger in a corner first.",
       },
     ],
     also: "Want something in a frame instead? See [canvas and wall art](/canvas-and-wall-art). For arrows and logos on the floor, see [floor graphics](/wall-and-floor-graphics).",
-    related: ["wall-and-floor-graphics", "canvas-and-wall-art", "window-graphics", "full-rebrand-kits"],
+    related: ["wall-and-floor-graphics", "frosted-window-film", "office-door-signs", "canvas-and-wall-art"],
     industries: ["food-and-beverage", "dental", "medical-specialty", "real-estate"],
   },
   {

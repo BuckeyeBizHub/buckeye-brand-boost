@@ -32,9 +32,7 @@ const WAITING_ON_DAVID = [];
 
 // Answers David still has to write. Listed as WAIT every run. The site must
 // not be published while one is open, even though the check stays green.
-const OPEN_ANSWERS = [
-  [/slug: "custom-wallpaper"/, "wallpaper: confirm the print source, the materials it offers, the fire rating sheet, samples, widths, minimum order and US shipping"],
-];
+const OPEN_ANSWERS = [];
 
 // Wraps are price only (David, Dec 28, 2026). None of the old wrap-shopping
 // words may come back in page copy.

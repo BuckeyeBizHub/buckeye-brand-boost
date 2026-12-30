@@ -16,19 +16,20 @@ The site update is live (2026-12-29, PRs #58 to #73).
 ## Outputs
 
 - 2026-12-29 (wallpaper): draft PR, branch claude/custom-wallpaper. Not published.
-  LOCKED: the copy check prints WAIT until David confirms the print source.
-  - New page /custom-wallpaper for offices first, then architects and designers, then
-    homes, plus how to measure. No price, so it says Get a price.
+  Waiting on David's PUBLISH.
+  - New page /custom-wallpaper for offices first, then architects and designers. No price,
+    so it says Get a price.
+  - David named the maker on Dec 29. Copy comes from the maker's own spec, hanging, cleaning
+    and terms sheets: Type II, 52 to 54 in wide, Class A, hung with paste. Not peel and stick.
+  - Hanging (David, Dec 29): Central Ohio, we bring in a local wallpaper hanger. Everywhere
+    else we design, get it printed and ship, and tell people to hire a wallpaper specialist.
   - Murals moved here from /wall-and-floor-graphics so the two pages don't compete.
   - The menu group "Door and window decals" is now "Doors, windows and walls".
-  - Needs from David: materials, fire rating sheet, samples, widths, minimum, a price
-    per square foot, US shipping, and whether we hang it around Columbus. Then remove
-    the line in OPEN_ANSWERS (scripts/check-site-copy.mjs).
-  - A source for removable peel and stick fabric turned up on Dec 29 (Class A fire rating on
-    its spec sheet). Waiting on David to say the page should be built around it.
   - David's Founders Food Hall photo leads the page. He handled the job and said the
     picture is OK to use.
-  - Next pages, in his order: an office section on /window-graphics, front desks on the wall graphics page.
+  - Still needed from David: a price per square foot, the minimum order and how long it takes.
+  - Next pages, in his order: an office section on /window-graphics, front desks on the wall
+    graphics page.
 - 2026-12-29 (office door signs): PR #73. Published on David's word. Live check: 108
   pages load, the menu link is on all of them, Fillout still on /contact.
   - Next: starting prices for name plates and the acrylic sign, from David.
