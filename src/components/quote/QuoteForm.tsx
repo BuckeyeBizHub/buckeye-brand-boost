@@ -41,10 +41,15 @@ export default function QuoteForm() {
     setLinked(vehicleFrom(source.current));
   }, [home]);
 
-  const say = (s: State) => {
-    setState(s);
-    if (s.kind === "error" || s.kind === "sent") setTimeout(() => status.current?.focus(), 0);
-  };
+  const say = setState;
+
+  // The form shrinks to one line once it's sent. Bring that line, or an error,
+  // into view after it renders, or it ends up above the top of the screen.
+  useEffect(() => {
+    if (state.kind !== "error" && state.kind !== "sent") return;
+    status.current?.focus({ preventScroll: true });
+    status.current?.scrollIntoView({ block: "center" });
+  }, [state]);
 
   const submit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
