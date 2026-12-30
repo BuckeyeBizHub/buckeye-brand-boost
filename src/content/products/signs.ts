@@ -234,25 +234,25 @@ export const SIGN_PAGES: ProductPage[] = [
     layout: "sign",
     hero: {
       src: "/photos/diy/office-company.jpg",
-      alt: "Mockup of a white acrylic North Fork Plumbing sign and a black name plate on the wall beside a wood office door",
+      alt: "A white acrylic North Fork Plumbing sign and a black name plate on the wall beside a wood office door",
       pos: "30% 50%",
     },
     optionsTitle: "What goes by the door",
     options: [
       {
         name: "Company signs",
-        detail: "Your logo on clear or white acrylic, with metal standoffs in the corners if you want them. For the front door or the suite entrance.",
+        detail: "Your logo printed on the back of clear acrylic, so the front stays smooth and glossy. Add silver or black standoffs to hold it off the wall.",
         image: {
           src: "/photos/diy/office-company.jpg",
-          alt: "Mockup of a white acrylic company sign with a red logo and metal standoffs beside an office door",
+          alt: "A white acrylic company sign with a red logo, held off the wall by four metal standoffs",
         },
       },
       {
         name: "Name plates",
-        detail: "A name and a title, one per person. We save the layout, so the next hire gets one that matches.",
+        detail: "A name and a title in glossy acrylic, one per person. We save the layout, so the next hire gets one that matches.",
         image: {
           src: "/photos/diy/office-names.jpg",
-          alt: "Mockup of three matching black name plates with white names and titles on an office wall",
+          alt: "A hand setting the last of three glossy black acrylic name plates on an office wall",
         },
       },
       {
@@ -260,7 +260,7 @@ export const SIGN_PAGES: ProductPage[] = [
         detail: "Who's on which floor and behind which door. One panel by the entrance saves the front desk a lot of pointing.",
         image: {
           src: "/photos/diy/office-directory.jpg",
-          alt: "Mockup of a black office directory listing departments by floor under a white logo",
+          alt: "A black office directory on standoffs, listing departments by floor under a white logo",
         },
       },
       {
@@ -268,7 +268,7 @@ export const SIGN_PAGES: ProductPage[] = [
         detail: "Ring the bell. Deliveries around back. Session in progress, please wait.",
         image: {
           src: "/photos/diy/office-notice.jpg",
-          alt: "Mockup of a red and white sign on a wood door that reads Deliveries, ring the bell and wait here",
+          alt: "A red and white sign on a gray steel door that reads Deliveries, ring the bell and wait here",
         },
       },
       {
@@ -279,13 +279,14 @@ export const SIGN_PAGES: ProductPage[] = [
     ],
     choose: {
       title: "Which sign goes where?",
-      body: "The pictures above are mockups. You'll see yours on a proof, with your own logo and names, before we make anything.",
+      body: "The pictures above are samples with a made-up company. You'll see yours on a proof, with your own logo and names, before we make anything.",
       rows: [
-        ["The front door or a suite entrance", "Acrylic, with standoffs if you like the look"],
-        ["Names that change", "PVC plates. They're light, plain and easy to swap"],
+        ["Inside, by the entrance or the front desk", "Acrylic, with standoffs if you like the look"],
+        ["Names that change", "Small acrylic plates, hung with foam tape"],
+        ["A lot of plain signs at once", "PVC. It's white inside, so a dark sign shows a thin white edge"],
         ["Outside in the rain", "[Aluminum](/aluminum-signs)"],
         ["A room number or a restroom", "Raised letters and braille, from an ADA sign maker"],
-        ["Behind the front desk", "[Cut vinyl on the wall](/wall-and-floor-graphics), or a bigger acrylic sign"],
+        ["Right on a painted wall", "[Cut vinyl](/wall-and-floor-graphics)"],
       ],
     },
     how: {
@@ -308,7 +309,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         heading: "Make it readable from the hallway",
-        body: "The name goes big. The title goes under it, smaller. Leave the phone number and the slogan for the business card.\n\nLight letters on a dark plate or dark letters on a light one both work. Gray on silver doesn't. If the sign sits across from a window, ask for a matte face so glare doesn't wipe out the words.\n\nWhat a visitor needs is different from what you know by heart. Walk in the front door like it's your first time, and put a sign wherever you'd stop and look around.",
+        body: "The name goes big. The title goes under it, smaller. Leave the phone number and the slogan for the business card.\n\nLight letters on a dark plate or dark letters on a light one both work. Gray on silver doesn't. Acrylic is glossy, so if the sign faces a window, stand where a visitor would and check for glare first.\n\nWhat a visitor needs is different from what you know by heart. Walk in the front door like it's your first time, and put a sign wherever you'd stop and look around.",
       },
       {
         heading: "Hanging them straight",
@@ -332,7 +333,7 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         q: "What size is an office name plate?",
-        a: "Around 8 x 2 or 10 x 2 inches is common. Size it for the longest name on the list, then use that size for everybody.",
+        a: "Ours start at 12 x 3 or 9 x 4 inches, which reads better from down the hall than the little 8 x 2 plates. Size it for the longest name, then use that size for everybody.",
       },
       {
         q: "How do you hang an office sign without drilling?",

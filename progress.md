@@ -23,7 +23,11 @@ The site update is live (2026-12-29, PRs #58 to #72).
     page says ours print flat and sends people to an ADA sign maker for those. Change it
     only if David has a supplier who makes them.
   - The aluminum page no longer offers room signs or suite numbers.
-  - The four pictures (public/photos/diy/office-*.jpg) are mockups, and the page says so.
+  - Copy checked against what the sign printer makes: acrylic is indoor only, printed on the
+    back, 36 square inches minimum a piece. PVC is priced by the full sheet, so it only makes
+    sense for a lot of signs at once.
+  - The four pictures (public/photos/diy/office-*.jpg) are staged Higgsfield photos with the
+    made-up North Fork Plumbing name (David asked for them). The page says they're samples.
 - 2026-12-29 (frosted film): PR #72. Published on David's word. Live check: 107
   pages load, the menu link is on all of them, Fillout still on /contact.
   - New page /frosted-window-film: bands, full panels, logos and patterns. No price, so
