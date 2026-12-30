@@ -292,31 +292,31 @@ export const PRICES: Record<PriceKey, StartingPrice> = {
   "table-throw-8": {
     item: "Table throw, 8 ft",
     spec: "Draped, open back, printed with your logo",
-    from: 265,
+    from: 285,
     quantity: 1,
   },
   "table-stretch-6": {
     item: "Stretch table cover, 6 ft",
     spec: "Snug fabric that hooks under the legs, printed with your logo",
-    from: 290,
+    from: 315,
     quantity: 1,
   },
   "table-stretch-8": {
     item: "Stretch table cover, 8 ft",
     spec: "Snug fabric that hooks under the legs, printed with your logo",
-    from: 325,
+    from: 350,
     quantity: 1,
   },
   "table-fitted-6": {
     item: "Fitted table cover, 6 ft",
     spec: "Square corners, all four sides, printed with your logo",
-    from: 310,
+    from: 335,
     quantity: 1,
   },
   "table-fitted-8": {
     item: "Fitted table cover, 8 ft",
     spec: "Square corners, all four sides, printed with your logo",
-    from: 345,
+    from: 370,
     quantity: 1,
   },
   "table-runner": {

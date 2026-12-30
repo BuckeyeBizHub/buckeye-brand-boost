@@ -11,17 +11,21 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #73).
+The site update is live (2026-12-29, PRs #58 to #76).
 
 ## Outputs
 
-- 2026-12-29 (office glass and front desks): draft PR, branch
-  claude/office-glass-front-desks. Not published. Waiting on David's PUBLISH.
+- 2026-12-29 (office glass and front desks): PR #76, published on David's
+  word (Dec 30).
   - /window-graphics has a section on office windows and doors.
   - /wall-and-floor-graphics has front desks and counters, as an option and a section. No
     page for counter wraps (David's plan).
   - The wall page no longer says we line up mural installs. Murals are wallpaper, and a
     wallpaper hanger puts those up.
+- 2026-12-29 (table cover prices): PR #75, published on David's word
+  (Dec 30).
+  - Five table covers go up to match David's Dec 29 pricing call. The 6 ft throw and the
+    runner stay where they are.
 - 2026-12-29 (office sign prices): PR #74. Published on David's word. Live
   check: 109 pages load, both prices show on the page and on /pricing.
   - Four name plates from $45 and a 14 x 10 acrylic sign with standoffs from $65 (David,
