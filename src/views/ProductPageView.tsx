@@ -10,20 +10,20 @@ import { breadcrumbLd, faqLd, serviceLd } from "@/lib/schema";
 import { cn } from "@/lib/utils";
 import TryName from "@/components/diy/TryName";
 import { Crumbs } from "@/components/site/blocks";
-import { Band, Choose, H2, OptionGrid, OptionLines, OptionRows, Photo, Questions, Reading, StartPrice, Steps, WRAP } from "@/components/site/product";
+import { Band, Choose, H2, JobPhotos, OptionGrid, OptionLines, OptionRows, Photo, Questions, Reading, StartPrice, Steps, WRAP } from "@/components/site/product";
 import { ButtonLink, JsonLd, PHONE_DISPLAY, PHONE_HREF, WithLinks } from "@/components/site/ui";
 
-type Part = "options" | "how" | "choose" | "children" | "styles" | "send" | "reading" | "uses" | "faqs" | "also";
+type Part = "options" | "jobs" | "how" | "choose" | "children" | "styles" | "send" | "reading" | "uses" | "faqs" | "also";
 
 /** The order of the page, by type. Two types should never read like the same page. */
 const ORDER: Record<ProductLayout, Part[]> = {
-  decal: ["how", "options", "choose", "send", "reading", "faqs", "also"],
+  decal: ["how", "jobs", "options", "choose", "send", "reading", "faqs", "also"],
   sign: ["options", "choose", "how", "reading", "send", "faqs", "also"],
   event: ["how", "options", "send", "choose", "reading", "faqs", "also"],
   paper: ["options", "how", "send", "choose", "reading", "faqs", "also"],
   mailer: ["how", "choose", "options", "reading", "send", "faqs", "also"],
   wear: ["options", "styles", "choose", "how", "send", "reading", "faqs", "also"],
-  label: ["options", "how", "choose", "reading", "send", "faqs", "also"],
+  label: ["options", "jobs", "how", "choose", "reading", "send", "faqs", "also"],
   hub: ["options", "children", "how", "choose", "send", "reading", "faqs", "also"],
   plain: ["options", "reading", "uses", "faqs"],
 };
@@ -264,6 +264,12 @@ export default function ProductPageView({ page }: { page: ProductPage }) {
         ) : (
           <OptionRows options={page.options} flip={layout === "sign" || layout === "label"} />
         )}
+      </Band>
+    ),
+    jobs: page.jobs && page.jobs.length > 0 && (
+      <Band key="jobs" tone="grey">
+        <h2 className={cn(H2, "mb-9 max-w-3xl")}>Jobs we&apos;ve handled</h2>
+        <JobPhotos jobs={page.jobs} />
       </Band>
     ),
     how: page.how && (

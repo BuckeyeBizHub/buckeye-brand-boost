@@ -11,7 +11,7 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #66).
+The site update is live (2026-12-29, PRs #58 to #70).
 
 ## Outputs
 
@@ -25,17 +25,24 @@ The site update is live (2026-12-29, PRs #58 to #66).
     per square foot, US shipping, and whether we hang it around Columbus. Then remove
     the line in OPEN_ANSWERS (scripts/check-site-copy.mjs).
   - David's Founders Food Hall photo leads the page. He handled the job and said the
-    picture is OK to use. PR #67 puts an older one on the wall graphics page: close it.
+    picture is OK to use.
   - Next pages, in his order: frosted glass and privacy film, office door signs, an
     office section on /window-graphics, front desks on the wall graphics page.
+- 2026-12-29 (table cover and USDOT prices): PR #70. Published on David's
+  word.
+  - Table covers and USDOT numbers ordered alone now have starting prices, from David's
+    price sheet of Dec 29. Shipping is extra. Full-back throws and high-tops are quoted.
+- 2026-12-29 (job photos): PR #69. Published on David's word. David said all the pictures are OK to use.
+  - New "Jobs we've handled" strip on truck lettering, trailer decals, window perf,
+    window decals and promotional products. David handled all of these jobs.
+  - Files in public/photos/jobs. A plate, a temp tag and a USDOT number are cropped or
+    blurred, and the GPS data is gone.
 - 2026-12-29 (table covers): PR #66. Published on David's word. Live check: 106
   pages load, the menu link is on all of them, Fillout still on /contact.
   - New page /custom-table-covers: throws, fitted, stretch, runners, high-tops, with
-    a size guide. No price yet, so it says Get a price. In the menu and footer.
+    a size guide. In the menu and footer.
   - The tent and trade show pages link to it. The tent page title no longer says
     table covers, so the two pages don't compete.
-  - Needs from David: prices for 6 ft and 8 ft, and an OK that we can source
-    stretch covers and runners.
 - 2026-12-29 (small fixes): PR #65. Published on David's word. Live check: 105
   pages load, the four old addresses forward, descriptions show the new wording.
   - $27 for USDOT now reads as an add-on to a door kit wherever it could be taken
