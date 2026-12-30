@@ -186,8 +186,9 @@ const DECAL = "#b8102b";
 const DRAW: Record<ArtId, (g: G, n: string, tag: string) => void> = {
   // One color, because that's the kit price on the page.
   truck(g, n) {
-    logo(g, n, 701, 406, 390, 84, { main: DECAL, cut: WHITE });
-    text(g, PHONE, 701, 492, 390, 42, DECAL, { stretch: 112 });
+    // Same size and spot as the step photos in the kit page slider.
+    logo(g, n, 701, 415, 350, 58, { main: DECAL, cut: WHITE });
+    text(g, PHONE, 701, 476, 350, 35, DECAL, { stretch: 112 });
   },
   van(g, n) {
     logo(g, n, 660, 292, 600, 112, { main: DECAL, cut: WHITE });

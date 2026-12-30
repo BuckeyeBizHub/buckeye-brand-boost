@@ -15,6 +15,13 @@ The site update is live (2026-12-29, PRs #58 to #70).
 
 ## Outputs
 
+- 2026-12-29 (decal step photos): draft PR, branch claude/decal-steps. Not published.
+  Waiting on David's PUBLISH.
+  - 19 finished photos from David swapped in: s2 to s6, sd, t1, t2, t4 and menu-decals.
+    One decal size and paper transfer tape in every step. The typed name on the truck
+    (name-art.ts) now matches that size and spot.
+  - No files renamed: Vercel serves /photos with max-age=0, must-revalidate (checked on
+    the live site), so returning visitors get the new ones.
 - 2026-12-29 (table cover and USDOT prices): PR #70. Published on David's
   word.
   - Table covers and USDOT numbers ordered alone now have starting prices, from David's

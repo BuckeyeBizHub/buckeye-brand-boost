@@ -79,6 +79,7 @@ Fixed wording, word for word:
 
 Words and claims (David, Dec 29, 2026):
 - Say "transfer tape", never "clear tape".
+- Photos show paper transfer tape, never clear film. A decal stays the same size through every step.
 - Don't use "DIY" in titles, menus or headings.
 - The main menu is `src/content/menu.ts`: Decals, Signs, Printing, Shirts, then Prices and About. The product links come from `catalog.ts`, so add a new page there and it shows up in the menu. Keep it to one row on a 320 px phone.
 - We ship anywhere in the US and install around metro Columbus only (David,
