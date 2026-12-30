@@ -15,8 +15,15 @@ The site update is live (2026-12-29, PRs #58 to #73).
 
 ## Outputs
 
-- 2026-12-29 (office sign prices): draft PR, branch claude/office-sign-prices. Not
-  published. Waiting on David's PUBLISH.
+- 2026-12-29 (office glass and front desks): draft PR, branch
+  claude/office-glass-front-desks. Not published. Waiting on David's PUBLISH.
+  - /window-graphics has a section on office windows and doors.
+  - /wall-and-floor-graphics has front desks and counters, as an option and a section. No
+    page for counter wraps (David's plan).
+  - The wall page no longer says we line up mural installs. Murals are wallpaper, and a
+    wallpaper hanger puts those up.
+- 2026-12-29 (office sign prices): PR #74. Published on David's word. Live
+  check: 109 pages load, both prices show on the page and on /pricing.
   - Four name plates from $45 and a 14 x 10 acrylic sign with standoffs from $65 (David,
     Dec 29). On the office door signs page and the prices page. Shipping is extra.
 - 2026-12-29 (wallpaper): PR #68. Published on David's word. Live check: 109 pages
