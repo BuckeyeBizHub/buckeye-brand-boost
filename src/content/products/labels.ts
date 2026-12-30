@@ -630,8 +630,13 @@ export const LABEL_PAGES: ProductPage[] = [
         href: "/window-clings",
       },
       {
-        name: "Frosted vinyl",
+        name: "Frosted glass and privacy film",
         detail: "The look of etched glass. Good for logos on doors and privacy bands on office glass.",
+        image: {
+          src: "/photos/diy/frost-logo.jpg",
+          alt: "Mockup of a frosted North Fork Plumbing logo on a clear glass office door",
+        },
+        href: "/frosted-window-film",
       },
       {
         name: "Window perf",
@@ -662,7 +667,7 @@ export const LABEL_PAGES: ProductPage[] = [
         ["Your name, phone and hours", "Cut vinyl letters"],
         ["A logo with several colors", "A printed decal, cut to the shape of the logo"],
         ["A sale or a holiday", "[Window clings](/window-clings)"],
-        ["Privacy on an office or exam room", "Frosted vinyl"],
+        ["Privacy on an office or exam room", "[Frosted film](/frosted-window-film)"],
         ["A picture over the whole window", "[Window perf](/window-perf)"],
       ],
     },
@@ -678,10 +683,6 @@ export const LABEL_PAGES: ProductPage[] = [
       {
         heading: "Store hours people can read",
         body: "Group the days that match. \"Mon to Fri 8 to 5\" is quicker to read than five lines. Put the closed day on there too, so nobody has to guess.\n\nKeep the hours apart from the logo and phone, on their own sheet. When they change you replace that one piece, from $55, and leave the rest of the door alone.\n\nWhite letters show up best on most glass, because the room behind it looks dark from outside. Holiday hours change every year, so put those on a [window cling](/window-clings).",
-      },
-      {
-        heading: "Frosted logos and privacy bands",
-        body: "Frosted vinyl looks like etched glass and costs much less. It comes off later, too.\n\nThere are two ways to do a logo. Cut the logo out of frosted vinyl and put it on clear glass, or frost the whole panel and leave the logo clear. The first is simpler. The second gives you privacy and a logo in one piece.\n\nFor an office or an exam room, a band across the middle of the glass blocks the view at sitting and standing height, and light still comes in over the top. Sit in the chair, then stand up, and mark both heights with tape before you measure.",
       },
       {
         heading: "Inside or outside the glass?",
@@ -717,7 +718,7 @@ export const LABEL_PAGES: ProductPage[] = [
       },
     ],
     also: "Lettering a truck as well? See [truck and van lettering](/vehicle-lettering). For a painted wall or a floor, see [wall and floor graphics](/wall-and-floor-graphics).",
-    related: ["window-clings", "window-perf", "wall-and-floor-graphics", "a-frame-signs"],
+    related: ["frosted-window-film", "window-clings", "window-perf", "wall-and-floor-graphics"],
     industries: ["food-and-beverage", "dental", "medical-specialty", "real-estate"],
   },
   {

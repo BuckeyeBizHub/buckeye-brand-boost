@@ -409,7 +409,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
     ],
     restTitle: "For the waiting room and the team",
     rest: [
-      ["Frosted glass", "Privacy on a consult room without losing the light.", "/window-graphics"],
+      ["Frosted glass", "Privacy on a consult room without losing the light.", "/frosted-window-film"],
       ["A logo behind the front desk", "Cut vinyl that looks painted on.", "/wall-and-floor-graphics"],
       ["Staff polos and jackets", "Your logo, their name.", "/custom-polos"],
       ["Recall postcards", "For the patients you haven't seen in a while.", "/postcards"],

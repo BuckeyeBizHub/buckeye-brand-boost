@@ -11,7 +11,7 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #71).
+The site update is live (2026-12-29, PRs #58 to #72).
 
 ## Outputs
 
@@ -26,8 +26,16 @@ The site update is live (2026-12-29, PRs #58 to #71).
     the line in OPEN_ANSWERS (scripts/check-site-copy.mjs).
   - David's Founders Food Hall photo leads the page. He handled the job and said the
     picture is OK to use.
-  - Next pages, in his order: frosted glass and privacy film, office door signs, an
-    office section on /window-graphics, front desks on the wall graphics page.
+  - Next pages, in his order: office door signs, an office section on /window-graphics, front desks on the wall graphics page.
+- 2026-12-29 (frosted film): PR #72. Published on David's word. Live check: 107
+  pages load, the menu link is on all of them, Fillout still on /contact.
+  - New page /frosted-window-film: bands, full panels, logos and patterns. No price, so
+    it says Get a price. In the menu and footer under Door and window decals.
+  - The four pictures (public/photos/diy/frost-*.jpg) are mockups drawn over our own lobby
+    picture with the made-up North Fork Plumbing logo. The page says they're mockups.
+    Swap in a real job when David has one.
+  - No film brand, no number of years and no price until the film is picked.
+  - Frosted section moved off /window-graphics so the two pages don't compete.
 - 2026-12-29 (decal step photos): PR #71. Published on David's word. Live check: 106
   pages load and all 19 photos match his files.
   - 19 finished photos from David swapped in: s2 to s6, sd, t1, t2, t4 and menu-decals.
