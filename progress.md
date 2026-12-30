@@ -15,8 +15,12 @@ The site update is live (2026-12-29, PRs #58 to #73).
 
 ## Outputs
 
-- 2026-12-29 (wallpaper): draft PR, branch claude/custom-wallpaper. Not published.
-  Waiting on David's PUBLISH.
+- 2026-12-29 (office sign prices): draft PR, branch claude/office-sign-prices. Not
+  published. Waiting on David's PUBLISH.
+  - Four name plates from $45 and a 14 x 10 acrylic sign with standoffs from $65 (David,
+    Dec 29). On the office door signs page and the prices page. Shipping is extra.
+- 2026-12-29 (wallpaper): PR #68. Published on David's word. Live check: 109 pages
+  load, the menu link is on all of them, Fillout still on /contact.
   - New page /custom-wallpaper for offices first, then architects and designers. No price,
     so it says Get a price.
   - David named the maker on Dec 29. Copy comes from the maker's own spec, hanging, cleaning
@@ -27,12 +31,12 @@ The site update is live (2026-12-29, PRs #58 to #73).
   - The menu group "Door and window decals" is now "Doors, windows and walls".
   - David's Founders Food Hall photo leads the page. He handled the job and said the
     picture is OK to use.
-  - Still needed from David: a price per square foot, the minimum order and how long it takes.
+  - Still open: a price per square foot, the minimum order and how long it takes. David will
+    find out, and will set up an account with the maker when a job needs it.
   - Next pages, in his order: an office section on /window-graphics, front desks on the wall
     graphics page.
 - 2026-12-29 (office door signs): PR #73. Published on David's word. Live check: 108
   pages load, the menu link is on all of them, Fillout still on /contact.
-  - Next: starting prices for name plates and the acrylic sign, from David.
   - New page /office-door-signs: company signs, name plates, directories, hours and
     delivery signs. No price, so it says Get a price. In the menu under Signs.
   - ADA: room numbers, restrooms and conference rooms need raised letters and braille. The

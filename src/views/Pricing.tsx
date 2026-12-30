@@ -52,6 +52,8 @@ const KEYS: Record<string, [PriceKey, string][]> = {
   signs: [
     ["yard-signs", "/yard-signs-and-signage"],
     ["aluminum-sign", "/aluminum-signs"],
+    ["acrylic-sign", "/office-door-signs"],
+    ["name-plates-4", "/office-door-signs"],
   ],
   cards: [["business-cards", "/business-cards-printing"]],
   mailers: [

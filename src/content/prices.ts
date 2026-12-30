@@ -51,7 +51,9 @@ export type PriceKey =
   | "table-fitted-8"
   | "table-runner"
   | "usdot-pair"
-  | "usdot-pair-3";
+  | "usdot-pair-3"
+  | "name-plates-4"
+  | "acrylic-sign";
 
 export interface StartingPrice {
   /** What you get, with the quantity. Shown as the headline. */
@@ -334,6 +336,18 @@ export const PRICES: Record<PriceKey, StartingPrice> = {
     spec: "Legal name over the number, 3 in letters, one color, no tools",
     from: 65,
     quantity: 2,
+  },
+  "name-plates-4": {
+    item: "Office name plates, set of 4",
+    spec: "12 x 3 in, glossy acrylic, a name and a title on each",
+    from: 45,
+    quantity: 4,
+  },
+  "acrylic-sign": {
+    item: "Acrylic sign",
+    spec: "14 x 10 in, full color, with four standoffs",
+    from: 65,
+    quantity: 1,
   },
 };
 

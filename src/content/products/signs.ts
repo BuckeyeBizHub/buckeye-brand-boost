@@ -228,7 +228,7 @@ export const SIGN_PAGES: ProductPage[] = [
     navLabel: "Office door signs and name plates",
     blurb: "Company signs, name plates, directories and hours for offices and clinics.",
     metaTitle: "Custom Office Door Signs and Name Plates With Your Logo",
-    metaDescription: "Custom office door signs, name plates and directories in acrylic or PVC. Send the names and your logo, approve a proof, and we ship anywhere in the US.",
+    metaDescription: "Custom office door signs, name plates and directories. Four acrylic name plates from $45, a 14 x 10 sign from $65. We ship anywhere in the US.",
     h1: "Office door signs and name plates",
     lede: "Your name by the door, and everyone else's down the hall. Send one list and we'll lay out the whole set to match.",
     layout: "sign",
@@ -237,6 +237,7 @@ export const SIGN_PAGES: ProductPage[] = [
       alt: "A white acrylic North Fork Plumbing sign and a black name plate on the wall beside a wood office door",
       pos: "30% 50%",
     },
+    prices: ["name-plates-4", "acrylic-sign"],
     optionsTitle: "What goes by the door",
     options: [
       {
@@ -325,7 +326,7 @@ export const SIGN_PAGES: ProductPage[] = [
     faqs: [
       {
         q: "How much do office door signs cost?",
-        a: "It depends on the size, the material and how many you order at once. Send the list and we'll price the whole set within 24 hours.",
+        a: "Four acrylic name plates start at $45, and a 14 x 10 acrylic sign with standoffs starts at $65. Shipping is extra. Send the list and we'll price the whole set within 24 hours.",
       },
       {
         q: "Do office name plates need braille?",
