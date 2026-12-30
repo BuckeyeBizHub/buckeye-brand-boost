@@ -144,15 +144,16 @@ export const SIGN_PAGES: ProductPage[] = [
       },
       {
         name: "Inside on a wall: PVC",
-        detail: "Light, plain and easy to hang. Room signs, menu boards and office signs.",
+        detail: "Light, plain and easy to hang. Menu boards, directories and name plates.",
       },
       {
         name: "Behind the front desk: acrylic",
         detail: "Clear or white with a glossy face. Ask about standoffs.",
       },
       {
-        name: "Suite numbers and door signs",
-        detail: "Hours, room names and arrows so visitors find the right door.",
+        name: "Office door signs and name plates",
+        detail: "Company signs, names, directories and hours, laid out as one set.",
+        href: "/office-door-signs",
       },
       {
         name: "Parking and safety signs",
@@ -171,7 +172,7 @@ export const SIGN_PAGES: ProductPage[] = [
     },
     choose: {
       title: "Aluminum, ACM, PVC or acrylic: which one fits",
-      body: "Aluminum is the workhorse. It goes outside, takes rain and snow, and holds its shape where plastic can bend or curl. A 12 x 18 aluminum sign, 3mm and printed full color, starts at $35. That covers most parking, gate and entrance signs.\n\nACM is aluminum with a plastic core. It stays flat at bigger sizes, so it's the one for a sign on the side of a building or a large panel by the door.\n\nPVC and acrylic are mostly for inside. PVC is light and plain, fine for room signs and wall signs. Acrylic looks finished and a little upscale, which is why it shows up behind reception desks. Tell us where the sign goes and we'll point you to one.",
+      body: "Aluminum is the workhorse. It goes outside, takes rain and snow, and holds its shape where plastic can bend or curl. A 12 x 18 aluminum sign, 3mm and printed full color, starts at $35. That covers most parking, gate and entrance signs.\n\nACM is aluminum with a plastic core. It stays flat at bigger sizes, so it's the one for a sign on the side of a building or a large panel by the door.\n\nPVC and acrylic are mostly for inside. PVC is light and plain, fine for name plates and wall signs. Acrylic looks finished and a little upscale, which is why it shows up behind reception desks. Tell us where the sign goes and we'll point you to one.",
       rows: [
         ["Outside, 12 x 18 or so", "Aluminum"],
         ["Outside and large", "ACM"],
@@ -218,8 +219,138 @@ export const SIGN_PAGES: ProductPage[] = [
       },
     ],
     also: "Need it for a few weeks? [Yard signs](/yard-signs-and-signage) cost less. For the glass by the door, see [window lettering](/window-graphics).",
-    related: ["safety-and-parking-signs", "a-frame-signs", "yard-signs-and-signage", "window-graphics"],
+    related: ["office-door-signs", "safety-and-parking-signs", "a-frame-signs", "yard-signs-and-signage"],
     industries: ["dental", "medical-specialty", "real-estate", "construction"],
+  },
+  {
+    slug: "office-door-signs",
+    group: "signs",
+    navLabel: "Office door signs and name plates",
+    blurb: "Company signs, name plates, directories and hours for offices and clinics.",
+    metaTitle: "Custom Office Door Signs and Name Plates With Your Logo",
+    metaDescription: "Custom office door signs, name plates and directories in acrylic or PVC. Send the names and your logo, approve a proof, and we ship anywhere in the US.",
+    h1: "Office door signs and name plates",
+    lede: "Your name by the door, and everyone else's down the hall. Send one list and we'll lay out the whole set to match.",
+    layout: "sign",
+    hero: {
+      src: "/photos/diy/office-company.jpg",
+      alt: "A white acrylic North Fork Plumbing sign and a black name plate on the wall beside a wood office door",
+      pos: "30% 50%",
+    },
+    optionsTitle: "What goes by the door",
+    options: [
+      {
+        name: "Company signs",
+        detail: "Your logo printed on the back of clear acrylic, so the front stays smooth and glossy. Add silver or black standoffs to hold it off the wall.",
+        image: {
+          src: "/photos/diy/office-company.jpg",
+          alt: "A white acrylic company sign with a red logo, held off the wall by four metal standoffs",
+        },
+      },
+      {
+        name: "Name plates",
+        detail: "A name and a title in glossy acrylic, one per person. We save the layout, so the next hire gets one that matches.",
+        image: {
+          src: "/photos/diy/office-names.jpg",
+          alt: "A hand setting the last of three glossy black acrylic name plates on an office wall",
+        },
+      },
+      {
+        name: "Directories",
+        detail: "Who's on which floor and behind which door. One panel by the entrance saves the front desk a lot of pointing.",
+        image: {
+          src: "/photos/diy/office-directory.jpg",
+          alt: "A black office directory on standoffs, listing departments by floor under a white logo",
+        },
+      },
+      {
+        name: "Hours, deliveries and house rules",
+        detail: "Ring the bell. Deliveries around back. Session in progress, please wait.",
+        image: {
+          src: "/photos/diy/office-notice.jpg",
+          alt: "A red and white sign on a gray steel door that reads Deliveries, ring the bell and wait here",
+        },
+      },
+      {
+        name: "On the glass",
+        detail: "Glass door, no wall beside it? Your logo can go on in frosted film.",
+        href: "/frosted-window-film",
+      },
+    ],
+    choose: {
+      title: "Which sign goes where?",
+      body: "The pictures above are samples with a made-up company. You'll see yours on a proof, with your own logo and names, before we make anything.",
+      rows: [
+        ["Inside, by the entrance or the front desk", "Acrylic, with standoffs if you like the look"],
+        ["Names that change", "Small acrylic plates, hung with foam tape"],
+        ["A lot of plain signs at once", "PVC. It's white inside, so a dark sign shows a thin white edge"],
+        ["Outside in the rain", "[Aluminum](/aluminum-signs)"],
+        ["A room number or a restroom", "Raised letters and braille, from an ADA sign maker"],
+        ["Right on a painted wall", "[Cut vinyl](/wall-and-floor-graphics)"],
+      ],
+    },
+    how: {
+      title: "One list, one matching set",
+      steps: [
+        ["Make the list", "Names spelled the way people want them, with titles. Add the doors that need a sign."],
+        ["Pick one look", "One color, one typeface, one size of plate. We lay out the whole set side by side."],
+        ["Check it and hang it", "Have each person check their own name on the proof. Then we make them."],
+      ],
+      where: "Painted walls, wood doors and glass. Small plates go up with foam tape. Bigger panels take screws or standoffs.",
+    },
+    sections: [
+      {
+        heading: "Which office signs need braille?",
+        body: "Signs that label a permanent room do. Room numbers, restrooms and conference rooms are the usual ones. If you put a sign on one of those, the ADA calls for raised letters and braille, on the wall by the latch side of the door, with the raised letters 48 to 60 inches off the floor.\n\nPeople's names, company names, logos, directories and street addresses don't need it. That's most of what's on this page. The [Access Board's sign guide](https://www.access-board.gov/ada/guides/chapter-7-signs) has the full rules, and your building department can tell you what applies to you.\n\nOur signs print flat. For a room number or a restroom, buy that one from an ADA sign maker. Send us a photo of it and we'll match the rest of the set as close as we can.",
+      },
+      {
+        heading: "Plan for the day somebody leaves",
+        body: "Put the company on one sign and each person on their own plate. When someone moves on, you replace a small plate and leave the wall alone.\n\nSame with a directory. Departments stay put longer than people do, so list Billing and let the plate on the door say who's in there.\n\nOrder a few blanks in the same color if you're hiring. They keep the wall from looking half finished.",
+      },
+      {
+        heading: "Make it readable from the hallway",
+        body: "The name goes big. The title goes under it, smaller. Leave the phone number and the slogan for the business card.\n\nLight letters on a dark plate or dark letters on a light one both work. Gray on silver doesn't. Acrylic is glossy, so if the sign faces a window, stand where a visitor would and check for glare first.\n\nWhat a visitor needs is different from what you know by heart. Walk in the front door like it's your first time, and put a sign wherever you'd stop and look around.",
+      },
+      {
+        heading: "Hanging them straight",
+        body: "Pick one height for the whole hallway and measure up from the floor each time. Ceilings and door frames are rarely level.\n\nCut paper to the size of each plate and tape it up first. Step back, move it around, then mark the corners.\n\nFoam tape holds a small plate on smooth paint, wood or glass. Wipe the spot with rubbing alcohol and let it dry. Brick, block and heavy wall texture need screws. On a glass door, tell us, because the tape shows from the other side and we'll plan for it.",
+      },
+    ],
+    send: [
+      "The list of names and titles",
+      "A photo of the wall or door",
+      "Your logo and colors",
+      "The size, or a photo of the old sign with a tape measure",
+    ],
+    faqs: [
+      {
+        q: "How much do office door signs cost?",
+        a: "It depends on the size, the material and how many you order at once. Send the list and we'll price the whole set within 24 hours.",
+      },
+      {
+        q: "Do office name plates need braille?",
+        a: "Not for a person's name or title. A room number does, so if the number is on the same sign, that part needs raised letters and braille.",
+      },
+      {
+        q: "What size is an office name plate?",
+        a: "Ours start at 12 x 3 or 9 x 4 inches, which reads better from down the hall than the little 8 x 2 plates. Size it for the longest name, then use that size for everybody.",
+      },
+      {
+        q: "How do you hang an office sign without drilling?",
+        a: "Foam tape, for a small plate on a smooth, clean wall. Press it for half a minute. Brick, rough texture and big panels need screws.",
+      },
+      {
+        q: "Can you match an old name plate?",
+        a: "Usually pretty close. Send a straight-on photo and the size. If the old ones have faded, it can look better to replace the whole hallway.",
+      },
+      {
+        q: "Can an office sign go on a glass door?",
+        a: "Yes. Tape a plate to it, or skip the plate and put the name right on the glass in cut vinyl or frosted film.",
+      },
+    ],
+    also: "Need the hours on the front glass? See [door and window lettering](/window-graphics). For the parking lot, see [parking signs](/safety-and-parking-signs).",
+    related: ["aluminum-signs", "frosted-window-film", "wall-and-floor-graphics", "window-graphics"],
+    industries: ["medical-specialty", "dental", "real-estate"],
   },
   {
     slug: "a-frame-signs",

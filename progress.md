@@ -11,12 +11,25 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #71).
+The site update is live (2026-12-29, PRs #58 to #72).
 
 ## Outputs
 
-- 2026-12-29 (frosted film): draft PR, branch claude/frosted-film. Not published.
+- 2026-12-29 (office door signs): draft PR, branch claude/office-door-signs. Not published.
   Waiting on David's PUBLISH.
+  - New page /office-door-signs: company signs, name plates, directories, hours and
+    delivery signs. No price, so it says Get a price. In the menu under Signs.
+  - ADA: room numbers, restrooms and conference rooms need raised letters and braille. The
+    page says ours print flat and sends people to an ADA sign maker for those. Change it
+    only if David has a supplier who makes them.
+  - The aluminum page no longer offers room signs or suite numbers.
+  - Copy checked against what the sign printer makes: acrylic is indoor only, printed on the
+    back, 36 square inches minimum a piece. PVC is priced by the full sheet, so it only makes
+    sense for a lot of signs at once.
+  - The four pictures (public/photos/diy/office-*.jpg) are staged Higgsfield photos with the
+    made-up North Fork Plumbing name (David asked for them). The page says they're samples.
+- 2026-12-29 (frosted film): PR #72. Published on David's word. Live check: 107
+  pages load, the menu link is on all of them, Fillout still on /contact.
   - New page /frosted-window-film: bands, full panels, logos and patterns. No price, so
     it says Get a price. In the menu and footer under Door and window decals.
   - The four pictures (public/photos/diy/frost-*.jpg) are mockups drawn over our own lobby
