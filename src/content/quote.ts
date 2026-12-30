@@ -49,7 +49,7 @@ const SLUGS: Partial<Record<QuoteProduct, string>> = {
   tent: "event-tents trade-show-displays custom-table-covers",
   banner: "banners-and-flags",
   label: "custom-labels decals-and-stickers hang-tags",
-  "yard-sign": "yard-signs-and-signage aluminum-signs a-frame-signs safety-and-parking-signs",
+  "yard-sign": "yard-signs-and-signage aluminum-signs office-door-signs a-frame-signs safety-and-parking-signs",
   shirt:
     "custom-apparel screen-printing embroidery dtf-printing custom-t-shirts custom-polos custom-jackets custom-hats custom-hoodies-and-pullovers team-stores",
   print:

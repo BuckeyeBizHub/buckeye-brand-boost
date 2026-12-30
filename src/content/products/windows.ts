@@ -370,7 +370,7 @@ export const WINDOW_PAGES: ProductPage[] = [
         a: "On the smooth side, yes. Film needs flat, smooth glass to grip, so it won't hold on the rough side. Run a hand over both sides and tell us which is which.",
       },
     ],
-    also: "Need the name and hours on the front door too? See [door and window lettering](/window-graphics). For the wall behind the desk, see [wall and floor graphics](/wall-and-floor-graphics).",
+    also: "Need the name and hours on the front door too? See [door and window lettering](/window-graphics). For the wall beside it, see [office door signs](/office-door-signs).",
     related: ["window-graphics", "window-perf", "wall-and-floor-graphics", "window-clings"],
     industries: ["medical-specialty", "dental", "real-estate"],
   },
