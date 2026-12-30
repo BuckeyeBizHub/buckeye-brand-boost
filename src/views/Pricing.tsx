@@ -15,6 +15,8 @@ const KEYS: Record<string, [PriceKey, string][]> = {
     ["kit-truck-doors", "/diy-decal-kits"],
     ["kit-truck-doors-large", "/diy-decal-kits"],
     ["kit-usdot", "/vehicle-lettering"],
+    ["usdot-pair", "/vehicle-lettering"],
+    ["usdot-pair-3", "/vehicle-lettering"],
     ["kit-fleet-5", "/fleet-decals"],
     ["trailer-pair", "/trailer-decals"],
     ["boat-name", "/boat-lettering"],
@@ -39,6 +41,13 @@ const KEYS: Record<string, [PriceKey, string][]> = {
   banners: [
     ["vinyl-banner", "/banners-and-flags"],
     ["retractable-banner", "/trade-show-displays"],
+    ["table-throw-6", "/custom-table-covers"],
+    ["table-throw-8", "/custom-table-covers"],
+    ["table-stretch-6", "/custom-table-covers"],
+    ["table-stretch-8", "/custom-table-covers"],
+    ["table-fitted-6", "/custom-table-covers"],
+    ["table-fitted-8", "/custom-table-covers"],
+    ["table-runner", "/custom-table-covers"],
   ],
   signs: [
     ["yard-signs", "/yard-signs-and-signage"],

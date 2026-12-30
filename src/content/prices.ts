@@ -42,7 +42,16 @@ export type PriceKey =
   | "perf-van"
   | "perf-storefront"
   | "cling"
-  | "cling-5";
+  | "cling-5"
+  | "table-throw-6"
+  | "table-throw-8"
+  | "table-stretch-6"
+  | "table-stretch-8"
+  | "table-fitted-6"
+  | "table-fitted-8"
+  | "table-runner"
+  | "usdot-pair"
+  | "usdot-pair-3";
 
 export interface StartingPrice {
   /** What you get, with the quantity. Shown as the headline. */
@@ -270,6 +279,61 @@ export const PRICES: Record<PriceKey, StartingPrice> = {
     spec: "24 x 18 in, full color",
     from: 85,
     quantity: 5,
+  },
+  // Table covers and USDOT numbers ordered alone. David, Dec 29, 2026. Shipping is extra.
+  "table-throw-6": {
+    item: "Table throw, 6 ft",
+    spec: "Draped, open back, printed with your logo",
+    from: 230,
+    quantity: 1,
+  },
+  "table-throw-8": {
+    item: "Table throw, 8 ft",
+    spec: "Draped, open back, printed with your logo",
+    from: 265,
+    quantity: 1,
+  },
+  "table-stretch-6": {
+    item: "Stretch table cover, 6 ft",
+    spec: "Snug fabric that hooks under the legs, printed with your logo",
+    from: 290,
+    quantity: 1,
+  },
+  "table-stretch-8": {
+    item: "Stretch table cover, 8 ft",
+    spec: "Snug fabric that hooks under the legs, printed with your logo",
+    from: 325,
+    quantity: 1,
+  },
+  "table-fitted-6": {
+    item: "Fitted table cover, 6 ft",
+    spec: "Square corners, all four sides, printed with your logo",
+    from: 310,
+    quantity: 1,
+  },
+  "table-fitted-8": {
+    item: "Fitted table cover, 8 ft",
+    spec: "Square corners, all four sides, printed with your logo",
+    from: 345,
+    quantity: 1,
+  },
+  "table-runner": {
+    item: "Table runner",
+    spec: "24 x 90 in, printed with your logo",
+    from: 65,
+    quantity: 1,
+  },
+  "usdot-pair": {
+    item: "USDOT numbers, pair",
+    spec: "Legal name over the number, 2 in letters, one color, no tools",
+    from: 40,
+    quantity: 2,
+  },
+  "usdot-pair-3": {
+    item: "USDOT numbers, pair, larger",
+    spec: "Legal name over the number, 3 in letters, one color, no tools",
+    from: 65,
+    quantity: 2,
   },
 };
 
