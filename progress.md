@@ -11,12 +11,28 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #72).
+The site update is live (2026-12-29, PRs #58 to #73).
 
 ## Outputs
 
-- 2026-12-29 (office door signs): draft PR, branch claude/office-door-signs. Not published.
+- 2026-12-29 (wallpaper): draft PR, branch claude/custom-wallpaper. Not published.
   Waiting on David's PUBLISH.
+  - New page /custom-wallpaper for offices first, then architects and designers. No price,
+    so it says Get a price.
+  - David named the maker on Dec 29. Copy comes from the maker's own spec, hanging, cleaning
+    and terms sheets: Type II, 52 to 54 in wide, Class A, hung with paste. Not peel and stick.
+  - Hanging (David, Dec 29): Central Ohio, we bring in a local wallpaper hanger. Everywhere
+    else we design, get it printed and ship, and tell people to hire a wallpaper specialist.
+  - Murals moved here from /wall-and-floor-graphics so the two pages don't compete.
+  - The menu group "Door and window decals" is now "Doors, windows and walls".
+  - David's Founders Food Hall photo leads the page. He handled the job and said the
+    picture is OK to use.
+  - Still needed from David: a price per square foot, the minimum order and how long it takes.
+  - Next pages, in his order: an office section on /window-graphics, front desks on the wall
+    graphics page.
+- 2026-12-29 (office door signs): PR #73. Published on David's word. Live check: 108
+  pages load, the menu link is on all of them, Fillout still on /contact.
+  - Next: starting prices for name plates and the acrylic sign, from David.
   - New page /office-door-signs: company signs, name plates, directories, hours and
     delivery signs. No price, so it says Get a price. In the menu under Signs.
   - ADA: room numbers, restrooms and conference rooms need raised letters and braille. The
@@ -37,7 +53,6 @@ The site update is live (2026-12-29, PRs #58 to #72).
     Swap in a real job when David has one.
   - No film brand, no number of years and no price until the film is picked.
   - Frosted section moved off /window-graphics so the two pages don't compete.
-  - The wallpaper draft edits the same menu group in catalog.ts. Keep both when merging.
 - 2026-12-29 (decal step photos): PR #71. Published on David's word. Live check: 106
   pages load and all 19 photos match his files.
   - 19 finished photos from David swapped in: s2 to s6, sd, t1, t2, t4 and menu-decals.

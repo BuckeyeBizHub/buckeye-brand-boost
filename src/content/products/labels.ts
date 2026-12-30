@@ -722,14 +722,132 @@ export const LABEL_PAGES: ProductPage[] = [
     industries: ["food-and-beverage", "dental", "medical-specialty", "real-estate"],
   },
   {
+    slug: "custom-wallpaper",
+    group: "labels",
+    navLabel: "Custom wallpaper and murals",
+    blurb: "Your photo, pattern or logo printed on commercial wallpaper for offices and shops.",
+    metaTitle: "Custom Printed Wallpaper and Wall Murals for Offices",
+    metaDescription: "Custom printed wallpaper and wall murals for offices, restaurants and lobbies. Commercial Type II, Class A fire rated. See it on your own wall before we print.",
+    h1: "Custom printed wallpaper and murals for your walls",
+    lede: "Real commercial wallpaper with your picture on it. Send the wall size and a photo of the room, and you'll see the design on your own wall before anything prints.",
+    layout: "label",
+    wide: true,
+    hero: {
+      src: "/photos/jobs/wallpaper-main-street.jpg",
+      alt: "A food hall wall covered in sepia wallpaper of an old Main Street in Mount Vernon, Ohio, with black Founders Food Hall letters on top",
+      pos: "50% 38%",
+    },
+    optionsTitle: "What do you want on the wall?",
+    options: [
+      {
+        name: "One big picture",
+        detail: "A photo or an illustration across the whole wall. The one at the top of this page is a job we handled: an old street photo, printed in sepia, with the sign letters mounted on it.",
+        image: {
+          src: "/assets/printing-murals.jpg",
+          alt: "Meeting room with one wall covered in a printed mural of orange canyons and a blue sky",
+        },
+      },
+      {
+        name: "A repeating pattern",
+        detail: "Send your own pattern, or ask us to design one in your colors. It suits hallways, dining rooms and restrooms.",
+      },
+      {
+        name: "Your logo as a pattern",
+        detail: "Small, tone on tone and all over. People notice it on the second look.",
+      },
+      {
+        name: "A map, a timeline or a story",
+        detail: "Where you work, how the company started or the towns you serve, laid out to fit the wall.",
+      },
+    ],
+    how: {
+      title: "From a photo of the room to the wall",
+      steps: [
+        ["Measure and send photos", "Width and height at the widest points, plus every door, window and outlet."],
+        ["See it on your wall", "We put the design on your photo. Want to check the color in your own light? Ask for a printed sample before the full run."],
+        ["A pro hangs it", "It comes in panels with a map that shows which one goes where. In Central Ohio, we line up a local wallpaper hanger."],
+      ],
+      where: "Smooth, dry, primed walls. Old wallpaper and loose paint come off first.",
+    },
+    choose: {
+      title: "Which surface should you pick?",
+      body: "This wallpaper goes up with paste, the way hotels and hospitals do it. It isn't the peel and stick kind.\n\nThe surface changes how the picture looks, so ask for samples and hold them up on your wall. If a color has to match your logo or a paint chip, send us the color and we'll get as close as the printer can.",
+      rows: [
+        ["A photo with a lot of detail", "Satin or fine texture"],
+        ["A pattern, or a softer look", "Linen, silk or burlap"],
+        ["Something that catches the light", "Silver, gold, black or white metallic"],
+        ["A project that rules out vinyl", "A PVC-free version"],
+        ["It only has to last a season", "[Removable wall graphics](/wall-and-floor-graphics)"],
+        ["Just a logo behind the desk", "[Cut vinyl](/wall-and-floor-graphics). It costs less than a full wall"],
+      ],
+    },
+    sections: [
+      {
+        heading: "Who hangs the wallpaper?",
+        body: "In Central Ohio, we bring in a local wallpaper hanger. That's how the food hall wall at the top of this page went up.\n\nAnywhere else in the US, we design it, get it printed and ship it to you. Hire somebody who hangs wallpaper for a living, and ask to see a mural they've done. A painter who does it now and then isn't the same thing.\n\nPanels overlap a little and get cut together on the wall so the picture lines up. A good hanger puts up the first three, steps back and looks from a few angles before doing the rest. If something looks off, stop there and call us.",
+      },
+      {
+        heading: "Office walls worth papering",
+        body: "Start with the wall people face when they walk in, or the one behind you on video calls. One wall is usually enough. Four busy walls make a small room feel smaller.\n\nIn a meeting room, keep the busy part of the picture above the chair backs. In a restaurant or a waiting room, think about where people sit, and what they'll look at for the next half hour.\n\nWorking on the glass and the doors too? [Frosted film](/frosted-window-film) can carry the same pattern.",
+      },
+      {
+        heading: "For architects and designers",
+        body: "It's Type II commercial wallcovering, 52 to 54 inches wide, with a Class A rating under ASTM E84. We'll send the maker's spec sheet for the exact surface you pick, plus the hanging and cleaning instructions, so you have them for the submittal.\n\nSend the elevation, the finish schedule and the art as a PDF. You approve a layout first. On a big job, ask for a printed sample of the art as well, so you can sign off on scale and color.\n\nYour art stays yours. We'll check the file at full size and tell you if any part of it is too soft to print.",
+      },
+      {
+        heading: "Can you use your own photo?",
+        body: "Yes, if the file is big enough. A phone photo looks sharp on a phone. Across ten feet of wall it can fall apart. Send the original, not a screenshot or one saved from social media, and we'll tell you how big it can go.\n\nOld photos can work too. Scan the print as large as your scanner allows, or let us know what you have. A little grain looks right on a hundred-year-old street.\n\nWe can't print a picture, a pattern or a character that belongs to somebody else.",
+      },
+      {
+        heading: "How to measure for a mural",
+        body: "Measure the width at the top, the middle and the bottom, then the height at both ends. Walls are rarely square, so send us the biggest number for each.\n\nMeasure the doors and windows, and how far each one sits from the corner. Don't subtract them. A mural prints as one full picture and gets trimmed around them.\n\nOrder the whole wall at once. Two print runs of the same color can look different next to each other. It's made for your wall, so it can't be returned. Check the numbers twice.",
+      },
+    ],
+    send: [
+      "Wall width and height",
+      "A straight-on photo, and one up close",
+      "Your picture, pattern or logo file",
+      "The day it has to be up, and the ZIP code",
+    ],
+    faqs: [
+      {
+        q: "How much does custom wallpaper cost?",
+        a: "It goes by the square foot, and the surface and the artwork change it. Hanging is priced separately. Send the wall size, a photo and your idea and we'll price it within 24 hours.",
+      },
+      {
+        q: "Is it peel and stick?",
+        a: "No. It's commercial wallpaper that goes up with paste. It takes more work to hang, and it's made for lobbies, hallways and restaurants.",
+      },
+      {
+        q: "What is Type II wallpaper?",
+        a: "It's the commercial grade most often picked for hotels, lobbies and hallways. It's heavier than the everyday kind, and it has to pass tests for scrubbing, tearing and fire.",
+      },
+      {
+        q: "Does office wallpaper need a fire rating?",
+        a: "Often, yes. It depends on your building and your local code. Ours is rated Class A. Ask your landlord or the building department what they need to see, and we'll send the paperwork.",
+      },
+      {
+        q: "Can you hang a wall mural yourself?",
+        a: "We don't recommend it. The panels have to be pasted, lined up and cut on the wall, and a mistake means printing that panel again. Hire a wallpaper hanger.",
+      },
+      {
+        q: "How do you clean printed wallpaper?",
+        a: "Mild soap and water on a soft cloth, then rinse and pat it dry. Get to ink and food stains fast. Test anything stronger in a corner first.",
+      },
+    ],
+    also: "Want something in a frame instead? See [canvas and wall art](/canvas-and-wall-art). For arrows and logos on the floor, see [floor graphics](/wall-and-floor-graphics).",
+    related: ["wall-and-floor-graphics", "frosted-window-film", "office-door-signs", "canvas-and-wall-art"],
+    industries: ["food-and-beverage", "dental", "medical-specialty", "real-estate"],
+  },
+  {
     slug: "wall-and-floor-graphics",
     group: "labels",
     navLabel: "Wall and floor graphics",
-    blurb: "Wall murals, logo walls, wall decals and floor decals for wayfinding.",
+    blurb: "Logo walls, wall lettering and decals, and floor decals for wayfinding.",
     metaTitle: "Wall and Floor Graphics for Business in Columbus, Ohio",
-    metaDescription: "Wall murals, office logo walls, wall decals and floor graphics for shops and offices. Removable or permanent vinyl, matched to your surface. Free quote.",
+    metaDescription: "Office logo walls, wall lettering, wall decals and floor graphics for shops and offices. Removable or permanent vinyl, matched to your surface. Free quote.",
     h1: "Wall and floor graphics for shops and offices",
-    lede: "Lettering on a smooth painted wall you can do yourself. Brick, block, floors and full murals, send us a photo first.",
+    lede: "Lettering on a smooth painted wall you can do yourself. Brick, block and floors, send us a photo first.",
     layout: "decal",
     hero: {
       src: "/assets/printing-murals.jpg",
@@ -743,7 +861,8 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         name: "Wall murals",
-        detail: "A printed picture over the whole wall. Send the measurements and photos.",
+        detail: "A printed picture or pattern over the whole wall.",
+        href: "/custom-wallpaper",
         image: {
           src: "/assets/printing-murals.jpg",
           alt: "Full-wall printed mural of orange canyons and a passenger jet in an office with desks and chairs",
@@ -795,8 +914,8 @@ export const LABEL_PAGES: ProductPage[] = [
         body: "Floor graphics need a laminate with an anti-slip texture. A plain sticker on a floor is a slip hazard, and it wears through fast. Floor-rated material is made to be walked on, mopped and walked on again.\n\nThey work well on sealed concrete, tile, vinyl plank and finished wood. Carpet and rough outdoor surfaces need different material, so tell us what the floor is.\n\nUse them to point the way to the front desk, mark lines at the counter, show stand-here spots, put a logo at the entrance or call out a sale in a store aisle. Removable floor decals fit events and short promotions. We'll match the material to how long it needs to last and how hard the floor gets cleaned.",
       },
       {
-        heading: "Planning a logo wall or mural for your office",
-        body: "Start with the wall people see first: behind the front desk, in the waiting room or across from the entrance. Send us the wall measurements and a few photos, including outlets, switches, thermostats and door frames. Those are what trip up a layout.\n\nA cut vinyl logo looks like it was painted on and suits most front desks. A printed mural covers the whole wall with photos, color or a big scene, and works for gyms, break rooms and kids' areas.\n\nYou'll see a mockup on a photo of your wall before anything prints. Around Columbus, we can line up the install and give you a date with the quote. Anywhere else, we ship it ready for your own installer.",
+        heading: "Planning a logo wall for your office",
+        body: "Start with the wall people see first: behind the front desk, in the waiting room or across from the entrance. Send us the wall measurements and a few photos, including outlets, switches, thermostats and door frames. Those are what trip up a layout.\n\nA cut vinyl logo looks like it was painted on and suits most front desks. A [printed mural](/custom-wallpaper) covers the whole wall with a photo or a pattern.\n\nYou'll see a mockup on a photo of your wall before anything prints. Around Columbus, we can line up the install and give you a date with the quote. Anywhere else, we ship it ready for your own installer.",
       },
     ],
     send: [
@@ -823,8 +942,8 @@ export const LABEL_PAGES: ProductPage[] = [
         a: "It depends on foot traffic, cleaning and whether they're inside or outside. A decal at a busy entrance wears faster than one in a side hallway. Tell us how long you need it to last and we'll match the material.",
       },
       {
-        q: "How much does a wall mural cost?",
-        a: "It depends on the size of the wall, the material and the install. A cut vinyl logo costs less than a full printed mural. Send the measurements and a photo and we'll quote it within 24 hours.",
+        q: "How much do wall graphics cost?",
+        a: "It depends on the size, the material and the install. A cut vinyl logo costs less than covering the whole wall. Send the measurements and a photo and we'll quote it within 24 hours.",
       },
       {
         q: "Do you install wall graphics?",

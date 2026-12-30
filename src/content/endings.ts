@@ -21,6 +21,7 @@ export const ENDINGS: Record<string, Ending> = {
   "frosted-window-film": { title: "Which glass needs some privacy?", body: "Send a photo of it with the width and height. Tell us who sits behind it and which way they face. We'll show you the film on your own glass." },
   "window-perf": { title: "Is it a truck or a storefront?", body: "Send a straight-on photo of the glass with the width and height. We'll lay your ad out on it so you can see it before we print." },
   "window-clings": { title: "What's the next sale?", body: "Tell us what it should say, the size and the day it goes up. Doing four a year? Send all four." },
+  "custom-wallpaper": { title: "How big is the wall?", body: "Send the width, the height and a photo of the room. Add your picture or pattern if you have one. We'll show it to you on that wall." },
   "wall-and-floor-graphics": { title: "Got a wall or a floor in mind?", body: "Send a photo, the measurements and what the surface is made of. Smooth paint, brick and sealed concrete each need a different film." },
 
   // Signs, banners and displays

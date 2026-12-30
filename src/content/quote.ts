@@ -56,7 +56,7 @@ const SLUGS: Partial<Record<QuoteProduct, string>> = {
     "business-printing business-cards-printing postcards eddm-postcards flyers-and-brochures rack-cards door-hangers letterhead-and-envelopes greeting-cards plastic-cards raffle-and-event-tickets carbonless-forms presentation-folders catalogs-and-booklets menus-and-table-tents poster-printing magnets-and-calendars",
   wrap: "vehicle-wraps",
   other:
-    "wall-and-floor-graphics canvas-and-wall-art promotional-products packaging full-rebrand-kits custom-coasters website-design local-seo business-consulting",
+    "wall-and-floor-graphics custom-wallpaper canvas-and-wall-art promotional-products packaging full-rebrand-kits custom-coasters website-design local-seo business-consulting",
 };
 const OF_SLUG = new Map<string, QuoteProduct>(
   Object.entries(SLUGS).flatMap(([id, slugs]) => slugs.split(" ").map((s) => [s, id as QuoteProduct] as [string, QuoteProduct])),

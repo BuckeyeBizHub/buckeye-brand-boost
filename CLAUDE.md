@@ -90,6 +90,10 @@ Words and claims (David, Dec 29, 2026):
   the suburbs have almost no searches. Build pages for products people look up.
 - Never name Delaware, Newark, Mount Vernon or
   anywhere farther out as an install area.
+- Wallpaper is the exception on hanging: in Central Ohio we bring in a local wallpaper
+  hanger. Anywhere else we design it, get it printed and ship it, and tell people to hire
+  someone who specializes in wallpaper (David, Dec 29, 2026). It's commercial wallcovering
+  hung with paste, never peel and stick.
 - "We check every proof", never "David checks every proof".
 - Installed truck doors (from $249) include the logo, same as the kits.
 - No number of years for how long decals last until David names the film the
