@@ -7,14 +7,19 @@ each section, dates as YYYY-MM-DD.
 
 Every page rebuilt and published on David's word (2026-12-29, PR #53; it
 included PR #52). Live check: 101 pages load, analytics and pixel present.
-Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
-Vercel and a redeploy. Until then the live site uses Fillout.
+New quote form tested end to end on 2026-12-30: request sent from a preview, email in David's
+inbox five seconds later. Next: PR for the hidden thank-you line, then David sets
+NEW_QUOTE_FORM=on in Vercel and redeploys. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
 The site update is live (2026-12-29, PRs #58 to #76).
 
 ## Outputs
 
+- 2026-12-30 (quote form thank-you): draft PR, branch claude/quote-form-thanks. Not
+  published. Waiting on David's PUBLISH.
+  - After sending, the thank-you line sat above the top of the screen. It now scrolls to the
+    middle, and so do errors. A file upload has not been tested end to end yet.
 - 2026-12-29 (office glass and front desks): PR #76, published on David's
   word (Dec 30).
   - /window-graphics has a section on office windows and doors.
