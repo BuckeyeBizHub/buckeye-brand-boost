@@ -11,12 +11,16 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #73).
+The site update is live (2026-12-29, PRs #58 to #74).
 
 ## Outputs
 
-- 2026-12-29 (office sign prices): draft PR, branch claude/office-sign-prices. Not
+- 2026-12-29 (table cover prices): draft PR, branch claude/table-cover-prices. Not
   published. Waiting on David's PUBLISH.
+  - Five table covers go up to match David's Dec 29 pricing call. The 6 ft throw and the
+    runner stay where they are.
+- 2026-12-29 (office sign prices): PR #74. Published on David's word. Live
+  check: 109 pages load, both prices show on the page and on /pricing.
   - Four name plates from $45 and a 14 x 10 acrylic sign with standoffs from $65 (David,
     Dec 29). On the office door signs page and the prices page. Shipping is extra.
 - 2026-12-29 (wallpaper): PR #68. Published on David's word. Live check: 109 pages
