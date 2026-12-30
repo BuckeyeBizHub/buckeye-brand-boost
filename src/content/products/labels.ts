@@ -685,6 +685,10 @@ export const LABEL_PAGES: ProductPage[] = [
         body: "Group the days that match. \"Mon to Fri 8 to 5\" is quicker to read than five lines. Put the closed day on there too, so nobody has to guess.\n\nKeep the hours apart from the logo and phone, on their own sheet. When they change you replace that one piece, from $55, and leave the rest of the door alone.\n\nWhite letters show up best on most glass, because the room behind it looks dark from outside. Holiday hours change every year, so put those on a [window cling](/window-clings).",
       },
       {
+        heading: "Office window and door decals",
+        body: "An office door needs less than a shop door. The company name and a logo at eye level is plenty, with the suite number under it. One color of cut vinyl reads well on glass, and you can put it up yourself.\n\nOn a glass wall or a conference room, a line of small logos or lettering across the glass helps people see it's there. If you want privacy too, use [frosted film](/frosted-window-film).\n\nIf you rent, ask the landlord before you order. Some buildings set the size, color or spot for anything on a suite door. For a sign on the wall next to the door, see [office door signs and name plates](/office-door-signs).",
+      },
+      {
         heading: "Inside or outside the glass?",
         body: "Most storefront lettering goes on the inside of the glass, reversed so it reads right from the street. It's out of the weather, out of reach of scrapers and squeegees, and it lasts longer for it.\n\nSome jobs belong outside. Tinted or reflective glass can hide graphics applied on the inside, and [window perf](/window-perf) goes on the outside so the print shows. We'll look at your glass and tell you which side makes sense.",
       },
@@ -877,6 +881,10 @@ export const LABEL_PAGES: ProductPage[] = [
         },
       },
       {
+        name: "Front desks and counters",
+        detail: "Your logo in cut vinyl on the front of a reception desk or a checkout counter.",
+      },
+      {
         name: "Removable wall graphics",
         detail: "Lower-tack vinyl for leased space, seasonal displays and short-term promotions.",
       },
@@ -894,7 +902,7 @@ export const LABEL_PAGES: ProductPage[] = [
       steps: [
         ["Do it yourself", "Smooth painted drywall, a door or a counter front. Lettering and small logos."],
         ["Send a photo first", "Brick, block, orange peel, fresh paint and any floor."],
-        ["Have it put up", "Full murals and big logo walls. We line up the install around Columbus."],
+        ["Have it put up", "Big logo walls. We line up the install around Columbus."],
       ],
       note: "Paint has to cure before vinyl goes on. Tell us when the wall was painted.",
     },
@@ -915,7 +923,11 @@ export const LABEL_PAGES: ProductPage[] = [
       },
       {
         heading: "Planning a logo wall for your office",
-        body: "Start with the wall people see first: behind the front desk, in the waiting room or across from the entrance. Send us the wall measurements and a few photos, including outlets, switches, thermostats and door frames. Those are what trip up a layout.\n\nA cut vinyl logo looks like it was painted on and suits most front desks. A [printed mural](/custom-wallpaper) covers the whole wall with a photo or a pattern.\n\nYou'll see a mockup on a photo of your wall before anything prints. Around Columbus, we can line up the install and give you a date with the quote. Anywhere else, we ship it ready for your own installer.",
+        body: "Start with the wall people see first: behind the front desk, in the waiting room or across from the entrance. Send us the wall measurements and a few photos, including outlets, switches, thermostats and door frames. Those are what trip up a layout.\n\nA cut vinyl logo looks like it was painted on and suits most front desks. A [printed mural](/custom-wallpaper) covers the whole wall with a photo or a pattern. That one is wallpaper, so a wallpaper hanger puts it up.\n\nYou'll see a mockup on a photo of your wall before anything prints. For a vinyl logo wall around Columbus, we can line up the install and give you a date with the quote. Anywhere else, we ship it ready for your own installer.",
+      },
+      {
+        heading: "Front desks and reception counters",
+        body: "No good wall behind the desk? Put the logo on the front of it. Cut vinyl holds on smooth laminate, metal, glass and painted wood. For stone, raw wood or anything with a texture, send a photo first.\n\nMeasure the front panel, then mark the seams, drawers and trim so the logo doesn't land on one. Keep it in the upper half. Shoes and bags hit the bottom.\n\nClean the panel with mild soap and water and let it dry before the decal goes on. Furniture polish leaves a film that vinyl won't stick to.",
       },
     ],
     send: [
