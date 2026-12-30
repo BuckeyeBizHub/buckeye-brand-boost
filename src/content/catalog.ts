@@ -59,8 +59,8 @@ export const CATALOG: CatalogGroup[] = [
   {
     id: "doors",
     label: "Door and window decals",
-    note: "Name, phone and hours on the glass, see-through film and sale clings. Walls and floors too.",
-    slugs: ["window-graphics", "window-perf", "window-clings", "wall-and-floor-graphics"],
+    note: "Name, phone and hours on the glass, frosted film, see-through film and sale clings. Walls and floors too.",
+    slugs: ["window-graphics", "frosted-window-film", "window-perf", "window-clings", "wall-and-floor-graphics"],
   },
   {
     id: "banners",
