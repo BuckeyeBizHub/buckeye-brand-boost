@@ -11,7 +11,7 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #72).
+The site update is live (2026-12-29, PRs #58 to #73).
 
 ## Outputs
 
@@ -24,9 +24,25 @@ The site update is live (2026-12-29, PRs #58 to #72).
   - Needs from David: materials, fire rating sheet, samples, widths, minimum, a price
     per square foot, US shipping, and whether we hang it around Columbus. Then remove
     the line in OPEN_ANSWERS (scripts/check-site-copy.mjs).
+  - A source for removable peel and stick fabric turned up on Dec 29 (Class A fire rating on
+    its spec sheet). Waiting on David to say the page should be built around it.
   - David's Founders Food Hall photo leads the page. He handled the job and said the
     picture is OK to use.
-  - Next pages, in his order: office door signs, an office section on /window-graphics, front desks on the wall graphics page.
+  - Next pages, in his order: an office section on /window-graphics, front desks on the wall graphics page.
+- 2026-12-29 (office door signs): PR #73. Published on David's word. Live check: 108
+  pages load, the menu link is on all of them, Fillout still on /contact.
+  - Next: starting prices for name plates and the acrylic sign, from David.
+  - New page /office-door-signs: company signs, name plates, directories, hours and
+    delivery signs. No price, so it says Get a price. In the menu under Signs.
+  - ADA: room numbers, restrooms and conference rooms need raised letters and braille. The
+    page says ours print flat and sends people to an ADA sign maker for those. Change it
+    only if David has a supplier who makes them.
+  - The aluminum page no longer offers room signs or suite numbers.
+  - Copy checked against what the sign printer makes: acrylic is indoor only, printed on the
+    back, 36 square inches minimum a piece. PVC is priced by the full sheet, so it only makes
+    sense for a lot of signs at once.
+  - The four pictures (public/photos/diy/office-*.jpg) are staged Higgsfield photos with the
+    made-up North Fork Plumbing name (David asked for them). The page says they're samples.
 - 2026-12-29 (frosted film): PR #72. Published on David's word. Live check: 107
   pages load, the menu link is on all of them, Fillout still on /contact.
   - New page /frosted-window-film: bands, full panels, logos and patterns. No price, so

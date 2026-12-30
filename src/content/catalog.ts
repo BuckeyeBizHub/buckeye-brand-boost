@@ -72,7 +72,7 @@ export const CATALOG: CatalogGroup[] = [
     id: "signs",
     label: "Signs",
     note: "For a yard, a wall, a sidewalk or a parking lot.",
-    slugs: ["yard-signs-and-signage", "aluminum-signs", "a-frame-signs", "safety-and-parking-signs", "canvas-and-wall-art"],
+    slugs: ["yard-signs-and-signage", "aluminum-signs", "office-door-signs", "a-frame-signs", "safety-and-parking-signs", "canvas-and-wall-art"],
   },
   {
     id: "cards",

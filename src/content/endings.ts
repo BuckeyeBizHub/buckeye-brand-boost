@@ -27,6 +27,7 @@ export const ENDINGS: Record<string, Ending> = {
   // Signs, banners and displays
   "yard-signs-and-signage": { title: "How many yards this season?", body: "Tell us how many signs, one side or two, and whether you need stakes. Order a stack so every truck carries a few." },
   "aluminum-signs": { title: "Where will the sign hang?", body: "Give us the size, the wall or post it's going on and what it has to say. We'll tell you which panel holds up there." },
+  "office-door-signs": { title: "Who needs a sign?", body: "Send the names, the titles and a photo of the hallway. We'll lay out the whole set so you can check every name before we make it." },
   "a-frame-signs": { title: "What goes on the sidewalk?", body: "Send the message and tell us if it changes often. If it does, we'll price a frame with panels you can swap." },
   "safety-and-parking-signs": { title: "Send us your list of signs.", body: "Wording, size and how many of each. Not sure what a lot or a dock needs? Send photos of it." },
   "banners-and-flags": { title: "Indoors, or out in the wind?", body: "Send the size, a photo of the spot and the date you need it up." },
