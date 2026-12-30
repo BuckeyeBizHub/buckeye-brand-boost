@@ -1,7 +1,7 @@
 import type { ProductPage } from "../types";
 
-// Glass: see-through window perf and no-glue clings. Lettering, hours and
-// frosted vinyl stay on /window-graphics in labels.ts. No prices until David
+// Glass: see-through window perf, no-glue clings and frosted film. Lettering
+// and hours stay on /window-graphics in labels.ts. No prices until David
 // approves them (prices.ts).
 export const WINDOW_PAGES: ProductPage[] = [
   {
@@ -74,7 +74,7 @@ export const WINDOW_PAGES: ProductPage[] = [
       rows: [
         ["A picture or color over the whole window", "Window perf"],
         ["Your name, number or hours", "[Cut vinyl letters](/window-graphics)"],
-        ["Privacy day and night", "[Frosted vinyl](/window-graphics). Perf only hides you while it's brighter outside"],
+        ["Privacy day and night", "[Frosted film](/frosted-window-film). Perf only hides you while it's brighter outside"],
         ["A sale that ends in two weeks", "[Window clings](/window-clings)"],
       ],
     },
@@ -246,5 +246,132 @@ export const WINDOW_PAGES: ProductPage[] = [
     also: "Need the sale on the sidewalk too? See [A-frame signs](/a-frame-signs) and [banners](/banners-and-flags). For the tables, see [menus and table tents](/menus-and-table-tents).",
     related: ["window-graphics", "window-perf", "a-frame-signs", "banners-and-flags"],
     industries: ["food-and-beverage", "real-estate", "auto-dealers"],
+  },
+  {
+    slug: "frosted-window-film",
+    group: "labels",
+    navLabel: "Frosted glass and privacy film",
+    blurb: "Privacy bands, full panels and logos for office glass, exam rooms and doors.",
+    metaTitle: "Frosted Window Film and Office Privacy Film, Cut to Size",
+    metaDescription: "Frosted window film for office glass, exam rooms and doors. Privacy bands, full panels or your logo, cut to size and shipped anywhere in the US.",
+    h1: "Frosted window film for office glass and doors",
+    lede: "Blur the view and keep the light. We cut it to fit your glass, with your logo in it if you want one.",
+    layout: "sign",
+    hero: {
+      src: "/photos/diy/frost-band.jpg",
+      alt: "Mockup of a glass office front with a frosted band across the middle and a clear North Fork Plumbing logo on the door",
+    },
+    optionsTitle: "Four ways to frost the glass",
+    options: [
+      {
+        name: "A band across the middle",
+        detail: "It covers the part people look through. The glass above and below stays clear, so the room still feels open.",
+        image: {
+          src: "/photos/diy/frost-band.jpg",
+          alt: "Mockup of a frosted band running across a glass door and the glass walls on both sides",
+        },
+      },
+      {
+        name: "The whole panel",
+        detail: "For exam rooms, HR, payroll and anywhere the screen or the person needs to stay private.",
+        image: {
+          src: "/photos/diy/frost-panel.jpg",
+          alt: "Mockup of a glass door and walls frosted from top to bottom with a clear logo on the door",
+        },
+      },
+      {
+        name: "Just your logo",
+        detail: "Your name cut out of frosted film on clear glass. It looks etched, and it costs less than covering the door.",
+        image: {
+          src: "/photos/diy/frost-logo.jpg",
+          alt: "Mockup of a frosted North Fork Plumbing logo on a clear glass office door",
+        },
+      },
+      {
+        name: "Lines or a pattern",
+        detail: "Stripes, squares or a shape from your logo. You get some privacy, and people can see there's glass there.",
+        image: {
+          src: "/photos/diy/frost-lines.jpg",
+          alt: "Mockup of thin frosted stripes across a glass door and walls",
+        },
+      },
+    ],
+    choose: {
+      title: "Which one does your room need?",
+      body: "The pictures above are mockups of the same lobby, so you can compare them. We'll make one from a photo of your own glass before anything is cut.",
+      rows: [
+        ["You don't want anyone to see who's inside", "The whole panel, floor to ceiling"],
+        ["A meeting room that still feels open", "A band, sized to the people sitting down"],
+        ["Your name on the front door", "A frosted logo, or [white lettering](/window-graphics) if it has to read from the street"],
+        ["A full-color ad on the window", "[Window perf](/window-perf)"],
+        ["Privacy for a few weeks", "A printed [window cling](/window-clings)"],
+      ],
+    },
+    how: {
+      title: "How frosted film goes on",
+      steps: [
+        ["Clean the glass", "Soapy water, then a scraper on anything stuck. Dust left behind shows through the film."],
+        ["Spray the glass and the film", "Wet the glass and the sticky side of the film. It slides around until you have it straight."],
+        ["Push the water out", "Squeegee from the middle to the edges. A little haze is normal and can take a few days to clear."],
+      ],
+      where: "Flat, smooth glass at room temperature. Skip the inside of a shower and any window that fogs up a lot. You can put up a logo or a narrow band yourself. A tall panel takes two people and some practice.",
+    },
+    sections: [
+      {
+        heading: "Can people still see in at night?",
+        body: "They see light and soft shapes. Frosted film blurs the view the same way at noon and at midnight, from both sides of the glass. Someone standing right against it will show as a shadow.\n\nMirrored privacy film is a different product. It hides you while it's brighter outside, and it stops working when it gets dark and your lights come on.\n\nFrosted film blurs your view too. If you want to look out, leave the glass clear above the band.",
+      },
+      {
+        heading: "How high should a privacy band go?",
+        body: "Do it with painter's tape before you measure. Sit in the chair people will use and have someone stand in the hallway. Put tape where their eyes land. Then trade places.\n\nMark the bottom the same way. Under a desk, that usually means low enough to hide knees and bags. Look at the computer screens too, because a screen facing the glass is often what you're trying to cover.\n\nMeasure each pane by itself, and tell us how high the band sits from the floor. We'll line it up from one pane to the next, door included.",
+      },
+      {
+        heading: "Your logo, frosted or clear",
+        body: "There are two ways to do it. Cut the logo out of frosted film and put it on clear glass. Or frost the panel and leave the logo clear, so the room behind shows through it.\n\nThe frosted one is easier to read when the room behind it is dark or busy. The clear one gives you the privacy and the name in a single piece. Thin lines and tiny type get lost either way, so we'll simplify the logo if it needs it and show you on the proof.",
+      },
+      {
+        heading: "Glass doors people walk into",
+        body: "A clean glass wall is easy to miss. A band, a stripe or a row of shapes at eye level tells people it's there.\n\nSome states have rules about it. [New York](https://www.law.cornell.edu/regulations/new-york/12-NYCRR-47.8), for one, spells out how high the marks on a clear glass door have to be. Ask your building department what applies to you, and whether frosted film counts, because some rules want a solid mark. Then send us the heights and we'll cut to them.",
+      },
+      {
+        heading: "Check these before you order",
+        body: "If you rent, ask the landlord. If the glass is in a hallway wall or a stairwell door, look for a small label in the corner. That can mean it's fire-rated, and the building manager should say yes before anything goes on it.\n\nThis film is for privacy. If the room gets too hot, a window tint shop can sell you film made for sun.\n\nPlanning color on a sunny window? Keep it light. Dark ink soaks up heat, and that can crack the glass.",
+      },
+    ],
+    send: [
+      "A photo of the glass, straight on",
+      "Width and height of each pane, in inches",
+      "How high the frosted part should start and stop",
+      "Your logo, if it goes on the glass",
+    ],
+    faqs: [
+      {
+        q: "How much does frosted window film cost?",
+        a: "It goes by the size of the glass and how much cutting there is. A small logo is the least, a wall of glass is the most. Send photos and measurements and we'll price it within 24 hours.",
+      },
+      {
+        q: "Can you see through frosted window film?",
+        a: "You see light, color and soft shapes. You can't read a screen or make out a face a few feet back. Right up against the glass, a person shows as a shadow.",
+      },
+      {
+        q: "Does frosted window film block light?",
+        a: "Most of the light still comes through. It gets softer and spreads out, so the room stays bright.",
+      },
+      {
+        q: "How do you clean frosted window film?",
+        a: "Leave it alone for the first month while the glue sets. After that, use a soft cloth with water and a little mild soap. No ammonia, no scrub pads, no razor blades.",
+      },
+      {
+        q: "How do you remove frosted window film?",
+        a: "Warm a corner with a hair dryer or a heat gun on low, then peel slowly. Going fast leaves glue behind. Adhesive remover and a scraper take care of what's left on the glass.",
+      },
+      {
+        q: "Can you put film on glass that's already frosted?",
+        a: "On the smooth side, yes. Film needs flat, smooth glass to grip, so it won't hold on the rough side. Run a hand over both sides and tell us which is which.",
+      },
+    ],
+    also: "Need the name and hours on the front door too? See [door and window lettering](/window-graphics). For the wall behind the desk, see [wall and floor graphics](/wall-and-floor-graphics).",
+    related: ["window-graphics", "window-perf", "wall-and-floor-graphics", "window-clings"],
+    industries: ["medical-specialty", "dental", "real-estate"],
   },
 ];

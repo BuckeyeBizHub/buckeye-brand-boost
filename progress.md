@@ -11,12 +11,22 @@ Next: David's test request from a preview link, then NEW_QUOTE_FORM=on in
 Vercel and a redeploy. Until then the live site uses Fillout.
 The "we" pass, new sample logo, print times and shirt photos are live too
 (2026-12-29, PRs #54 to #56).
-The site update is live (2026-12-29, PRs #58 to #70).
+The site update is live (2026-12-29, PRs #58 to #71).
 
 ## Outputs
 
-- 2026-12-29 (decal step photos): draft PR, branch claude/decal-steps. Not published.
+- 2026-12-29 (frosted film): draft PR, branch claude/frosted-film. Not published.
   Waiting on David's PUBLISH.
+  - New page /frosted-window-film: bands, full panels, logos and patterns. No price, so
+    it says Get a price. In the menu and footer under Door and window decals.
+  - The four pictures (public/photos/diy/frost-*.jpg) are mockups drawn over our own lobby
+    picture with the made-up North Fork Plumbing logo. The page says they're mockups.
+    Swap in a real job when David has one.
+  - No film brand, no number of years and no price until the film is picked.
+  - Frosted section moved off /window-graphics so the two pages don't compete.
+  - The wallpaper draft edits the same menu group in catalog.ts. Keep both when merging.
+- 2026-12-29 (decal step photos): PR #71. Published on David's word. Live check: 106
+  pages load and all 19 photos match his files.
   - 19 finished photos from David swapped in: s2 to s6, sd, t1, t2, t4 and menu-decals.
     One decal size and paper transfer tape in every step. The typed name on the truck
     (name-art.ts) now matches that size and spot.
